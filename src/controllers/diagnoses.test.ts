@@ -1,11 +1,13 @@
 import { ObjectId } from "mongodb";
 import { describe, expect, it } from "vitest";
-import type { FinalOutput } from "@/models/diagnosis";
+import type { Extraction } from "@/models/diagnosis";
 import { catalogEntry, product } from "@/test/fixtures";
 import {
-  buildResult,
+  buildCandidates,
+  buildManagement,
   isOverDailyLimit,
   outcomeUpdate,
+  photoCheckRejection,
   startOfDayAR,
   usableProducts,
 } from "./diagnoses";
@@ -26,82 +28,92 @@ const candidate = (catalogId: string, confidence = 80) => ({
   technical: "técnico",
 });
 
-function run(output: FinalOutput, productList = [fungicide]) {
-  return buildResult({
-    output,
-    crop: "soja",
-    catalog: [roya, mancha],
-    allowedCatalogIds: new Set([
-      roya._id.toHexString(),
-      mancha._id.toHexString(),
-    ]),
-    products: productList,
-    allowedProductIds: new Set(productList.map((p) => p._id.toHexString())),
-  });
-}
-
-describe("buildResult", () => {
-  it("drops catalog ids it didn't send, dedupes, caps at 3 and clamps confidence", () => {
-    const invented = new ObjectId().toHexString();
-    const r = run({
-      status: "final",
-      candidates: [
-        candidate(invented),
-        candidate(roya._id.toHexString(), 140),
-        candidate(roya._id.toHexString()),
-        candidate(mancha._id.toHexString(), -5),
-      ],
-      management: { practices: [], products: [] },
+describe("buildCandidates", () => {
+  const run = (candidates: ReturnType<typeof candidate>[]) =>
+    buildCandidates({
+      output: { status: "final", candidates },
+      catalog: [roya, mancha],
+      allowedCatalogIds: new Set([
+        roya._id.toHexString(),
+        mancha._id.toHexString(),
+      ]),
     });
-    expect(r?.candidates.map((c) => c.catalogId)).toEqual([
+
+  it("drops catalog ids it didn't send, dedupes, caps at 3 and clamps confidence", () => {
+    const r = run([
+      candidate(new ObjectId().toHexString()),
+      candidate(roya._id.toHexString(), 140),
+      candidate(roya._id.toHexString()),
+      candidate(mancha._id.toHexString(), -5),
+    ]);
+    expect(r?.map((c) => c.catalogId)).toEqual([
       roya._id.toHexString(),
       mancha._id.toHexString(),
     ]);
-    expect(r?.candidates.map((c) => c.confidence)).toEqual([100, 0]);
-    expect(r?.candidates[0].name).toBe("Roya asiática de la soja");
+    expect(r?.map((c) => c.confidence)).toEqual([100, 0]);
+    expect(r?.[0].name).toBe("Roya asiática de la soja");
   });
 
   it("returns null (No identificado) when no candidate is in the catalog", () => {
-    const r = run({
-      status: "final",
-      candidates: [candidate(new ObjectId().toHexString())],
-      management: { practices: [], products: [] },
+    expect(run([candidate(new ObjectId().toHexString())])).toBeNull();
+  });
+
+  it("drops ids outside the list Claude was given, even if they're in the catalog", () => {
+    const r = buildCandidates({
+      output: {
+        status: "final",
+        candidates: [candidate(mancha._id.toHexString())],
+      },
+      catalog: [roya, mancha],
+      allowedCatalogIds: new Set([roya._id.toHexString()]),
     });
     expect(r).toBeNull();
   });
+});
 
+describe("buildManagement", () => {
   it("takes dose and name from Mongo and drops unknown or unregistered products", () => {
     const otherUse = product(mancha._id, {
       commercialName: "Solo para mancha",
     });
-    const r = run(
-      {
-        status: "final",
-        candidates: [candidate(roya._id.toHexString())],
-        management: {
-          practices: ["Monitorear"],
-          products: [
-            {
-              productId: fungicide._id.toHexString(),
-              note: "Aplicar al inicio",
-            },
-            {
-              productId: new ObjectId().toHexString(),
-              note: "inventado 999 l/ha",
-            },
-            { productId: otherUse._id.toHexString(), note: null },
-          ],
-        },
+    const m = buildManagement({
+      output: {
+        practices: ["Monitorear"],
+        products: [
+          { productId: fungicide._id.toHexString(), note: "Aplicar al inicio" },
+          {
+            productId: new ObjectId().toHexString(),
+            note: "inventado 999 l/ha",
+          },
+          { productId: otherUse._id.toHexString(), note: null },
+        ],
       },
-      [fungicide, otherUse],
-    );
-    expect(r?.management.products).toHaveLength(1);
-    expect(r?.management.products[0]).toMatchObject({
+      crop: "soja",
+      entry: roya,
+      products: [fungicide, otherUse],
+    });
+    expect(m.practices).toEqual(["Monitorear"]);
+    expect(m.products).toHaveLength(1);
+    expect(m.products[0]).toMatchObject({
       commercialName: "Fungicida X",
       dose: "300",
       unit: "ml/ha",
+      note: "Aplicar al inicio",
       verificationStatus: "verified",
     });
+  });
+
+  it("falls back to the catalog practices and every assigned product without Claude", () => {
+    const m = buildManagement({
+      output: null,
+      crop: "soja",
+      entry: roya,
+      products: [fungicide],
+    });
+    expect(m.practices).toEqual(roya.management.practices);
+    expect(m.products.map((p) => p.productId)).toEqual([
+      fungicide._id.toHexString(),
+    ]);
   });
 });
 
@@ -142,20 +154,14 @@ describe("daily limit", () => {
 });
 
 describe("outcomeUpdate", () => {
-  const ctx = {
-    crop: "soja" as const,
-    catalog: [roya],
-    usable: [],
-    catalogIds: new Set([roya._id.toHexString()]),
-    productIds: new Set<string>(),
-  };
   const rejected = (
     reason: "cultivo_distinto" | "no_es_planta",
     detectedCrop: "maiz" | "soja" | null,
   ) =>
     outcomeUpdate(
       { status: "rejected", reason, message: "m", detectedCrop },
-      ctx,
+      "soja",
+      null,
     );
 
   it("keeps needs_info pending", () => {
@@ -167,7 +173,8 @@ describe("outcomeUpdate", () => {
           questions: [],
           photoRequests: [],
         },
-        ctx,
+        "soja",
+        null,
       ),
     ).toEqual({ status: "pending" });
   });
@@ -182,5 +189,41 @@ describe("outcomeUpdate", () => {
     expect(
       rejected("no_es_planta", "maiz").rejection?.detectedCrop,
     ).toBeUndefined();
+  });
+
+  it("turns a final without surviving candidates into No identificado", () => {
+    expect(
+      outcomeUpdate({ status: "final", candidates: [] }, "soja", null),
+    ).toMatchObject({
+      status: "rejected",
+      rejection: { reason: "no_identificado" },
+    });
+  });
+});
+
+describe("photoCheckRejection", () => {
+  const extraction = (
+    status: Extraction["photoCheck"]["status"],
+    detectedCrop: Extraction["photoCheck"]["detectedCrop"] = null,
+  ): Extraction => ({
+    photoCheck: { status, detectedCrop, message: "m" },
+    findings: [],
+    organisms: [],
+    notVisible: [],
+    summary: "",
+  });
+
+  it("ends the diagnosis early only when the photos can't be evaluated", () => {
+    expect(photoCheckRejection(extraction("ok"))).toBeNull();
+    expect(photoCheckRejection(extraction("sin_fotos"))).toBeNull();
+    expect(photoCheckRejection(extraction("no_es_planta", "maiz"))).toEqual({
+      status: "rejected",
+      reason: "no_es_planta",
+      message: "m",
+      detectedCrop: null,
+    });
+    expect(
+      photoCheckRejection(extraction("cultivo_distinto", "maiz")),
+    ).toMatchObject({ reason: "cultivo_distinto", detectedCrop: "maiz" });
   });
 });

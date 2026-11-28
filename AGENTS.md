@@ -61,7 +61,7 @@ eval/               # fotos etiquetadas + script del eval
 3. **Nada que llegue al cliente lleva coordenadas** (retornos de Server Actions ni props de Client Components). Los casos cercanos solo salen como resumen agregado. Hay un test que lo verifica; no lo borres.
 4. Los productos con verificación `mismatch` o `not_found` se muestran **con aviso**. Si la verificación está vencida o en `pending`, se verifica antes de usarse.
 5. Todo resultado lleva el disclaimer de consultar a un ingeniero agrónomo.
-6. Las rondas de preguntas tienen un máximo de 2. En la última, Claude tiene que devolver `final` o `rejected`.
+6. Las rondas sugeridas son 2; Claude solo puede seguir preguntando si es imprescindible, con un tope duro de 4 (`MAX_ROUNDS`). En la última, el schema no admite `needs_info`: Claude tiene que devolver `final` o `rejected`.
 
 ## Claude API
 - Se llama siempre a través de `src/lib/ai/client.ts`, nunca con `new Anthropic()` suelto.
@@ -69,13 +69,14 @@ eval/               # fotos etiquetadas + script del eval
 - `output_config.effort: "high"` para el diagnóstico. Thinking adaptativo: no se puede desactivar en Opus 5.5, así que no mandes `thinking: {type: "disabled"}` ni `budget_tokens`.
 - Fallbacks del servidor habilitados (`betas: ["server-side-fallback-2026-07-01"]`, `fallbacks: "default"`). Revisá siempre `stop_reason` (`refusal`, `max_tokens`) antes de leer el contenido.
 - `tool_choice` forzado (`any`/`tool`) devuelve 400 en este modelo; usá `auto`.
-- Prompt caching: el system prompt y el catálogo del cultivo van primero y no cambian entre requests. Nada volátil (fechas, IDs) antes del breakpoint.
+- El diagnóstico es un pipeline (SPEC §3.3): extracción → preselección del catálogo en código → diagnóstico (con red de seguridad sobre el catálogo completo) → manejo con los productos asignados a la entrada ganadora.
+- Prompt caching: el system prompt de cada etapa va primero y no cambia entre requests. Nada volátil (fechas, IDs, catálogo preseleccionado) antes del breakpoint.
 - Guardá `usage` de cada llamada en el diagnóstico (lo usa el dashboard de costos).
 - Verificación de productos: `web_search_20260209` + `web_fetch_20260209` con `allowed_domains` de `src/config/verification-domains.ts`.
 
 ## Testing
 - Lógica pura en `src/controllers` y `src/lib` con tests Vitest al lado (`*.test.ts`).
-- Cubrir siempre: vencimiento de verificación, casos cercanos (incluido que no salgan coordenadas), límite diario, armado del prompt y corte de rondas.
+- Cubrir siempre: vencimiento de verificación, casos cercanos (incluido que no salgan coordenadas), límite diario, armado del prompt, preselección del catálogo y corte de rondas.
 - Los tests no llaman a la API real de Claude: se mockea `src/lib/ai/client.ts`.
 
 ## Git y autonomía

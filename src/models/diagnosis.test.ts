@@ -2,7 +2,8 @@ import { ObjectId } from "mongodb";
 import { describe, expect, it } from "vitest";
 import {
   type DiagnosisDoc,
-  lastRoundOutputSchema,
+  diagnosisOutputSchema,
+  MAX_ROUNDS,
   parseAnswerRoundFormData,
   parseCreateDiagnosisFormData,
   pendingRoundOf,
@@ -70,17 +71,27 @@ describe("parseCreateDiagnosisFormData", () => {
   });
 });
 
-describe("lastRoundOutputSchema", () => {
-  it("does not accept needs_info", () => {
-    const r = lastRoundOutputSchema.safeParse({
-      outcome: {
-        status: "needs_info",
-        askFields: [],
-        questions: [],
-        photoRequests: [],
-      },
-    });
-    expect(r.success).toBe(false);
+describe("diagnosisOutputSchema", () => {
+  const needsInfo = {
+    status: "needs_info",
+    askFields: [],
+    questions: [],
+    photoRequests: [],
+  };
+  const outOfList = { status: "fuera_de_lista", reason: "nada coincide" };
+
+  it("only accepts needs_info when the round can still ask", () => {
+    const open = diagnosisOutputSchema({ canAsk: true, canEscape: false });
+    const last = diagnosisOutputSchema({ canAsk: false, canEscape: false });
+    expect(open.safeParse({ outcome: needsInfo }).success).toBe(true);
+    expect(last.safeParse({ outcome: needsInfo }).success).toBe(false);
+  });
+
+  it("only accepts fuera_de_lista on a shortlist, so the safety net runs once", () => {
+    const shortlist = diagnosisOutputSchema({ canAsk: true, canEscape: true });
+    const full = diagnosisOutputSchema({ canAsk: true, canEscape: false });
+    expect(shortlist.safeParse({ outcome: outOfList }).success).toBe(true);
+    expect(full.safeParse({ outcome: outOfList }).success).toBe(false);
   });
 });
 
@@ -142,14 +153,27 @@ describe("pendingRoundOf", () => {
     expect(toPublicDiagnosis(doc({})).pendingRound).toEqual(r);
   });
 
-  // Round cut (AGENTS rule 6): once round 1 is answered nothing else can be asked.
-  it("is null once answered, after round 2 or when not pending", () => {
+  it("returns the unanswered last round of a later round too", () => {
+    const r = pendingRoundOf(
+      doc({ rounds: [{ output: needsInfo, answers }, { output: needsInfo }] }),
+    );
+    expect(r?.photoRequests).toEqual(["Foto del envés"]);
+  });
+
+  // Round cut (AGENTS rule 6): nothing can be asked at the hard cap.
+  it("is null once answered, at MAX_ROUNDS or when not pending", () => {
     expect(
       pendingRoundOf(doc({ rounds: [{ output: needsInfo, answers }] })),
     ).toBeNull();
     expect(
       pendingRoundOf(
-        doc({ rounds: [{ output: needsInfo }, { output: needsInfo }] }),
+        doc({
+          rounds: Array.from({ length: MAX_ROUNDS }, (_, i) =>
+            i < MAX_ROUNDS - 1
+              ? { output: needsInfo, answers }
+              : { output: needsInfo },
+          ),
+        }),
       ),
     ).toBeNull();
     expect(pendingRoundOf(doc({ status: "rejected" }))).toBeNull();
