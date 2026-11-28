@@ -170,18 +170,22 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
 ### 6.1 Perfiles de campo
 El usuario marca sus campos en un mapa, y cada campo tiene un perfil con su historial para dar contexto a los diagnósticos siguientes.
 
-- **Mapa:** [Leaflet](https://leafletjs.com) con teselas de OpenStreetMap (gratis, sin API key) y [Leaflet.draw](https://github.com/Leaflet/Leaflet.draw) o [Geoman](https://geoman.io) para dibujar. Se carga solo en `/campos` (import dinámico, sin SSR), así no pesa en el chat. Con la capa satelital de Esri World Imagery (gratis con atribución) se ven mejor los límites de los lotes. Hay un buscador de localidades con Nominatim (gratis, con su política de uso: máximo 1 pedido por segundo y User-Agent propio).
+- **Mapa:** [Leaflet](https://leafletjs.com) con teselas de OpenStreetMap (gratis, sin API key). El contorno se dibuja tocando el mapa punto por punto (con "Deshacer" y "Borrar"), sin plugins. Leaflet se carga solo en `/campos` (import dinámico dentro de un efecto, sin SSR), así no pesa en el chat. Con la capa satelital de Esri World Imagery (gratis con atribución) se ven mejor los límites de los lotes. Hay un buscador de localidades con Nominatim (gratis, con su política de uso: máximo 1 pedido por segundo y User-Agent propio).
 - **Crear un campo:** se dibuja el contorno como polígono (máximo 200 vértices, sin autointersecciones; lo valida el servidor con Zod y una verificación geométrica) y se carga el nombre, el cultivo actual (opcional, uno de los 4) y notas libres. El servidor calcula la superficie (ha) y el centroide. Se puede editar el contorno y los datos, o borrar el campo; los diagnósticos asociados conservan su `fieldId` pero dejan de mostrarse en un perfil.
-- **Asociación con el diagnóstico (§3.1):** el servidor vuelve a verificar con `$geoIntersects` que el GPS cae dentro del campo preseleccionado; si no cae o el usuario lo eligió a mano, se respeta su elección. Si el GPS cae en dos campos superpuestos, se elige el de menor superficie.
+- **Asociación con el diagnóstico (§3.1):** el chat manda `field`: `auto` (por defecto), `none` o el id de un campo. Con `auto`, el servidor busca con `$geoIntersects` el campo del rol que contiene el GPS; si hay dos superpuestos, elige el de menor superficie. Así el chat no necesita la geometría de los campos. Un id de un campo de otro rol devuelve error.
+- **Campos vecinos (factor de riesgo):** son los campos de **cualquier rol** (propios o de otros productores) cuyo contorno está a menos de `FIELD_NEIGHBOR_KM` (3 km por defecto) del contorno del campo. Se buscan con `$nearSphere` desde el centroide, sumando al radio la distancia del centroide al vértice más lejano. Sus diagnósticos `final` de los últimos `FIELD_NEIGHBOR_DAYS` (365 por defecto) se agrupan por candidato principal: nombre, tipo, cultivos, cantidad de casos, cantidad de campos y fecha del último. **Nunca salen el nombre, el id ni las coordenadas de un campo vecino**, porque puede ser de otro productor.
 - **Perfil del campo** (`/campos/[id]`):
   - Mapa con el contorno, superficie, cultivo actual y notas.
   - **Enfermedades pasadas:** los diagnósticos `final` del campo, del más reciente al más viejo, con el candidato principal, la fecha y el feedback (si el usuario marcó 👎 y corrigió, se muestra la corrección). Cada uno enlaza a su detalle.
-  - **Casos cercanos:** el mismo resumen agregado de §6, calculado desde el centroide del campo, con el radio y la ventana del usuario. Nunca muestra puntos ni coordenadas ajenas.
+  - **Riesgo por campos vecinos:** el resumen agregado de los campos vecinos ("Chicharrita del maíz: 3 casos en 2 campos vecinos, último: 12 nov 2026"). Nunca muestra puntos ni coordenadas ajenas.
   - Un botón "Diagnosticar en este campo" abre el chat con el campo preseleccionado.
 - **Contexto para el diagnóstico (§3.3, etapa C):** se arma en el servidor y se pasa como texto, sin coordenadas:
-  - Hasta 5 diagnósticos `final` del campo de los últimos 3 años (candidato principal o corrección aprobada, cultivo, fecha).
-  - El resumen de casos cercanos de §6.
+  - Hasta 5 diagnósticos `final` del campo de los últimos 3 años (candidato principal, cultivo, fecha).
+  - Hasta 8 problemas de los campos vecinos, con su id del catálogo.
   - El cultivo actual y las notas del campo.
+  - El system prompt de la etapa C le indica a Claude que lo use como **factor de riesgo**: sube la confianza o desempata entre candidatos que además coinciden con lo observado, y se menciona en `matchReasons`. Nunca justifica un candidato que no coincide con las fotos. Un problema de otro cultivo cuenta solo si también afecta al cultivo del caso.
+  - **Preselección (etapa B):** los problemas del campo y de los vecinos no suman puntaje, pero entran a la lista aunque queden fuera del top 10, siempre que coincidan con algo observado (puntaje > 0).
+  - El contexto se guarda en `result.fieldContext` y el resultado lo muestra ("Se tuvo en cuenta como factor de riesgo: …"). Si falla la carga del contexto, el diagnóstico sigue sin él.
 - **Privacidad:** cada rol ve solo sus campos. Como todos los `user` comparten cuenta (§1), comparten también los campos.
 
 ---
@@ -308,6 +312,8 @@ MAX_DIAGNOSES_PER_DAY=100
 PRODUCT_VERIFICATION_TTL_DAYS=90
 NEARBY_DEFAULT_RADIUS_KM=50
 NEARBY_DEFAULT_DAYS=30
+FIELD_NEIGHBOR_KM=3
+FIELD_NEIGHBOR_DAYS=365
 ```
 
 ---
@@ -317,7 +323,7 @@ NEARBY_DEFAULT_DAYS=30
 - **Unit (Vitest):**
   - Vencimiento y re-verificación de productos.
   - Agregación de casos cercanos y que la respuesta no contenga coordenadas.
-  - Campos: validación del polígono, superficie y centroide, asociación por GPS (dentro, fuera, campos superpuestos), que un rol no vea campos ajenos y que el contexto del campo para Claude no lleve coordenadas.
+  - Campos: validación del polígono, superficie y centroide, asociación por GPS (dentro, fuera, campos superpuestos), que un rol no vea campos ajenos, que el resumen de vecinos no lleve ids ni coordenadas de otros campos, el contexto del campo en el prompt y la preselección con problemas de riesgo.
   - Límite diario.
   - Schemas Zod.
   - Armado del prompt (filtra catálogo no revisado, máximo de ejemplos few-shot).

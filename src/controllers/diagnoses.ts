@@ -1,6 +1,7 @@
 import { ObjectId } from "mongodb";
 import type { Crop } from "@/config/crops";
 import { PHENOLOGY, values } from "@/config/form-options";
+import { fieldContext, resolveField } from "@/controllers/fields";
 import { DiagnosisModelError, runStructured } from "@/lib/ai/diagnose";
 import {
   buildDiagnosisPrompt,
@@ -20,6 +21,7 @@ import {
   catalogEntries,
   diagnoses,
   ensureIndexes,
+  fields,
   products,
 } from "@/models/collections";
 import {
@@ -46,6 +48,7 @@ import {
   type UsageEntry,
   type UsageStep,
 } from "@/models/diagnosis";
+import type { FieldContext } from "@/models/field";
 import type { ProductDoc } from "@/models/product";
 
 export const DISCLAIMER =
@@ -293,6 +296,21 @@ export function photoCheckRejection(
   };
 }
 
+/** The field's risk context; a failure here never blocks the diagnosis. */
+async function loadFieldContext(
+  doc: DiagnosisDoc,
+  now: Date,
+): Promise<FieldContext | null> {
+  if (!doc.fieldId) return null;
+  try {
+    const field = await (await fields()).findOne({ _id: doc.fieldId });
+    return field ? await fieldContext(field, now) : null;
+  } catch (err) {
+    console.error("field context failed", doc._id.toHexString(), err);
+    return null;
+  }
+}
+
 const MODEL_ERROR: DiagnosisEvent = {
   type: "error",
   error:
@@ -330,9 +348,10 @@ async function* runRound(
   let result: DiagnosisResult | null = null;
   try {
     yield { type: "step", step: STEPS.extract };
-    const [c, ctx] = await Promise.all([
+    const [c, ctx, fieldCtx] = await Promise.all([
       caseOf(doc),
       loadCatalog(doc.crop, now),
+      loadFieldContext(doc, now),
     ]);
     const extraction = await call("extraction", () =>
       runStructured(extractionSchema, buildExtractionPrompt(c)),
@@ -348,6 +367,9 @@ async function* runRound(
         extraction,
         forms: [doc.form, ...doc.rounds.flatMap((r) => r.answers?.form ?? [])],
         previous: doc.rounds.at(-1)?.shortlist ?? [],
+        risk: fieldCtx
+          ? [...fieldCtx.history, ...fieldCtx.neighbors].map((p) => p.catalogId)
+          : [],
       });
 
       const diagnose = (scope: "shortlist" | "full") => {
@@ -364,6 +386,7 @@ async function* runRound(
           allEntries: ctx.entries,
           scope,
           round,
+          fieldContext: fieldCtx,
         });
         const schema = diagnosisOutputSchema({
           canAsk: round < MAX_ROUNDS,
@@ -432,6 +455,7 @@ async function* runRound(
             entry,
             products: assigned,
           }),
+          fieldContext: fieldCtx ?? undefined,
         };
       }
     }
@@ -488,6 +512,12 @@ export async function* createDiagnosis(
     return;
   }
 
+  const field = await resolveField(session, input.field, input.location);
+  if (input.field !== "auto" && input.field !== "none" && !field) {
+    yield { type: "error", error: "No encontramos ese campo." };
+    return;
+  }
+
   yield { type: "step", step: STEPS.upload };
   const photoIds = await savePhotos(input.photos);
 
@@ -498,10 +528,11 @@ export async function* createDiagnosis(
     photoIds,
     form: input.form,
     freeText: input.freeText,
-    location: input.location && {
-      type: "Point",
-      coordinates: [input.location.lng, input.location.lat],
-    },
+    // Without GPS, the field's centroid stands in for nearby cases (SPEC §6).
+    location: input.location
+      ? { type: "Point", coordinates: [input.location.lng, input.location.lat] }
+      : field?.centroid,
+    fieldId: field?._id,
     rounds: [],
     status: "pending",
     usage: [],

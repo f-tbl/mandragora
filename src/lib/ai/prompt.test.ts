@@ -8,6 +8,7 @@ import {
   type CaseInput,
   catalogForCrop,
   productsForEntry,
+  renderFieldContext,
   roundInstructions,
 } from "./prompt";
 
@@ -128,6 +129,61 @@ describe("buildDiagnosisPrompt", () => {
       round: 2,
     });
     expect(q.system).toEqual(p.system);
+  });
+
+  it("adds the field's risk context only when the case has a field", () => {
+    const args = {
+      case: baseCase,
+      extraction,
+      entries: [roya],
+      allEntries: [roya, mancha],
+      scope: "shortlist" as const,
+      round: 1,
+    };
+    expect(texts(buildDiagnosisPrompt(args).messages[0].content)).not.toContain(
+      "CONTEXTO DEL CAMPO",
+    );
+
+    const ctx = {
+      fieldName: "Lote 4",
+      crop: "soja" as const,
+      history: [
+        {
+          catalogId: roya._id.toHexString(),
+          name: "Roya asiática de la soja",
+          type: "enfermedad",
+          crop: "soja" as const,
+          date: "2025-02-10T12:00:00.000Z",
+        },
+      ],
+      neighbors: [
+        {
+          catalogId: mancha._id.toHexString(),
+          name: "Mancha marrón",
+          type: "enfermedad",
+          crops: ["soja" as const],
+          cases: 3,
+          fields: 2,
+          lastDate: "2026-11-01T12:00:00.000Z",
+        },
+      ],
+      neighborKm: 3,
+      neighborDays: 365,
+    };
+    const p = buildDiagnosisPrompt({ ...args, fieldContext: ctx });
+    const text = texts(p.messages[0].content);
+    expect(text).toContain(
+      'CONTEXTO DEL CAMPO (factor de riesgo, no prueba): campo "Lote 4"',
+    );
+    expect(text).toContain("Roya asiática de la soja (enfermedad");
+    expect(text).toContain("Mancha marrón (enfermedad");
+    expect(text).toContain("3 caso(s) en 2 campo(s)");
+    expect(text).toContain("a menos de 3 km");
+    // Same static system prompt with or without a field: the cache still hits.
+    expect(p.system).toEqual(buildDiagnosisPrompt(args).system);
+    expect(
+      renderFieldContext({ ...ctx, history: [], neighbors: [] }),
+    ).toContain("Sin problemas diagnosticados en campos vecinos");
   });
 });
 

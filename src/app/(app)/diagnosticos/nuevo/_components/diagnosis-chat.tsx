@@ -30,6 +30,7 @@ import {
 } from "./chat-ui";
 import { CropPicker } from "./crop-picker";
 import { ErrorAlert } from "./error-alert";
+import { FieldChoice, type FieldOption } from "./field-choice";
 import { FieldSelect } from "./field-select";
 import { type Geo, LocationField, requestLocation } from "./location-field";
 import { PhotoTray } from "./photo-tray";
@@ -50,7 +51,16 @@ type MsgBody =
   | { from: "bot"; kind: "result"; diagnosis: PublicDiagnosis };
 type Msg = { id: number } & MsgBody;
 
-export function DiagnosisChat({ disclaimer }: { disclaimer: string }) {
+export function DiagnosisChat({
+  disclaimer,
+  fields: ownFields,
+  initialField,
+}: {
+  disclaimer: string;
+  /** The role's fields (SPEC §6.1): only ids and names. */
+  fields: FieldOption[];
+  initialField?: string;
+}) {
   const formRef = useRef<HTMLFormElement>(null);
   const endRef = useRef<HTMLDivElement>(null);
   const nextId = useRef(0);
@@ -63,7 +73,9 @@ export function DiagnosisChat({ disclaimer }: { disclaimer: string }) {
   const [messages, setMessages] = useState<Msg[]>([]);
   const [photos, setPhotos] = useState<Photo[]>([]);
   const [geo, setGeo] = useState<Geo>({ state: "off" });
-  const [details, setDetails] = useState(false);
+  const [fieldChoice, setFieldChoice] = useState(initialField ?? "auto");
+  // Coming from a field's profile: show the details so the chosen field is visible.
+  const [details, setDetails] = useState(Boolean(initialField));
   const [fields, setFields] = useState<Fields>({});
   const setField = (f: FormField, v: string[]) =>
     setFields((prev) => ({ ...prev, [f]: v }));
@@ -247,6 +259,7 @@ export function DiagnosisChat({ disclaimer }: { disclaimer: string }) {
       fd.set("lat", String(geo.lat));
       fd.set("lng", String(geo.lng));
     }
+    fd.set("field", fieldChoice);
     firstSend.current = { fd, msg };
     void send(fd, msg, { kind: "create" });
   }
@@ -350,6 +363,12 @@ export function DiagnosisChat({ disclaimer }: { disclaimer: string }) {
               />
             ))}
             <LocationField geo={geo} setGeo={setGeo} disabled={busy} />
+            <FieldChoice
+              fields={ownFields}
+              value={fieldChoice}
+              onChange={setFieldChoice}
+              disabled={busy}
+            />
           </section>
         )}
         <div ref={endRef} />

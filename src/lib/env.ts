@@ -19,6 +19,9 @@ const schemas = {
       .int()
       .positive()
       .default(90),
+    // Neighboring fields (SPEC §6.1): distance between boundaries and how far back to look.
+    FIELD_NEIGHBOR_KM: z.coerce.number().positive().default(3),
+    FIELD_NEIGHBOR_DAYS: z.coerce.number().int().positive().default(365),
   }),
 };
 
