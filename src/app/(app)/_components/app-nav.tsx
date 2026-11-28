@@ -1,6 +1,12 @@
 "use client";
 
-import { LogOut, Map as MapIcon, ShieldAlert, Stethoscope } from "lucide-react";
+import {
+  History,
+  LogOut,
+  Map as MapIcon,
+  ShieldAlert,
+  Stethoscope,
+} from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -10,6 +16,7 @@ import { RISK_SEEN_EVENT, unseenCount } from "./risk-seen";
 
 const LINKS = [
   { href: "/", label: "Diagnosticar", icon: Stethoscope },
+  { href: "/diagnosticos", label: "Historial", icon: History },
   { href: "/campos", label: "Mis campos", icon: MapIcon },
   { href: "/riesgo", label: "Riesgo", icon: ShieldAlert },
 ] as const;
@@ -49,9 +56,7 @@ function Badge({
 
 function isActive(pathname: string | null, href: string) {
   if (pathname === null) return false;
-  // The home page is the new diagnosis; saved diagnoses belong to it too.
-  if (href === "/")
-    return pathname === "/" || pathname.startsWith("/diagnosticos");
+  if (href === "/") return pathname === "/";
   return pathname.startsWith(href);
 }
 

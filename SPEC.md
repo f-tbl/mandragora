@@ -209,7 +209,7 @@ Un campo se divide en **lotes**: la unidad que se siembra y se diagnostica. El h
 - **Crear un lote** (desde el perfil del campo): se dibuja su contorno en el mismo mapa, con las mismas reglas que el campo (máximo 200 vértices, sin autointersecciones) y además **dentro del contorno del campo** (lo valida el servidor). Se carga el nombre, el cultivo actual (opcional, uno de los 4) y notas. El servidor calcula superficie y centroide. Los lotes de un campo no se pueden superponer entre sí.
 - **Editar o borrar:** igual que el campo. Al borrar un lote, los diagnósticos conservan su id en `lotIds` pero el lote deja de mostrarse; al borrar un campo se borran sus lotes. Si se edita el contorno del campo y un lote queda afuera, el servidor rechaza el cambio.
 - **Campo sin lotes:** es válido; el diagnóstico queda asociado solo al campo (`lotIds` vacío).
-- **Historial** (`/diagnosticos`): agrupado por campo, del más reciente al más viejo, con un grupo "Sin campo" para los diagnósticos sin campo. Cada diagnóstico muestra sus lotes.
+- **Historial** (`/diagnosticos`, en el menú debajo de "Diagnosticar"): agrupado por campo, del más reciente al más viejo, con un grupo "Sin campo" al final para los diagnósticos sin campo o cuyo campo se borró. Cada diagnóstico muestra su resultado (o "No identificado" / "En curso"), cultivo, fecha y sus lotes. Muestra los últimos 200.
 - **Campos vecinos:** el riesgo por vecinos (§6.1) se sigue calculando por campo, no por lote.
 
 ### 6.3 Riesgo (`/riesgo`)
