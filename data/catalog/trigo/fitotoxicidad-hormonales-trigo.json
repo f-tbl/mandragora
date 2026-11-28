@@ -1,0 +1,26 @@
+{
+  "slug": "fitotoxicidad-hormonales-trigo",
+  "crops": ["trigo"],
+  "type": "fitotoxicidad",
+  "name": "Daño por herbicidas hormonales en trigo",
+  "causalAgent": "herbicidas hormonales (2,4-D, MCPA, picloram, dicamba) aplicados fuera de la ventana segura",
+  "organs": ["fruto", "planta-entera"],
+  "colors": [],
+  "symptomTypes": ["deformacion"],
+  "description": "Espigas deformadas: espiguillas opuestas, entrenudos del raquis alargados, espigas ramificadas o bífidas, espiguillas múltiples y menos espiguillas. Con picloram o dicamba aplicados tarde (hoja bandera visible) hay esterilidad de flores, menos granos por espiga y plantas más bajas por acortamiento del pedúnculo.",
+  "conditions": "2,4-D o MCPA aplicados durante la diferenciación de espiguillas (desde doble arruga hasta espiguilla terminal), o picloram y dicamba en aplicaciones tardías.",
+  "phenology": "Se ve en espigazón; el daño se produce en macollaje avanzado o encañazón.",
+  "lookAlikes": ["fitotoxicidad-als-trigo", "trips-trigo", "pulgon-ruso-trigo"],
+  "management": {
+    "practices": [
+      "Aplicar fenóxidos en la ventana tradicional (hasta espiga a 1 cm) y respetar el marbete",
+      "Revisar el registro de aplicaciones del lote para confirmar el diagnóstico"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Leaden y Lozano (INTA Balcarce, 2006). Herbicidas en trigo en el sudeste bonaerense",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/73-herbicidad_trigo.pdf"
+    }
+  ]
+}

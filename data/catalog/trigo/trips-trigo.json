@@ -10,7 +10,7 @@
   "description": "Los primeros signos visibles son hojas y/o espigas retorcidas, que indican que la plaga ya estaba actuando hace más de una semana.",
   "conditions": "Favorecidos por las condiciones de fines de octubre y principios de noviembre.",
   "phenology": "Encañazón y espigazón.",
-  "lookAlikes": ["pulgon-ruso-trigo"],
+  "lookAlikes": ["pulgon-ruso-trigo", "fitotoxicidad-hormonales-trigo"],
   "management": {
     "practices": [
       "Monitorear desde fines de octubre, en especial con tiempo seco y cálido"

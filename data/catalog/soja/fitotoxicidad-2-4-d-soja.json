@@ -7,7 +7,7 @@
   "organs": ["hoja-haz", "tallo", "planta-entera"],
   "colors": ["amarillo"],
   "symptomTypes": ["deformacion", "amarillamiento"],
-  "description": "Clorosis, epinastia (hojas y pecíolos curvados hacia abajo), retorcimiento de tallos y detención del crecimiento. Suele deberse a deriva desde lotes vecinos o a residuos de aplicaciones de barbecho.",
+  "description": "Hojas enrolladas en forma de \"cucharita\", tallos y pecíolos retorcidos, epinastia (hojas y pecíolos curvados hacia abajo), clorosis, entrenudos acortados y detención del crecimiento. Suele deberse a deriva de herbicidas auxínicos (2,4-D, dicamba) desde lotes vecinos o barbechos, o a residuos de aplicaciones de barbecho.",
   "conditions": "La mayoría de los daños se deben a deriva de vapor de formulaciones éster. Las altas temperaturas, la baja humedad relativa, la humedad del suelo y las inversiones térmicas aumentan el riesgo.",
   "phenology": "En cualquier estadío expuesto a la deriva.",
   "lookAlikes": [
@@ -29,6 +29,10 @@
     {
       "title": "INTA Anguil (Montoya) – Riesgo de fitotoxicidad por deriva de 2,4-D",
       "url": "https://www.engormix.com/agricultura/pulverizacion-aerea-terrestre/argentina-riesgo-fitotoxicidad-girasol_n19945/"
+    },
+    {
+      "title": "Red de Manejo de Plagas de Aapresid (REM) vía Infocampo. Fitotoxicidad por herbicidas auxínicos en cultivos sensibles",
+      "url": "https://www.infocampo.com.ar/?p=597154"
     }
   ]
 }

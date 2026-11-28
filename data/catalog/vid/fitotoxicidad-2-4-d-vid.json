@@ -7,7 +7,7 @@
   "organs": ["hoja-haz", "tallo"],
   "colors": [],
   "symptomTypes": ["deformacion"],
-  "description": "La vid es particularmente sensible a los fenoxiderivados: muestra fuertes deformaciones foliares, aserrado marginal, proliferación y engrosamiento o rigidez de los tejidos vasculares de la hoja. Suele deberse a la deriva de aplicaciones en lotes vecinos.",
+  "description": "La vid es particularmente sensible a los fenoxiderivados: muestra fuertes deformaciones foliares, aserrado marginal, proliferación y engrosamiento o rigidez de los tejidos vasculares de la hoja. Suele deberse a la deriva de aplicaciones en lotes vecinos. Otros síntomas de los auxínicos en cultivos sensibles: hojas enrolladas en \"cucharita\", tallos y pecíolos retorcidos y entrenudos acortados. La REM de Aapresid registró casos en vid asociados a aplicaciones inadecuadas en barbechos.",
   "conditions": "Deriva de herbicidas hormonales volátiles, en especial formulaciones éster.",
   "phenology": "Durante el crecimiento de brotes y hojas.",
   "lookAlikes": ["hoja-de-malvon-vid", "hoja-en-abanico-vid"],
@@ -25,6 +25,10 @@
     {
       "title": "University of Kentucky – Scouting guide: 2,4-D injury on grape",
       "url": "https://fruitscout.mgcafe.uky.edu/24-d-injury-grape"
+    },
+    {
+      "title": "Red de Manejo de Plagas de Aapresid (REM) vía Infocampo. Fitotoxicidad por herbicidas auxínicos en cultivos sensibles",
+      "url": "https://www.infocampo.com.ar/?p=597154"
     }
   ]
 }
