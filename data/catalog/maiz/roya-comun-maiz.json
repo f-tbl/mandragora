@@ -10,6 +10,8 @@
   "symptomTypes": ["pustulas", "polvillo"],
   "description": "Primero puntos cloróticos y después pústulas pulverulentas color rojo ladrillo (castaño rojizo), ovales o alargadas, de unos 3 mm, dispersas o agrupadas en ambas caras de la hoja, a veces en bandas a lo ancho de la lámina. La epidermis se rompe y libera las esporas. El tejido alrededor de las pústulas puede amarillear o morir. También afecta chalas, vainas y tallos. Al final del ciclo las pústulas se vuelven oscuras a negras.",
   "conditions": "Temperaturas de 15 a 25 °C, clima húmedo y períodos largos de mojado foliar. Se perpetúa en maíces voluntarios y en el vinagrillo (Oxalis), su hospedante alterno.",
+  "temperature": ["templado"],
+  "humidity": ["alta"],
   "phenology": "Más visible cerca de la floración, entre R3 y R4. Las plantas jóvenes son más susceptibles.",
   "spread": "larga",
   "lookAlikes": [

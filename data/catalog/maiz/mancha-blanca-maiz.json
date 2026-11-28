@@ -10,6 +10,8 @@
   "symptomTypes": ["manchas"],
   "description": "Pequeñas manchas blanquecinas, redondeadas a ovaladas, con o sin halo, que empiezan en las hojas inferiores y avanzan rápido hacia las superiores; en ataques severos hay muchas manchas por hoja en todo el lote. En lesiones viejas pueden verse puntos oscuros (picnidios). Se confunde con el \"lunar blanco\": puntuaciones o manchas blancas casi siempre circulares y menores de 1 cm, en pocas cantidades (3 a 6 por planta en plantas de 5 a 8 hojas), de causa no definida. Si el lote tiene muchas manchas con un patrón que decrece desde un borde y las hojas nuevas salen sanas, sospechar deriva de herbicidas de contacto (bipiridilos, PPO).",
   "conditions": "Lluvias recurrentes, alta humedad y temperaturas moderadas; siembras tardías, horas de mojado foliar y rastrojo en superficie (siembra directa).",
+  "temperature": ["templado"],
+  "humidity": ["alta"],
   "phenology": "Desde estadios vegetativos tempranos.",
   "spread": "corta",
   "lookAlikes": ["tizon-foliar-maiz", "mancha-gris-maiz", "mancha-ocular-maiz"],

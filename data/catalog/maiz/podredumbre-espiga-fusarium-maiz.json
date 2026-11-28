@@ -10,6 +10,8 @@
   "symptomTypes": ["necrosis"],
   "description": "F. graminearum: micelio blanco que avanza desde la punta hacia la base de la espiga y da color rojizo a rosado a los granos; con infección temprana la espiga se pudre entera con las chalas adheridas. F. verticillioides: el daño aparece en granos sueltos o en sectores de la espiga, con micelio algodonoso rosado a salmón. Produce micotoxinas. Sobre la corona de granos que parecen sanos se ven estrías longitudinales blanquecinas. La podredumbre, rosada o castaño rojiza, suele empezar por la punta de la espiga, con micelio entre las hileras de granos.",
   "conditions": "F. graminearum: temperaturas frescas y alta humedad al formarse la espiga. F. verticillioides: altas temperaturas y ambiente seco.",
+  "temperature": ["templado", "calido"],
+  "humidity": ["alta", "baja"],
   "phenology": "Desde panojamiento; las mayores pérdidas son con ataques en R1.",
   "spread": "corta",
   "lookAlikes": ["podredumbre-seca-espiga-maiz", "oruga-espiga-maiz"],

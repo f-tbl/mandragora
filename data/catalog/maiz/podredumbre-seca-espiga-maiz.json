@@ -10,6 +10,8 @@
   "symptomTypes": ["necrosis"],
   "description": "Las chalas de las espigas infectadas se ven blanqueadas o pajizas y la hoja de la espiga se seca antes de tiempo. Un moho blanco empieza en la base de la espiga, crece sobre y entre los granos, se vuelve castaño grisáceo y termina pudriendo la espiga entera; las espigas pesan mucho menos. Sobre chalas, granos y marlo aparecen puntos negros en relieve (picnidios), que también se ven al partir la espiga cuando el moho no es visible. En el tallo, la médula está desintegrada y en los entrenudos inferiores hay muchos puntos negros pequeños que no se desprenden al raspar; con mucha humedad, moho blanco en la superficie.",
   "conditions": "Períodos secos antes de floración, seguidos de alta humedad y después temperaturas templadas a frescas.",
+  "temperature": ["templado"],
+  "humidity": ["alta"],
   "phenology": "Desde panojamiento.",
   "spread": "corta",
   "lookAlikes": [
