@@ -1,0 +1,28 @@
+{
+  "slug": "mal-de-rio-cuarto-maiz",
+  "crops": ["maiz"],
+  "type": "enfermedad",
+  "name": "Mal de Río Cuarto",
+  "scientificName": "Mal de Río Cuarto virus (MRCV), vector Delphacodes kuscheli",
+  "causalAgent": "virus transmitido por la chicharrita Delphacodes kuscheli",
+  "organs": ["hoja-enves", "planta-entera", "fruto"],
+  "colors": [],
+  "symptomTypes": ["deformacion"],
+  "description": "Entrenudos acortados y plantas con marcado enanismo y fuertes deformaciones. Las hojas tienen rajaduras transversales, aparecen recortadas y la lámina casi puede desaparecer, quedando solo las vainas. En el envés, las nervaduras se engrosan con rugosidades duras y prominentes (enaciones), que también pueden aparecer en las brácteas de la espiga. Las inflorescencias son más chicas y numerosas; la planta puede quedar estéril.",
+  "conditions": "Altas poblaciones del vector, que se desarrolla en avena y trigo. Mayor temperatura y menor humedad relativa aumentan la epidemia. El estrés por frío, viento, sequía o herbicidas aumenta la susceptibilidad.",
+  "phenology": "El maíz es más susceptible en coleoptile y casi no se infecta después de las siete hojas. Los síntomas aparecen unos 30 días después de la infección.",
+  "lookAlikes": ["achaparramiento-maiz"],
+  "management": {
+    "practices": [
+      "Usar híbridos tolerantes",
+      "En el área endémica, sembrar temprano (primera quincena de octubre) para escapar a la enfermedad",
+      "Usar semilla tratada con insecticida"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Escande (2005). Mal de Río Cuarto (MRC). INTA EEA Balcarce",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/42-mal_de_rio_cuarto.pdf"
+    }
+  ]
+}

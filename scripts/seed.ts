@@ -37,7 +37,7 @@ try {
     `Catálogo: ${r.catalog.inserted.length} nuevas${list(r.catalog.inserted)}`,
   );
   console.log(
-    `          ${r.catalog.updated.length} actualizadas (sin aprobar)${list(r.catalog.updated)}`,
+    `          ${r.catalog.updated.length} actualizadas (sin aprobación del agrónomo)${list(r.catalog.updated)}`,
   );
   console.log(
     `          ${r.catalog.skippedReviewed.length} sin tocar (ya aprobadas)${list(r.catalog.skippedReviewed)}`,

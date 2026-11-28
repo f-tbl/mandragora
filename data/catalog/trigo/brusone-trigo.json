@@ -1,0 +1,28 @@
+{
+  "slug": "brusone-trigo",
+  "crops": ["trigo"],
+  "type": "enfermedad",
+  "name": "Brusone o piricularia del trigo",
+  "scientificName": "Pyricularia grisea (Magnaporthe grisea)",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz", "tallo", "fruto"],
+  "colors": ["gris", "amarillo", "blanco"],
+  "symptomTypes": ["manchas", "necrosis"],
+  "description": "Manchas elípticas en las hojas con centro grisáceo y halo amarillento; también afecta tallos. Decolora las espigas y afecta el raquis, con granos arrugados, chicos y malformados, parecidos a los de la fusariosis.",
+  "conditions": "Temperaturas de 24 a 28 °C, lluvias y 9 a 24 h de mojado. En Argentina se registró en Chaco.",
+  "phenology": "Espigazón y llenado.",
+  "lookAlikes": ["fusariosis-espiga-trigo"],
+  "management": {
+    "practices": [
+      "Usar semilla curada",
+      "Rotar con cultivos no hospedantes",
+      "Elegir cultivares de buen comportamiento"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    }
+  ]
+}

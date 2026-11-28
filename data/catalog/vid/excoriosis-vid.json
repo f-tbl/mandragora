@@ -1,0 +1,24 @@
+{
+  "slug": "excoriosis-vid",
+  "crops": ["vid"],
+  "type": "enfermedad",
+  "name": "Excoriosis de la vid",
+  "scientificName": "Phomopsis viticola",
+  "causalAgent": "hongo",
+  "organs": ["tallo"],
+  "colors": ["blanco", "negro"],
+  "symptomTypes": ["manchas"],
+  "description": "En invierno, los sarmientos afectados toman un color blanquecino con manchas negras, y sobre ellos y otros órganos secos aparecen picnidios (puntos negros).",
+  "conditions": "Mayor incidencia en viñedos añosos.",
+  "phenology": "Visible en sarmientos durante el reposo invernal.",
+  "lookAlikes": ["hoja-de-malvon-vid"],
+  "management": {
+    "practices": ["En la poda, eliminar los sarmientos afectados"]
+  },
+  "sources": [
+    {
+      "title": "Cragnolini et al. (2009). Excoriosis (Phomopsis viticola) en viñedos de Córdoba. Agriscientia (UNC)",
+      "url": "https://revistas.unc.edu.ar/index.php/agris/article/download/2752/2180/9190"
+    }
+  ]
+}

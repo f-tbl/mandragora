@@ -2,7 +2,12 @@ import { ObjectId } from "mongodb";
 import { describe, expect, it } from "vitest";
 import type { CatalogEntrySeed } from "@/models/catalog";
 import type { ProductSeed } from "@/models/product";
-import { isLocalMongoUri, planCatalog, productSeedToDoc } from "./seed";
+import {
+  isLocalMongoUri,
+  LOCAL_APPROVER,
+  planCatalog,
+  productSeedToDoc,
+} from "./seed";
 
 describe("isLocalMongoUri", () => {
   it("accepts only local hosts", () => {
@@ -31,6 +36,18 @@ describe("planCatalog", () => {
     expect(plan.skip).toEqual(["aprobada"]);
     expect(plan.update.map((s) => s.slug)).toEqual(["borrador"]);
     expect(plan.insert.map((s) => s.slug)).toEqual(["nueva"]);
+  });
+
+  it("treats an --approve-local approval as updatable, but not the agronomist's", () => {
+    const plan = planCatalog(
+      [entry("local"), entry("agronomo")],
+      [
+        { slug: "local", reviewed: true, reviewedBy: LOCAL_APPROVER },
+        { slug: "agronomo", reviewed: true, reviewedBy: "admin" },
+      ],
+    );
+    expect(plan.update.map((s) => s.slug)).toEqual(["local"]);
+    expect(plan.skip).toEqual(["agronomo"]);
   });
 });
 

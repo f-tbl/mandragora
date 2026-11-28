@@ -11,15 +11,21 @@ export type SeedReport = {
   products: { inserted: string[]; skippedExisting: string[] };
 };
 
+export const LOCAL_APPROVER = "seed --approve-local";
+
+/** An approval made by --approve-local is not a person's: the JSON may still update it. */
+const approvedByPerson = (e: { reviewed: boolean; reviewedBy?: string }) =>
+  e.reviewed && e.reviewedBy !== LOCAL_APPROVER;
+
 /**
  * Entries the agronomist already approved are never overwritten (AGENTS: data/ is
  * only a seed). Unapproved ones follow the JSON, and new ones start unapproved.
  */
 export function planCatalog(
   seeds: CatalogEntrySeed[],
-  existing: { slug: string; reviewed: boolean }[],
+  existing: { slug: string; reviewed: boolean; reviewedBy?: string }[],
 ) {
-  const state = new Map(existing.map((e) => [e.slug, e.reviewed]));
+  const state = new Map(existing.map((e) => [e.slug, approvedByPerson(e)]));
   const plan = {
     insert: [] as CatalogEntrySeed[],
     update: [] as CatalogEntrySeed[],
@@ -77,8 +83,6 @@ export function isLocalMongoUri(uri: string): boolean {
     .every((host) => /^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/.test(host));
 }
 
-export const LOCAL_APPROVER = "seed --approve-local";
-
 export async function seedDatabase(
   data: SeedData,
   opts: { ttlDays: number; now?: Date; approveLocal?: boolean },
@@ -92,7 +96,7 @@ export async function seedDatabase(
   const productCol = await products();
 
   const existing = await catalogCol
-    .find({}, { projection: { slug: 1, reviewed: 1 } })
+    .find({}, { projection: { slug: 1, reviewed: 1, reviewedBy: 1 } })
     .toArray();
   const plan = planCatalog(data.catalog, existing);
   if (plan.insert.length > 0)
@@ -103,9 +107,17 @@ export async function seedDatabase(
     );
   for (const seed of plan.update)
     await catalogCol.updateOne(
-      // reviewed: false in the filter so an approval made meanwhile is not overwritten.
-      { slug: seed.slug, reviewed: false },
-      { $set: { ...seed, ...approval, updatedAt: now } },
+      // Repeated in the filter so an approval made meanwhile is not overwritten.
+      {
+        slug: seed.slug,
+        $or: [{ reviewed: false }, { reviewedBy: LOCAL_APPROVER }],
+      },
+      opts.approveLocal
+        ? { $set: { ...seed, ...approval, updatedAt: now } }
+        : {
+            $set: { ...seed, reviewed: false, updatedAt: now },
+            $unset: { reviewedBy: "" },
+          },
     );
 
   const ids = new Map(

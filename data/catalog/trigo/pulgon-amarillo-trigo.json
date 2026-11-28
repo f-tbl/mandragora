@@ -1,0 +1,24 @@
+{
+  "slug": "pulgon-amarillo-trigo",
+  "crops": ["trigo"],
+  "type": "plaga",
+  "name": "Pulgón amarillo de los cereales",
+  "scientificName": "Metopolophium dirhodum",
+  "causalAgent": "insecto",
+  "organs": ["hoja-enves"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["insectos", "amarillamiento"],
+  "description": "Pulgones de 2,2 a 3 mm, amarillo verdosos con una franja media longitudinal en el dorso, en el envés de las hojas inferiores. La succión de savia produce amarillamiento de las hojas y, con poblaciones altas, plantas más bajas.",
+  "conditions": "Generalmente en primavera.",
+  "phenology": "Primavera; reduce sobre todo el número de granos por espiga.",
+  "lookAlikes": ["pulgon-verde-trigo"],
+  "management": {
+    "practices": ["Revisar el envés de las hojas inferiores en primavera"]
+  },
+  "sources": [
+    {
+      "title": "Imwinkelried, Fava y Trumper (2004). Pulgones que atacan al cultivo de trigo. INTA EEA Manfredi, Boletín 7",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/53-pulgones_que_atacan_trigo.pdf"
+    }
+  ]
+}

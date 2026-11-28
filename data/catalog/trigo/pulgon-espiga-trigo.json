@@ -1,0 +1,31 @@
+{
+  "slug": "pulgon-espiga-trigo",
+  "crops": ["trigo"],
+  "type": "plaga",
+  "name": "Pulgón de la espiga",
+  "scientificName": "Sitobion avenae",
+  "causalAgent": "insecto",
+  "organs": ["fruto"],
+  "colors": [],
+  "symptomTypes": ["insectos"],
+  "description": "Pulgones de 2 a 3 mm, verde amarillentos o rojizo opacos a casi negros, con sifones negros, que se alimentan en las raquillas de la espiga. Dificultan la llegada de savia a los granos y reducen su tamaño.",
+  "conditions": "Antes de la espigazón está en baja abundancia, sobre hojas y tallos.",
+  "phenology": "Período crítico durante el llenado de granos.",
+  "lookAlikes": ["pulgon-verde-trigo"],
+  "management": {
+    "practices": [
+      "Monitorear las espigas durante el llenado de granos",
+      "Revisar los lotes al inicio de la primavera"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Imwinkelried, Fava y Trumper (2004). Pulgones que atacan al cultivo de trigo. INTA EEA Manfredi, Boletín 7",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/53-pulgones_que_atacan_trigo.pdf"
+    },
+    {
+      "title": "INTA EEA Marcos Juárez (2024). Sistema de alarma de plagas agrícolas, informe 56 (Balbi y Flores)",
+      "url": "https://argentina.gob.ar/sites/default/files/2024/09/inta_crcordoba_eeamarcosjuarez_balbi_e_sistema56.pdf"
+    }
+  ]
+}
