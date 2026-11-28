@@ -23,6 +23,14 @@ export function ensureIndexes() {
       d.createIndex({ createdAt: -1 }),
       d.createIndex({ crop: 1 }),
       (await catalogEntries()).createIndex({ slug: 1 }, { unique: true }),
+      // Partial: user products have no slug.
+      (await products()).createIndex(
+        { slug: 1 },
+        {
+          unique: true,
+          partialFilterExpression: { slug: { $type: "string" } },
+        },
+      ),
     ]);
   })().catch((err) => {
     indexesReady = undefined;

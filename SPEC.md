@@ -33,6 +33,8 @@ Sistema con IA que diagnostica enfermedades, plagas y carencias en cultivos de A
 
 **Tamaño inicial:** ~20 entradas por cultivo (~80 en total). Claude genera un borrador con fuentes citadas y el agrónomo del equipo lo valida. Una entrada solo se usa en diagnósticos si `reviewed: true`.
 
+**Semilla:** `bun run seed` carga `data/catalog/` y `data/products/` en Mongo. Las entradas nuevas entran con `reviewed: false`. Las que todavía no se aprobaron se actualizan desde el JSON, y las aprobadas no se tocan. Los productos se insertan solo si su `slug` no existe, y `expiresAt` se calcula como `checkedAt + PRODUCT_VERIFICATION_TTL_DAYS`.
+
 ---
 
 ## 3. Flujo de diagnóstico

@@ -14,3 +14,10 @@ export async function getDb(): Promise<Db> {
   // Database name comes from the URI path (".../mandragora").
   return (await globalForMongo.mongoClient).db();
 }
+
+/** For scripts: lets the process exit once the work is done. */
+export async function closeDb() {
+  const client = globalForMongo.mongoClient;
+  globalForMongo.mongoClient = undefined;
+  if (client) await (await client).close();
+}

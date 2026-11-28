@@ -14,6 +14,11 @@ const schemas = {
   ai: z.object({ ANTHROPIC_API_KEY: z.string().min(1) }),
   limits: z.object({
     MAX_DIAGNOSES_PER_DAY: z.coerce.number().int().positive().default(100),
+    PRODUCT_VERIFICATION_TTL_DAYS: z.coerce
+      .number()
+      .int()
+      .positive()
+      .default(90),
   }),
 };
 
