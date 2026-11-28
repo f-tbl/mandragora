@@ -5,7 +5,11 @@ import { dbEnv } from "@/lib/env";
 const globalForMongo = globalThis as { mongoClient?: Promise<MongoClient> };
 
 export async function getDb(): Promise<Db> {
-  globalForMongo.mongoClient ??= new MongoClient(dbEnv().MONGODB_URI)
+  // ignoreUndefined: otherwise optional fields are stored as null and the Zod
+  // schemas (which expect the field to be absent) reject them on read.
+  globalForMongo.mongoClient ??= new MongoClient(dbEnv().MONGODB_URI, {
+    ignoreUndefined: true,
+  })
     .connect()
     .catch((err) => {
       globalForMongo.mongoClient = undefined;

@@ -258,7 +258,8 @@ export function toPublicDiagnosis(doc: DiagnosisDoc): PublicDiagnosis {
     status: doc.status,
     photoIds: doc.photoIds.map((p) => p.toHexString()),
     form: doc.form,
-    freeText: doc.freeText,
+    // Documents saved before ignoreUndefined was set store missing fields as null.
+    freeText: doc.freeText ?? undefined,
     result: doc.result,
     rejection: doc.rejection,
     createdAt: doc.createdAt.toISOString(),
