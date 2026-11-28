@@ -9,6 +9,7 @@ description: Crear o modificar una pantalla o componente de la PWA (Next.js App 
 1. **Server Component por defecto.** Usá `"use client"` solo para interacción: cámara, formulario, toggle simple/técnico, cola offline.
 2. **Componentes:**
    - Primero los de `src/components/ui` (shadcn).
+   - Los propios de una ruta van en `_components/` del segmento más alto que los usa (ver AGENTS.md › Convenciones); si pasan a usarse en otra rama, se suben al padre común.
    - Si falta alguno, `bunx shadcn@latest add <componente>`.
    - No reinventes botones, inputs ni diálogos.
 3. **Mobile-first:**
