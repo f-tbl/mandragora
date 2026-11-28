@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { login } from "@/lib/auth/actions";
 import { safeNextPath } from "@/lib/auth/session";
 
 export const metadata: Metadata = { title: "Iniciar sesión" };
@@ -39,11 +40,7 @@ export default function LoginPage({ searchParams }: PageProps<"/login">) {
         </p>
       </div>
 
-      <form
-        method="post"
-        action="/api/auth/login"
-        className="flex flex-col gap-5"
-      >
+      <form action={login} className="flex flex-col gap-5">
         <Suspense>
           <LoginParams searchParams={searchParams} />
         </Suspense>

@@ -17,7 +17,7 @@ Sistema con IA que diagnostica enfermedades, plagas y carencias en cultivos de A
 | `admin` | `ADMIN_USER` / `ADMIN_PASSWORD` en `.env` | Todo lo anterior + panel de administración (§7) |
 
 - Login con formulario → cookie de sesión HTTP-only firmada con `SESSION_SECRET` (HMAC, dura 30 días).
-- El formulario es un POST nativo (funciona sin JS); el servidor responde con redirecciones y, si se entró desde otra ruta, vuelve a ella (`?next=`, solo rutas internas).
+- Login y logout son **Server Actions** (`src/lib/auth/actions.ts`); el formulario funciona incluso sin JS. El servidor responde con redirecciones y, si se entró desde otra ruta, vuelve a ella (`?next=`, solo rutas internas).
 - Un proxy (`src/proxy.ts`, el ex middleware de Next 16) protege todas las rutas excepto `/login`, y las rutas `/admin/*` y `/api/admin/*` exigen rol `admin`.
 - No hay registro ni gestión de usuarios.
 - Simplificación de hackatón: todos los que entran con `APP_USER` comparten la misma cuenta, así que ven el mismo historial y los mismos productos de usuario.
@@ -215,9 +215,10 @@ Los schemas Zod viven en un único lugar (`src/lib/schemas/`) y sirven para vali
 
 ## 10. API
 
+Login y logout no son endpoints: son Server Actions (§1).
+
 | Método | Ruta | Descripción |
 |---|---|---|
-| POST | `/api/auth/login` · `/api/auth/logout` | Sesión (form-data; responde 303 a la app o a `/login?error=1`) |
 | POST | `/api/diagnoses` | Crea un diagnóstico (multipart); responde con stream NDJSON de progreso + resultado |
 | POST | `/api/diagnoses/:id/answers` | Respuestas y fotos de una ronda de preguntas (stream) |
 | GET | `/api/diagnoses` · `/api/diagnoses/:id` | Historial y detalle (sin coordenadas) |
