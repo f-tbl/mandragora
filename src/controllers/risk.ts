@@ -1,6 +1,7 @@
 import { ObjectId } from "mongodb";
-import type { TemperatureLevel } from "@/config/climate";
-import { ALERT_ACTIVE_DAYS } from "@/config/spread";
+import type { HumidityLevel, TemperatureLevel } from "@/config/climate";
+import type { Crop } from "@/config/crops";
+import { ALERT_ACTIVE_DAYS, SPREAD, type SpreadLevel } from "@/config/spread";
 import { limitsEnv } from "@/lib/env";
 import { zoneWeather } from "@/lib/weather/zone-weather";
 import type { Session } from "@/models/auth";
@@ -8,6 +9,7 @@ import { catalogEntries, fields } from "@/models/collections";
 import {
   type NeighborProblems,
   type RiskAlert,
+  type RiskFavored,
   type RiskOverview,
   type RiskPulse,
   riskOverviewSchema,
@@ -46,6 +48,7 @@ export function mergeAlerts(
         lastDate: n.lastDate,
         active: false,
         temperature: [],
+        humidity: [],
         myFields: [],
       };
       for (const c of n.crops)
@@ -73,44 +76,156 @@ export function mergeAlerts(
     );
 }
 
+type Climate = { temperature: TemperatureLevel[]; humidity: HumidityLevel[] };
+
 /**
- * Crosses each alert with the zone weather of the user's fields (SPEC §6.3):
- * a field is marked when its temperature category is one the problem favors.
- * Humidity isn't compared until SPEC §14 defines what counts as `alta`.
+ * Whether a zone's weather is one the problem favors (SPEC §6.3): every
+ * dimension the catalog gives has to match, and it has to give at least one.
+ * A period with in-between humidity matches no entry that asks for humidity.
+ */
+export function climateFavors(
+  entry: Climate,
+  weather: Pick<WeatherSummary, "temperature" | "humidity"> | null | undefined,
+) {
+  if (!weather) return false;
+  const { temperature, humidity } = entry;
+  if (!temperature.length && !humidity.length) return false;
+  if (temperature.length && !temperature.includes(weather.temperature))
+    return false;
+  if (
+    humidity.length &&
+    !(weather.humidity && humidity.includes(weather.humidity))
+  )
+    return false;
+  return true;
+}
+
+/**
+ * Crosses each alert with the zone weather of the user's fields (SPEC §6.3).
+ * A field planted with a crop the problem doesn't affect is never marked.
  */
 export function applyWeather(
   alerts: RiskAlert[],
-  temperatureByProblem: Map<string, TemperatureLevel[]>,
+  climateByProblem: Map<string, Climate>,
   weatherByField: Map<string, WeatherSummary | null>,
+  cropByField: Map<string, Crop | undefined> = new Map(),
 ): RiskAlert[] {
   return alerts.map((a) => {
-    const temperature = temperatureByProblem.get(a.catalogId) ?? [];
+    const climate = climateByProblem.get(a.catalogId) ?? {
+      temperature: [],
+      humidity: [],
+    };
     return {
       ...a,
-      temperature,
+      ...climate,
       myFields: a.myFields.map((f) => {
-        const level = weatherByField.get(f.id)?.temperature;
+        const crop = cropByField.get(f.id);
         return {
           ...f,
-          weatherFavors: !!level && temperature.includes(level),
+          weatherFavors:
+            (!crop || a.crops.includes(crop)) &&
+            climateFavors(climate, weatherByField.get(f.id)),
         };
       }),
     };
   });
 }
 
-async function problemTemperatures(ids: string[]) {
+type FavoredCandidate = Climate & {
+  _id: ObjectId;
+  name: string;
+  type: string;
+  crops: Crop[];
+  spread: SpreadLevel;
+};
+
+/**
+ * The diseases and pests of the field's crop that its zone weather favors
+ * (SPEC §6.3). Those with cases nearby go first, then the ones whose catalog
+ * gives both temperature and humidity, then the ones that travel farther.
+ */
+export function favoredProblems(
+  entries: FavoredCandidate[],
+  crop: Crop | undefined,
+  weather: WeatherSummary | null,
+  nearby: Set<string>,
+): RiskFavored[] {
+  if (!crop || !weather) return [];
+  return entries
+    .filter((e) => e.crops.includes(crop) && climateFavors(e, weather))
+    .map((e) => ({
+      catalogId: e._id.toHexString(),
+      name: e.name,
+      type: e.type,
+      spread: e.spread,
+      nearby: nearby.has(e._id.toHexString()),
+      both: e.temperature.length > 0 && e.humidity.length > 0,
+    }))
+    .sort(
+      (a, b) =>
+        Number(b.nearby) - Number(a.nearby) ||
+        Number(b.both) - Number(a.both) ||
+        SPREAD[b.spread].km - SPREAD[a.spread].km ||
+        a.name.localeCompare(b.name, "es"),
+    )
+    .map(({ both: _, ...rest }) => rest);
+}
+
+async function problemClimates(ids: string[]) {
   const valid = ids.filter((id) => ObjectId.isValid(id));
-  if (!valid.length) return new Map<string, TemperatureLevel[]>();
+  if (!valid.length) return new Map<string, Climate>();
   const docs = await (await catalogEntries())
     .find(
       { _id: { $in: valid.map((id) => new ObjectId(id)) } },
-      { projection: { temperature: 1 } },
+      { projection: { temperature: 1, humidity: 1 } },
     )
     .toArray();
   return new Map(
-    docs.map((d) => [d._id.toHexString(), d.temperature ?? []] as const),
+    docs.map(
+      (d) =>
+        [
+          d._id.toHexString(),
+          { temperature: d.temperature ?? [], humidity: d.humidity ?? [] },
+        ] as const,
+    ),
   );
+}
+
+/** Reviewed diseases and pests of these crops that have weather data (§2). */
+async function climateCandidates(crops: Crop[]): Promise<FavoredCandidate[]> {
+  if (!crops.length) return [];
+  const docs = await (await catalogEntries())
+    .find(
+      {
+        reviewed: true,
+        type: { $in: ["enfermedad", "plaga"] },
+        crops: { $in: crops },
+        $or: [
+          { "temperature.0": { $exists: true } },
+          { "humidity.0": { $exists: true } },
+        ],
+      },
+      {
+        projection: {
+          name: 1,
+          type: 1,
+          crops: 1,
+          spread: 1,
+          temperature: 1,
+          humidity: 1,
+        },
+      },
+    )
+    .toArray();
+  return docs.map((d) => ({
+    _id: d._id,
+    name: d.name,
+    type: d.type,
+    crops: d.crops,
+    spread: d.spread,
+    temperature: d.temperature ?? [],
+    humidity: d.humidity ?? [],
+  }));
 }
 
 async function ownFieldDocs(session: Session) {
@@ -147,11 +262,24 @@ export async function getRiskOverview(
     docs.map((d, i) => [d._id.toHexString(), weathers[i]] as const),
   );
   const merged = mergeAlerts(perField, now);
+  const crops = [...new Set(docs.flatMap((d) => (d.crop ? [d.crop] : [])))];
+  const [climates, candidates] = await Promise.all([
+    problemClimates(merged.map((a) => a.catalogId)),
+    climateCandidates(crops),
+  ]);
   const alerts = applyWeather(
     merged,
-    await problemTemperatures(merged.map((a) => a.catalogId)),
+    climates,
     weatherByField,
+    new Map(docs.map((d) => [d._id.toHexString(), d.crop] as const)),
   );
+  const nearbyByField = new Map<string, Set<string>>();
+  for (const a of alerts)
+    for (const f of a.myFields)
+      nearbyByField.set(
+        f.id,
+        (nearbyByField.get(f.id) ?? new Set()).add(a.catalogId),
+      );
   const activeByField = new Map<string, number>();
   for (const a of alerts)
     if (a.active)
@@ -166,6 +294,12 @@ export async function getRiskOverview(
       crop: d.crop,
       activeAlerts: activeByField.get(d._id.toHexString()) ?? 0,
       weather: weatherByField.get(d._id.toHexString()) ?? null,
+      favored: favoredProblems(
+        candidates,
+        d.crop,
+        weatherByField.get(d._id.toHexString()) ?? null,
+        nearbyByField.get(d._id.toHexString()) ?? new Set(),
+      ),
     })),
     neighborDays: limitsEnv().FIELD_NEIGHBOR_DAYS,
     activeDays: ALERT_ACTIVE_DAYS,

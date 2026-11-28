@@ -1,6 +1,7 @@
 import {
   BellRing,
   CloudOff,
+  Droplets,
   MapPinned,
   Plus,
   Stethoscope,
@@ -10,12 +11,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { buttonVariants } from "@/components/ui/button";
-import type { TemperatureLevel } from "@/config/climate";
+import type { HumidityLevel, TemperatureLevel } from "@/config/climate";
 import { CROP_LABELS } from "@/config/crops";
 import { SPREAD } from "@/config/spread";
 import { getRiskOverview } from "@/controllers/risk";
 import { requireSession } from "@/lib/auth/require-session";
-import type { RiskAlert, RiskOverview } from "@/models/risk";
+import type { RiskAlert, RiskFavored, RiskOverview } from "@/models/risk";
 import type { WeatherSummary } from "@/models/weather";
 import { MarkRiskSeen } from "./_components/mark-risk-seen";
 
@@ -94,10 +95,7 @@ function AlertCard({ alert }: { alert: RiskAlert }) {
       <p className="text-sm text-muted-foreground">
         Se tienen en cuenta los casos a la distancia a la que se dispersa:{" "}
         {spreadLabel(alert.radiusKm)}.
-        {alert.temperature.length > 0 &&
-          ` La favorece el clima ${alert.temperature
-            .map((t) => TEMPERATURE_SHORT[t].toLowerCase())
-            .join(" o ")}.`}
+        {climateText(alert) && ` La favorece ${climateText(alert)}.`}
       </p>
 
       <ul className="flex flex-col gap-1.5">
@@ -139,6 +137,113 @@ function AlertCard({ alert }: { alert: RiskAlert }) {
   );
 }
 
+const HUMIDITY_SHORT: Record<HumidityLevel, string> = {
+  alta: "Humedad alta",
+  baja: "Humedad baja",
+};
+
+const HUMIDITY_TONE: Record<HumidityLevel, string> = {
+  alta: "bg-sky-500/15 text-sky-950",
+  baja: "bg-amber-500/20 text-amber-950",
+};
+
+/** "el clima templado o cálido con humedad alta", or "" without data. */
+function climateText({
+  temperature,
+  humidity,
+}: {
+  temperature: TemperatureLevel[];
+  humidity: HumidityLevel[];
+}) {
+  const t = temperature
+    .map((x) => TEMPERATURE_SHORT[x].toLowerCase())
+    .join(" o ");
+  const h = humidity.length ? `humedad ${humidity.join(" o ")}` : "";
+  if (t && h) return `el clima ${t} con ${h}`;
+  if (t) return `el clima ${t}`;
+  if (h) return `la ${h}`;
+  return "";
+}
+
+const FAVORED_SHOWN = 5;
+
+function FavoredItem({ problem }: { problem: RiskFavored }) {
+  return (
+    <li className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 py-2">
+      <span className="flex min-w-0 flex-col">
+        <span className="font-semibold">{problem.name}</span>
+        <span className="text-xs text-muted-foreground">
+          {TYPE_LABELS[problem.type] ?? problem.type} ·{" "}
+          {SPREAD[problem.spread].label}
+        </span>
+      </span>
+      {problem.nearby && (
+        <span className="shrink-0 rounded-full bg-amber-500/20 px-2 py-0.5 text-xs font-semibold text-amber-950">
+          Hay casos cerca
+        </span>
+      )}
+    </li>
+  );
+}
+
+function FavoredList({ field }: { field: RiskOverview["fields"][number] }) {
+  if (!field.crop)
+    return (
+      <p className="border-t border-border pt-3 text-sm text-muted-foreground">
+        <Link
+          href={`/campos/${field.id}/editar`}
+          className="font-semibold text-primary underline underline-offset-2"
+        >
+          Indica el cultivo
+        </Link>{" "}
+        para ver qué enfermedades y plagas favorece este clima.
+      </p>
+    );
+  const shown = field.favored.slice(0, FAVORED_SHOWN);
+  const rest = field.favored.slice(FAVORED_SHOWN);
+  return (
+    <section
+      aria-label={`Qué puede aparecer en ${field.name} con este clima`}
+      className="flex flex-col gap-1 border-t border-border pt-3"
+    >
+      <h3 className="text-sm font-semibold">
+        Qué puede aparecer con este clima
+      </h3>
+      {field.favored.length ? (
+        <>
+          <p className="text-xs text-muted-foreground">
+            Enfermedades y plagas de {CROP_LABELS[field.crop].toLowerCase()}{" "}
+            que, según el catálogo, se ven favorecidas por esta temperatura y
+            humedad. Es un indicio para monitorear, no un diagnóstico.
+          </p>
+          <ul className="divide-y divide-border">
+            {shown.map((p) => (
+              <FavoredItem key={p.catalogId} problem={p} />
+            ))}
+          </ul>
+          {rest.length > 0 && (
+            <details>
+              <summary className="cursor-pointer rounded-lg py-1 text-sm font-semibold text-primary outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+                Ver {rest.length} más
+              </summary>
+              <ul className="divide-y divide-border">
+                {rest.map((p) => (
+                  <FavoredItem key={p.catalogId} problem={p} />
+                ))}
+              </ul>
+            </details>
+          )}
+        </>
+      ) : (
+        <p className="text-sm text-muted-foreground">
+          El catálogo no marca enfermedades ni plagas de{" "}
+          {CROP_LABELS[field.crop].toLowerCase()} favorecidas por este clima.
+        </p>
+      )}
+    </section>
+  );
+}
+
 function Stat({ label, value }: { label: string; value: string }) {
   return (
     <div className="flex flex-col">
@@ -171,6 +276,14 @@ function FieldWeather({ weather }: { weather: WeatherSummary | null }) {
         >
           {TEMPERATURE_SHORT[weather.temperature]}
         </span>
+        <span
+          className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-sm font-semibold ${weather.humidity ? HUMIDITY_TONE[weather.humidity] : "bg-muted text-foreground"}`}
+        >
+          <Droplets className="size-3.5" aria-hidden />
+          {weather.humidity
+            ? HUMIDITY_SHORT[weather.humidity]
+            : "Humedad intermedia"}
+        </span>
       </div>
       <p className="text-xs text-muted-foreground">
         Media de {period.days} días, del {dayLabel(weather.from)} al{" "}
@@ -187,7 +300,7 @@ function FieldWeather({ weather }: { weather: WeatherSummary | null }) {
         />
         <Stat label="Humedad media" value={`${period.humidityMean} %`} />
         <Stat
-          label="Horas con humedad ≥ 90 %"
+          label={"Horas con humedad ≥\u00a090\u00a0%"}
           value={`${period.humidHours} h`}
         />
         {period.frostDays > 0 && (
@@ -242,6 +355,7 @@ function FieldCard({ field }: { field: RiskOverview["fields"][number] }) {
         )}
       </Link>
       <FieldWeather weather={field.weather} />
+      {field.weather && <FavoredList field={field} />}
     </li>
   );
 }
@@ -325,7 +439,9 @@ async function Risk() {
           </h2>
           <p className="text-sm text-muted-foreground">
             Clima de la zona de cada campo, aproximado a 1 km. Frío es una media
-            menor a 15 °C, templado de 15 a 25 °C y cálido mayor a 25 °C.
+            menor a 15 °C, templado de 15 a 25 °C y cálido mayor a 25 °C. La
+            humedad es alta con 42 h o más con humedad ≥ 90 % o lluvia en 4 de
+            cada 14 días, y baja con menos de 7 mm de lluvia y 14 h húmedas.
           </p>
         </div>
         <ul className="flex flex-col gap-3">

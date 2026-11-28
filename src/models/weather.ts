@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { TEMPERATURE_LEVELS } from "@/config/climate";
+import { HUMIDITY_LEVELS, TEMPERATURE_LEVELS } from "@/config/climate";
 
 // The zone weather summary (SPEC §7). Computed on the server from the rounded
 // point; it never carries coordinates.
@@ -33,6 +33,8 @@ export const weatherSummarySchema = z.object({
   earlier: weatherStatsSchema.nullable(),
   /** Category of the period's mean temperature, to compare with the catalog (§2). */
   temperature: z.enum(TEMPERATURE_LEVELS),
+  /** `alta`, `baja`, or null when the period is in between (§7). */
+  humidity: z.enum(HUMIDITY_LEVELS).nullable(),
 });
 export type WeatherSummary = z.infer<typeof weatherSummarySchema>;
 

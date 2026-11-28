@@ -2,6 +2,7 @@ import {
   FROST_MAX_C,
   HEAT_MIN_C,
   HUMID_HOUR_RH,
+  humidityLevel,
   RAIN_DAY_MM,
   temperatureLevel,
   WEATHER_RECENT_DAYS,
@@ -76,5 +77,6 @@ export function summarizeWeather(
     recent: stats(days.slice(cut)),
     earlier: cut > 0 ? stats(days.slice(0, cut)) : null,
     temperature: temperatureLevel(period.tempMean),
+    humidity: humidityLevel(period),
   };
 }

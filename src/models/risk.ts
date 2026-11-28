@@ -1,5 +1,6 @@
 import { z } from "zod";
-import { TEMPERATURE_LEVELS } from "@/config/climate";
+import { HUMIDITY_LEVELS, TEMPERATURE_LEVELS } from "@/config/climate";
+import { SPREAD_LEVELS } from "@/config/spread";
 import { cropSchema } from "./catalog";
 import type { fieldContextSchema } from "./field";
 import { weatherSummarySchema } from "./weather";
@@ -18,6 +19,7 @@ export const riskAlertSchema = z.object({
   active: z.boolean(),
   /** Temperature that favors the problem, from the catalog (§2). */
   temperature: z.array(z.enum(TEMPERATURE_LEVELS)),
+  humidity: z.array(z.enum(HUMIDITY_LEVELS)),
   /** The user's own fields within reach, with the cases near each one. */
   myFields: z.array(
     z.object({
@@ -32,6 +34,17 @@ export const riskAlertSchema = z.object({
 });
 export type RiskAlert = z.infer<typeof riskAlertSchema>;
 
+/** A disease or pest of the field's crop that its zone weather favors (§6.3). */
+export const riskFavoredSchema = z.object({
+  catalogId: z.string(),
+  name: z.string(),
+  type: z.string(),
+  spread: z.enum(SPREAD_LEVELS),
+  /** It also has cases in neighboring fields. */
+  nearby: z.boolean(),
+});
+export type RiskFavored = z.infer<typeof riskFavoredSchema>;
+
 export const riskOverviewSchema = z.object({
   alerts: z.array(riskAlertSchema),
   fields: z.array(
@@ -42,6 +55,7 @@ export const riskOverviewSchema = z.object({
       activeAlerts: z.number(),
       /** Zone weather at the field's centroid; null if it couldn't be fetched. */
       weather: weatherSummarySchema.nullable(),
+      favored: z.array(riskFavoredSchema),
     }),
   ),
   neighborDays: z.number(),

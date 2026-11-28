@@ -98,3 +98,39 @@ describe("summarizeWeather", () => {
     ).toBeNull();
   });
 });
+
+describe("humidity category", () => {
+  const days = (n: number, opts: Parameters<typeof day>[1]) =>
+    Array.from({ length: n }, (_, i) =>
+      day(`2026-11-${String(i + 1).padStart(2, "0")}`, opts),
+    );
+
+  it("is alta with many humid hours or frequent rain", () => {
+    // 24 h/day at 95 %.
+    expect(
+      summarizeWeather(hourly(...days(14, { min: 10, max: 20, rh: 95 })))
+        ?.humidity,
+    ).toBe("alta");
+    const rainy = days(14, { min: 10, max: 20 });
+    for (const i of [0, 3, 6, 9])
+      rainy[i] = day(rainy[i][0].time.slice(0, 10), {
+        min: 10,
+        max: 20,
+        rainMm: 5,
+      });
+    expect(summarizeWeather(hourly(...rainy))?.humidity).toBe("alta");
+  });
+
+  it("is baja when it barely rains and the air is dry", () => {
+    expect(
+      summarizeWeather(hourly(...days(14, { min: 10, max: 30, rh: 40 })))
+        ?.humidity,
+    ).toBe("baja");
+  });
+
+  it("is null in between", () => {
+    const mid = days(14, { min: 10, max: 20 });
+    mid[0] = day("2026-11-01", { min: 10, max: 20, rainMm: 20 });
+    expect(summarizeWeather(hourly(...mid))?.humidity).toBeNull();
+  });
+});

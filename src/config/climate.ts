@@ -39,3 +39,35 @@ export const HEAT_MIN_C = 35;
 export const RAIN_DAY_MM = 1;
 /** Hours at or above this relative humidity approximate leaf wetness. */
 export const HUMID_HOUR_RH = 90;
+
+// Humidity category of the zone weather (SPEC §7), comparable with the catalog's
+// `humidity` (§2). Per-day rates, so a shorter period (NASA POWER's lag) compares
+// the same. Provisional cutoffs for the agronomist to review (SPEC §14).
+/** `alta`: ≥ 3 h/day with RH ≥ 90 % (42 h in 14 days)... */
+export const HUMID_HOURS_PER_DAY_ALTA = 3;
+/** ...or rain on ≥ 1 of every 4 days (4 of 14). */
+export const RAIN_DAYS_SHARE_ALTA = 0.25;
+/** `baja`: < 0.5 mm/day of rain (7 mm in 14 days) and < 1 h/day with RH ≥ 90 %. */
+export const RAIN_MM_PER_DAY_BAJA = 0.5;
+export const HUMID_HOURS_PER_DAY_BAJA = 1;
+
+export function humidityLevel(s: {
+  days: number;
+  humidHours: number;
+  rainDays: number;
+  rainMm: number;
+}): HumidityLevel | null {
+  if (!s.days) return null;
+  const humidPerDay = s.humidHours / s.days;
+  if (
+    humidPerDay >= HUMID_HOURS_PER_DAY_ALTA ||
+    s.rainDays / s.days >= RAIN_DAYS_SHARE_ALTA
+  )
+    return "alta";
+  if (
+    s.rainMm / s.days < RAIN_MM_PER_DAY_BAJA &&
+    humidPerDay < HUMID_HOURS_PER_DAY_BAJA
+  )
+    return "baja";
+  return null;
+}
