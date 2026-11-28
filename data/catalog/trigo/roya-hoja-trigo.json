@@ -10,6 +10,8 @@
   "symptomTypes": ["pustulas", "polvillo"],
   "description": "Empieza con clorosis y luego pústulas redondas a ovaladas de unos 2 mm, con esporas anaranjado castañas, distribuidas al azar (no en estrías), sobre todo en el haz; rompen la epidermis sin dejar desgarros visibles. Empiezan en las hojas inferiores y suben; pueden llegar a vainas y espiguillas. Su color es más intenso que el de la roya amarilla. Al final del ciclo aparecen pústulas castaño oscuras a negras, que no se desprenden al frotar, en el envés y las vainas.",
   "conditions": "Días luminosos con temperaturas de 15 a 22 °C y al menos 4 h de mojado.",
+  "temperature": ["templado"],
+  "humidity": ["alta"],
   "phenology": "En todo el ciclo; distribución generalizada y uniforme en el lote.",
   "spread": "larga",
   "lookAlikes": ["roya-amarilla-trigo", "roya-tallo-trigo"],

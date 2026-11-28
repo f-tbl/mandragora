@@ -9,6 +9,7 @@
   "symptomTypes": ["amarillamiento", "necrosis", "deformacion"],
   "description": "Plantas atrasadas y de menor crecimiento, con raíces más cortas. En plantas sensibles hay enrojecimiento de nervaduras, clorosis y necrosis de hojas, y en casos graves muerte de plantas. Suele aparecer en todo el lote o en franjas que siguen las pasadas de aplicación del cultivo anterior.",
   "conditions": "Herbicidas ALS aplicados en el barbecho o en el cultivo anterior (girasol, maíz, soja), sobre todo en secuencias de varias aplicaciones (efecto acumulado), dosis altas o pocas lluvias desde la aplicación. Trigo y cebada son afectados con frecuencia en el sudeste bonaerense.",
+  "humidity": ["baja"],
   "phenology": "Desde la emergencia y en las primeras etapas vegetativas.",
   "spread": "ninguna",
   "lookAlikes": [

@@ -10,6 +10,8 @@
   "symptomTypes": ["manchas", "necrosis"],
   "description": "Lesiones necróticas marrón grisáceas, a veces con halos más claros, que avanzan desde las hojas basales y se unen en tizones; en ataques severos la hoja se ve quemada y, con humedad, aparecen esporas en la superficie. También afecta tallos, vainas, glumas y aristas; los granos pesan menos, se decoloran o manchan, o no se forman.",
   "conditions": "Temperaturas de 20 a 25 °C, alta humedad relativa y riego. Se considera emergente en Argentina.",
+  "temperature": ["templado"],
+  "humidity": ["alta"],
   "phenology": "Aparece temprano pero se hace evidente en estadios avanzados.",
   "spread": "corta",
   "lookAlikes": [

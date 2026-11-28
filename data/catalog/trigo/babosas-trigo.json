@@ -10,6 +10,7 @@
   "symptomTypes": ["deformacion"],
   "description": "Comen la semilla (la vacían) y las plántulas, total o parcialmente; las hojas quedan comidas y deshilachadas. Se ven líneas de baba brillante, huevos esféricos transparentes de unos 2 mm en grupos y babosas bajo el rastrojo. La babosa gris grande (Deroceras reticulatum) es crema pálida a grisácea con manchas y estrías oscuras, de hasta 3,5 cm, y suelta mucus blanco lechoso; la babosa gris chica (D. laeve) es castaño oscuro, de hasta 2 cm, con mucus transparente; la babosa carenada (Milax gagates) tiene una quilla en el dorso.",
   "conditions": "Primaveras muy lluviosas y siembra directa con rastrojo. En soja y girasol causaron pérdidas de hasta 80 % de las plantas; el maíz se recupera mejor porque su yema está bajo el suelo hasta la quinta hoja.",
+  "humidity": ["alta"],
   "phenology": "Siembra, emergencia y primeras hojas.",
   "spread": "corta",
   "lookAlikes": ["gusano-blanco-trigo", "bicho-bolita-soja"],

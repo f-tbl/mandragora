@@ -10,6 +10,8 @@
   "symptomTypes": ["necrosis", "marchitez"],
   "description": "Las plantas quedan bajas, con clorosis leve y pocos macollos, lo que al principio puede parecer falta de nitrógeno. Cerca de espigazón aparecen manchones de trigo desparejo que madura antes, con espigas blancas; las plantas pueden volcar. Las raíces se ven negras y, en casos severos, también la corona y la base del tallo, con un micelio negro algo brillante bajo las vainas: esa coloración negra de la base es diagnóstica. Las plantas se arrancan fácilmente porque tienen pocas raíces.",
   "conditions": "Precipitaciones abundantes, suelo a 15-25 °C, suelos alcalinos y mal drenados, poco fósforo y manganeso.",
+  "temperature": ["templado"],
+  "humidity": ["alta"],
   "phenology": "Todos los estadios; más evidente desde espigazón.",
   "spread": "ninguna",
   "lookAlikes": [
