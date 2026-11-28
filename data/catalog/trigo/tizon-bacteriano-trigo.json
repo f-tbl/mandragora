@@ -10,6 +10,8 @@
   "symptomTypes": ["manchas", "necrosis"],
   "description": "En general desde vaina engrosada, en las hojas superiores aparecen manchas chicas acuosas que se agrandan y pasan de verde grisáceo a castaño claro o blanquecino; se unen en estrías o manchones irregulares y la hoja entera puede secarse, mientras espigas y glumas quedan sanas. Los bordes de las lesiones se ven acuosos, sin el halo amarillo de la mancha amarilla. Con tiempo húmedo hay gotitas de exudado y las hojas se deshilachan. Los daños químicos no son acuosos y son uniformes en grandes áreas.",
   "conditions": "Temperaturas frescas de 15 a 25 °C con lloviznas frecuentes, viento y heladas.",
+  "temperature": ["templado"],
+  "humidity": ["alta"],
   "phenology": "Espigazón.",
   "spread": "corta",
   "lookAlikes": ["rayado-bacteriano-trigo", "mancha-amarilla-trigo"],

@@ -10,6 +10,8 @@
   "symptomTypes": ["necrosis", "marchitez"],
   "description": "Menor germinación, podredumbre de semilla y raíces y plántulas débiles que pueden morir. Las plantas adultas quedan más bajas y con poco vigor, en manchones; se quiebran y se arrancan fácilmente. Las raíces se vuelven marrones con zonas húmedas, mueren y se desprenden, y los tejidos del cuello se pudren. Con Rhizoctonia solani: pudrición lateral de raíces y corona con heridas grandes al costado, lesiones marrón rojizas justo debajo de la superficie del suelo y un collar blanco de micelio en la base del tallo. Con Pythium: pudrición de raíces en plántulas, plántulas dobladas y amarillamiento de las puntas de las hojas.",
   "conditions": "Inviernos secos y fríos, suelos con poca humedad en verano, deficiencias nutricionales y daño por insectos. Rhizoctonia: 22 a 25 °C y alta humedad. Pythium: 15 a 20 °C y exceso de agua.",
+  "temperature": ["frio", "templado"],
+  "humidity": ["alta", "baja"],
   "phenology": "Desde la implantación hasta planta adulta.",
   "spread": "ninguna",
   "lookAlikes": [

@@ -10,6 +10,8 @@
   "symptomTypes": ["polvillo", "deformacion"],
   "description": "Antes de espigar puede haber estrías amarillentas y hojas rígidas verde oscuro. Las plantas enfermas espigan antes y las espiguillas están reemplazadas por una masa de esporas negro oliváceo, pulverulenta, cubierta al inicio por una membrana que se rompe fácilmente. El viento y la lluvia dispersan las esporas y queda solo el raquis desnudo con restos de glumas o aristas. Las esporas no tienen olor a pescado (a diferencia de la caries).",
   "conditions": "Semilla infectada, floraciones prolongadas por clima húmedo y fresco, y curasemillas mal aplicados.",
+  "temperature": ["templado"],
+  "humidity": ["alta"],
   "phenology": "Visible desde la espigazón.",
   "spread": "corta",
   "lookAlikes": ["caries-trigo", "fusariosis-espiga-trigo"],

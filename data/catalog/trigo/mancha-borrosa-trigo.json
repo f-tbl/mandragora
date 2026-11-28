@@ -10,6 +10,8 @@
   "symptomTypes": ["manchas"],
   "description": "Lesiones castaño muy oscuro a negras, pequeñas al inicio, que se alargan a forma ovalada, a veces con halo clorótico, en hojas (más en las inferiores) y vainas; se notan más después de espigazón. Al envejecer, el centro se vuelve castaño claro y queda rodeado por un anillo oscuro poco definido. Al principio se confunde con la mancha amarilla y la mancha de la gluma. El mismo hongo produce podredumbre común de raíz (lesiones castaño oscuras a negras en raíces, entrenudo subcoronal y base del tallo) y manchado del grano.",
   "conditions": "Ambientes templado-cálidos y húmedos.",
+  "temperature": ["templado", "calido"],
+  "humidity": ["alta"],
   "phenology": "Desde plántula, más frecuente en estadios avanzados.",
   "spread": "corta",
   "lookAlikes": [

@@ -1,15 +1,4 @@
-import {
-  BellRing,
-  CloudRain,
-  Droplets,
-  MapPinned,
-  Plus,
-  Snowflake,
-  Stethoscope,
-  Sun,
-  Thermometer,
-  Wind,
-} from "lucide-react";
+import { BellRing, MapPinned, Plus, Stethoscope } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
