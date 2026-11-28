@@ -640,3 +640,93 @@ export async function getPhoto(session: Session, id: string) {
   });
   return owner ? readPhoto(photoId) : null;
 }
+
+const HISTORY_LIMIT = 200;
+
+type HistoryDoc = Pick<
+  DiagnosisDoc,
+  "_id" | "crop" | "status" | "fieldId" | "result" | "createdAt"
+>;
+
+export type HistoryItem = {
+  id: string;
+  crop: Crop;
+  status: DiagnosisDoc["status"];
+  name: string;
+  date: string;
+};
+export type HistoryGroup = {
+  fieldId: string | null;
+  fieldName: string;
+  items: HistoryItem[];
+};
+
+/**
+ * Groups by field (SPEC §6.2), newest group first, "Sin campo" last.
+ * Docs must come sorted newest first. Built field by field so no
+ * `location` can reach the client.
+ */
+export function groupHistory(
+  docs: HistoryDoc[],
+  fieldNames: Map<string, string>,
+): HistoryGroup[] {
+  const groups = new Map<string | null, HistoryGroup>();
+  for (const d of docs) {
+    const raw = d.fieldId?.toHexString() ?? null;
+    // A deleted field's diagnoses fall back to "Sin campo".
+    const fieldId = raw && fieldNames.has(raw) ? raw : null;
+    let group = groups.get(fieldId);
+    if (!group) {
+      group = {
+        fieldId,
+        fieldName: fieldId ? (fieldNames.get(fieldId) as string) : "Sin campo",
+        items: [],
+      };
+      groups.set(fieldId, group);
+    }
+    group.items.push({
+      id: d._id.toHexString(),
+      crop: d.crop,
+      status: d.status,
+      name:
+        d.status === "final"
+          ? (d.result?.candidates[0]?.name ?? "Diagnóstico")
+          : d.status === "rejected"
+            ? "No identificado"
+            : "En curso",
+      date: d.createdAt.toISOString(),
+    });
+  }
+  const list = [...groups.values()];
+  const none = list.findIndex((g) => g.fieldId === null);
+  if (none >= 0) list.push(...list.splice(none, 1));
+  return list;
+}
+
+export async function listHistory(session: Session): Promise<HistoryGroup[]> {
+  const [docs, ownFields] = await Promise.all([
+    (await diagnoses())
+      .find(
+        { role: session.role },
+        {
+          projection: {
+            crop: 1,
+            status: 1,
+            fieldId: 1,
+            createdAt: 1,
+            "result.candidates.name": 1,
+          },
+        },
+      )
+      .sort({ createdAt: -1 })
+      .limit(HISTORY_LIMIT)
+      .toArray(),
+    (await fields())
+      .find({ role: session.role }, { projection: { name: 1 } })
+      .toArray(),
+  ]);
+  return groupHistory(
+    docs,
+    new Map(ownFields.map((f) => [f._id.toHexString(), f.name])),
+  );
+}

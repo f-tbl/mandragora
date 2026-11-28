@@ -5,6 +5,7 @@ import { catalogEntry, product } from "@/test/fixtures";
 import {
   buildCandidates,
   buildManagement,
+  groupHistory,
   isOverDailyLimit,
   outcomeUpdate,
   photoCheckRejection,
@@ -225,5 +226,41 @@ describe("photoCheckRejection", () => {
     expect(
       photoCheckRejection(extraction("cultivo_distinto", "maiz")),
     ).toMatchObject({ reason: "cultivo_distinto", detectedCrop: "maiz" });
+  });
+});
+
+describe("groupHistory", () => {
+  const field = new ObjectId();
+  const gone = new ObjectId();
+  const doc = (over: Partial<Parameters<typeof groupHistory>[0][number]>) => ({
+    _id: new ObjectId(),
+    crop: "soja" as const,
+    status: "final" as const,
+    createdAt: new Date("2026-11-01"),
+    ...over,
+  });
+
+  it("groups by field, keeps order, puts Sin campo last and drops coordinates", () => {
+    // A real doc carries `location`; a variable skips the excess-property check.
+    const located = {
+      ...doc({ fieldId: field }),
+      location: { type: "Point", coordinates: [-60, -33] },
+    };
+    const groups = groupHistory(
+      [
+        doc({ status: "pending" }),
+        doc({ fieldId: field, status: "rejected" }),
+        doc({ fieldId: gone }),
+        located,
+      ],
+      new Map([[field.toHexString(), "El Bajo"]]),
+    );
+    expect(groups.map((g) => g.fieldName)).toEqual(["El Bajo", "Sin campo"]);
+    expect(groups[0].items.map((i) => i.name)).toEqual([
+      "No identificado",
+      "Diagnóstico",
+    ]);
+    expect(groups[1].items).toHaveLength(2);
+    expect(JSON.stringify(groups)).not.toContain("coordinates");
   });
 });
