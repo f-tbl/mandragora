@@ -49,6 +49,11 @@ const TEMPERATURE_TONE: Record<TemperatureLevel, string> = {
   calido: "bg-orange-500/20 text-orange-950",
 };
 
+const SOURCE_LABEL: Record<WeatherSummary["source"], string> = {
+  "open-meteo": "Open-Meteo",
+  "nasa-power": "NASA POWER (publica con unos 2 días de atraso)",
+};
+
 const dayLabel = (ymd: string) => date(`${ymd}T12:00:00-03:00`);
 const deg = (n: number) => `${Math.round(n)} °C`;
 
@@ -168,8 +173,8 @@ function FieldWeather({ weather }: { weather: WeatherSummary | null }) {
         </span>
       </div>
       <p className="text-xs text-muted-foreground">
-        Media de los últimos {period.days} días ({dayLabel(weather.from)} al{" "}
-        {dayLabel(weather.to)})
+        Media de {period.days} días, del {dayLabel(weather.from)} al{" "}
+        {dayLabel(weather.to)} · {SOURCE_LABEL[weather.source]}
       </p>
       <dl className="grid grid-cols-2 gap-x-4 gap-y-2">
         <Stat
@@ -199,8 +204,11 @@ function FieldWeather({ weather }: { weather: WeatherSummary | null }) {
         )}
       </dl>
       <p className="rounded-lg bg-background/70 px-3 py-2 text-sm">
-        <span className="font-semibold">Últimos {recent.days} días:</span> media{" "}
-        {deg(recent.tempMean)}, {Math.round(recent.rainMm)} mm de lluvia,{" "}
+        <span className="font-semibold">
+          Últimos {recent.days} días
+          {weather.source === "nasa-power" && " con datos"}:
+        </span>{" "}
+        media {deg(recent.tempMean)}, {Math.round(recent.rainMm)} mm de lluvia,{" "}
         {recent.humidHours} h con humedad ≥ 90 %.
       </p>
     </div>

@@ -61,6 +61,7 @@ function stats(days: Day[]): WeatherStats {
 /** Zone weather summary from Open-Meteo's hourly data (SPEC §7); null without data. */
 export function summarizeWeather(
   hourly: OpenMeteoHourly,
+  source: WeatherSummary["source"] = "open-meteo",
   recentDays = WEATHER_RECENT_DAYS,
 ): WeatherSummary | null {
   const days = groupByDay(hourly);
@@ -68,6 +69,7 @@ export function summarizeWeather(
   const period = stats(days);
   const cut = Math.max(0, days.length - recentDays);
   return {
+    source,
     from: days[0].date,
     to: days[days.length - 1].date,
     period,

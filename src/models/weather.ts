@@ -18,7 +18,11 @@ export const weatherStatsSchema = z.object({
 });
 export type WeatherStats = z.infer<typeof weatherStatsSchema>;
 
+export const WEATHER_SOURCES = ["open-meteo", "nasa-power"] as const;
+
 export const weatherSummarySchema = z.object({
+  /** Open-Meteo, or NASA POWER as a fallback when it fails (it lags ~2 days). */
+  source: z.enum(WEATHER_SOURCES),
   /** First and last day, YYYY-MM-DD in Argentina time. */
   from: z.string(),
   to: z.string(),
@@ -42,3 +46,15 @@ export const openMeteoHourlySchema = z.object({
   }),
 });
 export type OpenMeteoHourly = z.infer<typeof openMeteoHourlySchema>["hourly"];
+
+/** NASA POWER hourly point response: { "YYYYMMDDHH": value }, -999 when missing. */
+export const nasaPowerHourlySchema = z.object({
+  properties: z.object({
+    parameter: z.object({
+      T2M: z.record(z.string(), z.number()),
+      RH2M: z.record(z.string(), z.number()),
+      PRECTOTCORR: z.record(z.string(), z.number()),
+    }),
+  }),
+});
+export type NasaPowerHourly = z.infer<typeof nasaPowerHourlySchema>;

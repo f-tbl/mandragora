@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from "vitest";
 
 vi.mock("next/cache", () => ({ cacheLife: () => {} }));
 
-const { openMeteoUrl, roundCoord } = await import("./open-meteo");
+const { openMeteoUrl, roundCoord } = await import("./zone-weather");
 
 describe("openMeteoUrl", () => {
   it("rounds coordinates to 2 decimals before they leave the server", () => {

@@ -2,7 +2,7 @@ import { ObjectId } from "mongodb";
 import type { TemperatureLevel } from "@/config/climate";
 import { ALERT_ACTIVE_DAYS } from "@/config/spread";
 import { limitsEnv } from "@/lib/env";
-import { zoneWeather } from "@/lib/weather/open-meteo";
+import { zoneWeather } from "@/lib/weather/zone-weather";
 import type { Session } from "@/models/auth";
 import { catalogEntries, fields } from "@/models/collections";
 import {
@@ -141,7 +141,7 @@ export async function getRiskOverview(
 
   const [perField, weathers] = await Promise.all([
     perFieldNeighbors(docs, now),
-    Promise.all(docs.map((d) => zoneWeather(d.centroid.coordinates))),
+    Promise.all(docs.map((d) => zoneWeather(d.centroid.coordinates, now))),
   ]);
   const weatherByField = new Map(
     docs.map((d, i) => [d._id.toHexString(), weathers[i]] as const),
