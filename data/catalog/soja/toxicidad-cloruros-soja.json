@@ -10,13 +10,7 @@
   "description": "Las hojas se ven quemadas a lo largo de los bordes (chamuscado marginal). En plantas grandes la quemadura es peor en las hojas inferiores; en plantas chicas es bastante pareja en toda la planta. Con el tiempo los pecíolos se desprenden del tallo, y cuando eso pasa la planta suele estar muerta. Puede aparecer en manchones (bajos donde el agua se acumula y se evapora, puntos donde aflora agua subsuperficial, centro de los camellones) o en casi todo el lote si se riega con agua salina y el drenaje es malo. Las variedades difieren: las \"excluyentes\" no llevan el cloruro a la parte aérea y casi no muestran daño. Se parece a la toxicidad por boro y a la deficiencia de potasio, pero se asocia a sales y agua.",
   "conditions": "Suelos mal drenados y riego con agua con más de 70 a 100 ppm de cloruro; zonas bajas donde se concentran sales.",
   "phenology": "",
-  "lookAlikes": [
-    "salinidad-soja",
-    "toxicidad-boro-soja",
-    "carencia-potasio-soja",
-    "sodicidad-soja",
-    "sequia-estres-hidrico-soja"
-  ],
+  "lookAlikes": ["toxicidad-boro-soja", "carencia-potasio-soja"],
   "management": {
     "practices": [
       "Elegir variedades excluyentes de cloruro en lotes con antecedentes",

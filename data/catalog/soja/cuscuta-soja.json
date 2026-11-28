@@ -11,7 +11,7 @@
   "description": "Planta parásita sin clorofila ni raíces propias: se ve como una maraña de tallos filiformes, lisos, de color amarillo, amarillo anaranjado o rojizo, que se enroscan sobre los tallos y pecíolos de la soja y la van cubriendo. No tiene hojas verdaderas (a lo sumo escamas diminutas pegadas al tallo); a lo largo del tallo forma pequeños abultamientos (haustorios) con los que penetra los tejidos del hospedante. Florece con racimos compactos de flores pequeñas, carnosas, blanco cremosas. La plántula es un filamento amarillo sin cotiledones que muere si no alcanza un hospedante en pocos días o semanas. En el lote aparece en manchones densos y aislados de 1 a 5 m de diámetro, color amarillo anaranjado, que se agrandan y se unen; las plantas parasitadas quedan debilitadas, cloróticas y enmarañadas. Es inconfundible: ninguna otra maleza forma una red de hilos amarillos o naranjas sin hojas; la batatilla (Ipomoea) también se enrosca pero tiene tallos verdes y hojas acorazonadas grandes.",
   "conditions": "Ciclo primavero-estival; los ataques aparecen a partir de noviembre. La semilla tiene tegumento duro, germina en forma escalonada y puede permanecer viable hasta 10 años. Se dispersa con semilla contaminada, maquinaria, agua de riego, suelo, estiércol y aves.",
   "phenology": "Aparece con el cultivo implantado, desde fines de primavera y durante el verano.",
-  "lookAlikes": ["batatilla-soja"],
+  "lookAlikes": [],
   "management": {
     "practices": [
       "Sembrar semilla fiscalizada libre de cuscuta",

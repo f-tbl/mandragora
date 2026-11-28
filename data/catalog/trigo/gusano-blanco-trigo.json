@@ -11,13 +11,7 @@
   "description": "Larvas blancas en forma de \"C\", con tres pares de patas, cabeza dura y el final del abdomen oscuro (acumula tierra). La del bicho torito (Diloboderus abderus) supera los 5 cm y tiene la cabeza marrón rojiza o borravino, de ancho parecido al cuerpo; las demás especies del complejo (Cyclocephala, Anomala, Phyllophaga, Liogenys y otras) llegan como máximo a 3,5 cm y tienen la cabeza castaño claro o color caramelo, más angosta. Comen la semilla, las raíces y la plántula; en trigo y maíz matan plántulas, y en maíz desde las seis hojas el daño se limita a las raíces. En soja comen sobre todo las raíces secundarias: las plantas quedan más chicas, amarillean, se marchitan, se secan y pueden morir, o rinden menos si el ataque es tardío. El daño aparece en manchones irregulares, de pocos metros a decenas de hectáreas, con plantas faltantes y suelo desnudo; en superficie se ven montículos de tierra, orificios y rastrojo raleado. El adulto del bicho torito es un escarabajo negro de unos 2 cm; los machos tienen un cuerno en la cabeza y otro en el tórax que forman un gancho. A diferencia del gusano alambre (larva alargada, dura y amarillenta) y de las larvas de gorgojo (sin patas), el gusano blanco es blando, curvado y con patas.",
   "conditions": "Una generación por año; el último estadio larval (desde marzo) es el que más consume. Más poblaciones en siembra directa, en lotes que salen de pastura o con gramíneas naturales, en doble cultivo trigo-soja y con otoños e inviernos templados. En soja el daño se intensifica con déficit hídrico y en suelos de baja fertilidad. Con suelo seco las larvas se profundizan y con humedad suben a la superficie.",
   "phenology": "Trigo y maíz: siembra y emergencia; en trigo vuelven a alimentarse en espigazón. Soja: implantación y primeras etapas; en el centro de Brasil Phyllophaga capillata se alimenta de noviembre a marzo, en sincronía con el ciclo del cultivo.",
-  "lookAlikes": [
-    "gusano-alambre-maiz",
-    "gorgojos-suelo-maiz",
-    "chinches-subterraneas-soja",
-    "grillotopos-soja",
-    "babosas-trigo"
-  ],
+  "lookAlikes": ["gusano-alambre-maiz", "gorgojos-suelo-maiz", "babosas-trigo"],
   "management": {
     "practices": [
       "Mapear en la campaña anterior los manchones con plantas marchitas, amarillas o muertas",

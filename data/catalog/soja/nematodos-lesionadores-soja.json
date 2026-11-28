@@ -11,13 +11,7 @@
   "description": "Endoparásito migratorio: entra y se mueve dentro de la corteza de la raíz, sin formar agallas ni quistes. Las raíces atacadas se ven parcial o totalmente oscurecidas, con lesiones castañas a negras, menos raicillas y menor desarrollo, porque el nematodo destruye las células de la corteza al alimentarse y moverse. En el lote aparecen manchones al azar con plantas más bajas que, en muchos casos, siguen verdes; en otros hay clorosis, desuniformidad y menor implantación. Las lesiones de la raíz facilitan la entrada de hongos de suelo. Se diferencia del nematodo de la agalla porque la raíz no se engrosa, y del nematodo del quiste porque no hay esferas blancas pegadas a la raíz; el diagnóstico seguro requiere laboratorio.",
   "conditions": "Es el género más frecuente en varios relevamientos de soja en Argentina: en Coronel Suárez fue el 42 % de los nematodos fitófagos (hasta 130 por 100 g de suelo) y en el sudeste bonaerense quedó asociado a los lotes de soja; en el noroeste aparece con frecuencia en plantas afectadas por otros patógenos. Los síntomas se agravan con sequía, baja fertilidad y suelos arenosos.",
   "phenology": "Todo el ciclo.",
-  "lookAlikes": [
-    "nematodos-agalla-soja",
-    "podredumbre-raiz-fusarium-soja",
-    "compactacion-piso-arado-soja",
-    "sequia-estres-hidrico-soja",
-    "nematodo-quiste-soja"
-  ],
+  "lookAlikes": ["nematodos-agalla-soja", "nematodo-quiste-soja"],
   "management": {
     "practices": [
       "Confirmar con análisis de suelo y de raíces: el recuento en raíz es clave porque vive adentro",

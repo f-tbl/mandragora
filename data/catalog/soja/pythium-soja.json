@@ -11,13 +11,7 @@
   "description": "Fallas de plantas en el lote, sobre todo en bajos o sectores encharcados: semillas que no emergen, podridas, blandas y con tierra pegada. Las plántulas que llegan a emerger muestran lesiones acuosas (embebidas en agua) en el hipocótile o los cotiledones que se convierten en una podredumbre blanda de color castaño; la plántula se vuelca y muere (damping-off de postemergencia). Las raíces quedan podridas, poco desarrolladas y la planta sale con facilidad al tirarla. Algunas plantas sobreviven con raíces infectadas, pero quedan con menos vigor. A diferencia de Rhizoctonia, la lesión es blanda y húmeda, no un cancro castaño rojizo seco y hundido; a diferencia de Phytophthora, no avanza como una coloración oscura continua tallo arriba en plantas más grandes. La susceptibilidad baja a medida que la plántula crece.",
   "conditions": "Suelos saturados, con agua libre y poco oxígeno; siembra directa y bajos que se anegan. P. ultimum es más agresivo con suelo frío (por debajo de 15-20 °C); otras especies, como P. aphanidermatum, prefieren 25-30 °C y aparecieron en siembras tardías con calor. Sobrevive años como oosporas en el suelo y en rastrojos.",
   "phenology": "Desde la siembra hasta las primeras etapas vegetativas; la infección disminuye con la edad de la plántula.",
-  "lookAlikes": [
-    "damping-off-soja",
-    "phytophthora-soja",
-    "damping-off-podredumbre-raiz-rhizoctonia-soja",
-    "podredumbre-raiz-fusarium-soja",
-    "anegamiento-anoxia-soja"
-  ],
+  "lookAlikes": ["damping-off-soja", "phytophthora-soja"],
   "management": {
     "practices": [
       "Mejorar el drenaje del lote, sobre todo en siembra directa",

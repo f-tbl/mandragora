@@ -11,7 +11,7 @@
   "description": "Gramínea anual de verano, macolladora, de hasta 60 a 100 cm, con tallos erectos o recostados con las puntas ascendentes, que a veces enraízan en los nudos inferiores. Las hojas son planas, de 4 a 20 cm de largo y 3 a 8 mm de ancho, verde grisáceas o apagadas, y con frecuencia presentan bandas transversales púrpuras, rasgo que la distingue de otros pastos. No tiene lígula ni aurículas: en la unión de vaina y lámina no hay membrana ni pelos (a lo sumo una línea de pelillos). Las plántulas se parecen a la planta adulta y ya pueden mostrar el bandeado. La panoja es densa y angosta, de 2 a 15 cm, con 5 a 10 racimos cortos y simples, de espiguillas sin aristas dispuestas en 4 hileras. La ausencia de lígula la separa de pie de gallina, Chloris y sorgo de Alepo.",
   "conditions": "Prefiere suelos bajos, húmedos o anegables; las semillas emergen de los primeros centímetros del suelo, estimuladas por temperatura, luz y amplitud térmica, en varios flujos desde la primavera. En Argentina hay biotipos de E. colona resistentes a glifosato (Santa Fe, desde 2009) y de E. crus-galli resistentes a glifosato, imidazolinonas (ALS) y graminicidas ACCasa en Entre Ríos, donde la REM 2025 reporta entre 70 y 100 % de lotes afectados por E. colona.",
   "phenology": "Emerge con la siembra de la soja y en flujos sucesivos durante los estadios vegetativos.",
-  "lookAlikes": ["pie-gallina-soja", "chloris-soja", "sorgo-alepo-soja"],
+  "lookAlikes": ["pie-gallina-soja", "sorgo-alepo-soja"],
   "management": {
     "practices": [
       "Monitorear los lotes para conocer la dinámica de emergencia y diferenciar el género antes de decidir el control",

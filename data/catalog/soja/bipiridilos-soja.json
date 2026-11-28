@@ -11,12 +11,7 @@
   "description": "Es el daño más rápido: en días soleados aparece entre media hora y pocas horas después de la exposición. Primero el tejido se ve embebido en agua y las hojas quedan flácidas, como dañadas por helada; en uno o dos días esas zonas se secan y quedan castañas. Con poca dosis (deriva) las hojas quedan \"pimentadas\" con puntos necróticos donde cayó cada gota, a menudo con un halo púrpura o rojizo, más densos cerca del lote de origen y más salteados a medida que uno se aleja. Con dosis altas se necrosa toda la planta y muere en 24 horas. Al ser de contacto no se transloca: las hojas que salen después están sanas. Se diferencia de los PPO y del glufosinato por la velocidad y el halo rojizo de los puntos.",
   "conditions": "Deriva desde aplicaciones de barbecho o desecación en lotes vecinos y contaminación del tanque. Los días soleados aceleran el daño.",
   "phenology": "Cualquier estado con plantas emergidas.",
-  "lookAlikes": [
-    "inhibidores-ppo-soja",
-    "glufosinato-soja",
-    "helada-tardia-soja",
-    "deriva-soja"
-  ],
+  "lookAlikes": ["inhibidores-ppo-soja", "glufosinato-soja", "deriva-soja"],
   "management": {
     "practices": [
       "Ver si la densidad de puntos baja a medida que uno se aleja del lote aplicado",

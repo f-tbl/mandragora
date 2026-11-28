@@ -10,13 +10,7 @@
   "description": "Plantas que no maduran a tiempo: cuando el resto del lote ya tiene vainas secas, quedan con tallos, ramas, pecíolos y hojas verdes, de un verde más oscuro que las plantas sanas. Las hojas superiores pueden verse finas y los tallos engrosados y deformados; aparecen folíolos pequeños y vainas supernumerarias pegadas al tallo principal, vainas anormales con pocos granos o vanas, y granos deformes o de maduración irregular. Suele presentarse en plantas aisladas o en manchones verdes que coinciden con focos de mayor infestación de chinches. Se distingue de la soja loca II (Aphelenchoides besseyi) porque en esta última los folíolos del ápice se afinan, se abollan y pierden pilosidad, los nudos se engrosan, los entrenudos se retuercen y las vainas tienen lesiones necróticas marrones; ante esos síntomas conviene enviar muestras de hojas del ápice y nudos a un laboratorio de nematología. Del síndrome de tallo verde por estrés se diferencia por las vainas y los folíolos supernumerarios y la presencia de chinches o sus daños en granos.",
   "conditions": "Altas poblaciones de chinches durante el período crítico de formación y llenado de granos (R4 a R5.5), en particular en lotes sembrados tarde o con cultivares de ciclo largo que reciben chinches de lotes vecinos que maduran o se cosechan. En Brasil se describió en regiones cálidas.",
   "phenology": "El daño se produce entre R3 y R6; el síntoma se hace evidente en R7 a R8, cuando el resto del lote madura.",
-  "lookAlikes": [
-    "soja-loca-ii-nematodo-foliar-soja",
-    "sindrome-tallo-verde-retencion-foliar-soja",
-    "chinches-soja",
-    "proliferacion-yemas-soja",
-    "machismo-soja"
-  ],
+  "lookAlikes": ["sindrome-tallo-verde-retencion-foliar-soja", "chinches-soja"],
   "management": {
     "practices": [
       "Monitorear chinches con paño vertical desde R3 hasta R7 y controlar según umbrales de manejo integrado de plagas",

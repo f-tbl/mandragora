@@ -11,11 +11,7 @@
   "description": "Chinches verdes con forma de escudo, de 10 a 15 mm según la especie, muy parecidas a la chinche verde común (Nezara viridula). C. impicticornis es verde con una mancha negra en cada ángulo de la base del escutelo. C. herbida es verde a verde clara uniforme, con los bordes del cuerpo amarillentos, patas completamente verdes y una franja amarilla longitudinal en el centro del escutelo (visible con lupa). C. erythrocnemis tiene manchas negras en las cicatrices del pronoto y bordes del cuerpo blanco amarillentos a rojizos alternados con manchas negras, con manchas rojas en cabeza y patas. C. pengue es verde clara con los bordes de cabeza, pronoto y alas rojo anaranjados. Las posturas suelen tener 14 huevos (múltiplos de 7) y las ninfas son oscuras con varias manchas en el dorso, parecidas a las de N. viridula. Pican vainas y granos como el resto del complejo; son plagas secundarias. Se distinguen de Piezodorus guildinii (más chica, con banda rojiza transversal en el pronoto) y de Thyanta perditor (mancha roja en la mitad basal del pronoto) por la ausencia de esas bandas.",
   "conditions": "Especies polífagas, consideradas plagas secundarias de la soja.",
   "phenology": "",
-  "lookAlikes": [
-    "chinches-soja",
-    "chinche-banda-roja-soja",
-    "chinche-marron-soja"
-  ],
+  "lookAlikes": ["chinches-soja", "chinche-marron-soja"],
   "management": {
     "practices": [
       "Identificar la especie con lupa: las Chinavia se confunden con la chinche verde común y se monitorean junto con el complejo de chinches durante formación y llenado de vainas"

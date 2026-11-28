@@ -11,11 +11,7 @@
   "description": "Chinche con forma de escudo, de unos 10 a 11 mm, color castaño oscuro uniforme (dorso y abdomen marrones), con los ángulos del pronoto prolongados en dos espinas laterales y una mancha clara en forma de media luna en el extremo del escutelo. En verano las espinas son más largas y oscuras; los adultos de otoño e invierno son castaño rojizos y con espinas redondeadas. Los huevos son amarillos, en grupos chicos de 5 a 8 en dos hileras sobre hojas o vainas, y se vuelven rosados antes de la eclosión. Las ninfas recién nacidas miden 1,3 mm, tienen cuerpo anaranjado y cabeza negra y se quedan agrupadas sobre la postura; de tercer a quinto estadio son grises a marrones. Adultos y ninfas desde el tercer estadio pican vainas y granos: granos arrugados y chicos, y retención foliar al final del ciclo. Se distingue de Dichelops furcatus porque no tiene la cabeza bifurcada ni el vientre verde, y de las chinches verdes del complejo (chinches-soja) por el color; la chinche marrón marmolada es más grande (unos 17 mm), con bandas claras en antenas y bordes del abdomen.",
   "conditions": "Típica de ambientes cálidos (norte de Santa Fe y Chaco). Pasa el otoño y el invierno en hibernación parcial bajo rastrojo y hojarasca en el entorno de los lotes.",
   "phenology": "En la región pampeana aparece al final del ciclo (marzo y abril); en zonas extrapampeanas, de enero a principios de marzo. Las ninfas dañan los granos a partir del tercer estadio.",
-  "lookAlikes": [
-    "chinches-soja",
-    "chinche-marron-marmolada-soja",
-    "chinche-formigao-soja"
-  ],
+  "lookAlikes": ["chinches-soja"],
   "management": {
     "practices": [
       "Monitorear desde la transición de vegetativo a reproductivo, cuando las chinches ingresan al lote, y durante formación y llenado de vainas",

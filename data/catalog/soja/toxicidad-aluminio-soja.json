@@ -11,11 +11,9 @@
   "conditions": "Suelos con pH menor a 5,5, salvo los orgánicos; en suelos arenosos y franco limosos las pérdidas aparecen por debajo de pH 5,5.",
   "phenology": "Desde la implantación; una vez detectada en el ciclo, el cultivo difícilmente se recupera.",
   "lookAlikes": [
-    "acidez-extrema-soja",
     "toxicidad-manganeso-soja",
     "deficiencia-calcio-soja",
-    "falta-nodulacion-o-nodulos-inefectivos-soja",
-    "compactacion-piso-arado-soja"
+    "falta-nodulacion-o-nodulos-inefectivos-soja"
   ],
   "management": {
     "practices": [

@@ -11,12 +11,7 @@
   "description": "Begomovirus transmitido por mosca blanca, detectado en soja del noroeste argentino. En soja los begomovirus producen mosaico amarillo o dorado intenso, moteado clorótico, ampollado y deformación de las hojas, y enanismo de la planta. Estos síntomas son comunes a todos los begomovirus de la soja (el más frecuente en el NOA es el mosaico ampollado, SbBMV), así que EuMV solo se identifica con análisis molecular. Se diferencia del mosaico de la soja (SMV), transmitido por pulgones, por el amarillo más vivo y la presencia de mosca blanca en el envés.",
   "conditions": "Lo transmite la mosca blanca Bemisia tabaci de forma persistente. En el NOA, las temperaturas altas a fines del invierno y antes de la siembra y las lluvias escasas en primavera anticipan una alta incidencia de begomovirus en soja.",
   "phenology": "",
-  "lookAlikes": [
-    "mosaico-ampollado-soja",
-    "mosaico-dorado-poroto-soja",
-    "mosaico-soja",
-    "mosaico-amarillo-poroto-soja"
-  ],
+  "lookAlikes": ["mosaico-soja", "mosaico-amarillo-poroto-soja"],
   "management": {
     "practices": [
       "Monitorear poblaciones de mosca blanca en el cultivo, sobre todo en el NOA",

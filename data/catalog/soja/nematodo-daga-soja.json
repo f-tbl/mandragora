@@ -11,12 +11,7 @@
   "description": "Ectoparásito migratorio grande (1,3 a 3 mm) con un estilete largo con el que se alimenta en las puntas de las raíces sin entrar en ellas. Los síntomas son los comunes a los nematodos ectoparásitos: plantas con poco crecimiento o achaparradas, follaje amarillento o marchito y sistema de raíces reducido, con necrosis, pocas raicillas y, a veces, mechones de raicillas cortas; en los puntos de alimentación pueden quedar lesiones marrón rojizas que se vuelven negras. Algunas especies transmiten nepovirus, como el de la mancha anular del tabaco, que también afecta a la soja. No se distingue de otros nematodos por síntomas: se confirma en laboratorio.",
   "conditions": "El género tiene numerosos registros en Argentina, sobre todo en Córdoba, y también en Buenos Aires, Santa Fe y Catamarca; X. americanum, X. index y X. krugi son las especies más frecuentes de la región. Prefiere suelos con pH de 6 o más y no mantiene poblaciones altas en suelos labrados con frecuencia.",
   "phenology": "",
-  "lookAlikes": [
-    "mancha-anular-tabaco-soja",
-    "nematodos-espiralados-soja",
-    "nematodo-raiz-atrofiada-soja",
-    "compactacion-piso-arado-soja"
-  ],
+  "lookAlikes": ["nematodos-espiralados-soja", "nematodo-raiz-atrofiada-soja"],
   "management": {
     "practices": [
       "Confirmar con análisis nematológico de suelo y raíces en laboratorio: el género no se reconoce a simple vista",

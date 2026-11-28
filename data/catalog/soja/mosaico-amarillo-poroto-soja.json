@@ -11,12 +11,7 @@
   "description": "Moteado o mosaico amarillo brillante en los folíolos, con áreas amarillas dispersas o en bandas irregulares entre el tejido verde, y hojas arrugadas; en Argentina se lo asoció a plantas de soja con mosaico amarillo y ampollado. A medida que la hoja madura aparecen manchas necróticas color óxido dentro de las zonas amarillas y las nervaduras pueden oscurecerse. Las plantas afectadas forman menos vainas y más chicas y pueden demorar la madurez. A diferencia del mosaico de la soja (SMV), el amarillo es más intenso y aparecen puntos necróticos sobre lo amarillo; con el virus del mosaico de la alfalfa el amarillo sigue más las nervaduras. Los síntomas se confunden con otros virus y con daño por herbicidas: la confirmación requiere análisis de laboratorio (ELISA o RT-PCR).",
   "conditions": "Lo transmiten pulgones (unas 20 especies); no se informó transmisión por semilla en soja. Infecta también poroto, arveja y tréboles, que pueden actuar como fuente del virus.",
   "phenology": "",
-  "lookAlikes": [
-    "mosaico-soja",
-    "mosaico-alfalfa-soja",
-    "mosaico-ampollado-soja",
-    "fitotoxicidad-2-4-d-soja"
-  ],
+  "lookAlikes": ["mosaico-soja", "fitotoxicidad-2-4-d-soja"],
   "management": {
     "practices": [
       "Ante plantas con mosaico amarillo y ampollado, enviar muestras a un laboratorio de diagnóstico para identificar el virus, porque los síntomas no permiten distinguirlo de otros virus",

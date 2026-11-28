@@ -10,13 +10,7 @@
   "description": "Cuando el lote llega a madurez de cosecha (R8), con vainas y granos ya secos y de color castaño, algunas plantas mantienen los tallos verdes y húmedos, a veces con hojas o pecíolos verdes retenidos, sobre todo en el tercio superior del tallo principal. Puede verse en plantas aisladas, en manchones (por ejemplo, focos con más chinches) o en buena parte del lote. Las hojas que quedan pueden estar engrosadas y deformadas, y a veces aparecen brotes, hojas nuevas y flores en nudos inferiores y medios. Las plantas afectadas tienen menos vainas y más vainas anormales (verdes o vanas, sin granos), vainas redondeadas y cortas con un solo grano, y granos más chicos, arrugados, verdes o dañados. A diferencia de la soja loca II (nematodo Aphelenchoides besseyi), no presenta folíolos del ápice afinados y abollados de verde oscuro, nudos engrosados ni tallos retorcidos; a diferencia de la falta de madurez por un cultivar o una siembra tardía, las vainas de la planta afectada sí están maduras mientras el tallo sigue verde.",
   "conditions": "Se asocia a déficit hídrico o calor durante la floración y el llenado (R3 a R5; en Santa Fe apareció con menos de unos 21 mm de lluvia en ese período), a altas poblaciones de chinches sin controlar entre R4 y R5.5, a suelos con poco potasio y a lluvias o humedad excesiva durante la maduración. Lo predisponen grupos de madurez tempranos (III a V) sembrados temprano, mayores densidades y cultivares sensibles.",
   "phenology": "Se observa en R8, en la madurez de cosecha; el período que lo determina es R3 a R5.",
-  "lookAlikes": [
-    "soja-loca-soja",
-    "soja-loca-ii-nematodo-foliar-soja",
-    "chinches-soja",
-    "carencia-potasio-soja",
-    "vainas-vanas-soja"
-  ],
+  "lookAlikes": ["soja-loca-soja", "chinches-soja", "carencia-potasio-soja"],
   "management": {
     "practices": [
       "Elegir grupo de madurez y fecha de siembra para que la floración y el llenado no coincidan con los períodos de mayor estrés hídrico y térmico",

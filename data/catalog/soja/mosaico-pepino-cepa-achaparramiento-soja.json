@@ -11,12 +11,7 @@
   "description": "En soja el síntoma principal es el achaparramiento: plantas más bajas que las vecinas, acompañado de mosaico en las hojas. Es un virus de rango de huéspedes amplísimo que en muchas especies produce mosaico y enanismo, y los síntomas varían según la cepa y la variedad. A simple vista no se distingue del mosaico de la soja (SMV) ni del virus del mosaico de la alfalfa: hace falta un análisis de laboratorio. El CMV figura entre los virus detectados en soja en Argentina; la cepa CMV-SS descrita en Japón no tiene citas en el país.",
   "conditions": "Lo transmiten numerosas especies de pulgones de forma no persistente, y en algunos huéspedes también la semilla. En Córdoba se lo detectó en maní, a veces en infección mixta con el virus del moteado del maní.",
   "phenology": "",
-  "lookAlikes": [
-    "mosaico-soja",
-    "mosaico-alfalfa-soja",
-    "moteado-mani-soja",
-    "enanismo-soja"
-  ],
+  "lookAlikes": ["mosaico-soja", "moteado-mani-soja"],
   "management": {
     "practices": [
       "Ante plantas achaparradas con mosaico, enviar muestras a un laboratorio para identificar el virus",
