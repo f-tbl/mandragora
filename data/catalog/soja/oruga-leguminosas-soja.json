@@ -10,6 +10,8 @@
   "symptomTypes": ["insectos"],
   "description": "Orugas de 35 a 40 mm en dos formas: verde intenso, u oscuras a negras con líneas blancas longitudinales. Defolian (una larva come 100 a 110 cm² de hoja) y también comen total o parcialmente vainas que todavía no formaron granos. Las orugas atacadas por el hongo Nomuraea rileyi quedan blancas y pegadas a tallos y hojas.",
   "conditions": "Adultos migrantes desde áreas tropicales; ataques más fuertes en años secos y calurosos. Con alta humedad, el hongo Nomuraea rileyi baja las poblaciones.",
+  "temperature": ["calido"],
+  "humidity": ["baja"],
   "phenology": "En la región pampeana, de fines de febrero a abril, sobre todo en soja de segunda.",
   "spread": "media",
   "lookAlikes": ["oruga-medidora-soja", "spodoptera-soja", "tucuras-soja-maiz"],

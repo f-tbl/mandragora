@@ -18,6 +18,8 @@ export function catalogEntry(
     symptomTypes: ["pustulas"],
     description: "Pústulas en el envés.",
     conditions: "Mojado foliar prolongado.",
+    temperature: [],
+    humidity: ["alta"],
     phenology: "Desde R1.",
     spread: "larga",
     lookAlikes: [],

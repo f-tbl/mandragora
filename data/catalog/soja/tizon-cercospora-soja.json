@@ -10,6 +10,8 @@
   "symptomTypes": ["manchas", "necrosis"],
   "description": "Desde el inicio del llenado, en las hojas superiores expuestas al sol: primero puntitos púrpura claro y después manchas irregulares púrpuras a castaño rojizas, solo en el haz; las hojas toman un aspecto bronceado, coriáceo y púrpura oscuro. A diferencia de la senescencia natural o de la mancha marrón, la defoliación empieza por las hojas superiores. En tallos, áreas algo hundidas rojizas a púrpuras; los pecíolos se necrosan y quedan adheridos. Las vainas de los nudos superiores se ven púrpuras y la semilla, rosa o púrpura.",
   "conditions": "Temperaturas de 25 a 28 °C y largos períodos de alta humedad o rocío. Es más severa en cultivares de maduración temprana.",
+  "temperature": ["calido"],
+  "humidity": ["alta"],
   "phenology": "Más frecuente entre R4 y R6.",
   "spread": "corta",
   "lookAlikes": ["mancha-marron-soja", "mancha-ojo-de-rana-soja"],

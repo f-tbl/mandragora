@@ -10,6 +10,8 @@
   "symptomTypes": ["manchas", "pustulas", "necrosis"],
   "description": "Manchas chicas verde pálido con el centro levantado, en las hojas externas del tercio medio y superior, que se agrandan en áreas irregulares castañas rodeadas por un halo amarillo verdoso. En el centro de algunas lesiones, sobre todo en el envés, se forma una pequeña elevación (pústula). A diferencia del tizón bacteriano, no tiene aspecto acuoso ni deja la hoja deshilachada; se confunde con la roya asiática. En ataques severos las lesiones se unen en áreas necróticas.",
   "conditions": "Clima cálido (alrededor de 28 °C) con lluvias frecuentes.",
+  "temperature": ["calido"],
+  "humidity": ["alta"],
   "phenology": "En cualquier momento del ciclo.",
   "spread": "corta",
   "lookAlikes": ["roya-asiatica-soja", "tizon-bacteriano-soja"],

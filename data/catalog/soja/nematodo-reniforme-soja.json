@@ -9,7 +9,8 @@
   "colors": ["verde-palido", "amarillo"],
   "symptomTypes": ["amarillamiento"],
   "description": "No se encontró cita en soja de Argentina; está en Paraguay (Alto Paraná) y muy difundido en Brasil, por lo que el riesgo de ingreso es real. El lote se ve muy desuniforme, con áreas extensas de plantas poco desarrolladas, sin los manchones definidos de otros nematodos; se parece mucho a una carencia nutricional o a compactación. No hay agallas: el sistema de raíces es más pobre y en algunos puntos queda tierra pegada a las masas de huevos que la hembra pone por fuera de la raicilla. Con lupa se ve la parte de la hembra que queda afuera de la raíz, con forma de riñón. En Paraguay se encontraron poblaciones altas sin síntomas visibles en R3-R4.",
-  "conditions": "A diferencia de otros nematodos, aparece tanto en suelos arenosos como arcillosos, y en los arcillosos suele predominar. Persiste mucho tiempo en el suelo. El algodón es el cultivo más dañado; la soja es buena hospedante y lo multiplica.",
+  "conditions": "A diferencia de otros nematodos, aparece tanto en suelos arenosos como arcillosos, y en los arcillosos suele predominar. Persiste mucho tiempo en el suelo. El algodón es el cultivo más dañado; la soja es buena hospedante y lo multiplica. Como en otros nematodos de la soja, los síntomas son más probables con estrés por sequía y baja fertilidad.",
+  "humidity": ["baja"],
   "phenology": "",
   "spread": "ninguna",
   "lookAlikes": [

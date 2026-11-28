@@ -10,6 +10,7 @@
   "symptomTypes": ["insectos"],
   "description": "Pequeños crustáceos grises que se enrollan en bolita. En condiciones controladas comen plántulas de soja en emergencia, pero a campo muchas veces solo aprovechan el daño hecho por otras plagas; no hay evaluaciones de daño económico ni umbral.",
   "conditions": "Muy sensibles a la sequía; abundan en siembra directa con humedad y rastrojo acumulado.",
+  "humidity": ["alta"],
   "phenology": "Emergencia.",
   "spread": "corta",
   "lookAlikes": ["babosas-trigo", "orugas-cortadoras-maiz"],

@@ -131,6 +131,20 @@ describe("buildDiagnosisPrompt", () => {
     expect(q.system).toEqual(p.system);
   });
 
+  it("sends the entry's weather categories and leaves out the empty ones", () => {
+    const p = buildDiagnosisPrompt({
+      case: baseCase,
+      extraction,
+      entries: [roya],
+      allEntries: [roya],
+      scope: "full",
+      round: 1,
+    });
+    const text = texts(p.messages[0].content);
+    expect(text).toContain('"humidity":["alta"]');
+    expect(text).not.toContain('"temperature"');
+  });
+
   it("adds the field's risk context only when the case has a field", () => {
     const args = {
       case: baseCase,

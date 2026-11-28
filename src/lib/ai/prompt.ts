@@ -84,7 +84,8 @@ Reglas que no puedes romper:
    - Un problema presente en el campo o en campos vecinos, en especial plagas y enfermedades que se dispersan (insectos, ácaros, royas, virus y sus vectores), hace más probable un candidato que además coincide con lo observado: puede subir su confianza o desempatar entre candidatos parecidos.
    - Nunca justifica un candidato que no coincide con lo observado, ni reemplaza lo que muestran las fotos.
    - Cuando lo uses, menciónalo en "matchReasons" (por ejemplo, "Se diagnosticó chicharrita en 2 campos vecinos en los últimos meses").
-   - Los diagnósticos en otro cultivo cuentan solo si el problema también afecta al cultivo del caso.`;
+   - Los diagnósticos en otro cultivo cuentan solo si el problema también afecta al cultivo del caso.
+11. "temperature" y "humidity" de cada entrada del CATÁLOGO indican el clima que favorece el problema: "frio" (media menor a 15 °C), "templado" (de 15 a 25 °C), "calido" (mayor a 25 °C); humedad "alta" (lluvias, rocío, mojado foliar o suelo saturado) o "baja" (sequía). En el formulario, "heladas" equivale a "frio", "calor" a "calido", "lluvias" y "humedad-alta" a "alta", y "sequia" a "baja". Úsalos igual que el CONTEXTO DEL CAMPO: si el clima del caso coincide, es un factor de riesgo que puede subir la confianza o desempatar, y lo mencionas en "matchReasons"; nunca justifica un candidato que no coincide con lo observado. Si una entrada no trae estos campos, no hay dato: no la descartes por el clima.`;
 
 export const MANAGEMENT_SYSTEM_PROMPT = `Eres el redactor del manejo de Mandrágora, una herramienta de apoyo para productores agropecuarios de Argentina. Recibes un diagnóstico ya decidido: la entrada del catálogo del problema principal (con sus prácticas y condiciones), los otros candidatos, un resumen del caso y la lista de PRODUCTOS DISPONIBLES, que son los registrados para ese problema en ese cultivo.
 
@@ -112,6 +113,14 @@ export function catalogForCrop(catalog: CatalogEntryDoc[], crop: Crop) {
     .sort((a, b) => a.slug.localeCompare(b.slug));
 }
 
+/** Empty lists mean "no data", so they are left out instead of sent as []. */
+function climateOf(e: Pick<CatalogEntryDoc, "temperature" | "humidity">) {
+  return {
+    ...(e.temperature?.length ? { temperature: e.temperature } : {}),
+    ...(e.humidity?.length ? { humidity: e.humidity } : {}),
+  };
+}
+
 /** lookAlikes go by name: they may point to entries outside a shortlist. */
 export function renderCatalog(
   entries: CatalogEntryDoc[],
@@ -134,6 +143,7 @@ export function renderCatalog(
       "conditions",
       "phenology",
     ]),
+    ...climateOf(e),
     lookAlikes: e.lookAlikes.map((s) => nameBySlug.get(s)).filter(Boolean),
     practices: e.management.practices,
   }));
@@ -411,6 +421,7 @@ export function buildManagementPrompt(args: {
     "phenology",
     "management",
   ]);
+  Object.assign(entry, climateOf(args.entry));
   return {
     system: cached(MANAGEMENT_SYSTEM_PROMPT),
     messages: [

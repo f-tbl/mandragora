@@ -9,7 +9,9 @@
   "colors": ["gris", "castaño", "marron-rojizo", "amarillo"],
   "symptomTypes": ["pustulas", "manchas", "polvillo"],
   "description": "Empieza en las hojas inferiores con una decoloración amarilla en el haz y numerosos puntitos grisáceos que se oscurecen y se vuelven lesiones poligonales y angulares de 2 a 5 mm, limitadas por las nervaduras. No tiene colores vivos como las royas de los cereales. En el envés se forman pústulas pequeñas y elevadas (\"ampollas\") que liberan una masa de esporas claras; para verlas hace falta una lupa de al menos 20 aumentos. Hay dos tipos de lesión: TAN (marrón amarillentas, con muchas pústulas) y RB (marrón rojizas, áreas necróticas con pocas pústulas). Con ataques fuertes la hoja amarillea y cae.",
-  "conditions": "Mojado foliar prolongado.",
+  "conditions": "Mojado foliar prolongado: la infección necesita al menos 6 horas de rocío y es máxima con 10 a 12 horas de agua libre. Infecta entre 11 y 28 °C, con un óptimo de 19 a 24 °C. El tiempo fresco y húmedo la favorece; con temperaturas altas y tiempo seco avanza más lento.",
+  "temperature": ["templado"],
+  "humidity": ["alta"],
   "phenology": "Los síntomas iniciales aparecen en plantas próximas a floración o en floración; progresa del tercio inferior hacia arriba.",
   "spread": "larga",
   "lookAlikes": [

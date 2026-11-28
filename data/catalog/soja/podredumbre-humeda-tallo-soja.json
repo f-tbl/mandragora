@@ -10,6 +10,8 @@
   "symptomTypes": ["marchitez", "necrosis"],
   "description": "Desde R3, lesiones gris a blanquecinas en los nudos que avanzan hacia arriba y abajo y pueden rodear el tallo. Con humedad se cubren de micelio blanco algodonoso, y dentro de él y del tallo se forman esclerocios negros y duros. Al principio las hojas toman un tono verde grisáceo entre las nervaduras; después se marchitan, se secan del todo y quedan adheridas al tallo. El tallo queda blanquecino desde el punto de avance y puede quebrarse. En las vainas la semilla queda chica, blanca y algodonosa, o es reemplazada por esclerocios.",
   "conditions": "Períodos largos lluviosos, húmedos y nublados, nieblas, rocío o mal drenaje. Las ascosporas se liberan con 5 a 15 °C y suelo húmedo.",
+  "temperature": ["frio"],
+  "humidity": ["alta"],
   "phenology": "Más frecuente desde la floración.",
   "spread": "corta",
   "lookAlikes": [

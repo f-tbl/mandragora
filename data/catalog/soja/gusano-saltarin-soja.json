@@ -10,6 +10,8 @@
   "symptomTypes": ["insectos", "marchitez"],
   "description": "Plántulas marchitas, volcadas o muertas, a veces en varias plantas seguidas de la línea, que dejan fallas en el stand. Al arrancarlas se ve un orificio de entrada en el cuello, justo debajo del nivel del suelo, y una galería ascendente en el tallo. Junto al orificio la larva teje un tubo o refugio de seda cubierto de excrementos y partículas de tierra, donde se esconde. La oruga mide hasta 16 a 22 mm, es verdosa a azulada con bandas transversales marrón o marrón rojizas y cabeza chica marrón oscura; las larvas se mudan de una planta a otra a través de los tubos de seda. El adulto es una polilla chica gris amarillenta, de unos 20 mm de envergadura, que pliega las alas paralelas al cuerpo. Se distingue de las orugas cortadoras porque la plántula no queda cortada al ras sino barrenada en el cuello, y del gusano alambre y la mosca de la semilla por el tubo de seda y la oruga con bandas.",
   "conditions": "Sequía y temperaturas altas (ataques severos con más de 27 °C y lluvias menores a 2,5 mm); suelos arenosos, labranza reducida y siembras tardías. El riego y la cobertura del suelo reducen el daño.",
+  "temperature": ["calido"],
+  "humidity": ["baja"],
   "phenology": "Plántula y primeras etapas vegetativas.",
   "spread": "corta",
   "lookAlikes": [
