@@ -1,0 +1,54 @@
+{
+  "slug": "topseed-extra-ethaboxam-tiram",
+  "origin": "internal",
+  "commercialName": "Topseed Extra (Summit Agro)",
+  "activeIngredients": ["ethaboxam 0,5 g", "tiram 30 g"],
+  "senasaRegistration": "36.636",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "damping-off-soja",
+      "dose": "200",
+      "unit": "cm³/qq (100 kg de semilla)",
+      "notes": "Tratamiento de semilla en el momento previo a la siembra: protege contra la transmisión por semilla, no reemplaza el control foliar."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "cancro-del-tallo-soja",
+      "dose": "200",
+      "unit": "cm³/qq (100 kg de semilla)",
+      "notes": "Tratamiento de semilla en el momento previo a la siembra: protege contra la transmisión por semilla, no reemplaza el control foliar."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "tizon-vaina-tallo-soja",
+      "dose": "200",
+      "unit": "cm³/qq (100 kg de semilla)",
+      "notes": "Tratamiento de semilla en el momento previo a la siembra: protege contra la transmisión por semilla, no reemplaza el control foliar."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "tizon-cercospora-soja",
+      "dose": "200",
+      "unit": "cm³/qq (100 kg de semilla)",
+      "notes": "Tratamiento de semilla en el momento previo a la siembra: protege contra la transmisión por semilla, no reemplaza el control foliar."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "mancha-ojo-de-rana-soja",
+      "dose": "200",
+      "unit": "cm³/qq (100 kg de semilla)",
+      "notes": "Tratamiento de semilla en el momento previo a la siembra: protege contra la transmisión por semilla, no reemplaza el control foliar."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/TOPSEED-EXTRA.pdf",
+        "excerpt": "SOJA | Antracnosis de la soja (Colletotrichum glycines), Cancro del tallo (Phomopsis phaseoli fsp. meridionales), Mancha púrpura de la semilla (Cercospora kikuchi), Podredumbre de la semilla y de la corona (Fusarium spp.) [...] Tizón del tallo y de la vaina (Phomopsis sojae), Damping-off (Pythium spp.), Mancha ojo de rana (Cercospora sojina) | 200 cm3/qq | El tratamiento de semilla deberá realizarse en el momento previo a la siembra."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

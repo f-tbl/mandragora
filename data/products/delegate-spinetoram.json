@@ -1,0 +1,26 @@
+{
+  "slug": "delegate-spinetoram",
+  "origin": "internal",
+  "commercialName": "Delegate (Corteva)",
+  "activeIngredients": ["spinetoram 25 g/100 g"],
+  "senasaRegistration": "36.308",
+  "uses": [
+    {
+      "crop": "vid",
+      "catalogSlug": "lobesia-botrana-vid",
+      "dose": "15",
+      "unit": "g/hl",
+      "notes": "Según servicio de alarma; se recomienda en el segundo y tercer vuelo. Máximo dos aplicaciones por generación."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/PDF-Marbete_Delegate_Argentina.pdf",
+        "excerpt": "Vid, Arándano | Polilla de la uva (Lobesia botrana) | 15 g/hl | Aplicar de acuerdo al servicio de alarma. Se recomienda la aplicación de Delegate en el segundo y tercer vuelo, a fin de aprovechar su efecto de volteo."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

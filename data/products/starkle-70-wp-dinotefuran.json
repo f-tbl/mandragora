@@ -1,0 +1,45 @@
+{
+  "slug": "starkle-70-wp-dinotefuran",
+  "origin": "internal",
+  "commercialName": "Starkle 70 WP (Summit Agro)",
+  "activeIngredients": ["dinotefuran 70 g/100 g"],
+  "senasaRegistration": "37.317",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "chinches-soja",
+      "dose": "85-100",
+      "unit": "g/ha",
+      "notes": "Con 0,5 l de aceite vegetal metilado. 85 g/ha para chinche verde, de la alfalfa y alquiche; 100 g/ha para chinche de los cuernos. R3-R4 en soja de primera; R4-R5 en soja de segunda."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "trips-soja",
+      "dose": "85",
+      "unit": "g/ha",
+      "notes": "Con aceite vegetal metilado. Aplicar cuando se observen 5 ninfas por folíolo."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/STARKLE-70-WP-Pdm-302-y-367.pdf",
+        "excerpt": "SOJA | Chinche verde (Nezara viridula), Chinche de la alfalfa (Piezodorus guildinii) | 85 (*) | Chinche de los cuernos (Dichelops furcatus) | 100 (*) | Alquiche chico (Edessa meditabunda) | 85 (*) | Aplicar en estadíos reproductivos tempranos (R3-R4) para soja de primera época de siembra y en estadíos reproductivos más avanzados (R4-R5) para soja de segunda época de siembra"
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/STARKLE-70-WP-Pdm-302-y-367.pdf",
+        "excerpt": "Trips (Caliothrips phaseoli) | 85 (*) | Aplicar cuando se observen 5 ninfas por folíolo."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/STARKLE-70-WP-Pdm-302-y-367.pdf",
+        "excerpt": "(*) Aplicar con 0,5 L de aceite vegetal metilado."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/STARKLE-70-WP-Pdm-302-y-367.pdf",
+        "excerpt": "Dosis (g/ha)"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

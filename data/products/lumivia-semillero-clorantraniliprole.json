@@ -1,0 +1,33 @@
+{
+  "slug": "lumivia-semillero-clorantraniliprole",
+  "origin": "internal",
+  "commercialName": "Lumivia Semillero (Corteva)",
+  "activeIngredients": ["clorantraniliprole 62,5 g/100 ml"],
+  "senasaRegistration": "37.287",
+  "uses": [
+    {
+      "crop": "maiz",
+      "catalogSlug": "cogollero-maiz",
+      "dose": "0,8-1,2",
+      "unit": "cm³ cada 1000 semillas",
+      "notes": "Tratamiento profesional industrial de semillas."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "orugas-cortadoras-maiz",
+      "dose": "0,8-1,2",
+      "unit": "cm³ cada 1000 semillas",
+      "notes": "Tratamiento profesional industrial de semillas."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/la-ar-etiqueta-feb-2023/DOC-Marbete-Lumivia-Semillero_Argentina-LA-AR-V1.pdf",
+        "excerpt": "Maíz/Maíz pisingallo/Maíz dulce | Gusano Cogollero (Spodoptera frugiperda), Gusano blanco (Diloboderus abderus), Oruga cortadora áspera (Agrotis malefida), Oruga cortadora parda (Porosagrotis gypaetina) | 0,8 - 1,2 cm3 cada 1000 semillas | Tratamiento profesional industrial de semillas."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

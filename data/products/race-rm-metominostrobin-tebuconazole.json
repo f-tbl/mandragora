@@ -1,0 +1,97 @@
+{
+  "slug": "race-rm-metominostrobin-tebuconazole",
+  "origin": "internal",
+  "commercialName": "Race RM (Summit Agro)",
+  "activeIngredients": [
+    "metominostrobin 15 g/100 cm³",
+    "tebuconazole 30 g/100 cm³"
+  ],
+  "senasaRegistration": "36.452",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "mancha-marron-soja",
+      "dose": "300",
+      "unit": "cm³/ha",
+      "notes": "Con 500 cm³/ha de coadyuvante. Desde R3 hasta R6 con los primeros síntomas."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "tizon-cercospora-soja",
+      "dose": "300",
+      "unit": "cm³/ha",
+      "notes": "Con 500 cm³/ha de coadyuvante. Desde R3 hasta R6 con los primeros síntomas."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "mancha-ojo-de-rana-soja",
+      "dose": "300",
+      "unit": "cm³/ha",
+      "notes": "Con 500 cm³/ha de coadyuvante. Desde R3 hasta R6 con los primeros síntomas."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "roya-asiatica-soja",
+      "dose": "300",
+      "unit": "cm³/ha",
+      "notes": "Con coadyuvante. Preventivo con condiciones predisponentes o a primeros síntomas; segunda aplicación si aparecen nuevas pústulas."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "mancha-amarilla-trigo",
+      "dose": "500-600",
+      "unit": "cm³/ha",
+      "notes": "Con coadyuvante. Desde hoja bandera enrollada (Z3.7) a desplegada (Z3.9), con síntomas en hoja bandera menos 2."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "roya-hoja-trigo",
+      "dose": "500-600",
+      "unit": "cm³/ha",
+      "notes": "Con coadyuvante. Desde hoja bandera enrollada (Z3.7) a desplegada (Z3.9), con síntomas en hoja bandera menos 2."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "septoriosis-trigo",
+      "dose": "500-600",
+      "unit": "cm³/ha",
+      "notes": "Con coadyuvante. Desde hoja bandera enrollada (Z3.7) a desplegada (Z3.9), con síntomas en hoja bandera menos 2."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "roya-comun-maiz",
+      "dose": "500-600",
+      "unit": "cm³/ha",
+      "notes": "Con coadyuvante. Ante las primeras pústulas desde V8 hasta VT."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "tizon-foliar-maiz",
+      "dose": "500-600",
+      "unit": "cm³/ha",
+      "notes": "Con coadyuvante. Ante las primeras pústulas desde V8 hasta VT."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/RACE-RM-Pdm-302-y-367.pdf",
+        "excerpt": "Soja | Mancha marrón de la soja (Septoria glycines), Mancha púrpura de la semilla, Tizón de la hoja (Cercospora kikuchii), Mancha ojo de rana (Cercospora sojina) | 300* | Aplicar desde R3 hasta R6 cuando se observen los primeros síntomas en la planta. | Roya asiática de la soja (Phakopsora pachyrhizi) | Aplicar el producto de forma preventiva cuando las condiciones sean predisponentes para la enfermedad"
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/RACE-RM-Pdm-302-y-367.pdf",
+        "excerpt": "Trigo | Mancha amarilla (Drechslera tritici-repentis), Roya anaranjada del trigo (Puccinia recondita), Mancha de la hoja del Trigo (Septoria tritici) | 500* a 600* | Aplicar desde el estadío de hoja bandera enrollada (Z.3.7) a hoja bandera desplegada (Z.3.9)"
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/RACE-RM-Pdm-302-y-367.pdf",
+        "excerpt": "Maíz | Roya común (Puccinia sorghi), Tizón de la hoja (Helminthosporium turcicum) | 500* a 600* | La aplicación debe ser realizada ante la presencia de las primeras pústulas a partir del estadío vegetativo V8 (octava hoja totalmente expandida) – VT."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/RACE-RM-Pdm-302-y-367.pdf",
+        "excerpt": "Dosis (cm3/ha). *Aplicar con 500 cm3/ha de coadyuvante a base de esteres metílicos de Soja con emulsionantes."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

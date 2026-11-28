@@ -151,7 +151,7 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
   - `verification.checkedAt` y `verification.expiresAt = checkedAt + PRODUCT_VERIFICATION_TTL_DAYS`.
 - **Si no se verifica** (`mismatch` o `not_found`): el producto **se guarda y se usa con aviso** visible en el resultado.
 - **Vencimiento o pendiente:** cuando un diagnóstico va a usar un producto con la verificación vencida o todavía en `pending`, primero se re-verifica y recién después se diagnostica. Esto aparece como paso extra en el progreso.
-- **Productos internos:** el admin los carga desde fuentes revisadas, con `verification.status: verified` y fuente obligatoria, y vencen igual que los demás.
+- **Productos internos:** el admin los carga desde fuentes revisadas, con fuente obligatoria (cita textual de la dosis), y vencen igual que los demás. Quedan `verified` si tienen registro SENASA vigente para ese uso. También se cargan productos **sin registro SENASA** (por ejemplo, con marbete de otro país): el productor puede usarlos igual, pero quedan con `not_found` y se muestran con el aviso. La dosis siempre sale de una fuente que la diga textualmente; nunca se deduce.
 
 ---
 

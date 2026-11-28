@@ -1,0 +1,48 @@
+{
+  "slug": "hallmark-top-esfenvalerato",
+  "origin": "internal",
+  "commercialName": "Hallmark Top (Summit Agro)",
+  "activeIngredients": ["esfenvalerato 15 g/100 cm³"],
+  "senasaRegistration": "41.234",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-leguminosas-soja",
+      "dose": "75-100",
+      "unit": "cc/ha",
+      "notes": "Antes de floración: 15 orugas/m y >15% de defoliación. Desde R1: 10 orugas/m y >10% de daño."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-medidora-soja",
+      "dose": "75-100",
+      "unit": "cc/ha",
+      "notes": "Antes de floración: 15 orugas/m y >15% de defoliación. Desde R1: 10 orugas/m y >10% de daño."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "orugas-cortadoras-maiz",
+      "dose": "100",
+      "unit": "cc/ha",
+      "notes": "Pre-siembra o pre-emergencia con altas poblaciones en el rastrojo; aplicar a la tarde o noche."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/11/HALLMARK-TOP-Pdm-302-y-367.pdf",
+        "excerpt": "Soja | Oruga de las leguminosas (Anticarsia gemmatalis), Oruga medidora (Rachiplusia nu) | 75 a 100 | Antes de floración con 15 orugas por metro lineal de surco y más de 15% de defoliación. Desde floración (R1) cuando haya 10 orugas por metro lineal de surco y más de 10% de daño al follaje."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/11/HALLMARK-TOP-Pdm-302-y-367.pdf",
+        "excerpt": "Maíz | Oruga áspera (Agrotis maléfida), Oruga parda (Porosagrotis gypaetina) | 100 | Realizar la aplicación en pre-siembra o pre- emergencia del cultivo, cuando se detecten altas poblaciones de las plagas en el rastrojo."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/11/HALLMARK-TOP-Pdm-302-y-367.pdf",
+        "excerpt": "Dosis (cc/Ha)"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

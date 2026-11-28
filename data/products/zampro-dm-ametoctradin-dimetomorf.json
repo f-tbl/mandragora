@@ -1,0 +1,29 @@
+{
+  "slug": "zampro-dm-ametoctradin-dimetomorf",
+  "origin": "internal",
+  "commercialName": "Zampro DM (BASF)",
+  "activeIngredients": [
+    "ametoctradin 30 g/100 cm³",
+    "dimetomorf 22,5 g/100 cm³"
+  ],
+  "senasaRegistration": "36.836",
+  "uses": [
+    {
+      "crop": "vid",
+      "catalogSlug": "peronospora-vid",
+      "dose": "120",
+      "unit": "cc/hl",
+      "notes": "Preventivo desde condiciones predisponentes; no más de dos aplicaciones por temporada. Carencia 1 día."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe079ba7b6381/es/AR_-_Marbete_Zampro%C2%AE_DM_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Vid | Peronóspora (Plasmopara viticola) | Aplicación foliar: 120 cc/hl | Preventivo. A partir de que haya condiciones predisponentes para la aparición de la enfermedad [...] No realizar más de dos aplicaciones por temporada."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

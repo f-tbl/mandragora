@@ -1,0 +1,48 @@
+{
+  "slug": "kudasai-bifentrin",
+  "origin": "internal",
+  "commercialName": "Kudasai 10 EC (Summit Agro)",
+  "activeIngredients": ["bifentrin 10 g/100 ml"],
+  "senasaRegistration": "39.616",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-leguminosas-soja",
+      "dose": "25-35",
+      "unit": "cm³/ha",
+      "notes": "Antes de floración: 15 isocas/m y >20% de defoliación. Desde floración: 10 orugas/m y >10% de daño."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "chinches-soja",
+      "dose": "160-180",
+      "unit": "cm³/ha",
+      "notes": "Registrado para chinche verde y chinche de la alfalfa: cuando se observen 2 chinches por metro lineal de surco."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "trips-soja",
+      "dose": "150",
+      "unit": "cm³/ha",
+      "notes": "En R3 y R5, con 10 trips adultos por folíolo en la parte media de la planta."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/KUDASAI-10-EC.pdf",
+        "excerpt": "Soja | Oruga de las leguminosas (Anticarsia gemmatalis) | 25 a 35 cm3/ha | Antes de floración con 15 isocas por metro de surco y más de 20% de defoliación."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/KUDASAI-10-EC.pdf",
+        "excerpt": "Chinche verde (Nezara viridula) y Chinche de la alfalfa (Piezodorus guildinii) | 160-180 cm3/ha | Cuando se observen 2 chinches por metro lineal de surco."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/KUDASAI-10-EC.pdf",
+        "excerpt": "Trips negro o Trips del poroto (Caliothrips phaseoli) | 150 cm3/ha | Aplicar, para reducir la población en R3 y R5 (mayor influencia sobre el rendimiento), cuando aparezcan 10 trips adultos por folíolo en la parte media de la planta."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

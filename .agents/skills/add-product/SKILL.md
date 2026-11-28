@@ -35,7 +35,7 @@ Una dosis equivocada es la falla más grave posible en esta app. **Ningún dato 
 4. **Si un dato no aparece en ninguna fuente:**
    - No lo completes.
    - Si es la dosis, el uso no se carga.
-   - Si no hay registro vigente, el producto queda con `status: "not_found"` y se explica en el PR.
+   - Si no hay registro SENASA vigente (por ejemplo, el producto solo tiene marbete de otro país), igual se carga, con `status: "not_found"`, y se explica en el PR. La app lo muestra con aviso. La dosis tiene que salir textual de ese marbete.
 5. **Validar:** `bun run check`.
 6. **PR:** usá `feat(products): <nombre>`, con el link a cada fuente, y pedile al agrónomo que confirme las dosis.
 

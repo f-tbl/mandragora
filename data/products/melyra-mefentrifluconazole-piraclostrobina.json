@@ -1,0 +1,61 @@
+{
+  "slug": "melyra-mefentrifluconazole-piraclostrobina",
+  "origin": "internal",
+  "commercialName": "Melyra (BASF)",
+  "activeIngredients": [
+    "mefentrifluconazole 20 g/100 cm³",
+    "piraclostrobina 20 g/100 cm³"
+  ],
+  "senasaRegistration": "41.129",
+  "uses": [
+    {
+      "crop": "maiz",
+      "catalogSlug": "roya-comun-maiz",
+      "dose": "0,7-0,8",
+      "unit": "l/ha",
+      "notes": "Monitorear y aplicar a partir de primeros síntomas desde V8/V10. Una aplicación por ciclo."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "tizon-foliar-maiz",
+      "dose": "0,7-0,8",
+      "unit": "l/ha",
+      "notes": "Monitorear y aplicar a partir de primeros síntomas desde V8/V10. Una aplicación por ciclo."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "mancha-marron-soja",
+      "dose": "0,5-0,6",
+      "unit": "l/ha",
+      "notes": "Roya asiática: desde R1 si hay síntomas. Resto: a primeros síntomas desde R3 hasta R5.4."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "tizon-cercospora-soja",
+      "dose": "0,5-0,6",
+      "unit": "l/ha",
+      "notes": "Roya asiática: desde R1 si hay síntomas. Resto: a primeros síntomas desde R3 hasta R5.4."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "roya-asiatica-soja",
+      "dose": "0,5-0,6",
+      "unit": "l/ha",
+      "notes": "Roya asiática: desde R1 si hay síntomas. Resto: a primeros síntomas desde R3 hasta R5.4."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://download.basf.com/p1/8a8082e68c33f98a018c3b194fa45c61/es/AR-_Marbete_Melyra_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Maíz | Roya del maíz (Puccinia sorghi), Tizón (Exerohilum turcicum) | 0,7- 0,8 l/ha | Monitorear y aplicar a partir de primeros síntomas desde estadios V8/V10. Una aplicación por ciclo del cultivo."
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082e68c33f98a018c3b194fa45c61/es/AR-_Marbete_Melyra_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Soja | Mancha marrón (Septoria glycines), Mancha púrpura de la semilla o tizón de la hoja (Cercospora kikuchii), Roya asiática (Phakopsora pachyrhizi) | 0,5-0,6 l/ha | Para Roya asiática monitorear y realizar la aplicación al inicio de floración (R1) de observarse los primeros síntomas de la enfermedad. para el resto de las enfermedades aplicar a primeros síntomas desde R3 (inicio de formación de vainas) hasta R5.4"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

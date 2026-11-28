@@ -1,0 +1,37 @@
+{
+  "slug": "ishipron-ec-5-clorfluazuron",
+  "origin": "internal",
+  "commercialName": "Ishipron EC 5 (Summit Agro)",
+  "activeIngredients": ["clorfluazurón 5 g/100 ml"],
+  "senasaRegistration": "39.405",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-leguminosas-soja",
+      "dose": "200",
+      "unit": "cm³/ha",
+      "notes": "A la aparición de la plaga según umbral (más de 15 orugas de 1,5 cm y más de 25% de daño)."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "cogollero-maiz",
+      "dose": "200",
+      "unit": "cm³/ha",
+      "notes": "Con los primeros rasgados en hojas nuevas; repetir a los 7-10 días si sigue la presión."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/ISHIPRON-EC-5.pdf",
+        "excerpt": "Soja | Oruga de las Leguminosas (Anticarsia gemmatalis) | Realizar la aplicación en el momento de aparición de la plaga según umbral de daño (más de 15 orugas de 1,5 cm y más de 25% de daño). | 200 cm3/ha"
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/ISHIPRON-EC-5.pdf",
+        "excerpt": "Maíz | Gusano cogollero (Spodoptera frugiperda) | Una aplicación cuando se perciban los primeros rasgados sobre las hojas nuevas. Repetir las aplicaciones a los 7-10 días si continua la presión de la plaga. | 200 cm3/ha"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

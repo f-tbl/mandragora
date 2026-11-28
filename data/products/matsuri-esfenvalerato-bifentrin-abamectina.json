@@ -1,0 +1,74 @@
+{
+  "slug": "matsuri-esfenvalerato-bifentrin-abamectina",
+  "origin": "internal",
+  "commercialName": "Matsuri (Summit Agro)",
+  "activeIngredients": [
+    "esfenvalerato 12,5 g/100 ml",
+    "bifentrin 10 g/100 ml",
+    "abamectina 2,4 g/100 ml"
+  ],
+  "senasaRegistration": "39.785",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "trips-soja",
+      "dose": "150",
+      "unit": "cc/ha",
+      "notes": "Con aceite vegetal metilado 500 cc/ha. Aplicar cuando se observen 5 ninfas por folíolo."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-medidora-soja",
+      "dose": "150",
+      "unit": "cc/ha",
+      "notes": "Con aceite. Hasta R3: 15-20 orugas grandes y 20-30% de defoliación. R3-R7: 10 orugas grandes y 10% de defoliación."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-leguminosas-soja",
+      "dose": "150",
+      "unit": "cc/ha",
+      "notes": "Con aceite. Hasta R3: 15-20 orugas grandes y 20-30% de defoliación. R3-R7: 10 orugas grandes y 10% de defoliación."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "aranuela-roja-soja",
+      "dose": "150",
+      "unit": "cc/ha",
+      "notes": "Con aceite. En el tercio medio, al inicio de la infestación (menos de 15 arañuelas por folíolo en el 30% de las hojas)."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "chinches-soja",
+      "dose": "200",
+      "unit": "cc/ha",
+      "notes": "Con aceite. Según umbrales de INTA, desde 0,4 chinches/m², en formación de vainas."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2020/11/MATSURI.pdf",
+        "excerpt": "Soja | Trips (Frankliniella schultzei) | 150 cc/ha (*) | Aplicar cuando se observen 5 ninfas por folíolo"
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2020/11/MATSURI.pdf",
+        "excerpt": "Isoca medidora (Rachiplusia nu), Oruga de las leguminosas (Anticarsia gemmatalis) | 150 cc/ha (*)"
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2020/11/MATSURI.pdf",
+        "excerpt": "Arañuela roja (Tetranychus urticae) | 150 cc/ha (*) | Cuando en el tercio medio del cultivo se detecte el inicio de la infestación"
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2020/11/MATSURI.pdf",
+        "excerpt": "Chinche de la alfalfa (Piezodorus guildinii), Chinche verde (Nezara viridula), Chinche de los cuernos (Dichelops furcatus) | 200 cc/ha (*) | Aplicar según los umbrales establecidos por INTA. A partir de 0.4 chinches /m2"
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2020/11/MATSURI.pdf",
+        "excerpt": "(*)Aplicar con aceite vegetal metilado 500 cc/ha o Sakkon Extremo 200 cc/ha"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

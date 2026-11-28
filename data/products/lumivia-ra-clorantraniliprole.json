@@ -1,0 +1,47 @@
+{
+  "slug": "lumivia-ra-clorantraniliprole",
+  "origin": "internal",
+  "commercialName": "Lumivia RA (Corteva)",
+  "activeIngredients": ["clorantraniliprole 62,5 g/100 cm³"],
+  "senasaRegistration": "38.229",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-bolillera-soja",
+      "dose": "85",
+      "unit": "cm³/100 kg de semillas",
+      "notes": "Tratamiento de semillas hasta 24 horas antes de la siembra. Dosis para peso de mil semillas de 190 g; ajustar según PMS."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-medidora-soja",
+      "dose": "85",
+      "unit": "cm³/100 kg de semillas",
+      "notes": "Tratamiento de semillas hasta 24 horas antes de la siembra. Dosis para peso de mil semillas de 190 g; ajustar según PMS."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "spodoptera-soja",
+      "dose": "85",
+      "unit": "cm³/100 kg de semillas",
+      "notes": "Tratamiento de semillas hasta 24 horas antes de la siembra. Dosis para peso de mil semillas de 190 g; ajustar según PMS."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "picudo-negro-soja",
+      "dose": "85",
+      "unit": "cm³/100 kg de semillas",
+      "notes": "Tratamiento de semillas hasta 24 horas antes de la siembra. Dosis para peso de mil semillas de 190 g; ajustar según PMS."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/la-ar-etiqueta-feb-2023/DOC-Marbete-Lumivia-RA_Argentina-LA-AR-V1.pdf",
+        "excerpt": "Soja | Oruga bolillera (Helicoverpa gelotopoeon), Oruga medidora (Rachiplusia nu), Oruga militar tardía (Spodoptera frugiperda), Oruga del Yuyo Colorado (Spodoptera cosmioides), Oruga falsa medidora (Pseudoplusia includens), Picudo de la soja (Sternechus subsignatus), Picudo negro de la soja (Rhissomatus subtilis) | 85 cm3 / 100 kg de semillas | Uso con equipos para tratamiento de semillas | Hasta 24 horas antes de la siembra"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

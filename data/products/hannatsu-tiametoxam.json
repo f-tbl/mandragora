@@ -1,0 +1,30 @@
+{
+  "slug": "hannatsu-tiametoxam",
+  "origin": "internal",
+  "commercialName": "Hannatsu (Summit Agro)",
+  "activeIngredients": ["tiametoxam 60 g/100 cm³"],
+  "senasaRegistration": "40.084",
+  "uses": [
+    {
+      "crop": "trigo",
+      "catalogSlug": "gusano-blanco-trigo",
+      "dose": "60",
+      "unit": "cm³/100 kg de semilla",
+      "notes": "Tratamiento de semilla en dilución (1000 cm³ de caldo por 100 kg de semilla de trigo)."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/Pdm-aprobado-HANNATSU-Origen-Argentina-Cambio-de-marca.pdf",
+        "excerpt": "TRIGO | Gusano blanco (Diloboderus abderus) | 60 cm3/100 kg de semilla"
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/Pdm-aprobado-HANNATSU-Origen-Argentina-Cambio-de-marca.pdf",
+        "excerpt": "TRIGO | 1000 cm3/100 kg de semillas (volumen de dilución)"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "karathane-gold-meptyldinocap",
+  "origin": "internal",
+  "commercialName": "Karathane Gold (Corteva)",
+  "activeIngredients": ["meptyldinocap 35 g/100 cm³"],
+  "senasaRegistration": "38.033",
+  "uses": [
+    {
+      "crop": "vid",
+      "catalogSlug": "oidio-vid",
+      "dose": "30-40",
+      "unit": "ml/hl",
+      "notes": "Preventivo: desde brotes de 10 cm, cada 10-15 días, rotando grupos químicos. Curativo: 60 ml/hl, dos aplicaciones con 5 días de intervalo al aparecer los primeros signos (incidencia <5%). Carencia 21 días."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/la-ar-etiqueta-feb-2023/DOC-Marbete-Karathane-Gold_Argentina-LA-AR-V1.pdf",
+        "excerpt": "Vid vinífera (Vitis vinifera) | Oídio de la vid (Uncinula necator) | 30 - 40 (ml/hL) | Aplicaciones preventivas: Utilizar dentro de un programa de control de oídio, a partir de brotes de 10 cm, rotando con fungicidas de diferente grupo químico, cada 10 a 15 días | 60 (ml/hL) | Aplicaciones curativas: Karathane Gold permite contener infecciones de oídio en cuanto aparezcan los primeros signos de la enfermedad (incidencias menores al 5%)."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

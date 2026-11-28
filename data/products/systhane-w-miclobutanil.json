@@ -1,0 +1,30 @@
+{
+  "slug": "systhane-w-miclobutanil",
+  "origin": "internal",
+  "commercialName": "Systhane W (Corteva)",
+  "activeIngredients": ["miclobutanil 40 g/100 g"],
+  "senasaRegistration": "30.071",
+  "uses": [
+    {
+      "crop": "vid",
+      "catalogSlug": "oidio-vid",
+      "dose": "10-12",
+      "unit": "g/100 litros de agua",
+      "notes": "1ª pulverización con 5-10 cm de brote: 10 g (uva para vinificar) o 12 g (mesa y pasas). 2ª y 3ª (prefloración y fruto tamaño grano de pimienta): 8 g (vinificar) o 10 g (mesa). Intervalo 15-20 días."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/la-ar-etiqueta-feb-2023/DOC-Marbete-Systhane-W_Argentina-LA-AR-V1.pdf",
+        "excerpt": "Viñas y Parrales | Oidio de la vid (Uncinula necator) | (Uva para vinificar) 10 (Uva de mesa y pasas) 12 | Tratamientos tempranos (preventivos): 1ª pulverización: con 5–10 cm de brote [...] (Uva para vinificar) 8 (Uva de mesa y pasas) 10 | 2ª pulverización: en prefloración. [...] 3ª pulverización: con frutos cuajados del tamaño de un grano de pimienta [...] Intervalo entre pulverizaciones: 15-20 días."
+      },
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/la-ar-etiqueta-feb-2023/DOC-Marbete-Systhane-W_Argentina-LA-AR-V1.pdf",
+        "excerpt": "Dosis (g/100 litros de agua)"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

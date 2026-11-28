@@ -1,0 +1,26 @@
+{
+  "slug": "entrust-spinosad",
+  "origin": "internal",
+  "commercialName": "Entrust (Corteva)",
+  "activeIngredients": ["spinosad 80 g/100 g"],
+  "senasaRegistration": "34.446",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-medidora-soja",
+      "dose": "30",
+      "unit": "g/ha",
+      "notes": "Cuando se detecte la presencia de la plaga según umbral y estado fenológico. Una aplicación por campaña."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/la-ar-etiqueta-feb-2023/DOC-Marbete-Entrust_Argentina-LA-AR-V1.pdf",
+        "excerpt": "Soja | oruga medidora (Rachiplusia nu) | 30 g/ha | Aplicar cuando se detecte la presencia de la plaga considerando el umbral correspondiente según estadío fenológico y distancia entre surcos. Realizar una aplicación por campaña."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}
