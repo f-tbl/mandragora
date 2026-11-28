@@ -11,7 +11,11 @@
   "description": "Áreas cloróticas de tamaño variable, mosaico suave o marcado, aclaramiento de nervaduras, ampollado de la lámina y folíolos más chicos y deformados. Los entrenudos se acortan. Las vainas son más chicas, deformes y con menos semillas; la semilla puede tener manchas en forma de montura o anillos.",
   "conditions": "Lo transmiten pulgones (áfidos) y la semilla infectada.",
   "phenology": "En cualquier momento del ciclo; los ataques tempranos son los más dañinos.",
-  "lookAlikes": ["mildiu-soja", "fitotoxicidad-2-4-d-soja"],
+  "lookAlikes": [
+    "mildiu-soja",
+    "fitotoxicidad-2-4-d-soja",
+    "carencia-azufre-soja"
+  ],
   "management": {
     "practices": [
       "La semilla es la única vía por la que el virus pasa de un año a otro: usar semilla sana"

@@ -11,7 +11,12 @@
   "description": "Cancros o decoloración cerca de los nudos foliares inferiores, al principio castaño anaranjados, con marchitamiento rápido y muerte de hojas. Cerca del suelo suelen aparecer cancros púrpuras. Si rodean el tallo, la planta muere. A diferencia de la podredumbre húmeda, no hay micelio blanco algodonoso ni esclerocios.",
   "conditions": "Temperatura media óptima de 21 °C. Se dispersa con lluvia y viento.",
   "phenology": "Desde mitad de la estación hasta la madurez (R3-R4).",
-  "lookAlikes": ["podredumbre-humeda-tallo-soja", "tizon-vaina-tallo-soja"],
+  "lookAlikes": [
+    "podredumbre-humeda-tallo-soja",
+    "tizon-vaina-tallo-soja",
+    "muerte-subita-soja",
+    "phytophthora-soja"
+  ],
   "management": {
     "practices": [
       "Vigilar plantas aisladas o manchones marchitos desde R3",

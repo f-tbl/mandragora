@@ -1,0 +1,27 @@
+{
+  "slug": "podredumbre-carbonosa-maiz",
+  "crops": ["maiz"],
+  "type": "enfermedad",
+  "name": "Podredumbre carbonosa del maíz",
+  "scientificName": "Macrophomina phaseolina",
+  "causalAgent": "hongo del suelo",
+  "organs": ["tallo", "raiz", "planta-entera"],
+  "colors": ["negro", "gris"],
+  "symptomTypes": ["marchitez", "necrosis"],
+  "description": "Al cortar la base del tallo, el interior muestra una decoloración negra con los haces vasculares desmenuzados y puntitos negros (microesclerocios) en la médula y las raíces. La planta se marchita.",
+  "conditions": "Estrés hídrico y temperaturas altas. Los microesclerocios sobreviven en el suelo.",
+  "phenology": "Hacia el final del ciclo, con sequía.",
+  "lookAlikes": ["podredumbre-tallo-fusarium-maiz", "antracnosis-maiz"],
+  "management": {
+    "practices": [
+      "Cortar la base del tallo y buscar microesclerocios con lupa",
+      "Rotar cultivos y conservar el agua del suelo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Cerro Azul. Detección morfológica de la podredumbre carbonosa en soja y maíz en Misiones (Agronomía Mesoamericana)",
+      "url": "https://www.redalyc.org/journal/437/43774024006/43774024006.pdf"
+    }
+  ]
+}

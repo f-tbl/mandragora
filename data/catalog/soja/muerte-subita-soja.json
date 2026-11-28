@@ -8,13 +8,14 @@
   "organs": ["hoja-haz", "raiz", "planta-entera"],
   "colors": ["amarillo", "castaño"],
   "symptomTypes": ["amarillamiento", "necrosis", "marchitez"],
-  "description": "Clorosis entre las nervaduras (internerval) en las hojas, defoliación prematura y muerte de plantas. La muerte prematura de la planta se presenta en R4-R5.",
+  "description": "El hongo infecta solo las raíces, pero produce toxinas que llegan a las hojas y causan manchas cloróticas entre las nervaduras que después se necrosan, defoliación prematura y muerte de plantas. La muerte prematura se presenta en R4-R5. Como otras enfermedades dan síntomas foliares parecidos, hay que revisar la raíz y el tallo.",
   "conditions": "Causado por especies de Fusarium que habitan el suelo; en Argentina predomina F. tucumaniae.",
   "phenology": "Los síntomas foliares suelen aparecer desde la floración, aunque pueden verse en etapas vegetativas.",
-  "lookAlikes": ["cancro-del-tallo-soja"],
+  "lookAlikes": ["cancro-del-tallo-soja", "podredumbre-carbonosa-soja"],
   "management": {
     "practices": [
-      "Elegir cultivares parcialmente resistentes, que muestran menor incidencia y severidad"
+      "Elegir cultivares parcialmente resistentes, que muestran menor incidencia y severidad",
+      "Ante síntomas foliares, revisar raíz y tallo y consultar a un especialista: una vez visibles, no hay control posible"
     ]
   },
   "sources": [
@@ -25,6 +26,10 @@
     {
       "title": "FAUBA – Aislamiento, identificación y daños asociados al síndrome de la muerte súbita en soja en Argentina",
       "url": "https://repositoriosdigitales.mincyt.gob.ar/vufind/Record/FAUBA_840b5270cd50a0a05451e704a9178068"
+    },
+    {
+      "title": "INTA vía Engormix. Cómo reducir el impacto de la muerte súbita de la soja",
+      "url": "https://www.engormix.com/agricultura/enfermedad-plagas-soja/como-reducir-muerte-subita_n19000/"
     }
   ]
 }

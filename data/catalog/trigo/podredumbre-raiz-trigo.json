@@ -11,7 +11,12 @@
   "description": "Menor germinación, podredumbre de semilla y raíces y plántulas débiles que pueden morir. Las plantas adultas quedan más bajas y con poco vigor, en manchones; se quiebran y se arrancan fácilmente. Las raíces se vuelven marrones con zonas húmedas, mueren y se desprenden, y los tejidos del cuello se pudren.",
   "conditions": "Inviernos secos y fríos, suelos con poca humedad en verano, deficiencias nutricionales y daño por insectos.",
   "phenology": "Desde la implantación hasta planta adulta.",
-  "lookAlikes": ["pietin-trigo"],
+  "lookAlikes": [
+    "pietin-trigo",
+    "gorgojo-macollo-trigo",
+    "gusano-blanco-trigo",
+    "pulgon-raiz-trigo"
+  ],
   "management": {
     "practices": ["Usar semilla curada", "Rotar cultivos"]
   },

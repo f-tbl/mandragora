@@ -1,0 +1,39 @@
+{
+  "slug": "hoja-en-abanico-vid",
+  "crops": ["vid"],
+  "type": "enfermedad",
+  "name": "Hoja en abanico o entrenudo corto (virosis)",
+  "scientificName": "Grapevine fanleaf virus (GFLV)",
+  "causalAgent": "virus transmitido por nematodos e injertos",
+  "organs": ["hoja-haz", "tallo", "fruto"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["deformacion", "amarillamiento"],
+  "description": "Hojas deformadas y asimétricas, con las nervaduras principales muy juntas (forma de abanico), la lámina abultada y cambios de color. En los sarmientos hay entrenudos cortos, dobles nudos, bifurcaciones y crecimiento en zigzag. Algunos granos del racimo dejan de crecer.",
+  "conditions": "Se dispersa con material de propagación infectado; muchas plantas infectadas no muestran síntomas. Junto con el enrollamiento, es de las virosis más frecuentes del NOA.",
+  "phenology": "Síntomas foliares sobre todo en octubre y noviembre.",
+  "lookAlikes": [
+    "carencia-boro-vid",
+    "fitotoxicidad-2-4-d-vid",
+    "enrollamiento-vid"
+  ],
+  "management": {
+    "practices": [
+      "Plantar material libre de virus de viveros certificados",
+      "Confirmar en laboratorio (ELISA) y descartar deficiencia de boro"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Portal Frutícola (2025), con información de INTA. Enfermedades de la vid",
+      "url": "https://www.portalfruticola.com/noticias/2025/01/06/enfermedades-de-la-vid/"
+    },
+    {
+      "title": "CONICET. Survey for major grapevine viruses in commercial vineyards of Northwestern Argentina",
+      "url": "https://repositoriosdigitales.mincyt.gob.ar/vufind/Record/CONICETDig_c9cd5498b9018fba356d51e1151b7d0a"
+    },
+    {
+      "title": "Ministerio de Agricultura de España (1984). Entrenudo corto infeccioso de la vid",
+      "url": "https://mapa.gob.es/ministerio/pags/Biblioteca/Revistas/pdf%5FPEV%2FPEV%5F1984%5F1%5F1%5F8%2Epdf"
+    }
+  ]
+}

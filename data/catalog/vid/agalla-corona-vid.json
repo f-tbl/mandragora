@@ -1,0 +1,27 @@
+{
+  "slug": "agalla-corona-vid",
+  "crops": ["vid"],
+  "type": "enfermedad",
+  "name": "Agalla de corona de la vid",
+  "scientificName": "Allorhizobium vitis (Agrobacterium vitis), Agrobacterium tumefaciens",
+  "causalAgent": "bacteria",
+  "organs": ["tallo"],
+  "colors": [],
+  "symptomTypes": ["deformacion"],
+  "description": "Agallas o tumores en el tronco de la vid.",
+  "conditions": "Identificada en distintas zonas vitícolas de Mendoza; A. vitis es la especie patógena predominante en la vid.",
+  "phenology": "Plantas establecidas; las agallas se ven en el tronco.",
+  "lookAlikes": ["filoxera-vid"],
+  "management": {
+    "practices": [
+      "Plantar material sano de viveros certificados",
+      "Confirmar el agente en laboratorio"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA / UNCuyo (2024). First report of the causal agent of vine crown gall in Mendoza, Argentina. Rev. FCA UNCuyo",
+      "url": "https://revistas.uncu.edu.ar/ojs/index.php/RFCA/article/view/7810"
+    }
+  ]
+}

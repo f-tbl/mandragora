@@ -10,7 +10,11 @@
   "description": "Amarillamiento de las hojas más viejas (inferiores), que son las más afectadas, porque el nitrógeno se mueve dentro de la planta hacia las hojas nuevas.",
   "conditions": "Suelos con baja disponibilidad de nitrógeno.",
   "phenology": "En cualquier estadío; más visible en etapa vegetativa avanzada.",
-  "lookAlikes": ["carencia-potasio-maiz", "achaparramiento-maiz"],
+  "lookAlikes": [
+    "carencia-potasio-maiz",
+    "achaparramiento-maiz",
+    "carencia-fosforo-maiz"
+  ],
   "management": {
     "practices": [
       "Confirmar con análisis de suelo o de planta: nematodos y daño de raíces dan síntomas parecidos"

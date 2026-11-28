@@ -11,7 +11,7 @@
   "description": "Larvas verde claro o amarillentas que se desplazan arqueando el cuerpo, como si midieran el camino. Comen el tejido de la hoja entre las nervaduras y reducen el área foliar.",
   "conditions": "Con humedad relativa alta suelen aparecer hongos entomopatógenos que bajan bruscamente la población.",
   "phenology": "Etapa vegetativa y reproductiva de la soja.",
-  "lookAlikes": [],
+  "lookAlikes": ["oruga-bolillera-soja"],
   "management": {
     "practices": [
       "Monitorear larvas por metro lineal",

@@ -11,7 +11,7 @@
   "description": "Primero puntos cloróticos y después pústulas en el haz y el envés, alargadas a ovales, pulverulentas, castaño rojizas, ubicadas en bandas. La epidermis se rompe y libera las esporas. Al final de la campaña aparecen pústulas oscuras a negras.",
   "conditions": "Temperaturas de 15 a 25 °C, clima húmedo y períodos largos de mojado foliar. Se perpetúa en maíces voluntarios y en el vinagrillo (Oxalis), su hospedante alterno.",
   "phenology": "Más visible cerca de la floración, entre R3 y R4. Las plantas jóvenes son más susceptibles.",
-  "lookAlikes": ["tizon-foliar-maiz"],
+  "lookAlikes": ["tizon-foliar-maiz", "roya-polisora-maiz"],
   "management": {
     "practices": [
       "Desde V8, revisar la hoja de la espiga, la superior y la inferior",

@@ -11,7 +11,11 @@
   "description": "Infecta las raíces desde el inicio del cultivo y avanza hacia la corona. Al afectar las raíces, la planta absorbe menos agua y nutrientes, lo que al principio puede parecer falta de nitrógeno. Los síntomas son más evidentes desde la espigazón.",
   "conditions": "Precipitaciones abundantes, suelo a 15-25 °C, suelos alcalinos y mal drenados, poco fósforo y manganeso.",
   "phenology": "Todos los estadios; más evidente desde espigazón.",
-  "lookAlikes": ["podredumbre-raiz-trigo", "carencia-nitrogeno-trigo"],
+  "lookAlikes": [
+    "podredumbre-raiz-trigo",
+    "carencia-nitrogeno-trigo",
+    "pulgon-raiz-trigo"
+  ],
   "management": {
     "practices": ["Rotar con cultivos no hospedantes"]
   },

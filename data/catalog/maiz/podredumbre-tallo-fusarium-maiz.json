@@ -11,7 +11,11 @@
   "description": "Manchas en los entrenudos basales, senescencia prematura y ascendente de las hojas, y el ápice de la planta se dobla. Al cortar la base del tallo, la médula está podrida y desintegrada, y la planta se vuelca o quiebra. Con F. graminearum los entrenudos se ven canela o marrón por fuera, rosados por dentro, con puntos negros; con F. verticillioides la médula es crema a rosada.",
   "conditions": "F. graminearum: tiempo cálido y húmedo; F. verticillioides: algo más seco. El estrés hace a la planta más susceptible.",
   "phenology": "Fin de ciclo, después de la floración.",
-  "lookAlikes": ["achaparramiento-maiz"],
+  "lookAlikes": [
+    "achaparramiento-maiz",
+    "antracnosis-maiz",
+    "podredumbre-carbonosa-maiz"
+  ],
   "management": {
     "practices": [
       "Desde floración, cortar longitudinalmente la base del tallo para ver el color de la médula",

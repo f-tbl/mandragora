@@ -1,0 +1,34 @@
+{
+  "slug": "carencia-boro-vid",
+  "crops": ["vid"],
+  "type": "carencia",
+  "name": "Deficiencia de boro en vid",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "tallo", "fruto"],
+  "colors": ["amarillo", "marron-rojizo", "castaño"],
+  "symptomTypes": ["necrosis", "deformacion", "amarillamiento"],
+  "description": "Hojas con necrosis y tonos amarillentos o rojizos según la variedad. Entrenudos cortos y ensanchados, brotación lateral abundante y crecimiento retrasado en zigzag, con la médula necrosada. Mal cuaje: racimos con bayas desparejas, muchas pequeñas y sin semilla (millerandage).",
+  "conditions": "Suelos calcáreos de pH alto con poco boro, escasez de agua y fertilizantes de alta pureza en fertirriego. Más frecuente en los últimos años en Mendoza.",
+  "phenology": "Brotación, floración y cuaje.",
+  "lookAlikes": [
+    "clorosis-ferrica-vid",
+    "enrollamiento-vid",
+    "hoja-en-abanico-vid"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar con análisis foliar y del agua de riego",
+      "En zonas con deficiencia, aplicar boro en forma preventiva (poscosecha, prefloración y poscuaje), siempre según análisis"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Martí (Química Agrícola, FCA-UNCuyo). El boro en el agua de riego y la nutrición de la vid en Mendoza (INA)",
+      "url": "https://www.ina.gob.ar/cra/riego/fertirriego/pdf/Marti.pdf"
+    },
+    {
+      "title": "Vida Rural (2011). Los microelementos en el viñedo",
+      "url": "https://mapa.gob.es/ministerio/pags/Biblioteca/Revistas/pdf%5FVrural%2FVrural%5F2011%5F331%5F54%5F57%2Epdf"
+    }
+  ]
+}

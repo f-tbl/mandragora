@@ -11,7 +11,12 @@
   "description": "Pulgones de 1,7 a 2 mm, verde esmeralda con una franja verde más oscura en el dorso y sifones con la punta negra, ubicados en el envés de las hojas. Su saliva tóxica y la succión de savia producen clorosis, manchas y muerte de hojas. Transmite el virus del enanismo amarillo.",
   "conditions": "Los años secos aumentan las poblaciones; las lluvias las reducen.",
   "phenology": "Desde la emergencia hasta encañazón; los mayores daños en las dos semanas posteriores a la emergencia.",
-  "lookAlikes": ["pulgon-amarillo-trigo", "enanismo-amarillo-trigo"],
+  "lookAlikes": [
+    "pulgon-amarillo-trigo",
+    "enanismo-amarillo-trigo",
+    "pulgon-avena-trigo",
+    "pulgon-espiga-trigo"
+  ],
   "management": {
     "practices": [
       "Monitorear desde la emergencia, revisando el envés de las hojas",
