@@ -14,7 +14,9 @@
   "lookAlikes": [
     "cancro-del-tallo-soja",
     "podredumbre-humeda-tallo-soja",
-    "podredumbre-carbonosa-soja"
+    "podredumbre-carbonosa-soja",
+    "nematodo-quiste-soja",
+    "carencia-potasio-soja"
   ],
   "management": {
     "practices": [

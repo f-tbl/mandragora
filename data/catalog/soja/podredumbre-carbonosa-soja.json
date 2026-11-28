@@ -11,7 +11,11 @@
   "description": "Primero hay pérdida de vigor; después la raíz se pudre y la planta se marchita rápido, con las hojas y pecíolos que quedan adheridos. Al raspar la corteza de la raíz principal y la base del tallo se ven puntitos negros (microesclerocios) que le dan un aspecto de carbón. Los síntomas de la raíz no siempre coinciden con los del follaje: con buena humedad, plantas con la raíz muy afectada pueden no mostrar síntomas arriba.",
   "conditions": "Estrés hídrico y temperaturas altas (28-35 °C) con poca humedad en el suelo. Los microesclerocios sobreviven de 1 a 3 años en el suelo.",
   "phenology": "Más frecuente en etapas reproductivas con sequía.",
-  "lookAlikes": ["muerte-subita-soja", "podredumbre-humeda-tallo-soja"],
+  "lookAlikes": [
+    "muerte-subita-soja",
+    "podredumbre-humeda-tallo-soja",
+    "nematodo-quiste-soja"
+  ],
   "management": {
     "practices": [
       "Raspar la corteza de la raíz y mirar con lupa en busca de microesclerocios",

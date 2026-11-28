@@ -11,7 +11,7 @@
   "description": "En los primeros 3 o 4 entrenudos de la base de los brotes, lesiones chicas, alargadas y oscuras que se vuelven castaño negruzcas, se unen y agrietan la corteza en forma de costra (\"tableta de chocolate\"). En las hojas, puntitos negros con borde amarillo, a menudo sobre las nervaduras; el daño mecánico no tiene ese halo amarillo. En invierno, los sarmientos afectados se ven blanquecinos con abundantes puntos negros (picnidios).",
   "conditions": "Mayor incidencia en viñedos añosos.",
   "phenology": "Visible en sarmientos durante el reposo invernal.",
-  "lookAlikes": ["hoja-de-malvon-vid"],
+  "lookAlikes": ["hoja-de-malvon-vid", "antracnosis-vid"],
   "management": {
     "practices": ["En la poda, eliminar los sarmientos afectados"]
   },

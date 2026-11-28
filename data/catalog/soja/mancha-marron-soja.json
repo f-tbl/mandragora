@@ -16,7 +16,8 @@
     "tizon-cercospora-soja",
     "tizon-bacteriano-soja",
     "mancha-anillada-soja",
-    "mancha-ojo-de-rana-soja"
+    "mancha-ojo-de-rana-soja",
+    "antracnosis-soja"
   ],
   "management": {
     "practices": [

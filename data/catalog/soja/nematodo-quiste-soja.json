@@ -1,0 +1,41 @@
+{
+  "slug": "nematodo-quiste-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Nematodo del quiste de la soja",
+  "scientificName": "Heterodera glycines",
+  "causalAgent": "nematodo",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["amarillamiento", "marchitez"],
+  "description": "Puede haber manchones en el lote con plantas raquíticas y hojas amarillentas, pero muchas veces reduce el rendimiento sin síntomas en la parte aérea. En Córdoba (INTA) se vio que el aspecto aéreo no indica si el nematodo está o no: solo el análisis de suelo y raíces lo confirma.",
+  "conditions": "Presente en Argentina desde su hallazgo en Córdoba. Las pérdidas sin síntomas son más comunes con buena humedad del suelo.",
+  "phenology": "Todo el ciclo.",
+  "lookAlikes": [
+    "muerte-subita-soja",
+    "carencia-azufre-soja",
+    "podredumbre-carbonosa-soja",
+    "carencia-potasio-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar con muestreo de suelo y raíces en laboratorio",
+      "Rotar con cultivos no hospedantes y usar cultivares resistentes",
+      "Controlarlo también reduce la muerte súbita"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Doucet et al. (INTA Córdoba). Diferente apariencia en cultivares de soja atacados por Heterodera glycines en Córdoba. Nematologia Mediterranea",
+      "url": "https://journals.flvc.org/nemamedi/article/view/86646"
+    },
+    {
+      "title": "Embrapa. Nematoide dos cistos da soja",
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1152487/1/NEMATOIDE-DOS-CISTOS-DA-SOJA-A4-versao-final.pdf"
+    },
+    {
+      "title": "Bichos de Campo. Soja resistente a nematodos del quiste",
+      "url": "https://bichosdecampo.com/argentina-aprueba-la-comercializacion-no-el-cultivo-de-la-soja-resistente-a-nematodos-del-quiste"
+    }
+  ]
+}

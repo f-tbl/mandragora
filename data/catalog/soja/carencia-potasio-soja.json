@@ -1,0 +1,38 @@
+{
+  "slug": "carencia-potasio-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de potasio en soja",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz"],
+  "colors": ["amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis"],
+  "description": "Clorosis en los bordes de los folíolos que avanza hacia el centro y después se necrosa (marchitamiento pardo amarillento desde el borde). Empieza en las hojas inferiores y sube hacia las superiores; las hojas afectadas se pliegan antes de lo normal. A diferencia de la clorosis férrica, no empieza en las hojas jóvenes ni entre las nervaduras.",
+  "conditions": "Problema creciente en suelos del Litoral (Entre Ríos) según las redes de ensayo de INTA y Fertilizar.",
+  "phenology": "Etapa vegetativa y reproductiva.",
+  "lookAlikes": [
+    "carencia-azufre-soja",
+    "nematodo-quiste-soja",
+    "muerte-subita-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar con análisis de suelo y muestreo foliar",
+      "Descartar nematodos y enfermedades de raíz, que dan síntomas parecidos"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Orcellet (INTA Concepción del Uruguay) vía Engormix. Potasio: el nutriente que viene",
+      "url": "https://www.engormix.com/agricultura/fertilizacion-maiz/argentina-potasio-nutriente-viene_n28704/"
+    },
+    {
+      "title": "Fertilizar en Entre Ríos vía Infocampo. Deficiencia de potasio en soja",
+      "url": "https://www.infocampo.com.ar/?p=435049"
+    },
+    {
+      "title": "Iowa State University (2018). Soybean potassium deficiency symptoms during early and late growing stages",
+      "url": "https://crops.extension.iastate.edu/cropnews/2018/08/soybean-potassium-deficiency-symptoms-during-early-and-late-growing-stages"
+    }
+  ]
+}

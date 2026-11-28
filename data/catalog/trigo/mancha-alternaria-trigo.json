@@ -1,0 +1,31 @@
+{
+  "slug": "mancha-alternaria-trigo",
+  "crops": ["trigo"],
+  "type": "enfermedad",
+  "name": "Mancha foliar por Alternaria",
+  "scientificName": "Alternaria triticina, A. alternata y complejo A. infectoria",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz", "tallo", "fruto"],
+  "colors": ["castaño", "gris"],
+  "symptomTypes": ["manchas", "necrosis"],
+  "description": "Lesiones necróticas marrón grisáceas, a veces con halos más claros, que avanzan desde las hojas basales y se unen en tizones; en ataques severos la hoja se ve quemada y, con humedad, aparecen esporas en la superficie. También afecta tallos, vainas, glumas y aristas; los granos pesan menos, se decoloran o manchan, o no se forman.",
+  "conditions": "Temperaturas de 20 a 25 °C, alta humedad relativa y riego. Se considera emergente en Argentina.",
+  "phenology": "Aparece temprano pero se hace evidente en estadios avanzados.",
+  "lookAlikes": [
+    "mancha-borrosa-trigo",
+    "mancha-amarilla-trigo",
+    "escudete-negro-trigo"
+  ],
+  "management": {
+    "practices": [
+      "Usar semilla sana o curada",
+      "Rotar con cultivos no hospedantes"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    }
+  ]
+}

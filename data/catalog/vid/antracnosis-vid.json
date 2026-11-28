@@ -1,0 +1,35 @@
+{
+  "slug": "antracnosis-vid",
+  "crops": ["vid"],
+  "type": "enfermedad",
+  "name": "Antracnosis de la vid (ojo de pájaro)",
+  "scientificName": "Elsinoë ampelina",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz", "tallo", "fruto"],
+  "colors": ["marron-rojizo", "negro", "gris", "purpura"],
+  "symptomTypes": ["manchas", "deformacion", "necrosis"],
+  "description": "En brotes jóvenes, pequeñas manchas aisladas marrón rojizas a marrón negruzcas; los brotes se deforman y parecen quemados. En hojas, manchas irregulares de aspecto húmedo que después tienen el centro grisáceo o rosado y un borde oscuro neto; en pecíolos y nervaduras las lesiones son alargadas. En las bayas, manchas hundidas con centro gris blanquecino y margen marrón oscuro a púrpura, como un ojo de pájaro; los granos se deforman, se agrietan o se momifican.",
+  "conditions": "Ataca tejidos verdes y jóvenes con clima húmedo. Hay registros en Argentina, incluida Córdoba.",
+  "phenology": "Brotación y crecimiento de brotes; bayas en desarrollo.",
+  "lookAlikes": ["peronospora-vid", "excoriosis-vid", "oidio-vid"],
+  "management": {
+    "practices": [
+      "En la poda invernal, eliminar y destruir los sarmientos más atacados",
+      "Preferir variedades tolerantes"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Revisión: Grapevine anthracnose (Elsinoë ampelina), distribución y síntomas (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8295512"
+    },
+    {
+      "title": "Cragnolini et al. (2009). Enfermedades de la vid en Córdoba. Agriscientia (UNC)",
+      "url": "https://revistas.unc.edu.ar/index.php/agris/article/download/2752/2180/9190"
+    },
+    {
+      "title": "UC Davis Wine Server – Elsinoe ampelina",
+      "url": "https://wineserver.ucdavis.edu/node/1341"
+    }
+  ]
+}
