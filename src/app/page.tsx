@@ -1,5 +1,5 @@
+import { logout } from "@/actions/auth";
 import { Button } from "@/components/ui/button";
-import { logout } from "@/lib/auth/actions";
 
 // shortcut: placeholder until the diagnosis screen exists (SPEC §3).
 export default function Home() {

@@ -30,7 +30,7 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect(url);
   }
 
-  if (/^\/(api\/)?admin(\/|$)/.test(pathname) && session.role !== "admin") {
+  if (/^\/admin(\/|$)/.test(pathname) && session.role !== "admin") {
     return isApi
       ? NextResponse.json(
           { error: "No tienes permiso para esta acción." },

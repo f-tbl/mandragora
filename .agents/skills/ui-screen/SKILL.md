@@ -33,6 +33,6 @@ description: Crear o modificar una pantalla o componente de la PWA (Next.js App 
    - Los productos no verificados llevan un aviso visible, no un tooltip.
    - Diagnosticar sin fotos muestra el aviso de baja precisión.
    - **Nunca muestres coordenadas ni mapas**, solo el resumen agregado.
-   - El modo simple es el predeterminado; el toggle técnico no vuelve a consultar a la API.
+   - El modo simple es el predeterminado; el toggle técnico no vuelve a llamar al servidor.
 8. **Fotos:** se comprimen en el cliente antes de subirlas (`src/lib/image/compress.ts`). Usá `<input type="file" accept="image/*" capture="environment">`.
 9. `bun run check`. Si cambiaste un flujo, probalo en el navegador con viewport móvil y contalo en el PR.
