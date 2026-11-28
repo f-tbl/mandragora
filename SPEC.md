@@ -58,6 +58,7 @@ La carga es una conversación, no un formulario: arriba se elige el cultivo, aba
   - Clima reciente: lluvias, humedad alta, heladas, calor, sequía.
 - **Texto libre** (opcional).
 - **Ubicación GPS** (se agrega por defecto: al abrir el chat se pide permiso al navegador; el estado está en "Agregar detalles", donde se puede quitar antes de enviar. Más adelante será una opción de configuración).
+- **Campo** (opcional, §6.1): si el GPS cae dentro del contorno de un campo del usuario, ese campo queda preseleccionado; si no, se elige de la lista en "Agregar detalles" o se deja sin campo. El cultivo del campo no reemplaza la elección del cultivo del diagnóstico.
 
 ### 3.2 Validación (servidor)
 - Zod sobre todo el input; límite de 5 fotos, tamaño máximo por foto y solo tipos MIME de imagen.
@@ -88,6 +89,8 @@ ronda n:  [A. Extracción] → [B. Preselección] → [C. Diagnóstico] ─needs
 | `needs_info` | La información adicional cambiaría el diagnóstico. Devuelve `askFields` (campos del formulario guiado que faltan, ej. `phenology`; las opciones salen de `src/config/form-options.ts`, no de la IA), hasta 3 `questions` libres con opciones sugeridas y/o `photoRequests` (ej. "foto del envés de la hoja"). |
 | `fuera_de_lista` | Ninguna entrada preseleccionada coincide, pero podría haber otra en el catálogo. **Red de seguridad:** se repite C una vez con el catálogo completo del cultivo, ya sin esta opción. |
 | `final` | Diagnóstico terminado: de 1 a 3 candidatos (§3.5). |
+
+Si el diagnóstico tiene campo, C recibe además el **contexto del campo** (§6.1): los diagnósticos anteriores de ese campo y los casos cercanos, con la consigna de usarlos como indicio y no como prueba. La preselección (B) no cambia: el historial no suma puntaje, para que un problema repetido no tape uno nuevo.
 
 **D. Manejo (Claude, solo con `final`).** Recibe el caso resumido, la entrada ganadora completa (prácticas, condiciones), los otros candidatos y **solo los productos con un uso registrado para esa entrada y ese cultivo**. Redacta el procedimiento (prácticas ordenadas: monitoreo, umbral, momento de aplicación) y elige productos por `productId` con una nota opcional. Si la llamada falla, el resultado sale igual con las prácticas del catálogo y todos los productos asignados, sin notas.
 
@@ -155,14 +158,31 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
 
 ---
 
-## 6. Casos cercanos (privacidad)
+## 6. Casos cercanos y campos (privacidad)
 
-- Cada diagnóstico con GPS guarda `location` (GeoJSON Point, índice `2dsphere`).
+- Cada diagnóstico con GPS guarda `location` (GeoJSON Point, índice `2dsphere`). Si no tiene GPS pero sí campo, se guarda el centroide del campo.
 - El usuario configura el **radio** (km) y la **ventana** (días) con sliders. Los valores por defecto están en `.env` (`NEARBY_DEFAULT_RADIUS_KM`, `NEARBY_DEFAULT_DAYS`).
 - Se consultan con `$geoNear` los diagnósticos `final` dentro del radio y la ventana, agrupados por diagnóstico principal.
 - **Lo único que se muestra es el resumen agregado:** *"3 casos de roya asiática a menos de 50 km en los últimos 30 días"*.
-- **Nada que llegue al cliente lleva coordenadas** (ni lo que devuelve una Server Action ni las props de un Client Component), ni siquiera las del propio usuario en el historial. No hay mapa.
+- **Nada que llegue al cliente lleva coordenadas** (ni lo que devuelve una Server Action ni las props de un Client Component), ni siquiera las del propio usuario en el historial. **Única excepción:** el contorno de los campos propios (§6.1), que hace falta para dibujarlos en el mapa. Nunca se muestran en un mapa los diagnósticos ni los casos cercanos.
 - El resumen también se pasa a Claude como contexto, con la consigna de usarlo como indicio y no como prueba.
+
+### 6.1 Perfiles de campo
+El usuario marca sus campos en un mapa, y cada campo tiene un perfil con su historial para dar contexto a los diagnósticos siguientes.
+
+- **Mapa:** [Leaflet](https://leafletjs.com) con teselas de OpenStreetMap (gratis, sin API key) y [Leaflet.draw](https://github.com/Leaflet/Leaflet.draw) o [Geoman](https://geoman.io) para dibujar. Se carga solo en `/campos` (import dinámico, sin SSR), así no pesa en el chat. Con la capa satelital de Esri World Imagery (gratis con atribución) se ven mejor los límites de los lotes. Hay un buscador de localidades con Nominatim (gratis, con su política de uso: máximo 1 pedido por segundo y User-Agent propio).
+- **Crear un campo:** se dibuja el contorno como polígono (máximo 200 vértices, sin autointersecciones; lo valida el servidor con Zod y una verificación geométrica) y se carga el nombre, el cultivo actual (opcional, uno de los 4) y notas libres. El servidor calcula la superficie (ha) y el centroide. Se puede editar el contorno y los datos, o borrar el campo; los diagnósticos asociados conservan su `fieldId` pero dejan de mostrarse en un perfil.
+- **Asociación con el diagnóstico (§3.1):** el servidor vuelve a verificar con `$geoIntersects` que el GPS cae dentro del campo preseleccionado; si no cae o el usuario lo eligió a mano, se respeta su elección. Si el GPS cae en dos campos superpuestos, se elige el de menor superficie.
+- **Perfil del campo** (`/campos/[id]`):
+  - Mapa con el contorno, superficie, cultivo actual y notas.
+  - **Enfermedades pasadas:** los diagnósticos `final` del campo, del más reciente al más viejo, con el candidato principal, la fecha y el feedback (si el usuario marcó 👎 y corrigió, se muestra la corrección). Cada uno enlaza a su detalle.
+  - **Casos cercanos:** el mismo resumen agregado de §6, calculado desde el centroide del campo, con el radio y la ventana del usuario. Nunca muestra puntos ni coordenadas ajenas.
+  - Un botón "Diagnosticar en este campo" abre el chat con el campo preseleccionado.
+- **Contexto para el diagnóstico (§3.3, etapa C):** se arma en el servidor y se pasa como texto, sin coordenadas:
+  - Hasta 5 diagnósticos `final` del campo de los últimos 3 años (candidato principal o corrección aprobada, cultivo, fecha).
+  - El resumen de casos cercanos de §6.
+  - El cultivo actual y las notas del campo.
+- **Privacidad:** cada rol ve solo sus campos. Como todos los `user` comparten cuenta (§1), comparten también los campos.
 
 ---
 
@@ -215,7 +235,7 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
 // diagnoses
 {
   _id, role, crop, photoIds: ObjectId[] /* GridFS */,
-  form: {...}, freeText?, location?: { type: "Point", coordinates: [lng, lat] },
+  form: {...}, freeText?, location?: { type: "Point", coordinates: [lng, lat] }, fieldId?: ObjectId,
   rounds: { extraction /* etapa A */, shortlist: string[] /* ids preseleccionados (etapa B) */,
             catalogScope: "shortlist"|"full" /* "full" si se usó la red de seguridad o pasó todo el catálogo */,
             output /* structured output de la etapa C */,
@@ -228,7 +248,16 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
   usage: { step: "extraction"|"diagnosis"|"diagnosis_full"|"management", inputTokens, outputTokens, cacheReadTokens, cacheWriteTokens, costUsd }[],
   createdAt
 }
-// índices: diagnoses.location (2dsphere), diagnoses.createdAt, diagnoses.crop
+// índices: diagnoses.location (2dsphere), diagnoses.createdAt, diagnoses.crop, diagnoses.fieldId
+
+// fields (§6.1)
+{
+  _id, role: "user"|"admin", name, crop?: "soja"|"maiz"|"trigo"|"vid", notes?,
+  boundary: { type: "Polygon", coordinates: [[lng, lat][]] }, // anillo cerrado, sin huecos
+  centroid: { type: "Point", coordinates: [lng, lat] }, areaHa,
+  createdAt, updatedAt
+}
+// índices: fields.boundary (2dsphere), fields.role
 ```
 
 Los schemas Zod viven en un único lugar (`src/models/`, junto a las colecciones tipadas) y sirven para validar la entrada de las Server Actions, los documentos de Mongo y el structured output de Claude.
@@ -245,6 +274,7 @@ La app no expone una API: **las lecturas las hacen Server Components** que consu
 |---|---|
 | Historial y detalle (`/diagnosticos/[id]`) | Diagnósticos del rol, sin `location` |
 | Productos | Internos + del usuario |
+| Campos (`/campos`, `/campos/[id]`) | Campos del rol con su contorno; en el perfil, diagnósticos del campo (sin `location`) y resumen de casos cercanos |
 | `/admin/*` | Catálogo, productos, feedback pendiente y estadísticas |
 
 **Escrituras (Server Actions)**
@@ -256,6 +286,7 @@ La app no expone una API: **las lecturas las hacen Server Components** que consu
 | `(app)/diagnosticos/nuevo/` | `createDiagnosis(formData)` | Crea el diagnóstico; devuelve un async generator con los pasos y el resultado (§3.3). Las fotos viajan en el `FormData`: `serverActions.bodySizeLimit` es 11 MB (5 fotos de hasta 2 MB) |
 | `(app)/diagnosticos/nuevo/` | `answerRound(id, formData)` | Respuestas y fotos de la ronda pendiente (mismo streaming); cada ronda se responde una sola vez |
 | `(app)/diagnosticos/[id]/` | `sendFeedback(id, input)` | 👍 / 👎 + corrección |
+| `(app)/campos/` | `saveField(input)` · `deleteField(id)` | Crea o edita un campo (contorno, nombre, cultivo, notas) y lo borra (§6.1) |
 | Ruta de productos | `createProduct(input)` | Producto del usuario; dispara la verificación |
 | Cada sección de `admin/` | `saveCatalogEntry` · `deleteCatalogEntry` · `saveProduct` · `promoteProduct` · `reverifyProduct` · `reviewFeedback` | Panel de administración (rol `admin`) |
 
@@ -286,6 +317,7 @@ NEARBY_DEFAULT_DAYS=30
 - **Unit (Vitest):**
   - Vencimiento y re-verificación de productos.
   - Agregación de casos cercanos y que la respuesta no contenga coordenadas.
+  - Campos: validación del polígono, superficie y centroide, asociación por GPS (dentro, fuera, campos superpuestos), que un rol no vea campos ajenos y que el contexto del campo para Claude no lleve coordenadas.
   - Límite diario.
   - Schemas Zod.
   - Armado del prompt (filtra catálogo no revisado, máximo de ejemplos few-shot).
@@ -303,7 +335,7 @@ NEARBY_DEFAULT_DAYS=30
 | 2 | Flujo de diagnóstico de punta a punta (sin rondas) + GridFS | Valida el catálogo (trigo, vid) + productos internos |
 | 3 | Rondas de preguntas/fotos + streaming de progreso + resultado simple/técnico | Junta fotos para el eval |
 | 4 | Productos de usuario + verificación web + vencimiento | Prueba diagnósticos reales y anota errores |
-| 5 | Casos cercanos + feedback + few-shot | Corrige feedback desde el admin |
+| 5 | Casos cercanos + perfiles de campo + feedback + few-shot | Corrige feedback desde el admin |
 | 6 | Panel de administración + dashboard + PWA offline | Corre el eval y revisa resultados |
 | 7 | Deploy, pulido, guion de la demo | Guion de la demo |
 
@@ -311,7 +343,7 @@ NEARBY_DEFAULT_DAYS=30
 
 ## 14. Fuera de alcance
 
-Registro de usuarios, mapa, cultivos fuera de los 4 del MVP, inglés o i18n, notificaciones push, app nativa, integración con maquinaria o sensores.
+Registro de usuarios, mapa de diagnósticos o de casos cercanos (el único mapa es el de los campos propios, §6.1), alertas oficiales de SENASA/INTA en el perfil del campo, cultivos fuera de los 4 del MVP, inglés o i18n, notificaciones push, app nativa, integración con maquinaria o sensores.
 
 ## 15. Decisiones asumidas (confirmar)
 
@@ -320,3 +352,5 @@ Registro de usuarios, mapa, cultivos fuera de los 4 del MVP, inglés o i18n, not
 - Los productos de usuario los ve solo el rol `user`; el admin los ve todos en su panel.
 - La lista de dominios de fabricantes para la verificación la arma el agrónomo.
 - Hosting de Mongo: MongoDB Atlas (free tier), aunque Railway también ofrece Mongo.
+- Mapa de campos con Leaflet + OpenStreetMap: la política de uso de las teselas de OSM alcanza para la demo; si la app crece, hay que pasar a un proveedor con plan gratuito (MapTiler, Stadia) que pide API key.
+- El contexto del campo para Claude usa hasta 5 diagnósticos de los últimos 3 años.

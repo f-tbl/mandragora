@@ -58,7 +58,7 @@ eval/               # fotos etiquetadas + script del eval
 ## Reglas de dominio (no negociables)
 1. **La IA nunca inventa productos ni dosis.** Solo cita productos de la colección `products`, sean internos o del usuario. Cualquier prompt o schema que permita lo contrario es un bug.
 2. **Solo se diagnostica lo que está en el catálogo** (`catalog_entries` con `reviewed: true`). Si nada coincide, Claude devuelve `rejected` con motivo "No identificado".
-3. **Nada que llegue al cliente lleva coordenadas** (retornos de Server Actions ni props de Client Components). Los casos cercanos solo salen como resumen agregado. Hay un test que lo verifica; no lo borres.
+3. **Nada que llegue al cliente lleva coordenadas** (retornos de Server Actions ni props de Client Components). Los casos cercanos solo salen como resumen agregado. Hay un test que lo verifica; no lo borres. **Única excepción:** el contorno de los campos del propio rol, para dibujarlos en el mapa de `/campos` (SPEC §6.1). Nunca los `location` de los diagnósticos ni datos de otro rol.
 4. Los productos con verificación `mismatch` o `not_found` se muestran **con aviso**. Si la verificación está vencida o en `pending`, se verifica antes de usarse.
 5. Todo resultado lleva el disclaimer de consultar a un ingeniero agrónomo.
 6. Las rondas sugeridas son 2; Claude solo puede seguir preguntando si es imprescindible, con un tope duro de 4 (`MAX_ROUNDS`). En la última, el schema no admite `needs_info`: Claude tiene que devolver `final` o `rejected`.
