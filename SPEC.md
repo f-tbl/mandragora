@@ -19,8 +19,7 @@ Sistema con IA que diagnostica enfermedades, plagas y carencias en cultivos de A
 - Login con formulario → cookie de sesión HTTP-only firmada con `SESSION_SECRET`.
 - Un middleware protege todas las rutas excepto `/login`, y las rutas `/admin/*` y `/api/admin/*` exigen rol `admin`.
 - No hay registro ni gestión de usuarios.
-
-**Modo de respuesta:** cada diagnóstico se puede ver en modo **simple** (por defecto, lenguaje claro) o **técnico** (nombre científico, agente causal, detalle de principios activos). El cambio es un toggle en la vista de resultado; no hace falta volver a consultar a la IA, porque la respuesta trae ambos niveles.
+- Simplificación de hackatón: todos los que entran con `APP_USER` comparten la misma cuenta, así que ven el mismo historial y los mismos productos de usuario.
 
 ---
 
@@ -56,7 +55,7 @@ Sistema con IA que diagnostica enfermedades, plagas y carencias en cultivos de A
 
 ### 3.2 Validación (servidor)
 - Zod sobre todo el input; límite de 5 fotos, tamaño máximo por foto y solo tipos MIME de imagen.
-- Límite diario `MAX_DIAGNOSES_PER_DAY`: al superarlo, la API responde 429 con un mensaje claro.
+- Límite diario `MAX_DIAGNOSES_PER_DAY`, **global** (suma todos los usuarios): al superarlo, la API responde 429 con un mensaje claro.
 - Las fotos se guardan en **MongoDB GridFS**.
 
 ### 3.3 Análisis con IA
@@ -71,7 +70,7 @@ Claude responde con **structured output** (schema Zod) en uno de tres estados:
 
 | `status` | Significado |
 |---|---|
-| `rejected` | La foto no es una planta, o el cultivo no coincide con el elegido ("parece maíz, no soja"). Devuelve el motivo. |
+| `rejected` | La foto no es una planta, el cultivo no coincide con el elegido ("parece maíz, no soja"), o nada del catálogo coincide ("No identificado"). Devuelve el motivo. |
 | `needs_info` | La confianza es baja. Devuelve hasta 3 `questions` (con opciones sugeridas) y/o `photo_requests` (ej. "foto del envés de la hoja"). |
 | `final` | Diagnóstico terminado (§3.5). |
 
@@ -83,17 +82,20 @@ Claude responde con **structured output** (schema Zod) en uno de tres estados:
 - Máximo **2 rondas**. En la segunda, Claude está obligado a devolver `final` o `rejected`.
 
 ### 3.5 Resultado (`final`)
+**Modo de respuesta:** cada diagnóstico se puede ver en modo **simple** (por defecto, lenguaje claro) o **técnico** (nombre científico, agente causal, detalle de principios activos). El cambio es un toggle en la vista de resultado; no hace falta volver a consultar a la IA, porque la respuesta trae ambos niveles.
+
 - **Top 3 candidatos**, cada uno con:
   - `catalogId`, `confidence` (0-100) y `matchReasons` (qué coincide).
   - `differentiators`: en qué se distingue de los otros candidatos.
   - Texto `simple` y texto `technical`.
 - **Manejo** del candidato principal:
   - Prácticas: monitoreo, umbral, rotación, momento de aplicación.
-  - Productos: principio activo, producto comercial, dosis, unidad, cultivo y plaga registrados, fuente y estado de verificación. **Solo pueden salir del catálogo interno o de productos del usuario. La IA nunca inventa productos ni dosis.**
+  - Productos: **Claude solo devuelve `productId`** (de la lista que recibió) y, si quiere, una nota breve. El servidor descarta los IDs que no estén en esa lista y completa desde Mongo el principio activo, el producto comercial, la dosis, la unidad, el cultivo y la plaga registrados, la fuente y el estado de verificación. Así la dosis nunca sale del texto de la IA. **La IA nunca inventa productos ni dosis.**
+  - El servidor también descarta cualquier `catalogId` que no pertenezca a las entradas `reviewed: true` del cultivo.
   - Los productos no verificados se muestran con un aviso destacado.
 - **Casos cercanos:** resumen agregado (§6).
 - **Disclaimer fijo:** *"Herramienta de apoyo. Confirma el diagnóstico y la aplicación con un ingeniero agrónomo y respeta el marbete del producto."*
-- **Fuera de catálogo:** si nada coincide, el resultado es "No identificado" y se sugiere consultar a un profesional. Nunca se diagnostica algo que no esté en el catálogo.
+- **Fuera de catálogo:** si nada coincide, Claude devuelve `rejected` con el motivo "No identificado" (no es un `final`) y se sugiere consultar a un profesional. Nunca se diagnostica algo que no esté en el catálogo.
 
 ### 3.6 Feedback
 En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el diagnóstico correcto (del catálogo) y agregar un comentario. El caso queda pendiente de revisión por el admin.
@@ -106,7 +108,7 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
 - `output_config.effort: "high"` para diagnóstico.
 - Structured outputs con `client.messages.parse` + `zodOutputFormat`.
 - **Fallbacks del lado del servidor** habilitados (`server-side-fallback-2026-07-01`, `fallbacks: "default"`), y manejo de `stop_reason: "refusal"`.
-- Prompt caching sobre el bloque estable (system prompt + catálogo del cultivo).
+- Prompt caching: el orden del prompt es system prompt → catálogo del cultivo → **breakpoint de caché** → productos, ejemplos few-shot, casos cercanos e input del usuario. Todo lo que cambia entre requests va después del breakpoint.
 - Se registran `usage` (tokens de entrada/salida/caché) por llamada para calcular el costo en el dashboard.
 
 ---
@@ -129,7 +131,7 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
   - `verification.sources[]`: URL + fragmento citado.
   - `verification.checkedAt` y `verification.expiresAt = checkedAt + PRODUCT_VERIFICATION_TTL_DAYS`.
 - **Si no se verifica** (`mismatch` o `not_found`): el producto **se guarda y se usa con aviso** visible en el resultado.
-- **Vencimiento:** cuando un diagnóstico va a usar un producto con la verificación vencida, primero se re-verifica y recién después se diagnostica. Esto aparece como paso extra en el progreso.
+- **Vencimiento o pendiente:** cuando un diagnóstico va a usar un producto con la verificación vencida o todavía en `pending`, primero se re-verifica y recién después se diagnostica. Esto aparece como paso extra en el progreso.
 - **Productos internos:** el admin los carga desde fuentes revisadas, con `verification.status: verified` y fuente obligatoria, y vencen igual que los demás.
 
 ---
@@ -196,7 +198,7 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
   _id, role, crop, photoIds: ObjectId[] /* GridFS */,
   form: {...}, freeText?, location?: { type: "Point", coordinates: [lng, lat] },
   rounds: { request, response, answers? }[],
-  status: "pending"|"rejected"|"final",
+  status: "pending"|"rejected"|"final", // pending = en curso o esperando respuestas de una ronda (needs_info)
   result?: { candidates: [...], management: {...}, nearbySummary? },
   feedback?: { vote: "up"|"down", correctCatalogId?, comment? },
   correction?: { catalogId, note, approved: boolean },

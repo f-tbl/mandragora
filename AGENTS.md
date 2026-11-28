@@ -51,9 +51,9 @@ eval/               # fotos etiquetadas + script del eval
 
 ## Reglas de dominio (no negociables)
 1. **La IA nunca inventa productos ni dosis.** Solo cita productos de la colección `products`, sean internos o del usuario. Cualquier prompt o schema que permita lo contrario es un bug.
-2. **Solo se diagnostica lo que está en el catálogo** (`catalog_entries` con `reviewed: true`). Si nada coincide, el resultado es "No identificado".
+2. **Solo se diagnostica lo que está en el catálogo** (`catalog_entries` con `reviewed: true`). Si nada coincide, Claude devuelve `rejected` con motivo "No identificado".
 3. **Ninguna respuesta de la API devuelve coordenadas.** Los casos cercanos solo salen como resumen agregado. Hay un test que lo verifica; no lo borres.
-4. Los productos con verificación `mismatch` o `not_found` se muestran **con aviso**. Si la verificación está vencida, se re-verifica antes de usarse.
+4. Los productos con verificación `mismatch` o `not_found` se muestran **con aviso**. Si la verificación está vencida o en `pending`, se verifica antes de usarse.
 5. Todo resultado lleva el disclaimer de consultar a un ingeniero agrónomo.
 6. Las rondas de preguntas tienen un máximo de 2. En la última, Claude tiene que devolver `final` o `rejected`.
 
