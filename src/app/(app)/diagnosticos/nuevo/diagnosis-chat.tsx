@@ -562,44 +562,6 @@ export function DiagnosisChat({ disclaimer }: { disclaimer: string }) {
         </div>
       </fieldset>
 
-      {phase.kind === "start" && (
-        <div className="flex min-h-11 items-center gap-2 text-base">
-          {geo.state === "asking" ? (
-            <Loader2 className="size-5 shrink-0 animate-spin" aria-hidden />
-          ) : (
-            <MapPin className="size-5 shrink-0" aria-hidden />
-          )}
-          <span className="flex-1">
-            {
-              {
-                asking: "Obteniendo ubicación…",
-                on: "Ubicación agregada. Solo se usa para contar casos cercanos.",
-                off: "Sin ubicación.",
-                denied:
-                  "No pudimos obtener la ubicación. Puedes seguir sin ella.",
-              }[geo.state]
-            }
-          </span>
-          {geo.state !== "asking" && (
-            <Button
-              type="button"
-              variant="outline"
-              className="h-11 shrink-0 text-base"
-              disabled={busy}
-              onClick={() =>
-                geo.state === "on" ? setGeo({ state: "off" }) : askLocation()
-              }
-            >
-              {geo.state === "on"
-                ? "Quitar"
-                : geo.state === "denied"
-                  ? "Reintentar"
-                  : "Agregar"}
-            </Button>
-          )}
-        </div>
-      )}
-
       <div aria-live="polite" className="flex flex-1 flex-col gap-3">
         <BotBubble>
           <p>
@@ -705,6 +667,49 @@ export function DiagnosisChat({ disclaimer }: { disclaimer: string }) {
                 disabled={busy}
               />
             ))}
+            <div className="flex flex-col gap-2">
+              <span className="text-base font-semibold">Ubicación</span>
+              <div className="flex min-h-11 items-center gap-2 text-base">
+                {geo.state === "asking" ? (
+                  <Loader2
+                    className="size-5 shrink-0 animate-spin"
+                    aria-hidden
+                  />
+                ) : (
+                  <MapPin className="size-5 shrink-0" aria-hidden />
+                )}
+                <span className="flex-1">
+                  {
+                    {
+                      asking: "Obteniendo ubicación…",
+                      on: "Ubicación agregada. Solo se usa para contar casos cercanos.",
+                      off: "Sin ubicación.",
+                      denied:
+                        "No pudimos obtener la ubicación. Puedes seguir sin ella.",
+                    }[geo.state]
+                  }
+                </span>
+                {geo.state !== "asking" && (
+                  <Button
+                    type="button"
+                    variant="outline"
+                    className="h-11 shrink-0 text-base"
+                    disabled={busy}
+                    onClick={() =>
+                      geo.state === "on"
+                        ? setGeo({ state: "off" })
+                        : askLocation()
+                    }
+                  >
+                    {geo.state === "on"
+                      ? "Quitar"
+                      : geo.state === "denied"
+                        ? "Reintentar"
+                        : "Agregar"}
+                  </Button>
+                )}
+              </div>
+            </div>
           </section>
         )}
         <div ref={endRef} />

@@ -57,7 +57,7 @@ La carga es una conversación, no un formulario: arriba se elige el cultivo, aba
   - Estado fenológico (por cultivo; ej. soja V/R, trigo Zadoks simplificado).
   - Clima reciente: lluvias, humedad alta, heladas, calor, sequía.
 - **Texto libre** (opcional).
-- **Ubicación GPS** (se agrega por defecto: al abrir el chat se pide permiso al navegador; el usuario puede quitarla antes de enviar o seguir sin ella si la niega).
+- **Ubicación GPS** (se agrega por defecto: al abrir el chat se pide permiso al navegador; el estado está en "Agregar detalles", donde se puede quitar antes de enviar. Más adelante será una opción de configuración).
 
 ### 3.2 Validación (servidor)
 - Zod sobre todo el input; límite de 5 fotos, tamaño máximo por foto y solo tipos MIME de imagen.
