@@ -8,7 +8,7 @@
   "organs": ["raiz", "tallo", "planta-entera"],
   "colors": ["gris", "negro"],
   "symptomTypes": ["marchitez", "necrosis"],
-  "description": "Primero hay pérdida de vigor; después la raíz se pudre y la planta se marchita rápido, con las hojas y pecíolos que quedan adheridos. Al raspar la corteza de la raíz principal y la base del tallo se ven puntitos negros (microesclerocios) que le dan un aspecto de carbón.",
+  "description": "Primero hay pérdida de vigor; después la raíz se pudre y la planta se marchita rápido, con las hojas y pecíolos que quedan adheridos. Al raspar la corteza de la raíz principal y la base del tallo se ven puntitos negros (microesclerocios) que le dan un aspecto de carbón. Los síntomas de la raíz no siempre coinciden con los del follaje: con buena humedad, plantas con la raíz muy afectada pueden no mostrar síntomas arriba.",
   "conditions": "Estrés hídrico y temperaturas altas (28-35 °C) con poca humedad en el suelo. Los microesclerocios sobreviven de 1 a 3 años en el suelo.",
   "phenology": "Más frecuente en etapas reproductivas con sequía.",
   "lookAlikes": ["muerte-subita-soja", "podredumbre-humeda-tallo-soja"],
@@ -26,6 +26,10 @@
     {
       "title": "Engormix – Podredumbre carbonosa de la soja causada por Macrophomina phaseolina",
       "url": "https://www.engormix.com/agricultura/enfermedad-plagas-soja/podredumbre-carbonosa-soja-causada_a38955/"
+    },
+    {
+      "title": "Lavilla. Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina, Tomo II (UNLP)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
     }
   ]
 }

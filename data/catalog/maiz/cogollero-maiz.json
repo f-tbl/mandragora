@@ -8,7 +8,7 @@
   "organs": ["hoja-haz", "fruto", "planta-entera"],
   "colors": [],
   "symptomTypes": ["insectos"],
-  "description": "Larvas blanco verdosas con una línea dorsal más oscura (en estadios avanzados, con una \"Y\" invertida en la cabeza). Según la edad de la planta actúan como cortadoras, defoliadoras o cogolleras: en las hojas enrolladas del cogollo hacen perforaciones transversales y dejan aserrín (excrementos), y las hojas se quiebran y pierden la punta. También comen granos en la espiga, junto con la oruga de la espiga. Los huevos están en bandas cubiertas de escamas en el envés.",
+  "description": "Larvas blanco verdosas con una línea dorsal más oscura (en estadios avanzados, con una \"Y\" invertida en la cabeza). Según la edad de la planta actúan como cortadoras, defoliadoras o cogolleras: en las hojas enrolladas del cogollo hacen perforaciones transversales y dejan aserrín (excrementos), y las hojas se quiebran y pierden la punta. También comen granos en la espiga, junto con la oruga de la espiga. Los huevos están en bandas cubiertas de escamas en el envés. En el dorso tiene tres líneas amarillas que encierran dos fajas castaño oscuro, y tubérculos con pelos en todo el cuerpo.",
   "conditions": "Generaciones superpuestas casi todo el año. El daño aumenta cuando se atrasa la siembra.",
   "phenology": "Desde la emergencia (V0) hasta R4.",
   "lookAlikes": [
@@ -35,6 +35,10 @@
     {
       "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
       "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
+    },
+    {
+      "title": "Saluso (INTA EEA Paraná, 2005). Intensos ataques de orugas en soja y gramíneas forrajeras",
+      "url": "https://www.produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/59-orugas_en_soja_y_gramineas_forrajeras.pdf"
     }
   ]
 }

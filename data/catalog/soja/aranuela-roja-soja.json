@@ -11,7 +11,7 @@
   "description": "Ácaros muy pequeños que viven bajo una tela fina en el envés de las hojas. Al principio el daño se ve como manchas más pálidas, que a menudo se confunden con falta de agua. Aparece en manchones y el lote crece desparejo.",
   "conditions": "Sequía y altas temperaturas. Infestaciones esporádicas según la calidad del suelo y la cercanía a montes; la población baja cuando se instala el tiempo húmedo.",
   "phenology": "Etapa vegetativa y reproductiva, sobre todo en períodos secos.",
-  "lookAlikes": ["trips-soja"],
+  "lookAlikes": ["trips-soja", "oruguita-verdolaga-soja"],
   "management": {
     "practices": [
       "Revisar el envés de los folíolos del tercio medio en busca de colonias y tela",

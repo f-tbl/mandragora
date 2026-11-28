@@ -8,8 +8,8 @@
   "organs": ["raiz", "tallo", "planta-entera"],
   "colors": ["castaño"],
   "symptomTypes": ["marchitez", "necrosis"],
-  "description": "Pudrición de tallo y raíces que se ve como una lesión continua en la base del tallo, desde la superficie del suelo hacia arriba. A diferencia del cancro del tallo, no aparece como cancros aislados cerca de los nudos. También causa damping-off en campañas frías y muy húmedas.",
-  "conditions": "Campañas frías y muy húmedas; aumenta con la siembra directa.",
+  "description": "Desde la siembra hasta la madurez: pudrición de semilla y muerte de plántulas antes o después de emerger, o pudrición de raíz y tallo con marchitamiento y muerte de plantas adultas. El tallo toma una coloración pardo oscura que sube desde la base hasta 15-20 cm de altura, continua desde la superficie del suelo; por dentro la corteza y los vasos están decolorados. Las plantas enfermas aparecen sueltas o, más seguido, en áreas que se anegan.",
+  "conditions": "Suelo a 5-15 °C con alta humedad, canopeo denso, monocultivo, labranza cero o mínima, cultivares susceptibles y mal drenaje.",
   "phenology": "Desde la emergencia; también en plantas adultas.",
   "lookAlikes": [
     "cancro-del-tallo-soja",
@@ -30,6 +30,10 @@
     {
       "title": "Ploper y Devani (EEAOC). La roya de la soja: principales aspectos de la enfermedad y consideraciones sobre su manejo",
       "url": "https://agro.uba.ar/sites/default/files/documentos/publicaciones/principal.pdf"
+    },
+    {
+      "title": "Lavilla. Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina, Tomo II (UNLP)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
     }
   ]
 }

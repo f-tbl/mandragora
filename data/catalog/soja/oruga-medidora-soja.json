@@ -8,19 +8,22 @@
   "organs": ["hoja-haz"],
   "colors": ["verde-palido"],
   "symptomTypes": ["insectos"],
-  "description": "Larvas verde claro o amarillentas que se desplazan arqueando el cuerpo, como si midieran el camino. Comen el tejido de la hoja entre las nervaduras y reducen el área foliar.",
+  "description": "Larvas verde claro o amarillentas que se desplazan arqueando el cuerpo, como si midieran el camino. Comen el tejido de la hoja entre las nervaduras y reducen el área foliar. Consume unos 100 cm² de hoja por larva. Es la defoliadora que produce las primeras defoliaciones importantes en la región pampeana.",
   "conditions": "Con humedad relativa alta suelen aparecer hongos entomopatógenos que bajan bruscamente la población.",
   "phenology": "Etapa vegetativa y reproductiva de la soja.",
   "lookAlikes": [
     "oruga-bolillera-soja",
     "oruga-leguminosas-soja",
-    "spodoptera-soja"
+    "spodoptera-soja",
+    "oruguita-verdolaga-soja"
   ],
   "management": {
     "practices": [
       "Monitorear larvas por metro lineal",
       "Considerar el control natural por hongos entomopatógenos antes de decidir una aplicación",
-      "Umbral orientativo para defoliadoras: 10 % de defoliación con más de 20 orugas por metro lineal"
+      "Umbral orientativo para defoliadoras: 10 % de defoliación con más de 20 orugas por metro lineal",
+      "No apresurarse si las isocas son chicas: son muy susceptibles a los enemigos naturales (en especial un microhimenóptero parasitoide)",
+      "Preferir insecticidas de bajo impacto sobre la fauna benéfica para evitar resurgencias"
     ]
   },
   "sources": [
@@ -35,6 +38,10 @@
     {
       "title": "Gamundi et al. (INTA) en FAVE Agrarias (UNL). Orugas defoliadoras de la soja",
       "url": "https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/FAVEAgrarias/article/download/1308/2055/3433"
+    },
+    {
+      "title": "Iannone (Sistema de Alerta INTA Pergamino, 2010). Isoca medidora, ¿qué hacer?",
+      "url": "https://www.produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/122-Isoca_medidora.pdf"
     }
   ]
 }

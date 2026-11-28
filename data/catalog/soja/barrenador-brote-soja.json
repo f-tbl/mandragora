@@ -11,7 +11,11 @@
   "description": "Larvas que atacan los brotes vegetativos y florales, a veces más de una por brote, y también perforan tallos y vainas. Los brotes atacados quedan dañados (acartuchados) y la planta se atrasa. Se concentran en los nudos del estrato medio.",
   "conditions": "Varias generaciones por año.",
   "phenology": "Etapa vegetativa y floración.",
-  "lookAlikes": ["picudo-negro-soja", "oruga-bolillera-soja"],
+  "lookAlikes": [
+    "picudo-negro-soja",
+    "oruga-bolillera-soja",
+    "oruguita-verdolaga-soja"
+  ],
   "management": {
     "practices": [
       "Monitorear el porcentaje de plantas con brotes atacados, no solo los acartuchados",
