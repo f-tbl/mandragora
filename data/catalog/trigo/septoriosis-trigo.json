@@ -1,37 +1,19 @@
 {
   "slug": "septoriosis-trigo",
-  "crops": [
-    "trigo"
-  ],
+  "crops": ["trigo"],
   "type": "enfermedad",
   "name": "Septoriosis o mancha de la hoja",
   "scientificName": "Zymoseptoria tritici (ex Septoria tritici)",
   "causalAgent": "hongo",
-  "organs": [
-    "hoja-haz"
-  ],
-  "colors": [
-    "amarillo",
-    "verde-palido",
-    "castaño",
-    "negro"
-  ],
-  "symptomTypes": [
-    "manchas",
-    "necrosis"
-  ],
+  "organs": ["hoja-haz"],
+  "colors": ["amarillo", "verde-palido", "castaño", "negro"],
+  "symptomTypes": ["manchas", "necrosis"],
   "description": "Las primeras lesiones aparecen en las hojas inferiores como manchas pequeñas amarillo verdosas, de aspecto acuoso, que luego se necrosan. Sobre ellas se ven puntos oscuros (picnidios) que con alta humedad liberan un cirro blanco. También puede afectar vainas.",
   "conditions": "Rastrojo en superficie y lluvias. Endémica en el litoral marítimo bonaerense.",
   "phenology": "A partir de macollaje.",
-  "lookAlikes": [
-    "mancha-amarilla-trigo",
-    "mancha-gluma-trigo"
-  ],
+  "lookAlikes": ["mancha-amarilla-trigo", "mancha-gluma-trigo"],
   "management": {
-    "practices": [
-      "Rotar cultivos",
-      "Elegir cultivares de buen comportamiento"
-    ]
+    "practices": ["Rotar cultivos", "Elegir cultivares de buen comportamiento"]
   },
   "sources": [
     {

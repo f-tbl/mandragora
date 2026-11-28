@@ -1,24 +1,13 @@
 {
   "slug": "cochinilla-harinosa-vid",
-  "crops": [
-    "vid"
-  ],
+  "crops": ["vid"],
   "type": "plaga",
   "name": "Cochinilla harinosa de la vid",
   "scientificName": "Planococcus ficus",
   "causalAgent": "insecto",
-  "organs": [
-    "tallo",
-    "fruto",
-    "hoja-haz"
-  ],
-  "colors": [
-    "blanco",
-    "negro"
-  ],
-  "symptomTypes": [
-    "insectos"
-  ],
+  "organs": ["tallo", "fruto", "hoja-haz"],
+  "colors": ["blanco", "negro"],
+  "symptomTypes": ["insectos"],
   "description": "Insecto pequeño cubierto de una cera blanca de aspecto harinoso, en troncos, brazos, brotes, racimos y hojas. Segrega melaza, sobre la que crece fumagina (hollín negro), y atrae hormigas. La tercera generación se ubica en el raquis y en la base del pedúnculo de los granos.",
   "conditions": "Principal especie en los viñedos de Mendoza y San Juan. En invierno se refugia bajo la corteza del tronco.",
   "phenology": "Todo el ciclo; en racimos hacia la maduración.",

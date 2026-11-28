@@ -1,25 +1,16 @@
 {
   "slug": "podredumbre-acida-vid",
-  "crops": [
-    "vid"
-  ],
+  "crops": ["vid"],
   "type": "enfermedad",
   "name": "Podredumbre ácida de la vid",
   "causalAgent": "levaduras y bacterias",
-  "organs": [
-    "fruto"
-  ],
+  "organs": ["fruto"],
   "colors": [],
-  "symptomTypes": [
-    "insectos",
-    "necrosis"
-  ],
+  "symptomTypes": ["insectos", "necrosis"],
   "description": "Podredumbre del racimo con fuerte olor a ácido acético (vinagre) y presencia de larvas y adultos de la mosquita del vinagre (Drosophila melanogaster).",
   "conditions": "Alta humedad y lluvias cerca de la cosecha.",
   "phenology": "Desde envero hasta la cosecha.",
-  "lookAlikes": [
-    "podredumbre-gris-vid"
-  ],
+  "lookAlikes": ["podredumbre-gris-vid"],
   "management": {
     "practices": [
       "Evitar microheridas, estrés hídrico y exceso de vigor",

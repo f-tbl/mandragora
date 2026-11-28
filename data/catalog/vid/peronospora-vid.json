@@ -1,29 +1,17 @@
 {
   "slug": "peronospora-vid",
-  "crops": [
-    "vid"
-  ],
+  "crops": ["vid"],
   "type": "enfermedad",
   "name": "Peronóspora de la vid",
   "scientificName": "Plasmopara viticola",
   "causalAgent": "oomycete",
-  "organs": [
-    "hoja-haz",
-    "fruto"
-  ],
-  "colors": [
-    "amarillo",
-    "verde-palido"
-  ],
-  "symptomTypes": [
-    "manchas"
-  ],
+  "organs": ["hoja-haz", "fruto"],
+  "colors": ["amarillo", "verde-palido"],
+  "symptomTypes": ["manchas"],
   "description": "Afecta todas las partes verdes, sobre todo hojas y racimos. En hojas nuevas se ven \"manchas de aceite\" en la cara superior; en hojas adultas las manchas quedan delimitadas por las nervaduras (\"punto de tapicería\"). Cerca de la madurez puede haber caída parcial o total de hojas e insolación de racimos. En el racimo atacado el raquis queda duro.",
   "conditions": "Temperaturas de 12 a 24 °C, humedad relativa superior al 70 % y agua libre.",
   "phenology": "Todo el ciclo; crítica cerca de la cosecha.",
-  "lookAlikes": [
-    "oidio-vid"
-  ],
+  "lookAlikes": ["oidio-vid"],
   "management": {
     "practices": [
       "Tratamientos preventivos antes o inmediatamente después de las lluvias",

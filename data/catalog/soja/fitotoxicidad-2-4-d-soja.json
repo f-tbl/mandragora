@@ -1,29 +1,16 @@
 {
   "slug": "fitotoxicidad-2-4-d-soja",
-  "crops": [
-    "soja"
-  ],
+  "crops": ["soja"],
   "type": "fitotoxicidad",
   "name": "Fitotoxicidad por 2,4-D en soja",
   "causalAgent": "herbicida (2,4-D)",
-  "organs": [
-    "hoja-haz",
-    "tallo",
-    "planta-entera"
-  ],
-  "colors": [
-    "amarillo"
-  ],
-  "symptomTypes": [
-    "deformacion",
-    "amarillamiento"
-  ],
+  "organs": ["hoja-haz", "tallo", "planta-entera"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["deformacion", "amarillamiento"],
   "description": "Clorosis, epinastia (hojas y pecíolos curvados hacia abajo), retorcimiento de tallos y detención del crecimiento. Suele deberse a deriva desde lotes vecinos o a residuos de aplicaciones de barbecho.",
   "conditions": "La mayoría de los daños se deben a deriva de vapor de formulaciones éster. Las altas temperaturas, la baja humedad relativa, la humedad del suelo y las inversiones térmicas aumentan el riesgo.",
   "phenology": "En cualquier estadío expuesto a la deriva.",
-  "lookAlikes": [
-    "mosaico-soja"
-  ],
+  "lookAlikes": ["mosaico-soja"],
   "management": {
     "practices": [
       "Evitar aplicar 2,4-D éster con calor, baja humedad o inversión térmica",

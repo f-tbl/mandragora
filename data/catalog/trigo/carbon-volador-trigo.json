@@ -1,28 +1,17 @@
 {
   "slug": "carbon-volador-trigo",
-  "crops": [
-    "trigo"
-  ],
+  "crops": ["trigo"],
   "type": "enfermedad",
   "name": "Carbón volador del trigo",
   "scientificName": "Ustilago tritici",
   "causalAgent": "hongo",
-  "organs": [
-    "fruto"
-  ],
-  "colors": [
-    "negro"
-  ],
-  "symptomTypes": [
-    "polvillo",
-    "deformacion"
-  ],
+  "organs": ["fruto"],
+  "colors": ["negro"],
+  "symptomTypes": ["polvillo", "deformacion"],
   "description": "Al espigar, las espiguillas están reemplazadas por una masa de esporas oscura y pulverulenta, cubierta al inicio por una membrana que se rompe fácilmente. Los síntomas aparecen de forma uniforme en el lote.",
   "conditions": "Semilla infectada, floraciones prolongadas por clima húmedo y fresco, y curasemillas mal aplicados.",
   "phenology": "Visible desde la espigazón.",
-  "lookAlikes": [
-    "caries-trigo"
-  ],
+  "lookAlikes": ["caries-trigo"],
   "management": {
     "practices": [
       "Sembrar semilla sana y curada con una distribución uniforme del curasemilla"

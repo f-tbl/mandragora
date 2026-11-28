@@ -1,33 +1,19 @@
 {
   "slug": "tizon-bacteriano-trigo",
-  "crops": [
-    "trigo"
-  ],
+  "crops": ["trigo"],
   "type": "enfermedad",
   "name": "Tizón bacteriano del trigo",
   "scientificName": "Pseudomonas syringae pv. syringae",
   "causalAgent": "bacteria",
-  "organs": [
-    "hoja-haz"
-  ],
-  "colors": [
-    "gris",
-    "blanco"
-  ],
-  "symptomTypes": [
-    "manchas",
-    "necrosis"
-  ],
+  "organs": ["hoja-haz"],
+  "colors": ["gris", "blanco"],
+  "symptomTypes": ["manchas", "necrosis"],
   "description": "Manchas acuosas en las hojas superiores que se unen y toman un aspecto seco de colores claros. Con tiempo húmedo hay exudados y las hojas se deshilachan.",
   "conditions": "Temperaturas frescas de 15 a 25 °C con lloviznas frecuentes, viento y heladas.",
   "phenology": "Espigazón.",
-  "lookAlikes": [
-    "rayado-bacteriano-trigo"
-  ],
+  "lookAlikes": ["rayado-bacteriano-trigo"],
   "management": {
-    "practices": [
-      "Elegir cultivares de buen comportamiento"
-    ]
+    "practices": ["Elegir cultivares de buen comportamiento"]
   },
   "sources": [
     {

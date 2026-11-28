@@ -1,32 +1,17 @@
 {
   "slug": "tizon-cercospora-soja",
-  "crops": [
-    "soja"
-  ],
+  "crops": ["soja"],
   "type": "enfermedad",
   "name": "Tizón de la hoja y mancha púrpura de la semilla",
   "scientificName": "Cercospora kikuchii",
   "causalAgent": "hongo",
-  "organs": [
-    "hoja-haz",
-    "tallo",
-    "fruto"
-  ],
-  "colors": [
-    "purpura",
-    "marron-rojizo"
-  ],
-  "symptomTypes": [
-    "manchas",
-    "necrosis"
-  ],
+  "organs": ["hoja-haz", "tallo", "fruto"],
+  "colors": ["purpura", "marron-rojizo"],
+  "symptomTypes": ["manchas", "necrosis"],
   "description": "En hojas superiores, lesiones angulares a circulares, púrpuras a castaño rojizas, en ambas caras expuestas al sol; al unirse dan un aspecto bronceado. A diferencia de la senescencia natural o de la mancha marrón, la defoliación empieza por las hojas superiores. En tallos, áreas algo hundidas rojizas a púrpuras; los pecíolos se necrosan y quedan adheridos. Las vainas de los nudos superiores se ven púrpuras y la semilla, rosa o púrpura.",
   "conditions": "Temperaturas de 25 a 28 °C y largos períodos de alta humedad o rocío. Es más severa en cultivares de maduración temprana.",
   "phenology": "Más frecuente entre R4 y R6.",
-  "lookAlikes": [
-    "mancha-marron-soja",
-    "mancha-ojo-de-rana-soja"
-  ],
+  "lookAlikes": ["mancha-marron-soja", "mancha-ojo-de-rana-soja"],
   "management": {
     "practices": [
       "Evaluar lesiones púrpura a castaño rojizas en las hojas del tercio medio y superior",

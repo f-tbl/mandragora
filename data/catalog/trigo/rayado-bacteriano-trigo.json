@@ -1,33 +1,19 @@
 {
   "slug": "rayado-bacteriano-trigo",
-  "crops": [
-    "trigo"
-  ],
+  "crops": ["trigo"],
   "type": "enfermedad",
   "name": "Rayado bacteriano del trigo",
   "scientificName": "Xanthomonas campestris pv. undulosa",
   "causalAgent": "bacteria",
-  "organs": [
-    "hoja-haz",
-    "fruto"
-  ],
-  "colors": [
-    "amarillo"
-  ],
-  "symptomTypes": [
-    "manchas",
-    "necrosis"
-  ],
+  "organs": ["hoja-haz", "fruto"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["manchas", "necrosis"],
   "description": "Manchas acuosas y translúcidas en estrías paralelas a la nervadura. Con mucha humedad salen exudados amarillos que al secarse se vuelven escamosos y dan a la hoja un aspecto glaseado. Las estrías cloróticas se necrosan y se unen. También afecta glumas.",
   "conditions": "Elevada humedad.",
   "phenology": "Parte aérea en general, con mayor frecuencia hojas y glumas.",
-  "lookAlikes": [
-    "tizon-bacteriano-trigo"
-  ],
+  "lookAlikes": ["tizon-bacteriano-trigo"],
   "management": {
-    "practices": [
-      "Usar semilla sana"
-    ]
+    "practices": ["Usar semilla sana"]
   },
   "sources": [
     {

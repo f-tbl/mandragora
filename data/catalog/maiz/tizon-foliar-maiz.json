@@ -1,32 +1,17 @@
 {
   "slug": "tizon-foliar-maiz",
-  "crops": [
-    "maiz"
-  ],
+  "crops": ["maiz"],
   "type": "enfermedad",
   "name": "Tizón foliar y manchas por Helminthosporium",
   "scientificName": "Exserohilum turcicum, Bipolaris maydis, Bipolaris zeicola",
   "causalAgent": "hongo",
-  "organs": [
-    "hoja-haz",
-    "fruto"
-  ],
-  "colors": [
-    "gris",
-    "castaño"
-  ],
-  "symptomTypes": [
-    "manchas",
-    "necrosis",
-    "marchitez"
-  ],
+  "organs": ["hoja-haz", "fruto"],
+  "colors": ["gris", "castaño"],
+  "symptomTypes": ["manchas", "necrosis", "marchitez"],
   "description": "Lesiones elípticas en las hojas, al principio verde grisáceas y al madurar marrón pajizo. Pueden ser extensas y unirse hasta secar la hoja. En E. turcicum son ovaladas y de borde definido; en B. maydis son rectangulares, limitadas por las nervaduras. Empiezan en las hojas inferiores y suben.",
   "conditions": "Temperaturas moderadas a cálidas (18 a 32 °C), mojado foliar y rocío. Persiste en rastrojo y semilla.",
   "phenology": "Desde V6-V7; es crítica su aparición entre panojamiento y R1. Progresa rápido después de la antesis.",
-  "lookAlikes": [
-    "mancha-gris-maiz",
-    "roya-comun-maiz"
-  ],
+  "lookAlikes": ["mancha-gris-maiz", "roya-comun-maiz"],
   "management": {
     "practices": [
       "Evaluar la hoja de la espiga, la superior y la inferior desde V6-V7",

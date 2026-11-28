@@ -1,25 +1,17 @@
 {
   "slug": "oruga-espiga-maiz",
-  "crops": [
-    "maiz"
-  ],
+  "crops": ["maiz"],
   "type": "plaga",
   "name": "Oruga de la espiga",
   "scientificName": "Helicoverpa zea",
   "causalAgent": "insecto",
-  "organs": [
-    "fruto"
-  ],
+  "organs": ["fruto"],
   "colors": [],
-  "symptomTypes": [
-    "insectos"
-  ],
+  "symptomTypes": ["insectos"],
   "description": "Las hembras ponen en los estigmas tiernos. Las orugas comen los estigmas y los granos en formación en la punta de la espiga, y facilitan la entrada de hongos.",
   "conditions": "Plaga de difícil manejo, con alta probabilidad de generar resistencia a insecticidas.",
   "phenology": "De R1 a R4.",
-  "lookAlikes": [
-    "cogollero-maiz"
-  ],
+  "lookAlikes": ["cogollero-maiz"],
   "management": {
     "practices": [
       "Monitoreo continuo desde R1",

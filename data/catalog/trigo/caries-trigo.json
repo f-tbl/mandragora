@@ -1,33 +1,19 @@
 {
   "slug": "caries-trigo",
-  "crops": [
-    "trigo"
-  ],
+  "crops": ["trigo"],
   "type": "enfermedad",
   "name": "Caries o carbón hediondo del trigo",
   "scientificName": "Tilletia laevis, Tilletia tritici",
   "causalAgent": "hongo",
-  "organs": [
-    "fruto",
-    "planta-entera"
-  ],
-  "colors": [
-    "verde-palido",
-    "negro"
-  ],
-  "symptomTypes": [
-    "deformacion"
-  ],
+  "organs": ["fruto", "planta-entera"],
+  "colors": ["verde-palido", "negro"],
+  "symptomTypes": ["deformacion"],
   "description": "Plantas de menor altura y con más macollos. Desde espigazón, las glumas se separan un poco, no aparecen anteras y las espigas quedan más erectas y verde azuladas. Al madurar se oscurecen y en la cosecha los granos se rompen y liberan una masa de esporas con olor a pescado.",
   "conditions": "Se distribuye en todas las subregiones trigueras.",
   "phenology": "Evidente desde espigazón y sobre todo en la cosecha.",
-  "lookAlikes": [
-    "carbon-volador-trigo"
-  ],
+  "lookAlikes": ["carbon-volador-trigo"],
   "management": {
-    "practices": [
-      "Sembrar semilla sana y curada"
-    ]
+    "practices": ["Sembrar semilla sana y curada"]
   },
   "sources": [
     {

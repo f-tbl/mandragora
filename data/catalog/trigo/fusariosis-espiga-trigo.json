@@ -1,30 +1,17 @@
 {
   "slug": "fusariosis-espiga-trigo",
-  "crops": [
-    "trigo"
-  ],
+  "crops": ["trigo"],
   "type": "enfermedad",
   "name": "Fusariosis de la espiga",
   "scientificName": "Fusarium graminearum (Gibberella zeae)",
   "causalAgent": "hongo",
-  "organs": [
-    "fruto"
-  ],
-  "colors": [
-    "blanco",
-    "castaño",
-    "naranja"
-  ],
-  "symptomTypes": [
-    "amarillamiento",
-    "necrosis"
-  ],
+  "organs": ["fruto"],
+  "colors": ["blanco", "castaño", "naranja"],
+  "symptomTypes": ["amarillamiento", "necrosis"],
   "description": "Las espiguillas atacadas pierden el verde y se vuelven blanquecinas, en contraste con las sanas. Empieza en la parte central de la espiga y avanza en ambas direcciones; la porción superior puede secarse. Aparecen manchas acuosas marrones en la base de las glumas o en el raquis. Los granos quedan chuzos o arrugados y con micotoxinas (DON).",
   "conditions": "Condiciones predisponentes durante la floración: lluvias y humedad alta.",
   "phenology": "Floración y llenado de grano.",
-  "lookAlikes": [
-    "carbon-volador-trigo"
-  ],
+  "lookAlikes": ["carbon-volador-trigo"],
   "management": {
     "practices": [
       "Seguir el pronóstico de lluvias durante la floración",

@@ -1,36 +1,19 @@
 {
   "slug": "mildiu-soja",
-  "crops": [
-    "soja"
-  ],
+  "crops": ["soja"],
   "type": "enfermedad",
   "name": "Mildiu de la soja",
   "scientificName": "Peronospora manshurica",
   "causalAgent": "oomycete",
-  "organs": [
-    "hoja-haz",
-    "hoja-enves"
-  ],
-  "colors": [
-    "verde-palido",
-    "amarillo",
-    "gris",
-    "purpura"
-  ],
-  "symptomTypes": [
-    "manchas",
-    "amarillamiento"
-  ],
+  "organs": ["hoja-haz", "hoja-enves"],
+  "colors": ["verde-palido", "amarillo", "gris", "purpura"],
+  "symptomTypes": ["manchas", "amarillamiento"],
   "description": "En el haz, manchas verde pálido a amarillo claro de bordes difusos, que al envejecer se vuelven castaño oscuro. Con tiempo húmedo, en el envés y justo debajo de cada mancha se forma un fieltro grisáceo-púrpura aterciopelado. Las hojas muy afectadas amarillean, se empardecen y caen.",
   "conditions": "Alta humedad y temperaturas de 20 a 22 °C. Se frena por encima de 30 °C o por debajo de 10 °C.",
   "phenology": "Durante todo el ciclo en soja de primera y en los primeros estadios en soja de segunda.",
-  "lookAlikes": [
-    "mosaico-soja"
-  ],
+  "lookAlikes": ["mosaico-soja"],
   "management": {
-    "practices": [
-      "Persiste en rastrojo y semilla: usar semilla sana"
-    ]
+    "practices": ["Persiste en rastrojo y semilla: usar semilla sana"]
   },
   "sources": [
     {

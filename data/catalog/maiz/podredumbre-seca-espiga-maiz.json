@@ -1,30 +1,17 @@
 {
   "slug": "podredumbre-seca-espiga-maiz",
-  "crops": [
-    "maiz"
-  ],
+  "crops": ["maiz"],
   "type": "enfermedad",
   "name": "Pudrición seca de la espiga (Diplodia)",
   "scientificName": "Stenocarpella maydis",
   "causalAgent": "hongo",
-  "organs": [
-    "fruto",
-    "tallo"
-  ],
-  "colors": [
-    "blanco",
-    "gris",
-    "negro"
-  ],
-  "symptomTypes": [
-    "necrosis"
-  ],
+  "organs": ["fruto", "tallo"],
+  "colors": ["blanco", "gris", "negro"],
+  "symptomTypes": ["necrosis"],
   "description": "Las chalas de las espigas infectadas se ven blancuzcas o pajizas. La espiga se cubre de micelio blanco a gris sobre y entre los granos, donde después se forman pequeños puntos negros. La infección empieza en la base de la espiga o del tallo; en tallos hay coloración café con muchos puntos negros.",
   "conditions": "Períodos secos antes de floración, seguidos de alta humedad y después temperaturas templadas a frescas.",
   "phenology": "Desde panojamiento.",
-  "lookAlikes": [
-    "podredumbre-espiga-fusarium-maiz"
-  ],
+  "lookAlikes": ["podredumbre-espiga-fusarium-maiz"],
   "management": {
     "practices": [
       "Persiste en restos de maíz: considerar la rotación",

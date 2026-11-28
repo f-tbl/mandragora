@@ -1,25 +1,13 @@
 {
   "slug": "roya-asiatica-soja",
-  "crops": [
-    "soja"
-  ],
+  "crops": ["soja"],
   "type": "enfermedad",
   "name": "Roya asiática de la soja",
   "scientificName": "Phakopsora pachyrhizi",
   "causalAgent": "hongo",
-  "organs": [
-    "hoja-enves",
-    "hoja-haz"
-  ],
-  "colors": [
-    "gris",
-    "castaño",
-    "marron-rojizo"
-  ],
-  "symptomTypes": [
-    "pustulas",
-    "manchas"
-  ],
+  "organs": ["hoja-enves", "hoja-haz"],
+  "colors": ["gris", "castaño", "marron-rojizo"],
+  "symptomTypes": ["pustulas", "manchas"],
   "description": "Comienza en las hojas inferiores y sube hacia el tercio superior. Primero aparecen puntos grisáceos, sobre todo en el haz, que se oscurecen y se vuelven lesiones poligonales de 2 a 5 mm, castañas o marrón rojizas. En el envés se forman pústulas pequeñas y elevadas (\"ampollas\") que liberan esporas; para verlas hace falta una lupa de al menos 20 aumentos.",
   "conditions": "Mojado foliar prolongado.",
   "phenology": "Los síntomas se hacen más evidentes después de la floración.",

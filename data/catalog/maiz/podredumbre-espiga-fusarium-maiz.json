@@ -1,29 +1,17 @@
 {
   "slug": "podredumbre-espiga-fusarium-maiz",
-  "crops": [
-    "maiz"
-  ],
+  "crops": ["maiz"],
   "type": "enfermedad",
   "name": "Pudrición de la espiga por Fusarium",
   "scientificName": "Fusarium graminearum, Fusarium verticillioides",
   "causalAgent": "hongo",
-  "organs": [
-    "fruto"
-  ],
-  "colors": [
-    "blanco",
-    "naranja",
-    "marron-rojizo"
-  ],
-  "symptomTypes": [
-    "necrosis"
-  ],
+  "organs": ["fruto"],
+  "colors": ["blanco", "naranja", "marron-rojizo"],
+  "symptomTypes": ["necrosis"],
   "description": "F. graminearum: micelio blanco que avanza desde la punta hacia la base de la espiga y da color rojizo a rosado a los granos; con infección temprana la espiga se pudre entera con las chalas adheridas. F. verticillioides: el daño aparece en granos sueltos o en sectores de la espiga, con micelio algodonoso rosado a salmón. Produce micotoxinas.",
   "conditions": "F. graminearum: temperaturas frescas y alta humedad al formarse la espiga. F. verticillioides: altas temperaturas y ambiente seco.",
   "phenology": "Desde panojamiento; las mayores pérdidas son con ataques en R1.",
-  "lookAlikes": [
-    "podredumbre-seca-espiga-maiz"
-  ],
+  "lookAlikes": ["podredumbre-seca-espiga-maiz"],
   "management": {
     "practices": [
       "Revisar espigas desde panojamiento",

@@ -1,27 +1,17 @@
 {
   "slug": "cogollero-maiz",
-  "crops": [
-    "maiz"
-  ],
+  "crops": ["maiz"],
   "type": "plaga",
   "name": "Oruga cogollera",
   "scientificName": "Spodoptera frugiperda",
   "causalAgent": "insecto",
-  "organs": [
-    "hoja-haz",
-    "fruto",
-    "planta-entera"
-  ],
+  "organs": ["hoja-haz", "fruto", "planta-entera"],
   "colors": [],
-  "symptomTypes": [
-    "insectos"
-  ],
+  "symptomTypes": ["insectos"],
   "description": "Orugas de tonalidades variables; en el quinto estadio se ve una \"Y\" invertida en la cabeza. Raspan y comen las hojas y el cogollo, dejando aserrín (excrementos): primero sobre las hojas y después como tapón en el cogollo. En ataques tempranos actúan como cortadoras o defoliadoras; en tardíos, sobre la espiga y los estigmas.",
   "conditions": "Generaciones superpuestas casi todo el año. El daño aumenta cuando se atrasa la siembra.",
   "phenology": "Desde la emergencia (V0) hasta R4.",
-  "lookAlikes": [
-    "oruga-espiga-maiz"
-  ],
+  "lookAlikes": ["oruga-espiga-maiz"],
   "management": {
     "practices": [
       "Monitorear posturas y larvas: el control es más eficaz en estadios larvales tempranos",

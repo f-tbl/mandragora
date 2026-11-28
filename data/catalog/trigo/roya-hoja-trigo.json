@@ -1,32 +1,17 @@
 {
   "slug": "roya-hoja-trigo",
-  "crops": [
-    "trigo"
-  ],
+  "crops": ["trigo"],
   "type": "enfermedad",
   "name": "Roya de la hoja o anaranjada",
   "scientificName": "Puccinia triticina",
   "causalAgent": "hongo",
-  "organs": [
-    "hoja-haz",
-    "fruto"
-  ],
-  "colors": [
-    "naranja",
-    "marron-rojizo",
-    "negro"
-  ],
-  "symptomTypes": [
-    "pustulas",
-    "polvillo"
-  ],
+  "organs": ["hoja-haz", "fruto"],
+  "colors": ["naranja", "marron-rojizo", "negro"],
+  "symptomTypes": ["pustulas", "polvillo"],
   "description": "Empieza con clorosis y luego pústulas rojizo-anaranjadas de unos 2 mm, distribuidas al azar (no en bandas) en el haz, que pueden llegar a vainas y espiguillas. Su color es más intenso que el de la roya amarilla. Al final del ciclo aparecen pústulas castaño oscuras a negras en el envés y las vainas.",
   "conditions": "Días luminosos con temperaturas de 15 a 22 °C y al menos 4 h de mojado.",
   "phenology": "En todo el ciclo; distribución generalizada y uniforme en el lote.",
-  "lookAlikes": [
-    "roya-amarilla-trigo",
-    "roya-tallo-trigo"
-  ],
+  "lookAlikes": ["roya-amarilla-trigo", "roya-tallo-trigo"],
   "management": {
     "practices": [
       "Monitorear desde emergencia cada 7 días",

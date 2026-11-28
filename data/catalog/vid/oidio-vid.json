@@ -1,33 +1,17 @@
 {
   "slug": "oidio-vid",
-  "crops": [
-    "vid"
-  ],
+  "crops": ["vid"],
   "type": "enfermedad",
   "name": "Oídio de la vid",
   "scientificName": "Erysiphe necator (Oidium tuckeri)",
   "causalAgent": "hongo",
-  "organs": [
-    "hoja-haz",
-    "hoja-enves",
-    "tallo",
-    "fruto"
-  ],
-  "colors": [
-    "blanco",
-    "gris",
-    "castaño"
-  ],
-  "symptomTypes": [
-    "polvillo",
-    "manchas"
-  ],
+  "organs": ["hoja-haz", "hoja-enves", "tallo", "fruto"],
+  "colors": ["blanco", "gris", "castaño"],
+  "symptomTypes": ["polvillo", "manchas"],
   "description": "Polvillo blanco grisáceo, sobre todo en el haz, que se desprende al frotar con los dedos y deja ver puntos necrosados. En brotes, manchas difusas verde oscuro con eflorescencia blanco grisácea que después se vuelven achocolatadas. En los granos, un polvillo como ceniza con puntos marrones; en ataques fuertes los granos se agrietan y entran hongos de podredumbre.",
   "conditions": "Temperaturas de 17 a 28 °C y humedades relativamente altas (el riego puede generarlas).",
   "phenology": "Desde brotación; momentos clave con brotes de 15 a 20 cm, floración y bayas de 7 a 10 mm.",
-  "lookAlikes": [
-    "peronospora-vid"
-  ],
+  "lookAlikes": ["peronospora-vid"],
   "management": {
     "practices": [
       "Tratamientos preventivos desde la brotación",

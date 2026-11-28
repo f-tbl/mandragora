@@ -1,25 +1,13 @@
 {
   "slug": "carbon-comun-maiz",
-  "crops": [
-    "maiz"
-  ],
+  "crops": ["maiz"],
   "type": "enfermedad",
   "name": "Carbón común del maíz",
   "scientificName": "Ustilago maydis",
   "causalAgent": "hongo",
-  "organs": [
-    "fruto",
-    "tallo",
-    "hoja-haz"
-  ],
-  "colors": [
-    "verde-palido",
-    "gris",
-    "negro"
-  ],
-  "symptomTypes": [
-    "deformacion"
-  ],
+  "organs": ["fruto", "tallo", "hoja-haz"],
+  "colors": ["verde-palido", "gris", "negro"],
+  "symptomTypes": ["deformacion"],
   "description": "Agallas de 1 a más de 30 cm de diámetro, verdes a grisáceas, en mazorcas, tallos, hojas y panojas. Por dentro tienen una masa de esporas negras que se libera cuando la agalla se rompe. Es más frecuente en las inflorescencias.",
   "conditions": "Sequía y temperaturas entre 26 y 34 °C.",
   "phenology": "En todo el ciclo; los daños más graves son en plantas jóvenes en crecimiento activo.",

@@ -1,34 +1,19 @@
 {
   "slug": "mancha-gris-maiz",
-  "crops": [
-    "maiz"
-  ],
+  "crops": ["maiz"],
   "type": "enfermedad",
   "name": "Mancha gris del maíz",
   "scientificName": "Cercospora zeae-maydis",
   "causalAgent": "hongo",
-  "organs": [
-    "hoja-haz"
-  ],
-  "colors": [
-    "gris",
-    "amarillo"
-  ],
-  "symptomTypes": [
-    "manchas",
-    "amarillamiento"
-  ],
+  "organs": ["hoja-haz"],
+  "colors": ["gris", "amarillo"],
+  "symptomTypes": ["manchas", "amarillamiento"],
   "description": "Lesiones de forma rectangular, limitadas por las nervaduras secundarias, lo que permite diagnosticarla. Al unirse, toda la lámina se seca prematuramente. Puede inducir amarillamiento foliar.",
   "conditions": "Clima húmedo. Sobrevive en los residuos de cosecha.",
   "phenology": "Etapa vegetativa y reproductiva.",
-  "lookAlikes": [
-    "tizon-foliar-maiz"
-  ],
+  "lookAlikes": ["tizon-foliar-maiz"],
   "management": {
-    "practices": [
-      "Manejar los residuos de cosecha",
-      "Considerar la rotación"
-    ]
+    "practices": ["Manejar los residuos de cosecha", "Considerar la rotación"]
   },
   "sources": [
     {

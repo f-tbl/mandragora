@@ -1,31 +1,18 @@
 {
   "slug": "quemadura-azufre-vid",
-  "crops": [
-    "vid"
-  ],
+  "crops": ["vid"],
   "type": "fitotoxicidad",
   "name": "Quemadura por azufre en vid",
   "causalAgent": "azufre aplicado con temperaturas altas",
-  "organs": [
-    "hoja-haz",
-    "fruto"
-  ],
-  "colors": [
-    "castaño"
-  ],
-  "symptomTypes": [
-    "necrosis"
-  ],
+  "organs": ["hoja-haz", "fruto"],
+  "colors": ["castaño"],
+  "symptomTypes": ["necrosis"],
   "description": "Quemaduras en el tejido tratado cuando se aplica azufre con temperaturas superiores a 33 °C.",
   "conditions": "Aplicaciones de azufre por encima de 33 °C.",
   "phenology": "En cualquier aplicación de azufre en verano.",
-  "lookAlikes": [
-    "oidio-vid"
-  ],
+  "lookAlikes": ["oidio-vid"],
   "management": {
-    "practices": [
-      "No aplicar azufre con temperaturas superiores a 33 °C"
-    ]
+    "practices": ["No aplicar azufre con temperaturas superiores a 33 °C"]
   },
   "sources": [
     {
