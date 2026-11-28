@@ -6,9 +6,9 @@
   "scientificName": "Phakopsora pachyrhizi",
   "causalAgent": "hongo",
   "organs": ["hoja-enves", "hoja-haz"],
-  "colors": ["gris", "castaño", "marron-rojizo"],
-  "symptomTypes": ["pustulas", "manchas"],
-  "description": "Comienza en las hojas inferiores y sube hacia el tercio superior. Primero aparecen puntos grisáceos, sobre todo en el haz, que se oscurecen y se vuelven lesiones poligonales de 2 a 5 mm, castañas o marrón rojizas. En el envés se forman pústulas pequeñas y elevadas (\"ampollas\") que liberan esporas; para verlas hace falta una lupa de al menos 20 aumentos.",
+  "colors": ["gris", "castaño", "marron-rojizo", "amarillo"],
+  "symptomTypes": ["pustulas", "manchas", "polvillo"],
+  "description": "Más frecuente desde floración. Empieza en las hojas inferiores y sube hacia el tercio superior. Primero aparecen puntos grisáceos que se vuelven lesiones poligonales de 2 a 5 mm, castañas o marrón rojizas, dentro de áreas amarillentas que se ven translúcidas a contraluz. En el envés, cada lesión tiene una a varias pústulas pequeñas y elevadas (\"ampollas\") que liberan esporas; para verlas hace falta una lupa de al menos 20 aumentos. En el lote aparece en manchones y causa defoliación prematura.",
   "conditions": "Mojado foliar prolongado.",
   "phenology": "Los síntomas se hacen más evidentes después de la floración.",
   "lookAlikes": [
@@ -34,6 +34,10 @@
     {
       "title": "FAUBA – Claves para el reconocimiento de la roya asiática",
       "url": "https://agro.uba.ar/sites/default/files/documentos/publicaciones/claves.pdf"
+    },
+    {
+      "title": "Crop Protection Network – Soybean Rust of Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/soybean-rust-of-soybean"
     }
   ]
 }

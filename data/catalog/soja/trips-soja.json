@@ -6,9 +6,9 @@
   "scientificName": "Caliothrips phaseoli, Frankliniella schultzei",
   "causalAgent": "insecto",
   "organs": ["hoja-haz", "hoja-enves"],
-  "colors": [],
+  "colors": ["gris", "marron-rojizo"],
   "symptomTypes": ["insectos", "manchas"],
-  "description": "Insectos muy pequeños (adultos y ninfas) sobre los folíolos, que producen un raspado característico de las hojas. Caliothrips phaseoli es la especie con más reportes de daño en Argentina.",
+  "description": "Insectos muy chicos (1 a 1,5 mm) y alargados; las ninfas se parecen a los adultos pero no tienen alas. Raspan la superficie de los folíolos y succionan los jugos: las hojas toman un aspecto plateado o gris que luego pasa a castaño rojizo. Los folíolos quedan más chicos y caen antes. El plateado suele verse en las hojas de abajo mientras los insectos están en el estrato superior. Caliothrips phaseoli es la especie con más reportes de daño en Argentina.",
   "conditions": "Sequía y altas temperaturas. Las sojas retrasadas pueden albergar más de una generación.",
   "phenology": "Puede haber respuesta al control hasta R5.5.",
   "lookAlikes": ["aranuela-roja-soja"],
@@ -26,6 +26,14 @@
     {
       "title": "Flores (INTA). Manejo de trips y arañuela en cultivo de soja",
       "url": "https://www.engormix.com/agricultura/enfermedad-plagas-soja/manejo-trips-aranuela-cultivo_a30001/"
+    },
+    {
+      "title": "CropLife Latin America – Trips de la soja",
+      "url": "https://www.croplifela.org/diseases/soja-trips"
+    },
+    {
+      "title": "Infocampo – Trips en soja",
+      "url": "https://www.infocampo.com.ar/?p=394026"
     }
   ]
 }

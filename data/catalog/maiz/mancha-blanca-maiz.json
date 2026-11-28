@@ -8,7 +8,7 @@
   "organs": ["hoja-haz"],
   "colors": ["blanco"],
   "symptomTypes": ["manchas"],
-  "description": "Manchas redondeadas en las hojas, con o sin halo.",
+  "description": "Pequeñas manchas blanquecinas, redondeadas a ovaladas, con o sin halo, que empiezan en las hojas inferiores y avanzan rápido hacia las superiores; en ataques severos hay muchas manchas por hoja en todo el lote. En lesiones viejas pueden verse puntos oscuros (picnidios). Se confunde con el \"lunar blanco\": puntuaciones o manchas blancas casi siempre circulares y menores de 1 cm, en pocas cantidades (3 a 6 por planta en plantas de 5 a 8 hojas), de causa no definida. Si el lote tiene muchas manchas con un patrón que decrece desde un borde y las hojas nuevas salen sanas, sospechar deriva de herbicidas de contacto (bipiridilos, PPO).",
   "conditions": "Siembras tardías, horas de mojado foliar y rastrojo en superficie (siembra directa).",
   "phenology": "Desde estadios vegetativos tempranos.",
   "lookAlikes": ["tizon-foliar-maiz", "mancha-gris-maiz"],
@@ -26,6 +26,14 @@
     {
       "title": "Formento (INTA EEA Paraná, 2023). Maíz tardío: nuevos desafíos para viejas enfermedades",
       "url": "https://posgrado.agro.unlp.edu.ar/pluginfile.php/138322/mod_folder/content/0/trabajos%20ma%C3%ADz%202023/2023%20Formento%20-%20MA%C3%8DZ%20TARD%C3%8DO%20~ENFERMEDADES.pdf?forcedownload=1"
+    },
+    {
+      "title": "UNL – Sintomatología foliar en maíz: aclarando dudas (lunar blanco y mancha blanca)",
+      "url": "https://www.unl.edu.ar/noticias/news/view/sintomatolog%C3%ADa_foliar_en_ma%C3%ADz_aclarando_dudas"
+    },
+    {
+      "title": "El Litoral – Informe REM Aapresid de plagas en maíz",
+      "url": "https://www.ellitoral.com/campolitoral/maiz-aapresid-informe-rem-plagas_0_tY8qANfq9R.html"
     }
   ]
 }

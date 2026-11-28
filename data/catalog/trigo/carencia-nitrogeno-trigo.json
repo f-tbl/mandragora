@@ -7,10 +7,14 @@
   "organs": ["hoja-haz", "planta-entera"],
   "colors": ["amarillo", "verde-palido"],
   "symptomTypes": ["amarillamiento"],
-  "description": "Clorosis que aparece primero en las hojas más viejas (inferiores), porque el nitrógeno es móvil dentro de la planta.",
+  "description": "Clorosis que aparece primero en las hojas más viejas (inferiores), porque el nitrógeno es móvil en la planta: la hoja se pone más pálida que las demás, con amarillamiento marcado que empieza en la punta y se funde hacia la base en verde claro; luego puede volverse casi blanca. Las plantas quedan verde pálido, con menos volumen y menos macollos. Es más común con frío y lluvias y en suelos bien drenados. El anegamiento da un cuadro parecido, pero con raíces marrones o sin raíces finas.",
   "conditions": "Suelos con baja disponibilidad de nitrógeno.",
   "phenology": "En cualquier estadío; más visible en macollaje y encañazón.",
-  "lookAlikes": ["carencia-zinc-trigo", "enanismo-amarillo-trigo"],
+  "lookAlikes": [
+    "carencia-zinc-trigo",
+    "enanismo-amarillo-trigo",
+    "pietin-trigo"
+  ],
   "management": {
     "practices": [
       "Confirmar con análisis de suelo o de planta antes de fertilizar"
@@ -20,6 +24,10 @@
     {
       "title": "IPNI – Manual del cultivo de trigo: síntomas de deficiencias nutricionales",
       "url": "https://core.ac.uk/download/516016348.pdf"
+    },
+    {
+      "title": "DPIRD Western Australia – Diagnosing nitrogen deficiency in wheat",
+      "url": "https://www.agric.wa.gov.au/mycrop/diagnosing-nitrogen-deficiency-wheat"
     }
   ]
 }

@@ -6,9 +6,9 @@
   "scientificName": "Blumeria graminis f. sp. tritici",
   "causalAgent": "hongo",
   "organs": ["hoja-enves", "hoja-haz", "tallo", "fruto"],
-  "colors": ["blanco", "gris"],
+  "colors": ["blanco", "gris", "amarillo", "negro"],
   "symptomTypes": ["polvillo", "necrosis"],
-  "description": "Masa pulverulenta blanca o blanca grisácea, fácil de remover, en el envés de vainas y hojas jóvenes. Las hojas muy afectadas se vuelven cloróticas, se necrosan y mueren. También afecta tallos e inflorescencias.",
+  "description": "Colonias algodonosas y pulverulentas, blancas a gris claro, fáciles de remover, sobre todo en el haz de las hojas inferiores y en las vainas; en el envés, debajo de cada colonia, se ven manchas amarillentas. En variedades susceptibles también en tallos y espigas. Con el avance aparecen puntitos oscuros dentro del polvillo, y las hojas muy afectadas amarillean, se necrosan y mueren.",
   "conditions": "Alta disponibilidad de nitrógeno, altas densidades o inicios de primavera con deficiencia hídrica. Germina con 15 a 22 °C y humedad relativa de 84 a 100 %.",
   "phenology": "Generalmente en estadios tempranos, sin progresar a estadios avanzados.",
   "lookAlikes": [],
@@ -19,6 +19,10 @@
     {
       "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
       "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    },
+    {
+      "title": "Crop Protection Network – Powdery Mildew of Wheat",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/powdery-mildew-of-wheat"
     }
   ]
 }

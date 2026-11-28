@@ -5,13 +5,13 @@
   "name": "Mildiu de la soja",
   "scientificName": "Peronospora manshurica",
   "causalAgent": "oomycete",
-  "organs": ["hoja-haz", "hoja-enves"],
-  "colors": ["verde-palido", "amarillo", "gris", "purpura"],
+  "organs": ["hoja-haz", "hoja-enves", "fruto"],
+  "colors": ["verde-palido", "amarillo", "gris", "purpura", "castaño"],
   "symptomTypes": ["manchas", "amarillamiento"],
-  "description": "En el haz, manchas verde pálido a amarillo claro de bordes difusos, que al envejecer se vuelven castaño oscuro. Con tiempo húmedo, en el envés y justo debajo de cada mancha se forma un fieltro grisáceo-púrpura aterciopelado. Las hojas muy afectadas amarillean, se empardecen y caen.",
+  "description": "En el haz de las hojas jóvenes (tercio superior), manchas verde pálido a amarillo claro, irregulares y de bordes difusos, que se agrandan y se vuelven amarillo intenso; las viejas se ponen castañas con borde verde amarillento. En el envés, justo debajo de cada mancha, un vello o fieltro gris a gris violáceo, más visible con humedad o a la mañana temprano. Las hojas muy afectadas amarillean y caen. Las vainas no muestran síntomas por fuera, pero por dentro la semilla puede estar cubierta por una costra blanquecina; la semilla queda chica, blanca opaca y agrietada.",
   "conditions": "Alta humedad y temperaturas de 20 a 22 °C. Se frena por encima de 30 °C o por debajo de 10 °C.",
   "phenology": "Durante todo el ciclo en soja de primera y en los primeros estadios en soja de segunda.",
-  "lookAlikes": ["mosaico-soja"],
+  "lookAlikes": ["mosaico-soja", "pustula-bacteriana-soja"],
   "management": {
     "practices": ["Persiste en rastrojo y semilla: usar semilla sana"]
   },
@@ -19,6 +19,10 @@
     {
       "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
       "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    },
+    {
+      "title": "Crop Protection Network – Downy Mildew of Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/downy-mildew-of-soybean"
     }
   ]
 }

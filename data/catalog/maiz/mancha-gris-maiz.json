@@ -6,9 +6,9 @@
   "scientificName": "Cercospora zeae-maydis",
   "causalAgent": "hongo",
   "organs": ["hoja-haz"],
-  "colors": ["gris", "amarillo"],
+  "colors": ["gris", "castaño", "amarillo"],
   "symptomTypes": ["manchas", "amarillamiento"],
-  "description": "Lesiones de forma rectangular, limitadas por las nervaduras secundarias, lo que permite diagnosticarla. Al unirse, toda la lámina se seca prematuramente. Puede inducir amarillamiento foliar.",
+  "description": "Aparece primero en las hojas inferiores, unas 2 a 3 semanas antes de panojar, como manchas chicas castaño claro. Luego forma lesiones largas (hasta 5 cm), angostas y rectangulares, castaño claro que pasan a gris, limitadas por las nervaduras: los bordes rectos y paralelos permiten diagnosticarla. Al unirse secan la hoja entera; también aparecen en las chalas. Puede inducir amarillamiento foliar.",
   "conditions": "Clima húmedo. Sobrevive en los residuos de cosecha.",
   "phenology": "Etapa vegetativa y reproductiva.",
   "lookAlikes": ["tizon-foliar-maiz"],
@@ -19,6 +19,10 @@
     {
       "title": "Varón de Agudelo et al. Manual de enfermedades y plagas del maíz (Advanta / Alliance Bioversity-CIAT)",
       "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/fdb73c97-4dd3-41a2-8aee-1b6c9c724f30/content"
+    },
+    {
+      "title": "Crop Protection Network – Gray Leaf Spot of Corn",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/gray-leaf-spot-of-corn"
     }
   ]
 }

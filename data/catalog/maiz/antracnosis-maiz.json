@@ -6,12 +6,16 @@
   "scientificName": "Colletotrichum graminicola",
   "causalAgent": "hongo",
   "organs": ["hoja-haz", "tallo", "planta-entera"],
-  "colors": ["negro", "castaño"],
+  "colors": ["negro", "castaño", "purpura"],
   "symptomTypes": ["manchas", "necrosis", "marchitez"],
-  "description": "Manchas irregulares en las hojas y podredumbre de la base del tallo, con manchas negras alrededor que lo pudren y provocan el vuelco. También puede secar la parte superior de la planta (muerte del ápice o top dieback).",
+  "description": "En hojas, sobre todo las inferiores al inicio del cultivo, lesiones ovaladas o fusiformes de hasta 2,5 cm de largo, castañas con borde castaño oscuro o púrpura; al unirse secan sectores de la hoja y sobre el tejido muerto se ven, con lupa, estructuras negras con pelos (setas). En el tallo, hacia fin de ciclo, lesiones en la corteza que empiezan angostas y acuosas y se vuelven negras y brillantes, uniéndose en manchones o estrías negras; por dentro la médula está desintegrada y la planta se quiebra o vuelca. Puede secar la parte de la planta por encima de la espiga 4 a 6 semanas después de la floración (muerte del ápice o top dieback).",
   "conditions": "Aumenta con sequía, en siembras tardías por más inóculo y menos luz. El hongo sobrevive en el rastrojo y varias malezas lo hospedan.",
   "phenology": "Hojas en etapa vegetativa; pudrición de tallo hacia el final del ciclo.",
-  "lookAlikes": ["podredumbre-tallo-fusarium-maiz"],
+  "lookAlikes": [
+    "podredumbre-tallo-fusarium-maiz",
+    "podredumbre-seca-espiga-maiz",
+    "tizon-foliar-maiz"
+  ],
   "management": {
     "practices": [
       "Elegir híbridos resistentes",
@@ -26,6 +30,14 @@
     {
       "title": "González (Fitopatología, FCA-UNR, 2007). Enfermedades del maíz en Argentina",
       "url": "https://www.engormix.com/agricultura/enfermedad-plaga-maiz/enfermedades-maiz_a26835/"
+    },
+    {
+      "title": "Crop Protection Network – Anthracnose Stalk Rot of Corn",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/anthracnose-stalk-rot-of-corn"
+    },
+    {
+      "title": "Crop Protection Network – Anthracnose Leaf Blight of Corn",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/anthracnose-leaf-blight-of-corn"
     }
   ]
 }

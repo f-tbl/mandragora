@@ -5,10 +5,10 @@
   "name": "Cochinilla harinosa de la vid",
   "scientificName": "Planococcus ficus",
   "causalAgent": "insecto",
-  "organs": ["tallo", "fruto", "hoja-haz"],
+  "organs": ["tallo", "fruto", "hoja-haz", "raiz"],
   "colors": ["blanco", "negro"],
   "symptomTypes": ["insectos"],
-  "description": "Insecto pequeño cubierto de una cera blanca de aspecto harinoso, en troncos, brazos, brotes, racimos y hojas. Segrega melaza, sobre la que crece fumagina (hollín negro), y atrae hormigas. La tercera generación se ubica en el raquis y en la base del pedúnculo de los granos.",
+  "description": "Insecto chico (las hembras miden unos 3 mm), ovalado, aplanado y segmentado, cubierto de una cera blanca harinosa con filamentos cortos en el borde; el cuerpo es rosado debajo de la cera. Se esconde bajo la corteza del tronco y los brazos y en las raíces; en primavera y verano sube a brotes, hojas y racimos. Segrega melaza, sobre la que crece fumagina (hollín negro), y atrae hormigas. La tercera generación se ubica en el raquis y en la base del pedúnculo de los granos.",
   "conditions": "Principal especie en los viñedos de Mendoza y San Juan. En invierno se refugia bajo la corteza del tronco.",
   "phenology": "Todo el ciclo; en racimos hacia la maduración.",
   "lookAlikes": [],
@@ -26,6 +26,10 @@
     {
       "title": "Becerra et al. Dinámica poblacional de Planococcus ficus en viñedos de Mendoza (Rev. FCA UNCuyo)",
       "url": "https://www.redalyc.org/pdf/3828/382838552001.pdf"
+    },
+    {
+      "title": "UC IPM – Vine Mealybug",
+      "url": "https://ipm.ucanr.edu/agriculture/grape/vine-mealybug/"
     }
   ]
 }

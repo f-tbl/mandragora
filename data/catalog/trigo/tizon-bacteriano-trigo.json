@@ -6,12 +6,12 @@
   "scientificName": "Pseudomonas syringae pv. syringae",
   "causalAgent": "bacteria",
   "organs": ["hoja-haz"],
-  "colors": ["gris", "blanco"],
+  "colors": ["gris", "blanco", "castaño"],
   "symptomTypes": ["manchas", "necrosis"],
-  "description": "Manchas acuosas en las hojas superiores que se unen y toman un aspecto seco de colores claros. Con tiempo húmedo hay exudados y las hojas se deshilachan.",
+  "description": "En general desde vaina engrosada, en las hojas superiores aparecen manchas chicas acuosas que se agrandan y pasan de verde grisáceo a castaño claro o blanquecino; se unen en estrías o manchones irregulares y la hoja entera puede secarse, mientras espigas y glumas quedan sanas. Los bordes de las lesiones se ven acuosos, sin el halo amarillo de la mancha amarilla. Con tiempo húmedo hay gotitas de exudado y las hojas se deshilachan. Los daños químicos no son acuosos y son uniformes en grandes áreas.",
   "conditions": "Temperaturas frescas de 15 a 25 °C con lloviznas frecuentes, viento y heladas.",
   "phenology": "Espigazón.",
-  "lookAlikes": ["rayado-bacteriano-trigo"],
+  "lookAlikes": ["rayado-bacteriano-trigo", "mancha-amarilla-trigo"],
   "management": {
     "practices": ["Elegir cultivares de buen comportamiento"]
   },
@@ -23,6 +23,14 @@
     {
       "title": "INTA Balcarce (2025). Primer informe sanitario de la Red de Evaluación de Cultivares de Trigo (RET-INASE)",
       "url": "https://repositorio.inta.gob.ar/xmlui/handle/20.500.12123/24190"
+    },
+    {
+      "title": "PNW Handbooks – Wheat: Bacterial Leaf Blight",
+      "url": "https://pnwhandbooks.org/plantdisease/host-disease/wheat-triticum-aestivum-bacterial-leaf-blight"
+    },
+    {
+      "title": "SDSU Extension – Bacterial Leaf Blight Developing in Winter Wheat",
+      "url": "https://extension.sdstate.edu/bacterial-leaf-blight-developing-winter-wheat"
     }
   ]
 }

@@ -6,12 +6,16 @@
   "scientificName": "Parastagonospora nodorum",
   "causalAgent": "hongo",
   "organs": ["hoja-haz", "tallo", "fruto"],
-  "colors": ["castaño", "marron-rojizo", "gris", "amarillo"],
+  "colors": ["castaño", "marron-rojizo", "gris", "amarillo", "purpura"],
   "symptomTypes": ["manchas", "necrosis"],
-  "description": "Afecta hojas, vainas, tallos, glumas y aristas. Empieza con manchas cloróticas en hojas inferiores que se vuelven acuosas y después castañas. Las lesiones son elípticas, castaño rojizas con centro gris o castaño, rodeadas por un margen castaño rojizo y tejido amarillento, con puntos oscuros encima.",
+  "description": "Afecta hojas, vainas, tallos, glumas y aristas. En hojas inferiores empieza con manchas chicas acuosas que se vuelven amarillentas y después castaño rojizas; las maduras tienen forma de lente, centro gris ceniza a castaño y margen castaño rojizo, sin el halo amarillo marcado de la mancha amarilla, con puntitos castaño oscuros (picnidios) difíciles de ver. En las glumas la infección empieza en la punta y se extiende por la espiga como manchas castaño oscuras a púrpuras con zonas grises.",
   "conditions": "Años húmedos, falta de rotación en siembra directa y cultivares susceptibles.",
   "phenology": "En todo el ciclo, más frecuente en estadios avanzados.",
-  "lookAlikes": ["mancha-amarilla-trigo", "septoriosis-trigo"],
+  "lookAlikes": [
+    "mancha-amarilla-trigo",
+    "septoriosis-trigo",
+    "rayado-bacteriano-trigo"
+  ],
   "management": {
     "practices": ["Rotar cultivos", "Elegir cultivares menos susceptibles"]
   },
@@ -19,6 +23,14 @@
     {
       "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
       "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    },
+    {
+      "title": "NDSU Extension – Stagonospora nodorum blotch",
+      "url": "https://www.ndsu.edu/agriculture/extension/publications/fungal-leaf-spot-diseases-wheat-tan-spot-septoria/stagonospora-nodorum"
+    },
+    {
+      "title": "Crop Protection Network – An Overview of Stagonospora Nodorum Leaf and Glume Blotch",
+      "url": "https://cropprotectionnetwork.org/publications/an-overview-of-stagonospora-nodorum-leaf-and-glume-blotch"
     }
   ]
 }

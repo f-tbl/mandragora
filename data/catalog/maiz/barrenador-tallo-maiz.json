@@ -7,8 +7,8 @@
   "causalAgent": "insecto",
   "organs": ["tallo", "fruto"],
   "colors": [],
-  "symptomTypes": ["insectos"],
-  "description": "Las posturas están en el envés de las hojas o en los tallos. Las larvas perforan y hacen galerías en tallos y mazorcas, lo que favorece el ingreso de patógenos. Con los maíces Bt pasó a ser una plaga secundaria o localizada.",
+  "symptomTypes": ["insectos", "marchitez"],
+  "description": "Las posturas son anaranjadas, en el envés de las hojas o en los tallos. Las larvas, con puntuaciones oscuras sobre el cuerpo, primero comen tejido de hoja y después perforan el tallo y hacen galerías. Desde afuera se ven pequeños orificios en tallos y espigas con restos parecidos a aserrín; al abrir el tallo aparecen galerías en varios entrenudos. Los tallos dañados se quiebran o vuelcan y las galerías favorecen el ingreso de patógenos. Con los maíces Bt pasó a ser una plaga secundaria o localizada.",
   "conditions": "Ataca a muchas especies vegetales.",
   "phenology": "De V2 a R1.",
   "lookAlikes": [],
@@ -22,6 +22,14 @@
     {
       "title": "Varón de Agudelo et al. Manual de enfermedades y plagas del maíz (Advanta / Alliance Bioversity-CIAT)",
       "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/fdb73c97-4dd3-41a2-8aee-1b6c9c724f30/content"
+    },
+    {
+      "title": "Serra y Trumper (INTA Manfredi). Relación entre galerías y orificios de Diatraea saccharalis en maíz",
+      "url": "https://agris.fao.org/search/ar/records/67050584b1dfe472e1449308"
+    },
+    {
+      "title": "Engormix – Manejo del barrenador del tallo en maíz",
+      "url": "https://www.engormix.com/agricultura/manejo-fitosanitarios/manejo-barrenador-tallo-maiz_a26576/"
     }
   ]
 }

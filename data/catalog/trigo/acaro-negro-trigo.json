@@ -6,9 +6,9 @@
   "scientificName": "Penthaleus major",
   "causalAgent": "ácaro",
   "organs": ["hoja-haz", "planta-entera"],
-  "colors": [],
-  "symptomTypes": ["insectos"],
-  "description": "Ácaro de alrededor de 1 mm, azul oscuro (a la vista negro) con patas y piezas bucales anaranjadas. No teje tela, de día se oculta en la base de las plantas y se tira al suelo cuando uno se acerca. Solo se nota cuando está en gran número; su daño se parece al de la arañuela roja.",
+  "colors": ["blanco", "gris"],
+  "symptomTypes": ["insectos", "manchas"],
+  "description": "Ácaro de alrededor de 1 mm, azul oscuro (a la vista negro) con patas y piezas bucales anaranjadas; con lupa se ve una placa rojiza a anaranjada sobre el dorso. No teje tela. Raspa la superficie de las hojas y se alimenta de la savia: aparecen pequeñas manchas plateadas que terminan formando manchones. De día se oculta en la base de las plantas o en el suelo y se tira al suelo cuando uno se acerca; conviene buscarlo temprano a la mañana. Prolifera en lotes con estrés hídrico.",
   "conditions": "Lotes con estrés hídrico y sequía.",
   "phenology": "Invierno, en cereales de invierno.",
   "lookAlikes": [],
@@ -26,6 +26,10 @@
     {
       "title": "INTA EEA Marcos Juárez (2024). Sistema de alarma de plagas agrícolas, informe 56 (Balbi y Flores)",
       "url": "https://argentina.gob.ar/sites/default/files/2024/09/inta_crcordoba_eeamarcosjuarez_balbi_e_sistema56.pdf"
+    },
+    {
+      "title": "Agrofy News – Trigo: altas poblaciones de ácaros en lotes con deficiencia hídrica (INTA Marcos Juárez)",
+      "url": "https://news.agrofy.com.ar/noticia/201627/trigo-destacan-presencia-altas-poblaciones-acaros-lotes-deficiencia-hidrica"
     }
   ]
 }

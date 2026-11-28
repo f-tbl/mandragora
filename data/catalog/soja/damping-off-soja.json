@@ -6,9 +6,9 @@
   "scientificName": "Pythium spp., Phytophthora spp., Fusarium spp., Rhizoctonia spp., Phomopsis spp.",
   "causalAgent": "hongos y oomycetes del suelo",
   "organs": ["raiz", "tallo", "planta-entera"],
-  "colors": ["blanco", "purpura"],
+  "colors": ["blanco", "purpura", "castaño", "marron-rojizo"],
   "symptomTypes": ["marchitez", "necrosis"],
-  "description": "Falta de plantas por pudrición de la semilla antes de emerger, o plántulas que mueren después de emerger. Si hay micelio blanco puede ser Phomopsis; si es rosa o púrpura, Fusarium; con alta humedad y micelio en el hipocótile, Pythium.",
+  "description": "Fallas de plantas en manchones, a menudo en bajos mal drenados: semillas podridas y blandas antes de emerger, o plántulas que se marchitan y mueren después. Pythium y Phytophthora: lesiones acuosas en el hipocótile o los cotiledones, tejido blando y castaño, raíces podridas y poco desarrolladas; más con suelos fríos y encharcados. Rhizoctonia: lesiones castaño rojizas y hundidas en el tallo a la altura del suelo, que lo rodean; el tallo queda firme y seco; más con suelos templados y húmedos. Phomopsis: semilla agrietada con moho blanco tizoso y puntitos castaño rojizos en los cotiledones. Si el micelio es rosa o púrpura, Fusarium.",
   "conditions": "Pythium, Phytophthora y Rhizoctonia en campañas frías y muy húmedas; Fusarium en cálidas y húmedas; Phomopsis con condiciones más secas.",
   "phenology": "Emergencia y primeros estadios vegetativos.",
   "lookAlikes": [],
@@ -19,6 +19,18 @@
     {
       "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
       "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    },
+    {
+      "title": "NC State Extension – Soybean Seedling Diseases",
+      "url": "https://content.ces.ncsu.edu/soybean-seedling-diseases"
+    },
+    {
+      "title": "University of Minnesota Extension – Soybean seed and seedling diseases",
+      "url": "https://extension.umn.edu/pest-management/soybean-seed-and-seedling-diseases"
+    },
+    {
+      "title": "Crop Protection Network – Diaporthe Seed Decay of Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/phomopsis-seed-decay-of-soybean"
     }
   ]
 }

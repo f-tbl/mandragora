@@ -6,9 +6,9 @@
   "scientificName": "Tetranychus urticae",
   "causalAgent": "ácaro",
   "organs": ["hoja-enves", "hoja-haz"],
-  "colors": ["verde-palido", "amarillo"],
+  "colors": ["verde-palido", "amarillo", "blanco"],
   "symptomTypes": ["insectos", "manchas", "amarillamiento"],
-  "description": "Ácaros muy pequeños que viven bajo una tela fina en el envés de las hojas. Al principio el daño se ve como manchas más pálidas, que a menudo se confunden con falta de agua. Aparece en manchones y el lote crece desparejo.",
+  "description": "Ácaros casi microscópicos, verdosos, rosados o crema con manchas oscuras en el cuerpo, que viven bajo una tela fina y grisácea en el envés de las hojas. En el haz se ve un punteado fino y pálido; después las hojas amarillean. Al principio el daño se confunde con falta de agua. Aparece en manchones, a menudo en bordes de lote cerca de caminos de tierra, y el lote crece desparejo.",
   "conditions": "Sequía y altas temperaturas. Infestaciones esporádicas según la calidad del suelo y la cercanía a montes; la población baja cuando se instala el tiempo húmedo.",
   "phenology": "Etapa vegetativa y reproductiva, sobre todo en períodos secos.",
   "lookAlikes": ["trips-soja"],
@@ -30,6 +30,10 @@
     {
       "title": "Flores (INTA). Manejo de trips y arañuela en cultivo de soja",
       "url": "https://www.engormix.com/agricultura/enfermedad-plagas-soja/manejo-trips-aranuela-cultivo_a30001/"
+    },
+    {
+      "title": "UC IPM – Spider Mites / Dry Beans",
+      "url": "https://ipm.ucanr.edu/agriculture/dry-beans/spider-mites/"
     }
   ]
 }

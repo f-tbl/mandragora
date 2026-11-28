@@ -7,8 +7,8 @@
   "causalAgent": "hongo",
   "organs": ["fruto", "planta-entera"],
   "colors": ["verde-palido", "negro"],
-  "symptomTypes": ["deformacion"],
-  "description": "Plantas de menor altura y con más macollos. Desde espigazón, las glumas se separan un poco, no aparecen anteras y las espigas quedan más erectas y verde azuladas. Al madurar se oscurecen y en la cosecha los granos se rompen y liberan una masa de esporas con olor a pescado.",
+  "symptomTypes": ["deformacion", "polvillo"],
+  "description": "Plantas algo más bajas y con más macollos. Desde espigazón, las espigas quedan más erectas y finas, verde azuladas o de aspecto grasoso, y tardan más en perder el verde; las glumas se separan como si estuvieran \"rellenas\" y, en variedades con aristas, estas son más cortas o faltan. Dentro de cada espiguilla, en lugar del grano hay una \"bolita\" del tamaño y la forma de un grano, llena de esporas negras, que al romperse (por ejemplo en la cosecha) libera un polvo con fuerte olor a pescado.",
   "conditions": "Se distribuye en todas las subregiones trigueras.",
   "phenology": "Evidente desde espigazón y sobre todo en la cosecha.",
   "lookAlikes": ["carbon-volador-trigo"],
@@ -19,6 +19,10 @@
     {
       "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
       "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    },
+    {
+      "title": "Crop Protection Network – Common Bunt of Wheat",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/common-bunt-of-wheat"
     }
   ]
 }

@@ -5,10 +5,10 @@
   "name": "Peronóspora de la vid",
   "scientificName": "Plasmopara viticola",
   "causalAgent": "oomycete",
-  "organs": ["hoja-haz", "fruto"],
-  "colors": ["amarillo", "verde-palido"],
-  "symptomTypes": ["manchas"],
-  "description": "Afecta todas las partes verdes, sobre todo hojas y racimos. En hojas nuevas se ven \"manchas de aceite\" en la cara superior; en hojas adultas las manchas quedan delimitadas por las nervaduras (\"punto de tapicería\"). Cerca de la madurez puede haber caída parcial o total de hojas e insolación de racimos. En el racimo atacado el raquis queda duro.",
+  "organs": ["hoja-haz", "hoja-enves", "tallo", "fruto"],
+  "colors": ["amarillo", "verde-palido", "blanco", "castaño", "marron-rojizo"],
+  "symptomTypes": ["manchas", "necrosis"],
+  "description": "Afecta todas las partes verdes, sobre todo hojas y racimos. En hojas nuevas se ven \"manchas de aceite\" amarillentas en el haz; en hojas adultas, manchas angulares amarillas a rojizas y castañas, limitadas por las nervaduras (\"punto de tapicería\"). Con humedad, en el envés debajo de las manchas aparece una pelusa blanca algodonosa. Las puntas de los brotes se engrosan, se curvan y se cubren de pelusa blanca. Los racimos jóvenes se ven grisáceos y con pelusa; las bayas más grandes se ponen gris verdosas (blancas) o rojizas (tintas), quedan duras y caen, y el raquis queda duro. Cerca de la madurez puede haber caída de hojas e insolación de racimos.",
   "conditions": "Temperaturas de 12 a 24 °C, humedad relativa superior al 70 % y agua libre.",
   "phenology": "Todo el ciclo; crítica cerca de la cosecha.",
   "lookAlikes": ["oidio-vid"],
@@ -28,6 +28,10 @@
     {
       "title": "INTA AER Caucete vía Diario de Cuyo (2011). INTA alerta a productores por ataques de oídio en vides",
       "url": "https://www.diariodecuyo.com.ar/suplementos/INTA-alerta-a-productores-por-ataques-de-oidio-en-vides-20111210-0156.html"
+    },
+    {
+      "title": "UC IPM – Downy Mildew / Grape",
+      "url": "https://ipm.ucanr.edu/agriculture/grape/downy-mildew/"
     }
   ]
 }

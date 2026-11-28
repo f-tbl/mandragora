@@ -8,7 +8,7 @@
   "organs": ["hoja-haz"],
   "colors": ["verde-palido"],
   "symptomTypes": ["insectos"],
-  "description": "Larvas verde claro o amarillentas que se desplazan arqueando el cuerpo, como si midieran el camino. Comen el tejido de la hoja entre las nervaduras y reducen el área foliar.",
+  "description": "Larvas verde claro con finas rayas blanquecinas a lo largo del dorso, de hasta unos 35 mm, con solo tres pares de patas falsas: se desplazan arqueando el cuerpo, como si midieran el camino. Comen el tejido de la hoja entre las nervaduras y reducen el área foliar; en ataques intensos, junto con la oruga de la alfalfa, defolian y comen brotes y botones florales. Se confunde con la falsa medidora (Chrysodeixis includens), que también tiene tres pares de patas falsas.",
   "conditions": "Con humedad relativa alta suelen aparecer hongos entomopatógenos que bajan bruscamente la población.",
   "phenology": "Etapa vegetativa y reproductiva de la soja.",
   "lookAlikes": [],
@@ -26,6 +26,14 @@
     {
       "title": "Revista Chacra – No tan amistosos (plagas de la soja)",
       "url": "https://www.revistachacra.com.ar/736/500/"
+    },
+    {
+      "title": "INIA – Revista INIA 72 (marzo 2023), orugas en soja",
+      "url": "https://inia.uy/sites/default/files/publications/2024-10/Revista-INIA-72-marzo-2023-15.pdf"
+    },
+    {
+      "title": "Infoagro – Las orugas contraatacan (Rachiplusia nu)",
+      "url": "https://www.infoagro.com/noticias/2013/las_orugas_contraatacan.asp"
     }
   ]
 }

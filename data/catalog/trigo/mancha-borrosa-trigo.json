@@ -5,13 +5,18 @@
   "name": "Mancha borrosa del trigo",
   "scientificName": "Bipolaris sorokiniana",
   "causalAgent": "hongo",
-  "organs": ["hoja-haz", "raiz"],
+  "organs": ["hoja-haz", "raiz", "tallo"],
   "colors": ["castaño", "negro"],
   "symptomTypes": ["manchas"],
-  "description": "Lesiones castaño muy oscuro, pequeñas al inicio, que se alargan a forma ovalada, a veces con halo clorótico, en hojas y vainas. Al envejecer, el centro se vuelve bronceado o tostado, rodeado por un anillo oscuro poco definido. En plántula produce lesiones en raíces.",
+  "description": "Lesiones castaño muy oscuro a negras, pequeñas al inicio, que se alargan a forma ovalada, a veces con halo clorótico, en hojas (más en las inferiores) y vainas; se notan más después de espigazón. Al envejecer, el centro se vuelve castaño claro y queda rodeado por un anillo oscuro poco definido. Al principio se confunde con la mancha amarilla y la mancha de la gluma. El mismo hongo produce podredumbre común de raíz (lesiones castaño oscuras a negras en raíces, entrenudo subcoronal y base del tallo) y manchado del grano.",
   "conditions": "Ambientes templado-cálidos y húmedos.",
   "phenology": "Desde plántula, más frecuente en estadios avanzados.",
-  "lookAlikes": ["mancha-amarilla-trigo"],
+  "lookAlikes": [
+    "mancha-amarilla-trigo",
+    "mancha-gluma-trigo",
+    "podredumbre-raiz-trigo",
+    "escudete-negro-trigo"
+  ],
   "management": {
     "practices": ["Usar semilla sana o curada", "Rotar cultivos"]
   },
@@ -19,6 +24,10 @@
     {
       "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
       "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    },
+    {
+      "title": "University of Nebraska–Lincoln – Common root rot and spot blotch of wheat (G1998)",
+      "url": "https://extensionpubs.unl.edu/publication/g1998/2015/html/view"
     }
   ]
 }

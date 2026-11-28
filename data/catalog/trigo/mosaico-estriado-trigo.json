@@ -6,12 +6,16 @@
   "scientificName": "Wheat streak mosaic virus (WSMV)",
   "causalAgent": "virus transmitido por el ácaro Aceria tosichella",
   "organs": ["hoja-haz", "planta-entera"],
-  "colors": ["amarillo"],
-  "symptomTypes": ["amarillamiento", "necrosis"],
-  "description": "Estrías cloróticas en las hojas, necrosis y muerte de macollos. Reduce el número de granos y los granos quedan chuzos.",
+  "colors": ["amarillo", "verde-palido"],
+  "symptomTypes": ["amarillamiento", "necrosis", "deformacion"],
+  "description": "Estrías verde pálido a amarillas paralelas a las nervaduras, sobre todo en hojas jóvenes, que con el avance dan un mosaico moteado; las hojas viejas pueden quedar amarillo intenso y necrosarse, y mueren macollos. Las plantas infectadas temprano quedan achaparradas, descoloridas y arrosetadas. Con mucho ácaro vector (ácaro del enrulado del trigo) las hojas se enrollan hacia arriba y adentro. Menos granos y granos chuzos. No se distingue con seguridad de otros virus solo por los síntomas.",
   "conditions": "El ácaro vector sobrevive en trigos voluntarios y pasa al maíz.",
   "phenology": "Más dañino con infecciones tempranas.",
-  "lookAlikes": ["enanismo-amarillo-trigo", "pulgon-ruso-trigo"],
+  "lookAlikes": [
+    "enanismo-amarillo-trigo",
+    "pulgon-ruso-trigo",
+    "carencia-zinc-trigo"
+  ],
   "management": {
     "practices": ["Eliminar trigos voluntarios (guachos)"]
   },
@@ -19,6 +23,10 @@
     {
       "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
       "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    },
+    {
+      "title": "UNL CropWatch – Wheat Streak Mosaic Virus",
+      "url": "https://cropwatch.unl.edu/plant-disease/wheat/wheat-streak-mosaic-virus/"
     }
   ]
 }

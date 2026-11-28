@@ -8,10 +8,10 @@
   "organs": ["tallo", "fruto", "planta-entera"],
   "colors": ["blanco", "negro"],
   "symptomTypes": ["marchitez", "necrosis"],
-  "description": "Micelio blanco algodonoso y esclerocios negros sobre los tallos y dentro de ellos. La infección empieza en entrenudos inferiores, ramas o vainas y causa una pudrición húmeda. Las hojas superiores se marchitan y quedan adheridas. El tallo queda blanquecino desde el punto de avance y puede quebrarse. La semilla se arruga o es reemplazada por esclerocios.",
+  "description": "Desde R3, lesiones gris a blanquecinas en los nudos que avanzan hacia arriba y abajo y pueden rodear el tallo. Con humedad se cubren de micelio blanco algodonoso, y dentro de él y del tallo se forman esclerocios negros y duros. Al principio las hojas toman un tono verde grisáceo entre las nervaduras; después se marchitan, se secan del todo y quedan adheridas al tallo. El tallo queda blanquecino desde el punto de avance y puede quebrarse. En las vainas la semilla queda chica, blanca y algodonosa, o es reemplazada por esclerocios.",
   "conditions": "Períodos largos lluviosos, húmedos y nublados, nieblas, rocío o mal drenaje. Las ascosporas se liberan con 5 a 15 °C y suelo húmedo.",
   "phenology": "Más frecuente desde la floración.",
-  "lookAlikes": ["cancro-del-tallo-soja"],
+  "lookAlikes": ["cancro-del-tallo-soja", "tizon-vaina-tallo-soja"],
   "management": {
     "practices": [
       "Desde inicio de floración, vigilar manchones de plantas marchitas",
@@ -22,6 +22,10 @@
     {
       "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
       "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    },
+    {
+      "title": "Crop Protection Network – White Mold of Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/white-mold-of-soybean"
     }
   ]
 }

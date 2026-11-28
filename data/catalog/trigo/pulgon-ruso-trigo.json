@@ -8,7 +8,7 @@
   "organs": ["hoja-haz", "fruto"],
   "colors": ["purpura", "blanco"],
   "symptomTypes": ["insectos", "deformacion", "manchas"],
-  "description": "Colonias en la parte superior de las plantas. La succión produce un enrollamiento longitudinal de las hojas y las toxinas de la saliva causan un estriado púrpura con temperaturas bajas o blanco con temperaturas templadas. Si ataca en hoja bandera, las espigas salen vanas o malformadas, o no llegan a emerger.",
+  "description": "Pulgón chico, verde pálido, alargado en forma de huso y a veces cubierto de cera polvorienta; con lupa se ve un segundo apéndice sobre la cola que le da aspecto de \"doble cola\". Forma colonias en la parte superior de las plantas, dentro de las hojas enrolladas. La succión enrolla las hojas a lo largo y las toxinas de la saliva causan estrías longitudinales blancas con temperaturas templadas o púrpuras con frío. Las plantas muy atacadas quedan achaparradas y aplastadas, con macollos casi horizontales. Si ataca en hoja bandera, las espigas salen vanas o malformadas, o no llegan a emerger.",
   "conditions": "Mayor daño en primaveras secas.",
   "phenology": "Todo el ciclo, sobre todo desde fin de macollaje; después de grano pastoso ya no causa daño.",
   "lookAlikes": ["enanismo-amarillo-trigo"],
@@ -21,6 +21,10 @@
     {
       "title": "Imwinkelried, Fava y Trumper (2004). Pulgones que atacan al cultivo de trigo. INTA EEA Manfredi, Boletín 7",
       "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/53-pulgones_que_atacan_trigo.pdf"
+    },
+    {
+      "title": "UC IPM – Russian Wheat Aphid",
+      "url": "https://ipm.ucanr.edu/agriculture/small-grains/russian-wheat-aphid/"
     }
   ]
 }

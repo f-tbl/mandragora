@@ -5,10 +5,10 @@
   "name": "Excoriosis de la vid",
   "scientificName": "Phomopsis viticola",
   "causalAgent": "hongo",
-  "organs": ["tallo"],
-  "colors": ["blanco", "negro"],
-  "symptomTypes": ["manchas"],
-  "description": "En invierno, los sarmientos afectados toman un color blanquecino con manchas negras, y sobre ellos y otros órganos secos aparecen picnidios (puntos negros).",
+  "organs": ["tallo", "hoja-haz"],
+  "colors": ["blanco", "negro", "castaño", "amarillo"],
+  "symptomTypes": ["manchas", "necrosis"],
+  "description": "En los primeros 3 o 4 entrenudos de la base de los brotes, lesiones chicas, alargadas y oscuras que se vuelven castaño negruzcas, se unen y agrietan la corteza en forma de costra (\"tableta de chocolate\"). En las hojas, puntitos negros con borde amarillo, a menudo sobre las nervaduras; el daño mecánico no tiene ese halo amarillo. En invierno, los sarmientos afectados se ven blanquecinos con abundantes puntos negros (picnidios).",
   "conditions": "Mayor incidencia en viñedos añosos.",
   "phenology": "Visible en sarmientos durante el reposo invernal.",
   "lookAlikes": ["hoja-de-malvon-vid"],
@@ -19,6 +19,14 @@
     {
       "title": "Cragnolini et al. (2009). Excoriosis (Phomopsis viticola) en viñedos de Córdoba. Agriscientia (UNC)",
       "url": "https://revistas.unc.edu.ar/index.php/agris/article/download/2752/2180/9190"
+    },
+    {
+      "title": "Ephytia (INRAE) – Grapevine: Phomopsis, main symptoms",
+      "url": "https://ephytia.inrae.fr/en/C/6978/Grapevine-Main-symptoms"
+    },
+    {
+      "title": "UC IPM – Phomopsis cane and leaf spot of grape",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/phomopsis-cane-and-leaf-spot-of-grape/"
     }
   ]
 }

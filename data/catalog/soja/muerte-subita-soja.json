@@ -8,10 +8,10 @@
   "organs": ["hoja-haz", "raiz", "planta-entera"],
   "colors": ["amarillo", "castaño"],
   "symptomTypes": ["amarillamiento", "necrosis", "marchitez"],
-  "description": "Clorosis entre las nervaduras (internerval) en las hojas, defoliación prematura y muerte de plantas. La muerte prematura de la planta se presenta en R4-R5.",
+  "description": "Los síntomas en hoja aparecen sobre todo desde floración: primero manchas amarillas dispersas entre las nervaduras, que se agrandan y se vuelven castañas (necróticas), mientras la nervadura central y las principales quedan verdes. Los folíolos caen pero los pecíolos quedan adheridos al tallo. Las raíces están podridas; al cortar la raíz principal a lo largo, el tejido leñoso está gris claro a castaño, pero la médula del tallo sigue blanca. Con suelo húmedo puede verse un moho azulado sobre las raíces. Aparece en manchones; la muerte prematura de la planta se presenta en R4-R5.",
   "conditions": "Causado por especies de Fusarium que habitan el suelo; en Argentina predomina F. tucumaniae.",
   "phenology": "Los síntomas foliares suelen aparecer desde la floración, aunque pueden verse en etapas vegetativas.",
-  "lookAlikes": ["cancro-del-tallo-soja"],
+  "lookAlikes": ["cancro-del-tallo-soja", "podredumbre-humeda-tallo-soja"],
   "management": {
     "practices": [
       "Elegir cultivares parcialmente resistentes, que muestran menor incidencia y severidad"
@@ -25,6 +25,10 @@
     {
       "title": "FAUBA – Aislamiento, identificación y daños asociados al síndrome de la muerte súbita en soja en Argentina",
       "url": "https://repositoriosdigitales.mincyt.gob.ar/vufind/Record/FAUBA_840b5270cd50a0a05451e704a9178068"
+    },
+    {
+      "title": "Crop Protection Network – Sudden Death Syndrome of Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/sudden-death-syndrome-of-soybean"
     }
   ]
 }

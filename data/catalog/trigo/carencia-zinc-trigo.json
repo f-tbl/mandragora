@@ -4,13 +4,13 @@
   "type": "carencia",
   "name": "Deficiencia de zinc en trigo",
   "causalAgent": "nutricional",
-  "organs": ["hoja-haz"],
-  "colors": ["amarillo"],
-  "symptomTypes": ["amarillamiento"],
-  "description": "Clorosis entre las nervaduras (internerval) en las hojas jóvenes, porque el zinc es poco móvil en la planta. Se diferencia del nitrógeno, que afecta primero las hojas viejas.",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "gris", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis"],
+  "description": "Plantas achaparradas en manchones, con tallos cortos y finos y hojas verde pálido. En hojas jóvenes a medias aparecen zonas amarillo pálido entre la nervadura central y el borde (a veces de un solo lado), que se extienden hacia la punta y la base; luego mueren y quedan gris pálido o castañas, formando líneas necróticas paralelas. La parte media de la hoja puede colapsar con aspecto quemado. A diferencia del nitrógeno, no empieza por las hojas viejas; a diferencia del mosaico estriado, no tiene estrías amarillo intenso hacia la punta. Más común en suelos alcalinos, encalados o arenosos.",
   "conditions": "Suelos con baja disponibilidad de zinc.",
   "phenology": "En cualquier estadío.",
-  "lookAlikes": ["carencia-nitrogeno-trigo"],
+  "lookAlikes": ["carencia-nitrogeno-trigo", "mosaico-estriado-trigo"],
   "management": {
     "practices": [
       "Confirmar con análisis de suelo o de planta antes de fertilizar"
@@ -20,6 +20,10 @@
     {
       "title": "IPNI – Manual del cultivo de trigo: síntomas de deficiencias nutricionales",
       "url": "https://core.ac.uk/download/516016348.pdf"
+    },
+    {
+      "title": "DPIRD Western Australia – Diagnosing zinc deficiency in wheat",
+      "url": "https://agric.wa.gov.au/mycrop/diagnosing-zinc-deficiency-wheat"
     }
   ]
 }

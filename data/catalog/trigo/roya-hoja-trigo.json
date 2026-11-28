@@ -8,7 +8,7 @@
   "organs": ["hoja-haz", "fruto"],
   "colors": ["naranja", "marron-rojizo", "negro"],
   "symptomTypes": ["pustulas", "polvillo"],
-  "description": "Empieza con clorosis y luego pústulas rojizo-anaranjadas de unos 2 mm, distribuidas al azar (no en bandas) en el haz, que pueden llegar a vainas y espiguillas. Su color es más intenso que el de la roya amarilla. Al final del ciclo aparecen pústulas castaño oscuras a negras en el envés y las vainas.",
+  "description": "Empieza con clorosis y luego pústulas redondas a ovaladas de unos 2 mm, con esporas anaranjado castañas, distribuidas al azar (no en estrías), sobre todo en el haz; rompen la epidermis sin dejar desgarros visibles. Empiezan en las hojas inferiores y suben; pueden llegar a vainas y espiguillas. Su color es más intenso que el de la roya amarilla. Al final del ciclo aparecen pústulas castaño oscuras a negras, que no se desprenden al frotar, en el envés y las vainas.",
   "conditions": "Días luminosos con temperaturas de 15 a 22 °C y al menos 4 h de mojado.",
   "phenology": "En todo el ciclo; distribución generalizada y uniforme en el lote.",
   "lookAlikes": ["roya-amarilla-trigo", "roya-tallo-trigo"],
@@ -27,6 +27,10 @@
     {
       "title": "INTA Pergamino (2023). Trigo y cebada: qué hacer frente a las enfermedades foliares",
       "url": "https://www.argentina.gob.ar/node/402329"
+    },
+    {
+      "title": "Crop Protection Network – Leaf Rust of Wheat",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/leaf-rust-of-wheat"
     }
   ]
 }
