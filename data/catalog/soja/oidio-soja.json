@@ -1,0 +1,38 @@
+{
+  "slug": "oidio-soja",
+  "crops": [
+    "soja"
+  ],
+  "type": "enfermedad",
+  "name": "Oídio de la soja",
+  "scientificName": "Microsphaera diffusa",
+  "causalAgent": "hongo",
+  "organs": [
+    "hoja-haz",
+    "tallo",
+    "fruto"
+  ],
+  "colors": [
+    "blanco",
+    "negro"
+  ],
+  "symptomTypes": [
+    "polvillo",
+    "necrosis"
+  ],
+  "description": "Eflorescencia blanca con aspecto de talco esparcido en forma despareja sobre la hoja. El tejido debajo se vuelve cobrizo, casi negro, y muere. Según el cultivar, los síntomas van desde manchas amarillas hasta defoliación.",
+  "conditions": "Estaciones frescas: favorecido entre 18 y 24 °C; se detiene a 30 °C.",
+  "phenology": "Más común hacia el final del ciclo.",
+  "lookAlikes": [],
+  "management": {
+    "practices": [
+      "Revisar la eflorescencia blanca hacia el final del ciclo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
+      "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    }
+  ]
+}

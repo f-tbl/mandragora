@@ -1,0 +1,39 @@
+{
+  "slug": "enanismo-amarillo-trigo",
+  "crops": [
+    "trigo"
+  ],
+  "type": "enfermedad",
+  "name": "Enanismo amarillo de la cebada en trigo (BYDV)",
+  "scientificName": "Barley yellow dwarf virus (BYDV)",
+  "causalAgent": "virus transmitido por pulgones",
+  "organs": [
+    "hoja-haz",
+    "planta-entera"
+  ],
+  "colors": [
+    "amarillo",
+    "purpura"
+  ],
+  "symptomTypes": [
+    "amarillamiento",
+    "deformacion"
+  ],
+  "description": "Clorosis y enanismo porque los entrenudos no se alargan; las espigas pueden no aparecer. Las hojas se decoloran desde el ápice hacia la base y pueden aparecer coloraciones púrpuras.",
+  "conditions": "Lo transmiten pulgones específicos; no se transmite por semilla.",
+  "phenology": "Más dañino con infecciones tempranas.",
+  "lookAlikes": [
+    "carencia-nitrogeno-trigo"
+  ],
+  "management": {
+    "practices": [
+      "Monitorear y manejar los pulgones vectores"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    }
+  ]
+}

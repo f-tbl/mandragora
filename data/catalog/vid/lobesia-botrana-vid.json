@@ -1,0 +1,36 @@
+{
+  "slug": "lobesia-botrana-vid",
+  "crops": [
+    "vid"
+  ],
+  "type": "plaga",
+  "name": "Polilla de la vid (Lobesia botrana)",
+  "scientificName": "Lobesia botrana",
+  "causalAgent": "insecto",
+  "organs": [
+    "fruto"
+  ],
+  "colors": [],
+  "symptomTypes": [
+    "insectos",
+    "necrosis"
+  ],
+  "description": "La primera generación ataca inflorescencias, botones florales, flores y frutos recién cuajados. En la segunda y tercera, las larvas comen bayas verdes, en envero y en maduración: se ven hilos de seda con excrementos colgando y granos perforados, deshidratados y luego necrosados y vacíos. Favorece las podredumbres del racimo.",
+  "conditions": "En Mendoza tiene tres generaciones marcadas y en algunos años hasta cinco.",
+  "phenology": "Desde la floración hasta la maduración.",
+  "lookAlikes": [
+    "podredumbre-gris-vid"
+  ],
+  "management": {
+    "practices": [
+      "Es plaga cuarentenaria bajo control oficial del SENASA (Res. 729/2010): denunciar su presencia",
+      "Usar productos del registro de emergencia del SENASA para Lobesia"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Mendoza (Navarro et al.). Curvas de degradación de pesticidas usados para el control de Lobesia botrana",
+      "url": "https://www.argentina.gob.ar/sites/default/files/lobesia-viticultura-.pdf"
+    }
+  ]
+}

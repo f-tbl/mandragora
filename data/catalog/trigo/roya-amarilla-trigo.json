@@ -1,0 +1,46 @@
+{
+  "slug": "roya-amarilla-trigo",
+  "crops": [
+    "trigo"
+  ],
+  "type": "enfermedad",
+  "name": "Roya amarilla o estriada del trigo",
+  "scientificName": "Puccinia striiformis f. sp. tritici",
+  "causalAgent": "hongo",
+  "organs": [
+    "hoja-haz",
+    "fruto"
+  ],
+  "colors": [
+    "amarillo",
+    "negro"
+  ],
+  "symptomTypes": [
+    "pustulas",
+    "polvillo"
+  ],
+  "description": "Pústulas amarillentas ordenadas en bandas o estrías entre las nervaduras. En los primeros estadios no forman estrías, sino que aparecen sin orden en la lámina. También en la cara interna de las glumas y en las vainas. Después aparecen pústulas oscuras, también en estrías, sobre el haz.",
+  "conditions": "Humedad y lloviznas con un mínimo de 3 a 6 h de mojado de hojas. Las razas nuevas se adaptan también a temperaturas altas.",
+  "phenology": "Las estrías se ven a partir de encañazón.",
+  "lookAlikes": [
+    "roya-hoja-trigo",
+    "roya-tallo-trigo"
+  ],
+  "management": {
+    "practices": [
+      "Monitorear desde emergencia cada 7 días; aparece inicialmente en manchones",
+      "Elegir variedades por su comportamiento sanitario: la mayoría de las sembradas son susceptibles",
+      "En variedades susceptibles, aplicar antes de la aparición de los primeros síntomas"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    },
+    {
+      "title": "INTA Pergamino (2023). Trigo y cebada: qué hacer frente a las enfermedades foliares",
+      "url": "https://www.argentina.gob.ar/node/402329"
+    }
+  ]
+}

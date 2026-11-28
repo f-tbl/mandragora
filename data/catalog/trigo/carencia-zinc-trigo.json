@@ -1,0 +1,35 @@
+{
+  "slug": "carencia-zinc-trigo",
+  "crops": [
+    "trigo"
+  ],
+  "type": "carencia",
+  "name": "Deficiencia de zinc en trigo",
+  "causalAgent": "nutricional",
+  "organs": [
+    "hoja-haz"
+  ],
+  "colors": [
+    "amarillo"
+  ],
+  "symptomTypes": [
+    "amarillamiento"
+  ],
+  "description": "Clorosis entre las nervaduras (internerval) en las hojas jóvenes, porque el zinc es poco móvil en la planta. Se diferencia del nitrógeno, que afecta primero las hojas viejas.",
+  "conditions": "Suelos con baja disponibilidad de zinc.",
+  "phenology": "En cualquier estadío.",
+  "lookAlikes": [
+    "carencia-nitrogeno-trigo"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar con análisis de suelo o de planta antes de fertilizar"
+    ]
+  },
+  "sources": [
+    {
+      "title": "IPNI – Manual del cultivo de trigo: síntomas de deficiencias nutricionales",
+      "url": "https://core.ac.uk/download/516016348.pdf"
+    }
+  ]
+}

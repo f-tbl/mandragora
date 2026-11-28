@@ -1,0 +1,44 @@
+{
+  "slug": "fusariosis-espiga-trigo",
+  "crops": [
+    "trigo"
+  ],
+  "type": "enfermedad",
+  "name": "Fusariosis de la espiga",
+  "scientificName": "Fusarium graminearum (Gibberella zeae)",
+  "causalAgent": "hongo",
+  "organs": [
+    "fruto"
+  ],
+  "colors": [
+    "blanco",
+    "castaño",
+    "naranja"
+  ],
+  "symptomTypes": [
+    "amarillamiento",
+    "necrosis"
+  ],
+  "description": "Las espiguillas atacadas pierden el verde y se vuelven blanquecinas, en contraste con las sanas. Empieza en la parte central de la espiga y avanza en ambas direcciones; la porción superior puede secarse. Aparecen manchas acuosas marrones en la base de las glumas o en el raquis. Los granos quedan chuzos o arrugados y con micotoxinas (DON).",
+  "conditions": "Condiciones predisponentes durante la floración: lluvias y humedad alta.",
+  "phenology": "Floración y llenado de grano.",
+  "lookAlikes": [
+    "carbon-volador-trigo"
+  ],
+  "management": {
+    "practices": [
+      "Seguir el pronóstico de lluvias durante la floración",
+      "Rotar con cultivos no hospedantes y manejar el rastrojo de maíz y trigo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    },
+    {
+      "title": "INTA Balcarce (2025). Primer informe sanitario de la Red de Evaluación de Cultivares de Trigo (RET-INASE)",
+      "url": "https://repositorio.inta.gob.ar/xmlui/handle/20.500.12123/24190"
+    }
+  ]
+}

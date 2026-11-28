@@ -1,0 +1,42 @@
+{
+  "slug": "pustula-bacteriana-soja",
+  "crops": [
+    "soja"
+  ],
+  "type": "enfermedad",
+  "name": "Pústula bacteriana de la soja",
+  "scientificName": "Xanthomonas axonopodis pv. glycines",
+  "causalAgent": "bacteria",
+  "organs": [
+    "hoja-haz",
+    "hoja-enves"
+  ],
+  "colors": [
+    "verde-palido",
+    "amarillo",
+    "castaño"
+  ],
+  "symptomTypes": [
+    "manchas",
+    "pustulas",
+    "necrosis"
+  ],
+  "description": "Manchas pequeñas, verde pálido o amarillo-marrón, con una elevación en el centro (pústula). La pústula y la ausencia de halo húmedo la diferencian del tizón bacteriano, y se confunde con la roya asiática. En ataques severos las lesiones se unen en áreas necróticas donde el tejido se desprende y queda desgarrado.",
+  "conditions": "Clima cálido (alrededor de 28 °C) con lluvias frecuentes.",
+  "phenology": "En cualquier momento del ciclo.",
+  "lookAlikes": [
+    "roya-asiatica-soja",
+    "tizon-bacteriano-soja"
+  ],
+  "management": {
+    "practices": [
+      "Sobrevive en rastrojo y semilla: usar semilla sana"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
+      "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    }
+  ]
+}

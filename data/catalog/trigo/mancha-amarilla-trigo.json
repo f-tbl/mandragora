@@ -1,0 +1,44 @@
+{
+  "slug": "mancha-amarilla-trigo",
+  "crops": [
+    "trigo"
+  ],
+  "type": "enfermedad",
+  "name": "Mancha amarilla del trigo",
+  "scientificName": "Drechslera tritici-repentis (Pyrenophora tritici-repentis)",
+  "causalAgent": "hongo",
+  "organs": [
+    "hoja-haz"
+  ],
+  "colors": [
+    "amarillo",
+    "castaño"
+  ],
+  "symptomTypes": [
+    "manchas",
+    "amarillamiento"
+  ],
+  "description": "Manchas cloróticas que se vuelven castañas, elípticas o en forma de diamante, con un halo clorótico muy característico. Las infecciones secundarias forman puntos castaño oscuros rodeados de un halo amarillo.",
+  "conditions": "Siembra directa con rastrojo en superficie. Necesita 15 a 25 °C y alta humedad o 48 a 72 h de mojado.",
+  "phenology": "Desde macollaje; se cuenta una lesión cuando mide al menos 2 mm.",
+  "lookAlikes": [
+    "septoriosis-trigo",
+    "mancha-gluma-trigo"
+  ],
+  "management": {
+    "practices": [
+      "Rotar con cultivos no hospedantes: el rastrojo de trigo en pie es la fuente principal",
+      "Elegir cultivares de buen comportamiento"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    },
+    {
+      "title": "INTA Pergamino (2023). Trigo y cebada: qué hacer frente a las enfermedades foliares",
+      "url": "https://www.argentina.gob.ar/node/402329"
+    }
+  ]
+}

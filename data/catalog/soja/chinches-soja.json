@@ -1,0 +1,42 @@
+{
+  "slug": "chinches-soja",
+  "crops": [
+    "soja"
+  ],
+  "type": "plaga",
+  "name": "Chinches fitófagas de la soja",
+  "scientificName": "Nezara viridula, Piezodorus guildinii, Dichelops furcatus, Edessa meditabunda",
+  "causalAgent": "insecto",
+  "organs": [
+    "fruto"
+  ],
+  "colors": [],
+  "symptomTypes": [
+    "insectos"
+  ],
+  "description": "Adultos y ninfas que se alimentan de vainas y granos, con daño directo e irreversible: caída de vainas y semilla dañada. La chinche verde (Nezara viridula) adulta mide unos 12 a 15 mm. Nezara viridula y Piezodorus guildinii son las que más pérdidas causan.",
+  "conditions": "Poblaciones altas en sojas retrasadas.",
+  "phenology": "Llenado de grano; se demostró ganancia de rendimiento controlando incluso después de R6.",
+  "lookAlikes": [],
+  "management": {
+    "practices": [
+      "Monitorear con paño vertical durante el llenado de grano, incluso después de R6",
+      "Volver a monitorear lotes linderos a maíces en cosecha por reinfestación",
+      "La tecnología Intacta no protege contra chinches"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA EEA Marcos Juárez (2025). Sistema de alarma de plagas, informe 63 (Balbi y Flores)",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/04/inta_crcordoba_eeamarcosjuarez_balbi_e_sistema63_0.pdf"
+    },
+    {
+      "title": "CONICET Digital – Chinches fitófagas en soja (Nezara viridula, Piezodorus guildinii)",
+      "url": "https://ri.conicet.gov.ar/bitstream/11336/124780/2/CONICET_Digital_Nro.14e8320a-97e2-49a1-9e3e-6770e3025f9a_A.pdf"
+    },
+    {
+      "title": "Revista Chacra – No tan amistosos (plagas de la soja)",
+      "url": "https://www.revistachacra.com.ar/736/500/"
+    }
+  ]
+}

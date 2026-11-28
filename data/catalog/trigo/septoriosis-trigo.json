@@ -1,0 +1,46 @@
+{
+  "slug": "septoriosis-trigo",
+  "crops": [
+    "trigo"
+  ],
+  "type": "enfermedad",
+  "name": "Septoriosis o mancha de la hoja",
+  "scientificName": "Zymoseptoria tritici (ex Septoria tritici)",
+  "causalAgent": "hongo",
+  "organs": [
+    "hoja-haz"
+  ],
+  "colors": [
+    "amarillo",
+    "verde-palido",
+    "castaño",
+    "negro"
+  ],
+  "symptomTypes": [
+    "manchas",
+    "necrosis"
+  ],
+  "description": "Las primeras lesiones aparecen en las hojas inferiores como manchas pequeñas amarillo verdosas, de aspecto acuoso, que luego se necrosan. Sobre ellas se ven puntos oscuros (picnidios) que con alta humedad liberan un cirro blanco. También puede afectar vainas.",
+  "conditions": "Rastrojo en superficie y lluvias. Endémica en el litoral marítimo bonaerense.",
+  "phenology": "A partir de macollaje.",
+  "lookAlikes": [
+    "mancha-amarilla-trigo",
+    "mancha-gluma-trigo"
+  ],
+  "management": {
+    "practices": [
+      "Rotar cultivos",
+      "Elegir cultivares de buen comportamiento"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    },
+    {
+      "title": "INTA Balcarce (2025). Primer informe sanitario de la Red de Evaluación de Cultivares de Trigo (RET-INASE)",
+      "url": "https://repositorio.inta.gob.ar/xmlui/handle/20.500.12123/24190"
+    }
+  ]
+}

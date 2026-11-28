@@ -1,0 +1,41 @@
+{
+  "slug": "podredumbre-humeda-tallo-soja",
+  "crops": [
+    "soja"
+  ],
+  "type": "enfermedad",
+  "name": "Podredumbre húmeda del tallo",
+  "scientificName": "Sclerotinia sclerotiorum",
+  "causalAgent": "hongo",
+  "organs": [
+    "tallo",
+    "fruto",
+    "planta-entera"
+  ],
+  "colors": [
+    "blanco",
+    "negro"
+  ],
+  "symptomTypes": [
+    "marchitez",
+    "necrosis"
+  ],
+  "description": "Micelio blanco algodonoso y esclerocios negros sobre los tallos y dentro de ellos. La infección empieza en entrenudos inferiores, ramas o vainas y causa una pudrición húmeda. Las hojas superiores se marchitan y quedan adheridas. El tallo queda blanquecino desde el punto de avance y puede quebrarse. La semilla se arruga o es reemplazada por esclerocios.",
+  "conditions": "Períodos largos lluviosos, húmedos y nublados, nieblas, rocío o mal drenaje. Las ascosporas se liberan con 5 a 15 °C y suelo húmedo.",
+  "phenology": "Más frecuente desde la floración.",
+  "lookAlikes": [
+    "cancro-del-tallo-soja"
+  ],
+  "management": {
+    "practices": [
+      "Desde inicio de floración, vigilar manchones de plantas marchitas",
+      "Revisar el tercio inferior de la planta en busca de micelio blanco y esclerocios"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
+      "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "barrenador-tallo-maiz",
+  "crops": [
+    "maiz"
+  ],
+  "type": "plaga",
+  "name": "Barrenador del tallo",
+  "scientificName": "Diatraea saccharalis",
+  "causalAgent": "insecto",
+  "organs": [
+    "tallo",
+    "fruto"
+  ],
+  "colors": [],
+  "symptomTypes": [
+    "insectos"
+  ],
+  "description": "Las posturas están en el envés de las hojas o en los tallos. Las larvas perforan y hacen galerías en tallos y mazorcas, lo que favorece el ingreso de patógenos. Con los maíces Bt pasó a ser una plaga secundaria o localizada.",
+  "conditions": "Ataca a muchas especies vegetales.",
+  "phenology": "De V2 a R1.",
+  "lookAlikes": [],
+  "management": {
+    "practices": [
+      "Monitorear 10 sitios de 5 plantas cada uno",
+      "Controlar malezas y destruir residuos de cosecha"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Varón de Agudelo et al. Manual de enfermedades y plagas del maíz (Advanta / Alliance Bioversity-CIAT)",
+      "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/fdb73c97-4dd3-41a2-8aee-1b6c9c724f30/content"
+    }
+  ]
+}
