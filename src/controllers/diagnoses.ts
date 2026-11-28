@@ -1,12 +1,17 @@
 import { ObjectId } from "mongodb";
 import type { Crop } from "@/config/crops";
 import { PHENOLOGY, values } from "@/config/form-options";
-import { DiagnosisModelError, runDiagnosisModel } from "@/lib/ai/diagnose";
+import { DiagnosisModelError, runStructured } from "@/lib/ai/diagnose";
 import {
-  buildAnswerMessages,
   buildDiagnosisPrompt,
+  buildExtractionPrompt,
+  buildManagementPrompt,
+  type CaseInput,
+  catalogForCrop,
   type PromptPhoto,
+  productsForEntry,
 } from "@/lib/ai/prompt";
+import { buildShortlist } from "@/lib/ai/shortlist";
 import { readPhoto, savePhoto } from "@/lib/db/gridfs";
 import { limitsEnv } from "@/lib/env";
 import type { Session } from "@/models/auth";
@@ -25,11 +30,21 @@ import {
   type DiagnosisForm,
   type DiagnosisOutput,
   type DiagnosisResult,
+  type DiagnosisRound,
+  diagnosisOutputSchema,
+  type Extraction,
+  extractionSchema,
   type FinalOutput,
+  MAX_ROUNDS,
+  type ManagementOutput,
+  managementOutputSchema,
   pendingRoundOf,
+  type ResultCandidate,
   type ResultProduct,
   type RoundAnswers,
   toPublicDiagnosis,
+  type UsageEntry,
+  type UsageStep,
 } from "@/models/diagnosis";
 import type { ProductDoc } from "@/models/product";
 
@@ -38,9 +53,11 @@ export const DISCLAIMER =
 
 export const STEPS = {
   upload: "Subiendo fotos",
-  validate: "Validando imagen",
-  catalog: "Comparando con el catálogo",
-  generate: "Generando diagnóstico",
+  extract: "Analizando fotos y síntomas",
+  catalog: "Buscando en el catálogo",
+  diagnose: "Diagnosticando",
+  fullCatalog: "Revisando el catálogo completo",
+  management: "Redactando el manejo",
 } as const;
 
 const MAX_CANDIDATES = 3;
@@ -71,26 +88,22 @@ export function usableProducts(all: ProductDoc[], now: Date): ProductDoc[] {
 }
 
 /**
- * Turns Claude's answer into the stored result. Claude only returns ids: every id
- * it wasn't given is dropped, and names, doses and sources come from Mongo, so
- * nothing the model writes can become a product or a dose (AGENTS rule 1-2).
- * Returns null when no candidate survives, which means "No identificado".
+ * Claude's candidates, keeping only ids it was given (AGENTS rule 2). Names come
+ * from Mongo. Returns null when none survives, which means "No identificado".
  */
-export function buildResult(args: {
+export function buildCandidates(args: {
   output: FinalOutput;
-  crop: Crop;
   catalog: CatalogEntryDoc[];
   allowedCatalogIds: Set<string>;
-  products: ProductDoc[];
-  allowedProductIds: Set<string>;
-}): DiagnosisResult | null {
+}): ResultCandidate[] | null {
   const entryById = new Map(args.catalog.map((e) => [e._id.toHexString(), e]));
   const seen = new Set<string>();
-
   const candidates = args.output.candidates
     .filter((c) => {
       const ok =
-        args.allowedCatalogIds.has(c.catalogId) && !seen.has(c.catalogId);
+        args.allowedCatalogIds.has(c.catalogId) &&
+        entryById.has(c.catalogId) &&
+        !seen.has(c.catalogId);
       seen.add(c.catalogId);
       return ok;
     })
@@ -110,27 +123,39 @@ export function buildResult(args: {
         technical: c.technical,
       };
     });
+  return candidates.length ? candidates : null;
+}
 
-  const top = candidates[0];
-  if (!top) return null;
-
+/**
+ * Management of the top candidate. Claude only returns product ids: every id it
+ * wasn't given is dropped, and names, doses and sources come from Mongo, so
+ * nothing the model writes can become a product or a dose (AGENTS rule 1). With
+ * no Claude output (stage D failed), it falls back to the catalog's practices and
+ * every product assigned to the entry.
+ */
+export function buildManagement(args: {
+  output: ManagementOutput | null;
+  crop: Crop;
+  entry: CatalogEntryDoc;
+  products: ProductDoc[];
+}): DiagnosisResult["management"] {
+  const topId = args.entry._id.toHexString();
   const productById = new Map(
     args.products.map((p) => [p._id.toHexString(), p]),
   );
-  const chosen = new Set<string>();
+  const chosen =
+    args.output?.products ??
+    args.products.map((p) => ({ productId: p._id.toHexString(), note: null }));
+  const seen = new Set<string>();
   const resultProducts: ResultProduct[] = [];
-  for (const { productId, note } of args.output.management.products) {
-    if (!args.allowedProductIds.has(productId) || chosen.has(productId))
-      continue;
+  for (const { productId, note } of chosen) {
     const p = productById.get(productId);
-    // The dose shown is the one registered for this crop and the top problem; if
-    // the product isn't registered for it, it's not shown at all.
+    // The dose shown is the one registered for this crop and the top problem.
     const use = p?.uses.find(
-      (u) =>
-        u.crop === args.crop && u.catalogId.toHexString() === top.catalogId,
+      (u) => u.crop === args.crop && u.catalogId.toHexString() === topId,
     );
-    if (!p || !use) continue;
-    chosen.add(productId);
+    if (!p || !use || seen.has(productId)) continue;
+    seen.add(productId);
     resultProducts.push({
       productId,
       commercialName: p.commercialName,
@@ -144,14 +169,10 @@ export function buildResult(args: {
       sources: p.verification.sources,
     });
   }
-
-  return {
-    candidates,
-    management: {
-      practices: args.output.management.practices,
-      products: resultProducts,
-    },
-  };
+  const practices = args.output?.practices.length
+    ? args.output.practices
+    : args.entry.management.practices;
+  return { practices, products: resultProducts };
 }
 
 const NOT_IDENTIFIED = {
@@ -159,13 +180,6 @@ const NOT_IDENTIFIED = {
   message:
     "No encontramos un problema del catálogo que coincida con lo observado. Consulta a un ingeniero agrónomo.",
 };
-
-async function toPromptPhoto(file: File): Promise<PromptPhoto> {
-  return {
-    mediaType: file.type as PromptPhoto["mediaType"],
-    base64: Buffer.from(await file.arrayBuffer()).toString("base64"),
-  };
-}
 
 async function storedPromptPhoto(id: ObjectId): Promise<PromptPhoto> {
   const photo = await readPhoto(id);
@@ -176,12 +190,47 @@ async function storedPromptPhoto(id: ObjectId): Promise<PromptPhoto> {
   };
 }
 
+const readPhotos = (ids: ObjectId[]) => Promise.all(ids.map(storedPromptPhoto));
+
 const savePhotos = (files: File[]) =>
   Promise.all(
     files.map(async (f) =>
       savePhoto(Buffer.from(await f.arrayBuffer()), f.type),
     ),
   );
+
+/** The whole case so far, with photos read back from GridFS. */
+async function caseOf(doc: DiagnosisDoc): Promise<CaseInput> {
+  const later = new Set(
+    doc.rounds.flatMap((r) => r.answers?.photoIds ?? []).map(String),
+  );
+  const answered = doc.rounds.flatMap((r) =>
+    r.answers && r.output.status === "needs_info"
+      ? [{ asked: r.output, answers: r.answers }]
+      : [],
+  );
+  const [photos, rounds] = await Promise.all([
+    readPhotos(doc.photoIds.filter((id) => !later.has(String(id)))),
+    Promise.all(
+      answered.map(async ({ asked, answers }) => ({
+        asked,
+        answers: {
+          form: answers.form,
+          questions: answers.questions,
+          freeText: answers.freeText ?? undefined,
+          photos: await readPhotos(answers.photoIds),
+        },
+      })),
+    ),
+  ]);
+  return {
+    crop: doc.crop,
+    form: doc.form,
+    freeText: doc.freeText ?? undefined,
+    photos,
+    rounds,
+  };
+}
 
 const PHENOLOGY_ERROR: DiagnosisEvent = {
   type: "error",
@@ -195,24 +244,20 @@ async function loadCatalog(crop: Crop, now: Date) {
     (await catalogEntries()).find({ reviewed: true, crops: crop }).toArray(),
     (await products()).find({ "uses.crop": crop }).toArray(),
   ]);
-  return { catalog, usable: usableProducts(productList, now) };
+  return {
+    entries: catalogForCrop(catalog, crop),
+    usable: usableProducts(productList, now),
+  };
 }
 
-/** Maps Claude's answer to the fields stored on the diagnosis. */
+/** Maps the round's outcome to the fields stored on the diagnosis. */
 export function outcomeUpdate(
   output: DiagnosisOutput,
-  ctx: {
-    crop: Crop;
-    catalog: CatalogEntryDoc[];
-    usable: ProductDoc[];
-    catalogIds: Set<string>;
-    productIds: Set<string>;
-  },
+  crop: Crop,
+  result: DiagnosisResult | null,
 ): Partial<DiagnosisDoc> {
   if (output.status === "needs_info") return { status: "pending" };
-  if (output.status === "rejected") {
-    if (output.reason === "no_identificado")
-      return { status: "rejected", rejection: NOT_IDENTIFIED };
+  if (output.status === "rejected" && output.reason !== "no_identificado") {
     return {
       status: "rejected",
       rejection: {
@@ -222,23 +267,30 @@ export function outcomeUpdate(
         detectedCrop:
           output.reason === "cultivo_distinto" &&
           output.detectedCrop &&
-          output.detectedCrop !== ctx.crop
+          output.detectedCrop !== crop
             ? output.detectedCrop
             : undefined,
       },
     };
   }
-  const result = buildResult({
-    output,
-    crop: ctx.crop,
-    catalog: ctx.catalog,
-    allowedCatalogIds: ctx.catalogIds,
-    products: ctx.usable,
-    allowedProductIds: ctx.productIds,
-  });
-  return result
+  // fuera_de_lista can't reach here: the safety net retries without that option.
+  return output.status === "final" && result
     ? { status: "final", result }
     : { status: "rejected", rejection: NOT_IDENTIFIED };
+}
+
+/** Stage A can end the diagnosis early: there's nothing to compare with the catalog. */
+export function photoCheckRejection(
+  extraction: Extraction,
+): DiagnosisOutput | null {
+  const { status, message, detectedCrop } = extraction.photoCheck;
+  if (status !== "no_es_planta" && status !== "cultivo_distinto") return null;
+  return {
+    status: "rejected",
+    reason: status,
+    message,
+    detectedCrop: status === "cultivo_distinto" ? detectedCrop : null,
+  };
 }
 
 const MODEL_ERROR: DiagnosisEvent = {
@@ -247,66 +299,170 @@ const MODEL_ERROR: DiagnosisEvent = {
     "No pudimos generar el diagnóstico. Inténtalo de nuevo en unos minutos.",
 };
 
-/** Calls Claude, stores the round and its usage, and yields the outcome. Returns false if Claude failed. */
-async function* runRound(args: {
-  doc: DiagnosisDoc;
-  prompt: ReturnType<typeof buildDiagnosisPrompt>;
-  ctx: Awaited<ReturnType<typeof loadCatalog>>;
-  lastRound: boolean;
-}): AsyncGenerator<DiagnosisEvent, boolean> {
+/**
+ * One round of the pipeline (SPEC §3.3): extraction → shortlist → diagnosis
+ * (with the safety net) → management. Stores the round and the usage of every
+ * call, and yields the outcome. Returns false if Claude failed.
+ */
+async function* runRound(
+  doc: DiagnosisDoc,
+  now: Date,
+): AsyncGenerator<DiagnosisEvent, boolean> {
   const col = await diagnoses();
-  yield { type: "step", step: STEPS.generate };
-  let run: Awaited<ReturnType<typeof runDiagnosisModel>>;
-  try {
-    run = await runDiagnosisModel({
-      ...args.prompt,
-      lastRound: args.lastRound,
-    });
-  } catch (err) {
-    console.error(
-      "diagnosis model call failed",
-      args.doc._id.toHexString(),
-      err,
-    );
-    if (err instanceof DiagnosisModelError && err.usage) {
-      await col.updateOne(
-        { _id: args.doc._id },
-        { $push: { usage: err.usage } },
-      );
+  const round = doc.rounds.length + 1;
+  const usage: UsageEntry[] = [];
+  const call = async <T>(
+    step: UsageStep,
+    run: () => Promise<{ output: T; usage: UsageEntry }>,
+  ): Promise<T> => {
+    try {
+      const r = await run();
+      usage.push({ ...r.usage, step });
+      return r.output;
+    } catch (err) {
+      if (err instanceof DiagnosisModelError && err.usage)
+        usage.push({ ...err.usage, step });
+      throw err;
     }
+  };
+
+  let stored: DiagnosisRound;
+  let result: DiagnosisResult | null = null;
+  try {
+    yield { type: "step", step: STEPS.extract };
+    const [c, ctx] = await Promise.all([
+      caseOf(doc),
+      loadCatalog(doc.crop, now),
+    ]);
+    const extraction = await call("extraction", () =>
+      runStructured(extractionSchema, buildExtractionPrompt(c)),
+    );
+
+    const early = photoCheckRejection(extraction);
+    if (early) {
+      stored = { extraction, output: early };
+    } else {
+      yield { type: "step", step: STEPS.catalog };
+      const shortlist = buildShortlist({
+        entries: ctx.entries,
+        extraction,
+        forms: [doc.form, ...doc.rounds.flatMap((r) => r.answers?.form ?? [])],
+        previous: doc.rounds.at(-1)?.shortlist ?? [],
+      });
+
+      const diagnose = (scope: "shortlist" | "full") => {
+        const entries =
+          scope === "full"
+            ? ctx.entries
+            : ctx.entries.filter((e) =>
+                shortlist.ids.includes(e._id.toHexString()),
+              );
+        const prompt = buildDiagnosisPrompt({
+          case: c,
+          extraction,
+          entries,
+          allEntries: ctx.entries,
+          scope,
+          round,
+        });
+        const schema = diagnosisOutputSchema({
+          canAsk: round < MAX_ROUNDS,
+          canEscape: scope === "shortlist",
+        });
+        return call(scope === "full" ? "diagnosis_full" : "diagnosis", () =>
+          runStructured(schema, prompt),
+        ).then((o) => ({ output: o.outcome, catalogIds: prompt.catalogIds }));
+      };
+
+      yield { type: "step", step: STEPS.diagnose };
+      let scope = shortlist.scope;
+      let diag = await diagnose(scope);
+      if (diag.output.status === "fuera_de_lista") {
+        yield { type: "step", step: STEPS.fullCatalog };
+        scope = "full";
+        diag = await diagnose(scope);
+      }
+      stored = {
+        extraction,
+        shortlist: shortlist.ids,
+        catalogScope: scope,
+        output: diag.output,
+      };
+
+      const candidates =
+        diag.output.status === "final" &&
+        buildCandidates({
+          output: diag.output,
+          catalog: ctx.entries,
+          allowedCatalogIds: diag.catalogIds,
+        });
+      if (candidates) {
+        yield { type: "step", step: STEPS.management };
+        const top = candidates[0];
+        const entry = ctx.entries.find(
+          (e) => e._id.toHexString() === top.catalogId,
+        ) as CatalogEntryDoc;
+        const assigned = productsForEntry(ctx.usable, doc.crop, top.catalogId);
+        const prompt = buildManagementPrompt({
+          case: c,
+          extraction,
+          entry,
+          others: candidates.slice(1).map((x) => x.name),
+          products: assigned,
+        });
+        let management: ManagementOutput | null = null;
+        try {
+          management = await call("management", () =>
+            runStructured(managementOutputSchema, prompt),
+          );
+        } catch (err) {
+          // The diagnosis stands: management falls back to the catalog (SPEC §3.3).
+          console.error("management call failed", doc._id.toHexString(), err);
+        }
+        result = {
+          candidates,
+          management: buildManagement({
+            output: management && {
+              ...management,
+              products: management.products.filter((p) =>
+                prompt.productIds.has(p.productId),
+              ),
+            },
+            crop: doc.crop,
+            entry,
+            products: assigned,
+          }),
+        };
+      }
+    }
+  } catch (err) {
+    console.error("diagnosis round failed", doc._id.toHexString(), err);
+    if (usage.length)
+      await col.updateOne(
+        { _id: doc._id },
+        { $push: { usage: { $each: usage } } },
+      );
     yield MODEL_ERROR;
     return false;
   }
 
-  const update = outcomeUpdate(run.output, {
-    crop: args.doc.crop,
-    ...args.ctx,
-    catalogIds: args.prompt.catalogIds,
-    productIds: args.prompt.productIds,
-  });
-  const round = { output: run.output };
+  const update = outcomeUpdate(stored.output, doc.crop, result);
   await col.updateOne(
-    { _id: args.doc._id },
-    {
-      $set: update,
-      $push: { rounds: round, usage: run.usage },
-    },
+    { _id: doc._id },
+    { $set: update, $push: { rounds: stored, usage: { $each: usage } } },
   );
   yield {
     type: "result",
     diagnosis: toPublicDiagnosis({
-      ...args.doc,
+      ...doc,
       ...update,
-      rounds: [...args.doc.rounds, round],
+      rounds: [...doc.rounds, stored],
     }),
   };
   return true;
 }
 
-/**
- * Starts a new diagnosis, yielding progress steps and then the result. Claude may
- * answer needs_info here (round 1); answerRound is the last round (SPEC §3.4).
- */
+/** Starts a new diagnosis, yielding progress steps and then the first round's outcome. */
 export async function* createDiagnosis(
   session: Session,
   input: CreateDiagnosisInput,
@@ -354,24 +510,10 @@ export async function* createDiagnosis(
   // Inserted before calling Claude so concurrent requests count toward the daily limit.
   await col.insertOne(doc);
 
-  yield { type: "step", step: STEPS.validate };
-  const photos = await Promise.all(input.photos.map(toPromptPhoto));
-
-  yield { type: "step", step: STEPS.catalog };
-  const ctx = await loadCatalog(input.crop, now);
-  const prompt = buildDiagnosisPrompt({
-    crop: input.crop,
-    catalog: ctx.catalog,
-    products: ctx.usable,
-    form: input.form,
-    freeText: input.freeText,
-    photos,
-  });
-
-  yield* runRound({ doc, prompt, ctx, lastRound: false });
+  yield* runRound(doc, now);
 }
 
-/** Round 2: replays round 1 with the user's answers. Claude must answer final or rejected. */
+/** Answers the pending round and runs the next one with the whole case (SPEC §3.4). */
 export async function* answerRound(
   session: Session,
   input: AnswerRoundInput,
@@ -384,8 +526,7 @@ export async function* answerRound(
       : { _id: new ObjectId(input.id), role: session.role };
   const doc = await col.findOne(filter);
   const asked = doc && pendingRoundOf(doc);
-  const first = doc?.rounds[0]?.output;
-  if (!doc || !asked || first?.status !== "needs_info") {
+  if (!doc || !asked) {
     yield {
       type: "error",
       error: "Este diagnóstico ya no espera respuestas.",
@@ -408,15 +549,16 @@ export async function* answerRound(
     freeText: input.freeText,
     photoIds: newPhotoIds,
   };
+  const last = doc.rounds.length - 1;
   // Claim the round before calling Claude, so a double submit can't run it twice.
   const claimed = await col.updateOne(
     {
       _id: doc._id,
-      "rounds.0.answers": { $exists: false },
-      rounds: { $size: 1 },
+      [`rounds.${last}.answers`]: { $exists: false },
+      rounds: { $size: doc.rounds.length },
     },
     {
-      $set: { "rounds.0.answers": answers },
+      $set: { [`rounds.${last}.answers`]: answers },
       $push: { photoIds: { $each: newPhotoIds } },
     },
   );
@@ -427,46 +569,16 @@ export async function* answerRound(
   const answeredDoc: DiagnosisDoc = {
     ...doc,
     photoIds: [...doc.photoIds, ...newPhotoIds],
-    rounds: [{ output: first, answers }],
+    rounds: doc.rounds.map((r, i) => (i === last ? { ...r, answers } : r)),
   };
 
-  yield { type: "step", step: STEPS.catalog };
-  const [ctx, firstPhotos, photos] = await Promise.all([
-    loadCatalog(doc.crop, now),
-    Promise.all(doc.photoIds.map(storedPromptPhoto)),
-    Promise.all(input.photos.map(toPromptPhoto)),
-  ]);
-  const prompt = buildDiagnosisPrompt({
-    crop: doc.crop,
-    catalog: ctx.catalog,
-    products: ctx.usable,
-    form: doc.form,
-    freeText: doc.freeText ?? undefined,
-    photos: firstPhotos,
-  });
-  prompt.messages.push(
-    ...buildAnswerMessages({
-      crop: doc.crop,
-      asked: first,
-      form: input.form,
-      questions: answers.questions,
-      freeText: input.freeText,
-      photos,
-    }),
-  );
-
-  const ok = yield* runRound({
-    doc: answeredDoc,
-    prompt,
-    ctx,
-    lastRound: true,
-  });
+  const ok = yield* runRound(answeredDoc, now);
   if (!ok) {
     // Release the round so the user can retry; the photos stay in GridFS unreferenced.
     await col.updateOne(
       { _id: doc._id },
       {
-        $unset: { "rounds.0.answers": "" },
+        $unset: { [`rounds.${last}.answers`]: "" },
         $pullAll: { photoIds: newPhotoIds },
       },
     );

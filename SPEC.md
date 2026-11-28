@@ -64,29 +64,40 @@ La carga es una conversación, no un formulario: arriba se elige el cultivo, aba
 - Límite diario `MAX_DIAGNOSES_PER_DAY`, **global** (suma todos los usuarios): al superarlo, la Server Action devuelve un error con un mensaje claro y no llama a Claude.
 - Las fotos se guardan en **MongoDB GridFS**.
 
-### 3.3 Análisis con IA
-Contexto que recibe Claude:
-1. Las entradas del catálogo con `reviewed: true` del cultivo elegido.
-2. Los productos aplicables: catálogo interno más los productos del usuario (§5).
-3. Ejemplos few-shot en texto: hasta 5 casos del mismo cultivo corregidos por el admin (§7.3).
-4. El resumen de casos cercanos (§6), si hay ubicación.
-5. Las fotos, el formulario y el texto libre.
+### 3.3 Análisis con IA (pipeline por etapas)
+Cada ronda pasa por tres etapas, y al terminar se suma una cuarta. Todas las llamadas reciben el **caso completo**: todas las fotos (las iniciales y las que se sumaron en cada ronda), el formulario, el texto libre y las preguntas y respuestas de las rondas anteriores.
 
-Claude responde con **structured output** (schema Zod) en uno de tres estados:
+```
+ronda n:  [A. Extracción] → [B. Preselección] → [C. Diagnóstico] ─needs_info→ usuario responde → ronda n+1
+                                                     │ fuera_de_lista → C otra vez con el catálogo completo
+                                                     └ final → [D. Manejo]
+```
+
+**A. Extracción (Claude, sin catálogo).** Describe lo que se observa sin hipótesis previas: no ve el catálogo para no describir lo que espera encontrar. Devuelve:
+- `photoCheck`: `ok` | `sin_fotos` | `no_es_planta` | `cultivo_distinto` (con `detectedCrop`). Con `no_es_planta` o `cultivo_distinto` el diagnóstico termina como `rejected` y no se hacen las demás llamadas.
+- `findings[]`: un hallazgo por síntoma, con `organ`, `symptomType` y `colors` en los **valores cerrados** de `src/config/form-options.ts` (los mismos que usa el catálogo), una descripción libre, la confianza (`alta` | `media` | `baja`) y el origen (`foto` | `usuario`).
+- `organisms` (insectos, larvas, ácaros, telas visibles), `notVisible` (lo que no se puede evaluar, ej. "no se ve el envés") y un `summary` neutro.
+
+**B. Preselección (código, sin IA, `src/lib/ai/shortlist.ts`).** Ordena las entradas `reviewed: true` del cultivo por puntaje: coincidencia de órgano y tipo de síntoma pesa 2, de color pesa 1, y cada coincidencia se pondera por la confianza del hallazgo (alta 1, media 0,6, baja 0,3; lo cargado en el formulario cuenta como 0,8). Pasan las **10** mejores con puntaje > 0, más los `lookAlikes` de las 5 primeras, más la preselección de la ronda anterior (la lista nunca pierde candidatos entre rondas). Es un ranking pensado para no perder la entrada correcta, no un filtro estricto. Si el cultivo tiene 10 entradas o menos, o nada suma puntaje, pasa el catálogo completo.
+
+**C. Diagnóstico (Claude).** Recibe el caso, la extracción y las entradas preseleccionadas con su descripción completa. Responde con **structured output** en uno de estos estados:
 
 | `status` | Significado |
 |---|---|
 | `rejected` | La foto no es una planta, el cultivo no coincide con el elegido ("parece maíz, no soja"), o nada del catálogo coincide ("No identificado"). Devuelve el motivo. Con `cultivo_distinto` devuelve además `detectedCrop` (uno de los 4 o `null`), y el chat ofrece "Cambiar a <cultivo>", que reenvía lo cargado con ese cultivo como un diagnóstico nuevo. |
 | `needs_info` | La información adicional cambiaría el diagnóstico. Devuelve `askFields` (campos del formulario guiado que faltan, ej. `phenology`; las opciones salen de `src/config/form-options.ts`, no de la IA), hasta 3 `questions` libres con opciones sugeridas y/o `photoRequests` (ej. "foto del envés de la hoja"). |
-| `final` | Diagnóstico terminado (§3.5). |
+| `fuera_de_lista` | Ninguna entrada preseleccionada coincide, pero podría haber otra en el catálogo. **Red de seguridad:** se repite C una vez con el catálogo completo del cultivo, ya sin esta opción. |
+| `final` | Diagnóstico terminado: de 1 a 3 candidatos (§3.5). |
 
-- **Progreso:** la Server Action devuelve un async generator que emite los pasos a medida que pasan: *Subiendo fotos → Validando imagen → Comparando con el catálogo → Buscando casos cercanos → Generando diagnóstico*. Al final llega el resultado estructurado completo (`{type: "result"}`) o un error (`{type: "error"}`). Si Claude devolvió `needs_info`, el diagnóstico queda `pending` y el resultado trae `pendingRound` (preguntas, campos y fotos pedidas) para que el chat las muestre.
+**D. Manejo (Claude, solo con `final`).** Recibe el caso resumido, la entrada ganadora completa (prácticas, condiciones), los otros candidatos y **solo los productos con un uso registrado para esa entrada y ese cultivo**. Redacta el procedimiento (prácticas ordenadas: monitoreo, umbral, momento de aplicación) y elige productos por `productId` con una nota opcional. Si la llamada falla, el resultado sale igual con las prácticas del catálogo y todos los productos asignados, sin notas.
+
+- **Progreso:** la Server Action devuelve un async generator que emite los pasos a medida que pasan: *Subiendo fotos → Analizando fotos y síntomas → Buscando en el catálogo → Diagnosticando (→ Revisando el catálogo completo) → Redactando el manejo*. Al final llega el resultado estructurado completo (`{type: "result"}`) o un error (`{type: "error"}`). Si Claude devolvió `needs_info`, el diagnóstico queda `pending` y el resultado trae `pendingRound` (preguntas, campos y fotos pedidas) para que el chat las muestre.
 
 ### 3.4 Preguntas y pedido de fotos
 - Las preguntas aparecen como un mensaje de Claude en el chat: los `askFields` y las `questions` como chips, y los `photoRequests` como pedidos de foto. Se responde con el mismo compositor (texto y fotos); "Saltear" envía sin respuestas.
 - El usuario puede responder todas, algunas o ninguna, y sumar las fotos pedidas o saltear ese paso.
-- Con lo que haya, se vuelve a llamar a Claude con la conversación completa (mensaje inicial con sus fotos releídas de GridFS → respuesta de Claude → respuestas). Las respuestas se guardan en `rounds[].answers`; `form` queda como se cargó al inicio.
-- Máximo **2 rondas**. En la segunda, Claude está obligado a devolver `final` o `rejected`.
+- Con lo que haya se corre una ronda nueva completa desde la etapa A, con el caso acumulado (fotos releídas de GridFS). Las respuestas se guardan en `rounds[].answers`; `form` queda como se cargó al inicio.
+- **Rondas:** lo sugerido son **2** (una sola tanda de preguntas). Desde la ronda 2, el prompt le indica a Claude que ya pasó lo sugerido y que solo vuelva a preguntar si la respuesta es imprescindible para distinguir entre candidatos. El tope duro es **4** rondas (`MAX_ROUNDS`): en la cuarta, el schema no admite `needs_info`, así que Claude está obligado a devolver `final` o `rejected`. El corte lo garantiza el servidor eligiendo el schema, no el prompt.
 
 ### 3.5 Resultado (`final`)
 **Modo de respuesta:** cada diagnóstico se puede ver en modo **simple** (por defecto, lenguaje claro) o **técnico** (nombre científico, agente causal, detalle de principios activos). El cambio es un toggle en la vista de resultado; no hace falta volver a consultar a la IA, porque la respuesta trae ambos niveles.
@@ -115,8 +126,9 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
 - `output_config.effort: "high"` para diagnóstico.
 - Structured outputs con `client.messages.parse` + `zodOutputFormat`.
 - **Fallbacks del lado del servidor** habilitados (`server-side-fallback-2026-07-01`, `fallbacks: "default"`), y manejo de `stop_reason: "refusal"`.
-- Prompt caching: el orden del prompt es system prompt → catálogo del cultivo → **breakpoint de caché** → productos, ejemplos few-shot, casos cercanos e input del usuario. Todo lo que cambia entre requests va después del breakpoint.
-- Se registran `usage` (tokens de entrada/salida/caché) por llamada para calcular el costo en el dashboard.
+- Prompt caching: cada etapa (extracción, diagnóstico, manejo) tiene su system prompt fijo con el **breakpoint de caché**; todo lo que cambia entre requests (catálogo preseleccionado, productos, caso) va después. Como el catálogo ya no es fijo por cultivo, lo que se cachea es solo el system prompt de cada etapa.
+- `effort: "high"` en las tres etapas: se prioriza la calidad sobre la latencia y el costo (3 o 4 llamadas por ronda).
+- Se registran `usage` (tokens de entrada/salida/caché) por llamada, con la etapa (`step`), para calcular el costo en el dashboard.
 
 ---
 
@@ -204,14 +216,16 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
 {
   _id, role, crop, photoIds: ObjectId[] /* GridFS */,
   form: {...}, freeText?, location?: { type: "Point", coordinates: [lng, lat] },
-  rounds: { output /* structured output de Claude */,
+  rounds: { extraction /* etapa A */, shortlist: string[] /* ids preseleccionados (etapa B) */,
+            catalogScope: "shortlist"|"full" /* "full" si se usó la red de seguridad o pasó todo el catálogo */,
+            output /* structured output de la etapa C */,
             answers?: { form: {...} /* solo los askFields respondidos */, questions: { question, answer }[],
                         freeText?, photoIds: ObjectId[] /* también están en photoIds */ } }[],
   status: "pending"|"rejected"|"final", // pending = en curso o esperando respuestas de una ronda (needs_info)
   result?: { candidates: [...], management: {...}, nearbySummary? },
   feedback?: { vote: "up"|"down", correctCatalogId?, comment? },
   correction?: { catalogId, note, approved: boolean },
-  usage: { inputTokens, outputTokens, cacheReadTokens, costUsd }[],
+  usage: { step: "extraction"|"diagnosis"|"diagnosis_full"|"management", inputTokens, outputTokens, cacheReadTokens, cacheWriteTokens, costUsd }[],
   createdAt
 }
 // índices: diagnoses.location (2dsphere), diagnoses.createdAt, diagnoses.crop
@@ -240,7 +254,7 @@ La app no expone una API: **las lecturas las hacen Server Components** que consu
 | `login/` | `login` | Inicia sesión (redirige; funciona sin JS) |
 | `(app)/` | `logout` | Cierra sesión; la usa el layout de todas las vistas |
 | `(app)/diagnosticos/nuevo/` | `createDiagnosis(formData)` | Crea el diagnóstico; devuelve un async generator con los pasos y el resultado (§3.3). Las fotos viajan en el `FormData`: `serverActions.bodySizeLimit` es 11 MB (5 fotos de hasta 2 MB) |
-| `(app)/diagnosticos/nuevo/` | `answerRound(id, formData)` | Respuestas y fotos de la ronda pendiente (mismo streaming); solo se puede responder una vez |
+| `(app)/diagnosticos/nuevo/` | `answerRound(id, formData)` | Respuestas y fotos de la ronda pendiente (mismo streaming); cada ronda se responde una sola vez |
 | `(app)/diagnosticos/[id]/` | `sendFeedback(id, input)` | 👍 / 👎 + corrección |
 | Ruta de productos | `createProduct(input)` | Producto del usuario; dispara la verificación |
 | Cada sección de `admin/` | `saveCatalogEntry` · `deleteCatalogEntry` · `saveProduct` · `promoteProduct` · `reverifyProduct` · `reviewFeedback` | Panel de administración (rol `admin`) |
@@ -275,8 +289,9 @@ NEARBY_DEFAULT_DAYS=30
   - Límite diario.
   - Schemas Zod.
   - Armado del prompt (filtra catálogo no revisado, máximo de ejemplos few-shot).
-  - Corte en la ronda 2.
-- **Eval de diagnóstico:** un set de fotos etiquetadas por el agrónomo (objetivo: ≥5 por cultivo) en `eval/`. El script `bun run eval` mide el acierto top-1 y top-3 y el porcentaje de `rejected` correctos, y guarda el reporte. Se corre antes de cada cambio de prompt, porque consume créditos de la API.
+  - Preselección del catálogo (puntaje, `lookAlikes`, unión con la ronda anterior, catálogo completo como fallback).
+  - Corte de rondas (`MAX_ROUNDS`) y red de seguridad (`fuera_de_lista`).
+- **Eval de diagnóstico:** un set de fotos etiquetadas por el agrónomo (objetivo: ≥5 por cultivo) en `eval/`. El script `bun run eval` mide el acierto top-1 y top-3, el porcentaje de `rejected` correctos y el **recall de la preselección** (cuántas veces la entrada correcta quedó en la lista de la etapa B), y guarda el reporte. Se corre antes de cada cambio de prompt, porque consume créditos de la API.
 
 ---
 
@@ -300,7 +315,7 @@ Registro de usuarios, mapa, cultivos fuera de los 4 del MVP, inglés o i18n, not
 
 ## 15. Decisiones asumidas (confirmar)
 
-- Máximo de 2 rondas de preguntas y hasta 3 preguntas por ronda.
+- 2 rondas sugeridas, tope duro de 4 (§3.4), y hasta 3 preguntas por ronda.
 - Máximo de 5 ejemplos few-shot por diagnóstico.
 - Los productos de usuario los ve solo el rol `user`; el admin los ve todos en su panel.
 - La lista de dominios de fabricantes para la verificación la arma el agrónomo.

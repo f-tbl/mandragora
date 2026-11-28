@@ -4,6 +4,7 @@ import {
   COLORS,
   DISTRIBUTIONS,
   FORM_FIELDS,
+  type Option,
   ORGANS,
   SYMPTOM_TYPES,
   values,
@@ -125,6 +126,43 @@ export function parseAnswerRoundFormData(id: string, fd: FormData) {
 // in the schema: structured outputs don't support numeric or array-size limits,
 // and a client-side validation failure would throw away an otherwise good answer.
 
+// Suggested rounds (SPEC §3.4): past this, Claude is told to ask only if essential.
+export const SUGGESTED_ROUNDS = 2;
+// Hard cap: the last round's schema has no `needs_info`.
+export const MAX_ROUNDS = 4;
+
+const enumOf = (options: Option[]) =>
+  z.enum(values(options) as [string, ...string[]]);
+
+export const findingConfidenceSchema = z.enum(["alta", "media", "baja"]);
+
+// Stage A (SPEC §3.3): what is seen, in the catalog's closed vocabulary.
+export const extractionSchema = z.object({
+  photoCheck: z.object({
+    status: z.enum(["ok", "sin_fotos", "no_es_planta", "cultivo_distinto"]),
+    detectedCrop: cropSchema
+      .nullable()
+      .describe("solo con cultivo_distinto; null en los demás casos"),
+    message: z.string().describe("una frase para el usuario"),
+  }),
+  findings: z.array(
+    z.object({
+      organ: enumOf(ORGANS),
+      symptomType: enumOf(SYMPTOM_TYPES),
+      colors: z.array(enumOf(COLORS)),
+      description: z
+        .string()
+        .describe("forma, tamaño, bordes, halo, textura, ubicación, patrón"),
+      confidence: findingConfidenceSchema,
+      source: z.enum(["foto", "usuario"]),
+    }),
+  ),
+  organisms: z.array(z.string()),
+  notVisible: z.array(z.string()),
+  summary: z.string(),
+});
+export type Extraction = z.infer<typeof extractionSchema>;
+
 const candidateOutputSchema = z.object({
   catalogId: z.string().describe("id de una entrada del catálogo provisto"),
   confidence: z.number().describe("0 a 100"),
@@ -143,17 +181,6 @@ const finalOutputSchema = z.object({
   candidates: z
     .array(candidateOutputSchema)
     .describe("de 1 a 3, el más probable primero"),
-  management: z.object({
-    practices: z.array(z.string()),
-    products: z.array(
-      z.object({
-        productId: z
-          .string()
-          .describe("id de un producto de la lista provista"),
-        note: z.string().nullable(),
-      }),
-    ),
-  }),
 });
 
 export const rejectionReasonSchema = z.enum([
@@ -187,23 +214,55 @@ const needsInfoOutputSchema = z.object({
 });
 export type NeedsInfoOutput = z.infer<typeof needsInfoOutputSchema>;
 
-// The last round's schema has no `needs_info`, so the server (not the prompt)
-// guarantees that round 2 ends with a final answer or a rejection.
-export const lastRoundOutputSchema = z.object({
-  outcome: z.discriminatedUnion("status", [
-    finalOutputSchema,
-    rejectedOutputSchema,
-  ]),
+// Safety net: the shortlist missed it, so the server retries with the whole catalog.
+const outOfListOutputSchema = z.object({
+  status: z.literal("fuera_de_lista"),
+  reason: z.string().describe("por qué ninguna entrada de la lista coincide"),
 });
-export const openRoundOutputSchema = z.object({
-  outcome: z.discriminatedUnion("status", [
-    finalOutputSchema,
-    rejectedOutputSchema,
-    needsInfoOutputSchema,
-  ]),
-});
-export type DiagnosisOutput = z.infer<typeof openRoundOutputSchema>["outcome"];
+
+const ALL_OUTCOMES = [
+  finalOutputSchema,
+  rejectedOutputSchema,
+  needsInfoOutputSchema,
+  outOfListOutputSchema,
+] as const;
+
+/**
+ * Stage C schema. The server, not the prompt, guarantees the round cap (no
+ * `needs_info` on the last round) and that the safety net runs only once.
+ */
+export function diagnosisOutputSchema(opts: {
+  canAsk: boolean;
+  canEscape: boolean;
+}) {
+  const options = ALL_OUTCOMES.filter(
+    (s) =>
+      (s !== needsInfoOutputSchema || opts.canAsk) &&
+      (s !== outOfListOutputSchema || opts.canEscape),
+  );
+  return z.object({
+    outcome: z.discriminatedUnion(
+      "status",
+      options as unknown as typeof ALL_OUTCOMES,
+    ),
+  });
+}
+export type DiagnosisOutput = z.infer<
+  ReturnType<typeof diagnosisOutputSchema>
+>["outcome"];
 export type FinalOutput = z.infer<typeof finalOutputSchema>;
+
+// Stage D: only product ids from the list it was given; doses come from Mongo.
+export const managementOutputSchema = z.object({
+  practices: z.array(z.string()).describe("procedimiento ordenado, en pasos"),
+  products: z.array(
+    z.object({
+      productId: z.string().describe("id de un producto de la lista provista"),
+      note: z.string().nullable(),
+    }),
+  ),
+});
+export type ManagementOutput = z.infer<typeof managementOutputSchema>;
 
 // ---------- Stored result (what the UI renders) ----------
 
@@ -259,7 +318,14 @@ export const pendingRoundSchema = z.object({
 });
 export type PendingRound = z.infer<typeof pendingRoundSchema>;
 
+export type UsageStep =
+  | "extraction"
+  | "diagnosis"
+  | "diagnosis_full"
+  | "management";
+
 export type UsageEntry = {
+  step?: UsageStep;
   inputTokens: number;
   outputTokens: number;
   cacheReadTokens: number;
@@ -274,6 +340,15 @@ export type RoundAnswers = {
   photoIds: ObjectId[];
 };
 
+// Rounds stored before the pipeline (SPEC §3.3) have only `output` and `answers`.
+export type DiagnosisRound = {
+  extraction?: Extraction;
+  shortlist?: string[];
+  catalogScope?: "shortlist" | "full";
+  output: DiagnosisOutput;
+  answers?: RoundAnswers;
+};
+
 export type DiagnosisDoc = {
   _id: ObjectId;
   role: "user" | "admin";
@@ -282,7 +357,7 @@ export type DiagnosisDoc = {
   form: DiagnosisForm;
   freeText?: string;
   location?: { type: "Point"; coordinates: [number, number] };
-  rounds: { output: DiagnosisOutput; answers?: RoundAnswers }[];
+  rounds: DiagnosisRound[];
   status: "pending" | "rejected" | "final";
   result?: DiagnosisResult;
   rejection?: z.infer<typeof rejectionSchema>;
@@ -308,15 +383,16 @@ export const publicDiagnosisSchema = z.object({
 });
 export type PublicDiagnosis = z.infer<typeof publicDiagnosisSchema>;
 
-/** The unanswered needs_info round, if the diagnosis is waiting for one. Only round 1 can ask. */
+/** The last round, if it asked for info, nobody answered it yet and the cap allows another round. */
 export function pendingRoundOf(doc: DiagnosisDoc): PendingRound | null {
-  const [first, ...rest] = doc.rounds;
-  if (doc.status !== "pending" || rest.length || first?.answers) return null;
-  if (first?.output.status !== "needs_info") return null;
+  const last = doc.rounds.at(-1);
+  if (doc.status !== "pending" || !last || last.answers) return null;
+  if (last.output.status !== "needs_info" || doc.rounds.length >= MAX_ROUNDS)
+    return null;
   return {
-    askFields: first.output.askFields,
-    questions: first.output.questions.slice(0, MAX_QUESTIONS),
-    photoRequests: first.output.photoRequests,
+    askFields: last.output.askFields,
+    questions: last.output.questions.slice(0, MAX_QUESTIONS),
+    photoRequests: last.output.photoRequests,
   };
 }
 

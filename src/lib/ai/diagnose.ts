@@ -3,12 +3,8 @@ import type {
   BetaMessageParam,
   BetaTextBlockParam,
 } from "@anthropic-ai/sdk/resources/beta/messages/messages";
-import {
-  type DiagnosisOutput,
-  lastRoundOutputSchema,
-  openRoundOutputSchema,
-  type UsageEntry,
-} from "@/models/diagnosis";
+import type { z } from "zod";
+import type { UsageEntry } from "@/models/diagnosis";
 import { anthropic, FALLBACK_BETA, MODEL, usageEntry } from "./client";
 
 // Carries the usage so failed calls still count in the cost dashboard.
@@ -21,13 +17,11 @@ export class DiagnosisModelError extends Error {
   }
 }
 
-export async function runDiagnosisModel(args: {
-  system: BetaTextBlockParam[];
-  messages: BetaMessageParam[];
-  lastRound: boolean;
-}): Promise<{ output: DiagnosisOutput; usage: UsageEntry }> {
-  const schema = args.lastRound ? lastRoundOutputSchema : openRoundOutputSchema;
-
+/** One structured-output call; every stage of the pipeline goes through here. */
+export async function runStructured<S extends z.ZodType>(
+  schema: S,
+  args: { system: BetaTextBlockParam[]; messages: BetaMessageParam[] },
+): Promise<{ output: z.infer<S>; usage: UsageEntry }> {
   const response = await anthropic().beta.messages.parse({
     model: MODEL,
     max_tokens: 16000,
@@ -52,5 +46,5 @@ export async function runDiagnosisModel(args: {
   if (!response.parsed_output) {
     throw new DiagnosisModelError("structured output did not parse", usage);
   }
-  return { output: response.parsed_output.outcome, usage };
+  return { output: response.parsed_output as z.infer<S>, usage };
 }
