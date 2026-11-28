@@ -10,6 +10,7 @@
   "description": "Aparece cuando se aplica azufre con temperaturas superiores a 33 °C. En las hojas tratadas, primero un blanqueado entre las nervaduras que luego se vuelve castaño, necrótico, seco y quebradizo; puede haber defoliación. En los granos quedan cicatrices castañas a negras. Se parece a las quemaduras de sol y a daños por herbicidas; la clave es que coincide con una aplicación de azufre en un día caluroso.",
   "conditions": "Aplicaciones de azufre por encima de 33 °C.",
   "phenology": "En cualquier aplicación de azufre en verano.",
+  "spread": "ninguna",
   "lookAlikes": ["oidio-vid"],
   "management": {
     "practices": ["No aplicar azufre con temperaturas superiores a 33 °C"]

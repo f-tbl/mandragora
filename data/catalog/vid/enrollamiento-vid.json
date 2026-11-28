@@ -11,6 +11,7 @@
   "description": "Hojas enrolladas hacia el envés. En variedades tintas la lámina se vuelve rojo púrpura o violácea con las nervaduras verdes; en blancas, amarillo pálido con leve clorosis entre nervaduras. Empieza en las hojas basales y se ve en toda la planta.",
   "conditions": "Es la virosis más importante del país; se dispersa con material de propagación infectado. Más severa en tintas de ciclo largo.",
   "phenology": "Visible sobre todo entre verano y otoño.",
+  "spread": "corta",
   "lookAlikes": [
     "hoja-de-malvon-vid",
     "clorosis-ferrica-vid",

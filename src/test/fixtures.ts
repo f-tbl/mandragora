@@ -19,6 +19,7 @@ export function catalogEntry(
     description: "Pústulas en el envés.",
     conditions: "Mojado foliar prolongado.",
     phenology: "Desde R1.",
+    spread: "larga",
     lookAlikes: [],
     management: { practices: ["Monitorear el tercio inferior"] },
     sources: [{ title: "INTA", url: "https://inta.gob.ar/x" }],

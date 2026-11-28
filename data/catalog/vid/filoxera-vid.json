@@ -11,6 +11,7 @@
   "description": "En Vitis vinifera ataca las raíces: nudosidades en las raicillas y tuberosidades en raíces viejas, con debilitamiento y brotes más cortos. En vides americanas también forma agallas en el envés de las hojas.",
   "conditions": "Suelos arcillosos muestran más síntomas en raíz.",
   "phenology": "Todo el ciclo.",
+  "spread": "corta",
   "lookAlikes": [
     "nematodos-agalladores-vid",
     "agalla-corona-vid",

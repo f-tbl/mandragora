@@ -10,6 +10,7 @@
   "description": "Las hojas más viejas se vuelven verde oscuro o rojo púrpura y las puntas pueden verse quemadas.",
   "conditions": "Suelos con baja disponibilidad de fósforo.",
   "phenology": "Etapas vegetativas tempranas.",
+  "spread": "ninguna",
   "lookAlikes": ["carencia-nitrogeno-maiz"],
   "management": {
     "practices": ["Confirmar con análisis de suelo o de planta"]

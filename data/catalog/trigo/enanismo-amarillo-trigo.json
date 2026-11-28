@@ -11,6 +11,7 @@
   "description": "Las hojas se decoloran en manchas irregulares amarillas, rojizas o púrpuras, desde la punta hacia la base y desde el borde hacia la nervadura central, y la punta se seca. Los síntomas son más marcados en las hojas viejas y en la hoja bandera, y con días frescos y soleados. Plantas achaparradas porque los entrenudos no se alargan, con menos macollos, raíces poco desarrolladas y madurez demorada; las espigas pueden no aparecer. Aparece en manchones, asociado a pulgones.",
   "conditions": "Lo transmiten pulgones específicos; no se transmite por semilla.",
   "phenology": "Más dañino con infecciones tempranas.",
+  "spread": "media",
   "lookAlikes": [
     "carencia-nitrogeno-trigo",
     "mosaico-estriado-trigo",

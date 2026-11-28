@@ -11,6 +11,7 @@
   "description": "Los adultos comen cotiledones, tallos y brotes tiernos, y pueden comprometer la estructura de la planta. Las hembras ponen los huevos dentro de las vainas, donde el sitio de postura queda necrosado, y las larvas comen los granos.",
   "conditions": "Presente en el NOA (Tucumán, Santiago del Estero); más daño en variedades de hábito indeterminado.",
   "phenology": "Etapa vegetativa (adultos) y llenado de vainas (larvas).",
+  "spread": "media",
   "lookAlikes": ["barrenador-brote-soja", "chinches-soja"],
   "management": {
     "practices": [

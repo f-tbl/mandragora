@@ -10,6 +10,7 @@
   "description": "Amarillamiento de las hojas más viejas (inferiores), que son las más afectadas, porque el nitrógeno se mueve dentro de la planta hacia las hojas nuevas.",
   "conditions": "Suelos con baja disponibilidad de nitrógeno.",
   "phenology": "En cualquier estadío; más visible en etapa vegetativa avanzada.",
+  "spread": "ninguna",
   "lookAlikes": [
     "carencia-potasio-maiz",
     "achaparramiento-maiz",

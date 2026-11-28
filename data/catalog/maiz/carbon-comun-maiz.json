@@ -11,6 +11,7 @@
   "description": "Agallas (tumores) de 1 a más de 30 cm en mazorcas, tallos, hojas y panojas, sobre todo en tejido en crecimiento activo. Al principio están cubiertas por una membrana blanca y brillante, verdosa a grisácea; al madurar la membrana se rompe y libera una masa de esporas pulverulentas marrón oscuro a negras. En la mazorca, las agallas grises reemplazan granos sueltos o grupos de granos. Se favorece con exceso de nitrógeno, heridas (granizo, herbicidas, daño mecánico) y tiempo seco y cálido.",
   "conditions": "Sequía y temperaturas entre 26 y 34 °C.",
   "phenology": "En todo el ciclo; los daños más graves son en plantas jóvenes en crecimiento activo.",
+  "spread": "corta",
   "lookAlikes": ["carbon-panoja-maiz"],
   "management": {
     "practices": [

@@ -119,3 +119,38 @@ describe("buildShortlist", () => {
     );
   });
 });
+
+describe("buildShortlist with field risk", () => {
+  // 14 leaf entries tie on score: only the first 10 by slug make the top.
+  const leafFinding = extraction([finding("hoja-haz", "manchas")]);
+  const lastLeaf = leaf[13];
+
+  it("adds a risk problem past the top 10 if it matches something observed", () => {
+    const without = buildShortlist({
+      entries,
+      extraction: leafFinding,
+      forms: [emptyForm],
+      previous: [],
+    });
+    expect(without.ids).not.toContain(id(lastLeaf));
+    const withRisk = buildShortlist({
+      entries,
+      extraction: leafFinding,
+      forms: [emptyForm],
+      previous: [],
+      risk: [id(lastLeaf)],
+    });
+    expect(withRisk.ids).toContain(id(lastLeaf));
+  });
+
+  it("doesn't add a risk problem that matches nothing observed", () => {
+    const r = buildShortlist({
+      entries,
+      extraction: leafFinding,
+      forms: [emptyForm],
+      previous: [],
+      risk: [id(roots[1])],
+    });
+    expect(r.ids).not.toContain(id(roots[1]));
+  });
+});

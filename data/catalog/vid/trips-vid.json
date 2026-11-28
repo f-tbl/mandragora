@@ -11,6 +11,7 @@
   "description": "Al poner los huevos en las bayas en desarrollo dejan un halo blanco que persiste hasta la cosecha; es más visible en variedades blancas como Italia. En floración pueden colonizar los racimos florales.",
   "conditions": "En San Juan se registró F. australis.",
   "phenology": "Floración y cuajado.",
+  "spread": "media",
   "lookAlikes": ["oidio-vid", "aranuela-vid"],
   "management": {
     "practices": [

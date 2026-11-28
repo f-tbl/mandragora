@@ -11,6 +11,7 @@
   "description": "Plantas infectadas totalmente: cloróticas, achaparradas y propensas a quebrarse. Las hojas son más angostas y erectas, a veces con bandas longitudinales amarillo claro, y con mucha humedad se cubren de un polvillo blanquecino. La primera hoja enferma muestra un límite neto entre tejido sano y enfermo. Las lesiones locales son manchas cloróticas alargadas en las hojas inferiores. Las plantas enfermas casi no producen semilla.",
   "conditions": "Atmósfera saturada de humedad.",
   "phenology": "Etapas vegetativas.",
+  "spread": "corta",
   "lookAlikes": ["crazy-top-maiz", "mosaico-enanizante-maiz"],
   "management": {
     "practices": [

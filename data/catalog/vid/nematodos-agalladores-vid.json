@@ -11,6 +11,7 @@
   "description": "Agallas en las raíces, siempre presentes en plantas infestadas. Arriba los síntomas son inespecíficos: falta de vigor, crecimiento lento, amarillamiento, marchitez y poca tolerancia a la sequía, que se confunden con estrés hídrico o carencias.",
   "conditions": "Los síntomas aparecen más rápido en verano. En Mendoza se ven daños con más de 200 individuos de Meloidogyne.",
   "phenology": "Todo el ciclo; más visible en verano.",
+  "spread": "ninguna",
   "lookAlikes": ["filoxera-vid", "clorosis-ferrica-vid", "margarodes-vid"],
   "management": {
     "practices": [

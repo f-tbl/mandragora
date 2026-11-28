@@ -11,6 +11,7 @@
   "description": "Sobre tallos, vainas y semillas se forman acérvulos: pequeñas estructuras negras con aspecto de espinitas. Las semillas infectadas son más chicas y tienen manchas pardas difusas cubiertas de acérvulos. Las plántulas de semilla infectada pueden mostrar síntomas unas dos semanas después de emerger.",
   "conditions": "Alta humedad y temperaturas de 20 a 22 °C. Es una de las principales enfermedades de fin de ciclo en el NOA.",
   "phenology": "Emergencia (desde semilla infectada) y fin de ciclo.",
+  "spread": "corta",
   "lookAlikes": ["tizon-vaina-tallo-soja", "mancha-marron-soja"],
   "management": {
     "practices": ["Usar semilla sana y analizada", "Rotar cultivos"]

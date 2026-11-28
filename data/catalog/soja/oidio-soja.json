@@ -11,6 +11,7 @@
   "description": "Polvillo blanco a gris claro, como harina o talco esparcido en forma despareja, sobre todo en el haz de las hojas; empieza como puntitos y puede cubrir tallos, pecíolos y vainas. Con el tiempo el polvillo toma un tono castaño grisáceo, \"sucio\". El tejido debajo puede volverse cobrizo a casi negro y morir. Según el cultivar, los síntomas van desde manchas amarillas hasta defoliación. Aparece en etapas reproductivas medias a tardías.",
   "conditions": "Estaciones frescas: favorecido entre 18 y 24 °C; se detiene a 30 °C.",
   "phenology": "Más común hacia el final del ciclo.",
+  "spread": "media",
   "lookAlikes": ["mildiu-soja"],
   "management": {
     "practices": ["Revisar la eflorescencia blanca hacia el final del ciclo"]

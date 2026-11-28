@@ -11,6 +11,7 @@
   "description": "Pulgones de 2 a 3 mm, verde amarillentos o rojizo opacos a casi negros, con sifones negros, que se alimentan en las raquillas de la espiga. Dificultan la llegada de savia a los granos y reducen su tamaño.",
   "conditions": "Antes de la espigazón está en baja abundancia, sobre hojas y tallos.",
   "phenology": "Período crítico durante el llenado de granos.",
+  "spread": "media",
   "lookAlikes": ["pulgon-verde-trigo"],
   "management": {
     "practices": [

@@ -11,6 +11,7 @@
   "description": "Inyecta toxinas en el pseudotallo de las plántulas. Las hojas crecen anormales y, al desplegarse, muestran perforaciones simétricas con bordes amarillentos. Las plántulas se retuercen, se detiene su crecimiento, aparecen macollos y pueden morir. El daño se ve en manchones.",
   "conditions": "Inverna en malezas y rastrojo; ataca maíces de siembra temprana.",
   "phenology": "Desde la emergencia hasta V5; lo más susceptible es hasta V3.",
+  "spread": "media",
   "lookAlikes": [
     "cogollero-maiz",
     "orugas-cortadoras-maiz",

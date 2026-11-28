@@ -11,6 +11,7 @@
   "description": "Los primeros síntomas suelen ser plantas muertas, en manchones, con hojas secas que quedan adheridas a los pecíolos. En el tallo, manchas chicas castaño rojizas en la base de una rama o de un pecíolo, cerca de los nudos inferiores, que se agrandan en cancros algo hundidos, castaño rojizos a anaranjados, con bordes rojizos; pueden quedar de un solo lado, abarcar varios nudos o rodear el tallo y matar la planta. Cerca del suelo suelen verse cancros púrpuras. Las toxinas del hongo pueden dar clorosis y necrosis entre nervaduras. A diferencia de la podredumbre húmeda, no hay micelio blanco algodonoso ni esclerocios.",
   "conditions": "Clima húmedo prolongado, sobre todo al comienzo de la temporada; menor labranza. Temperatura media óptima de 21 °C.",
   "phenology": "Desde mitad de la estación hasta la madurez (R3-R4).",
+  "spread": "corta",
   "lookAlikes": [
     "podredumbre-humeda-tallo-soja",
     "tizon-vaina-tallo-soja",

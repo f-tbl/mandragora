@@ -11,6 +11,7 @@
   "description": "Lesiones marrón rojizas, desde puntos hasta manchas de 10 a 15 mm o más, rodeadas de un halo verde pálido o amarillento. En las lesiones grandes se ven anillos concéntricos, de donde viene el nombre. Son más grandes que las de otras manchas foliares de la soja y pueden causar defoliación.",
   "conditions": "Una de las enfermedades más importantes del NOA.",
   "phenology": "Enfermedad de fin de ciclo; incidencia máxima en R6.",
+  "spread": "corta",
   "lookAlikes": ["mancha-marron-soja", "mancha-ojo-de-rana-soja"],
   "management": {
     "practices": ["Monitorear desde inicio del período reproductivo"]

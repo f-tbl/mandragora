@@ -11,6 +11,7 @@
   "description": "Los síntomas en hoja aparecen sobre todo desde floración: primero manchas amarillas dispersas entre las nervaduras, que se agrandan y se vuelven castañas (necróticas), mientras la nervadura central y las principales quedan verdes. Los folíolos caen pero los pecíolos quedan adheridos al tallo. Las raíces están podridas; al cortar la raíz principal a lo largo, el tejido leñoso está gris claro a castaño, pero la médula del tallo sigue blanca. Con suelo húmedo puede verse un moho azulado sobre las raíces. Aparece en manchones; la muerte prematura de la planta se presenta en R4-R5.",
   "conditions": "Temperaturas moderadas, alta humedad, suelos compactados o mal drenados, lotes con riego, siembras tempranas y años frescos y lluviosos.",
   "phenology": "Los síntomas foliares suelen aparecer desde la floración, aunque pueden verse en etapas vegetativas.",
+  "spread": "ninguna",
   "lookAlikes": [
     "cancro-del-tallo-soja",
     "podredumbre-humeda-tallo-soja",

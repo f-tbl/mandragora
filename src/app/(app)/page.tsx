@@ -15,6 +15,15 @@ export default function Home() {
       >
         Nuevo diagnóstico
       </Link>
+      <Link
+        href="/campos"
+        className={buttonVariants({
+          variant: "outline",
+          className: "h-14 w-full text-lg",
+        })}
+      >
+        Mis campos
+      </Link>
       <form action={logout}>
         <Button type="submit" variant="outline" className="h-12 px-6 text-base">
           Cerrar sesión

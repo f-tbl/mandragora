@@ -10,6 +10,7 @@
   "description": "Amarillamiento que aparece primero en las hojas más jóvenes, a diferencia del nitrógeno, que afecta primero las hojas viejas. Reduce la eficiencia de uso del nitrógeno y el contenido de proteína y gluten del grano.",
   "conditions": "Nutriente deficitario en algunos sistemas de la región pampeana, sobre todo en el sudeste bonaerense.",
   "phenology": "Macollaje y encañazón.",
+  "spread": "ninguna",
   "lookAlikes": ["carencia-nitrogeno-trigo", "carencia-zinc-trigo"],
   "management": {
     "practices": [

@@ -10,6 +10,7 @@
   "description": "La vid es particularmente sensible a los fenoxiderivados. Las hojas nuevas quedan más chicas, deformes y en forma de abanico, con nervaduras gruesas, juntas, casi paralelas y decoloradas, que terminan en puntas agudas en el borde (aspecto aserrado). Hojas ahuecadas o enruladas, brotes retorcidos, detención del crecimiento de la punta y muchos brotes laterales. Suele deberse a la deriva de aplicaciones en lotes vecinos. La REM de Aapresid registró casos en vid asociados a aplicaciones inadecuadas en barbechos.",
   "conditions": "Deriva de herbicidas hormonales volátiles, en especial formulaciones éster.",
   "phenology": "Durante el crecimiento de brotes y hojas.",
+  "spread": "corta",
   "lookAlikes": ["hoja-de-malvon-vid", "hoja-en-abanico-vid"],
   "management": {
     "practices": [

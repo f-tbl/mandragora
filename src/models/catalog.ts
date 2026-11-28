@@ -1,6 +1,7 @@
 import type { ObjectId } from "mongodb";
 import { z } from "zod";
 import { CROPS } from "@/config/crops";
+import { SPREAD_LEVELS } from "@/config/spread";
 
 export const cropSchema = z.enum(CROPS);
 export const problemTypeSchema = z.enum([
@@ -24,6 +25,8 @@ export const catalogEntrySeedSchema = z.object({
   description: z.string().min(1),
   conditions: z.string(),
   phenology: z.string(),
+  // How far it travels between fields (src/config/spread.ts, SPEC §6.1).
+  spread: z.enum(SPREAD_LEVELS),
   lookAlikes: z.array(z.string()),
   management: z.object({ practices: z.array(z.string()) }),
   sources: z.array(z.object({ title: z.string(), url: z.url() })).min(1),

@@ -11,6 +11,7 @@
   "description": "En el haz de las hojas jóvenes (tercio superior), manchas verde pálido a amarillo claro, irregulares y de bordes difusos, que se agrandan y se vuelven amarillo intenso; las viejas se ponen castañas con borde verde amarillento. En el envés, justo debajo de cada mancha, un vello o fieltro gris a gris violáceo, más visible con humedad o a la mañana temprano. Las hojas muy afectadas amarillean y caen. Las vainas no muestran síntomas por fuera, pero por dentro la semilla puede estar cubierta por una costra blanquecina; la semilla queda chica, blanca opaca y agrietada.",
   "conditions": "Alta humedad y temperaturas de 20 a 22 °C. Se frena por encima de 30 °C o por debajo de 10 °C.",
   "phenology": "Durante todo el ciclo en soja de primera y en los primeros estadios en soja de segunda.",
+  "spread": "corta",
   "lookAlikes": ["mosaico-soja", "pustula-bacteriana-soja"],
   "management": {
     "practices": ["Persiste en rastrojo y semilla: usar semilla sana"]

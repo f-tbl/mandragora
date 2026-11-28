@@ -11,6 +11,7 @@
   "description": "Larvas blanco amarillentas con abundantes manchas pardas. En plantas jóvenes comen las hojas del cogollo: al desplegarse, las hojas muestran una línea de orificios transversal a las nervaduras, y pueden matar el brote terminal. En plantas desarrolladas hacen galerías longitudinales en el tallo (2 o 3 entrenudos por larva), que se quiebra a distintas alturas, y perforan las espigas desde el pedúnculo, que se caen en la cosecha. El adulto es una mariposa pardo clara con manchas que forman una \"V\" en reposo.",
   "conditions": "Ataca a muchas especies vegetales.",
   "phenology": "Desde la emergencia hasta grano lechoso; 4 a 5 generaciones por año.",
+  "spread": "media",
   "lookAlikes": [],
   "management": {
     "practices": [

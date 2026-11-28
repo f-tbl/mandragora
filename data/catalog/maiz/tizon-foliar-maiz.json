@@ -11,6 +11,7 @@
   "description": "E. turcicum (tizón común): lesiones grandes, elípticas en forma de \"cigarro\", de 2,5 a 15 cm, de borde definido, primero verde grisáceas y después gris pálido o castañas; con humedad se cubren de esporas gris oscuro, sobre todo en el envés, que les dan aspecto \"sucio\". Empiezan en las hojas inferiores y suben; al unirse secan la hoja entera. B. maydis: lesiones más chicas (hasta unos 2 cm), castañas, rectangulares a elípticas y limitadas por las nervaduras, con borde castaño rojizo y a veces halo clorótico; en la espiga puede dar un moho negro afieltrado.",
   "conditions": "Temperaturas moderadas a cálidas (18 a 32 °C), mojado foliar y rocío. Persiste en rastrojo y semilla. Unos 100 mm de lluvia entre V6 y V8 se asocian a tizón severo en R1. Las lesiones crecen con 10 a 12 h de mojado foliar y 22 a 26 °C.",
   "phenology": "Desde V6-V7; es crítica su aparición entre panojamiento y R1. Progresa rápido después de la antesis.",
+  "spread": "media",
   "lookAlikes": [
     "mancha-gris-maiz",
     "roya-comun-maiz",

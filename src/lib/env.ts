@@ -19,6 +19,9 @@ const schemas = {
       .int()
       .positive()
       .default(90),
+    // Neighboring fields (SPEC §6.1): how far back to look. Distances depend on
+    // each problem (src/config/spread.ts).
+    FIELD_NEIGHBOR_DAYS: z.coerce.number().int().positive().default(365),
   }),
 };
 

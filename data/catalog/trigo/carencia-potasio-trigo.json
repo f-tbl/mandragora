@@ -10,6 +10,7 @@
   "description": "Los síntomas aparecen en las hojas basales, porque el potasio se mueve dentro de la planta: los bordes y las puntas de las hojas más viejas amarillean y después se secan.",
   "conditions": "Suelos con baja disponibilidad de potasio.",
   "phenology": "En cualquier estadío.",
+  "spread": "ninguna",
   "lookAlikes": ["carencia-nitrogeno-trigo"],
   "management": {
     "practices": ["Confirmar con análisis de suelo o de planta"]

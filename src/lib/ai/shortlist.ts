@@ -48,7 +48,8 @@ export function scoreEntry(
 
 /**
  * Top entries by score, plus the look-alikes of the best ones, plus the previous
- * round's shortlist. `entries` are the crop's reviewed entries (catalogForCrop);
+ * round's shortlist, plus the field's risk problems (SPEC §6.1) that match
+ * something observed. `entries` are the crop's reviewed entries (catalogForCrop);
  * ids come back in that same order so the ranking doesn't bias the model.
  */
 export function buildShortlist(args: {
@@ -56,6 +57,8 @@ export function buildShortlist(args: {
   extraction: Extraction;
   forms: DiagnosisForm[];
   previous: string[];
+  /** Catalog ids seen in this field or its neighbors. They don't add score. */
+  risk?: string[];
 }): { ids: string[]; scope: "shortlist" | "full" } {
   const all = args.entries.map((e) => e._id.toHexString());
   if (args.entries.length <= SHORTLIST_SIZE) return { ids: all, scope: "full" };
@@ -72,7 +75,13 @@ export function buildShortlist(args: {
     args.entries.map((e) => [e.slug, e._id.toHexString()]),
   );
   const top = ranked.slice(0, SHORTLIST_SIZE);
+  // A risk problem past the top 10 still reaches Claude, as long as it matches
+  // something observed: risk widens the list, it never ranks.
+  const risk = new Set(args.risk ?? []);
   const picked = new Set([
+    ...ranked
+      .filter((e) => risk.has(e._id.toHexString()))
+      .map((e) => e._id.toHexString()),
     ...top.map((e) => e._id.toHexString()),
     ...top
       .slice(0, LOOKALIKES_FROM)

@@ -11,6 +11,7 @@
   "description": "Insecto pequeño cubierto de una cera blanca de aspecto harinoso, en troncos, brazos, brotes, racimos y hojas. Segrega melaza, sobre la que crece fumagina (hollín negro), y atrae hormigas. La tercera generación se ubica en el raquis y en la base del pedúnculo de los granos. Planococcus ficus: hembra de unos 2,5 mm con filamentos caudales cortos (menos de 1/4 del cuerpo); inverna bajo la corteza y en raíces, tiene 4 a 6 generaciones superpuestas y se ubica en tronco, pitón, sarmiento, hojas y racimos. Pseudococcus spp.: hembra de unos 5 mm con filamentos caudales más largos (1/4 a 3/4 del cuerpo), sobre todo en hojas y racimos, nunca en raíces. Ambas transmiten virus del enrollamiento.",
   "conditions": "Principal especie en los viñedos de Mendoza y San Juan. En invierno se refugia bajo la corteza del tronco.",
   "phenology": "Todo el ciclo; en racimos hacia la maduración.",
+  "spread": "corta",
   "lookAlikes": [],
   "management": {
     "practices": [

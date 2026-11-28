@@ -11,6 +11,7 @@
   "description": "Larvas blancas sin patas, con pelos cortos y finos y pliegues en el cuerpo; la cabeza queda metida en el tórax y solo se ven un par de mandíbulas negras fuertes. Comen las raíces y la parte inferior del tallo.",
   "conditions": "Complejo de insectos de suelo en la implantación.",
   "phenology": "Implantación.",
+  "spread": "corta",
   "lookAlikes": ["gusano-blanco-trigo", "gusano-alambre-maiz"],
   "management": {
     "practices": [

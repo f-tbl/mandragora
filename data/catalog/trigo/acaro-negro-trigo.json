@@ -11,6 +11,7 @@
   "description": "Ácaro de alrededor de 1 mm, azul oscuro (a la vista negro) con patas y piezas bucales anaranjadas; con lupa se ve una placa rojiza a anaranjada sobre el dorso. No teje tela. Raspa la superficie de las hojas y se alimenta de la savia: aparecen pequeñas manchas plateadas que terminan formando manchones. De día se oculta en la base de las plantas o en el suelo y se tira al suelo cuando uno se acerca; conviene buscarlo temprano a la mañana. Prolifera en lotes con estrés hídrico.",
   "conditions": "Lotes con estrés hídrico y sequía.",
   "phenology": "Invierno, en cereales de invierno.",
+  "spread": "corta",
   "lookAlikes": [],
   "management": {
     "practices": [

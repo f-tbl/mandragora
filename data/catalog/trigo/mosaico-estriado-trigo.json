@@ -11,6 +11,7 @@
   "description": "Estrías verde pálido a amarillas paralelas a las nervaduras, sobre todo en hojas jóvenes, que con el avance dan un mosaico moteado; las hojas viejas pueden quedar amarillo intenso y necrosarse, y mueren macollos. Las plantas infectadas temprano quedan achaparradas, descoloridas y arrosetadas. Con mucho ácaro vector (ácaro del enrulado del trigo) las hojas se enrollan hacia arriba y adentro. Menos granos y granos chuzos. No se distingue con seguridad de otros virus solo por los síntomas.",
   "conditions": "El ácaro vector sobrevive en trigos voluntarios y pasa al maíz.",
   "phenology": "Más dañino con infecciones tempranas.",
+  "spread": "corta",
   "lookAlikes": [
     "enanismo-amarillo-trigo",
     "pulgon-ruso-trigo",

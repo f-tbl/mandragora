@@ -11,6 +11,7 @@
   "description": "Primero manchitas castañas que se agrandan en lesiones castaño claro, ovaladas o en forma de diamante, con un halo amarillo muy marcado; en el centro suele verse un punto oscuro del tamaño de una cabeza de alfiler. Al unirse forman grandes áreas necróticas. Puede aparecer desde el macollaje hasta la madurez y es más frecuente con rastrojo de trigo en superficie. Los granos infectados pueden tener una tinción rojiza.",
   "conditions": "Siembra directa con rastrojo en superficie. Necesita 15 a 25 °C y alta humedad o 48 a 72 h de mojado.",
   "phenology": "Desde macollaje; se cuenta una lesión cuando mide al menos 2 mm.",
+  "spread": "corta",
   "lookAlikes": [
     "septoriosis-trigo",
     "mancha-gluma-trigo",

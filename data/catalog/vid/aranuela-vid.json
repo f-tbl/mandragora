@@ -11,6 +11,7 @@
   "description": "Ácaros en el envés de las hojas, bajo una red de seda. Vista al trasluz, la hoja muestra áreas amarillo verdosas con puntitos necróticos. A medida que crece la vid pasan de las hojas viejas a las jóvenes.",
   "conditions": "Altas temperaturas y tiempo seco.",
   "phenology": "Verano; evaluar en las hojas terminales en envero.",
+  "spread": "corta",
   "lookAlikes": ["trips-vid"],
   "management": {
     "practices": ["Revisar el envés con lupa en busca de ácaros y tela"]

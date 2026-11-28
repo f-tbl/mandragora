@@ -11,6 +11,7 @@
   "description": "Hojas deformadas y asimétricas, con las nervaduras principales muy juntas (forma de abanico), la lámina abultada y cambios de color. En los sarmientos hay entrenudos cortos, dobles nudos, bifurcaciones y crecimiento en zigzag. Algunos granos del racimo dejan de crecer.",
   "conditions": "Se dispersa con material de propagación infectado; muchas plantas infectadas no muestran síntomas. Junto con el enrollamiento, es de las virosis más frecuentes del NOA.",
   "phenology": "Síntomas foliares sobre todo en octubre y noviembre.",
+  "spread": "ninguna",
   "lookAlikes": [
     "carencia-boro-vid",
     "fitotoxicidad-2-4-d-vid",

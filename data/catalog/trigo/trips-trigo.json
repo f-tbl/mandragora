@@ -10,6 +10,7 @@
   "description": "Blanqueado de las hojas, sobre todo en la cara inferior de la hoja bandera o de la hoja anterior, con colonias de trips en la mayoría de las plantas. Más tarde aparecen hojas y/o espigas retorcidas, que indican que la plaga ya estaba actuando hace más de una semana.",
   "conditions": "Favorecidos por las condiciones de fines de octubre y principios de noviembre.",
   "phenology": "Encañazón y espigazón.",
+  "spread": "media",
   "lookAlikes": ["pulgon-ruso-trigo", "fitotoxicidad-hormonales-trigo"],
   "management": {
     "practices": [

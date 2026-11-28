@@ -11,6 +11,7 @@
   "description": "En plántulas y hojas inferiores, manchas amarillo verdosas de aspecto acuoso que se vuelven lesiones elípticas castañas, a veces con halo amarillento. En las hojas superiores las lesiones son alargadas, castaño claro a grisáceas, limitadas por las nervaduras (bordes rectos) y sin halo amarillo marcado. El centro se llena de puntos negros (picnidios) que le dan aspecto punteado, y con humedad liberan un cirro blanquecino visible con lupa. También puede afectar vainas.",
   "conditions": "Rastrojo en superficie y lluvias. Endémica en el litoral marítimo bonaerense.",
   "phenology": "A partir de macollaje.",
+  "spread": "corta",
   "lookAlikes": ["mancha-amarilla-trigo", "mancha-gluma-trigo"],
   "management": {
     "practices": ["Rotar cultivos", "Elegir cultivares de buen comportamiento"]

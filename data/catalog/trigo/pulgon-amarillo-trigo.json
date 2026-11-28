@@ -11,6 +11,7 @@
   "description": "Pulgones de 2,2 a 3 mm, amarillo verdosos con una franja media longitudinal en el dorso, en el envés de las hojas inferiores. La succión de savia produce amarillamiento de las hojas y, con poblaciones altas, plantas más bajas.",
   "conditions": "Generalmente en primavera.",
   "phenology": "Primavera; reduce sobre todo el número de granos por espiga.",
+  "spread": "media",
   "lookAlikes": ["pulgon-verde-trigo"],
   "management": {
     "practices": [

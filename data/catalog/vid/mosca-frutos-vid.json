@@ -11,6 +11,7 @@
   "description": "La hembra inserta el ovipositor en la baya y pone los huevos; las larvas comen la pulpa y, al terminar, salen del fruto y se entierran en el suelo para empupar. Se ven picaduras en las bayas y larvas dentro.",
   "conditions": "Plaga de importancia cuarentenaria; en San Juan y parte de Mendoza hay áreas bajo control o de escasa prevalencia.",
   "phenology": "Maduración de la uva.",
+  "spread": "media",
   "lookAlikes": ["lobesia-botrana-vid", "podredumbre-acida-vid"],
   "management": {
     "practices": [

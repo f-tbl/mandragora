@@ -11,6 +11,7 @@ import {
   WEATHER,
 } from "@/config/form-options";
 import { cropSchema } from "./catalog";
+import { fieldChoiceSchema, fieldContextSchema } from "./field";
 import { verificationStatusSchema } from "./product";
 
 // ---------- Input (Server Action) ----------
@@ -64,6 +65,8 @@ export const createDiagnosisInputSchema = z.object({
       lng: z.number().min(-180).max(180),
     })
     .optional(),
+  // SPEC §6.1: "auto" picks the field the GPS falls in.
+  field: fieldChoiceSchema,
   photos: z.array(photoSchema).max(MAX_PHOTOS, `Máximo ${MAX_PHOTOS} fotos.`),
 });
 export type CreateDiagnosisInput = z.infer<typeof createDiagnosisInputSchema>;
@@ -103,6 +106,7 @@ export function parseCreateDiagnosisFormData(fd: FormData) {
     form: formFromFormData(fd),
     freeText: emptyToUndefined(fd.get("freeText")),
     location: lat !== undefined && lng !== undefined ? { lat, lng } : undefined,
+    field: emptyToUndefined(fd.get("field")),
     photos: fd.getAll("photos"),
   });
 }
@@ -300,6 +304,8 @@ export const diagnosisResultSchema = z.object({
     practices: z.array(z.string()),
     products: z.array(resultProductSchema),
   }),
+  // The field's history and its neighbors' problems, as Claude received them.
+  fieldContext: fieldContextSchema.optional(),
 });
 export type DiagnosisResult = z.infer<typeof diagnosisResultSchema>;
 
@@ -357,6 +363,7 @@ export type DiagnosisDoc = {
   form: DiagnosisForm;
   freeText?: string;
   location?: { type: "Point"; coordinates: [number, number] };
+  fieldId?: ObjectId;
   rounds: DiagnosisRound[];
   status: "pending" | "rejected" | "final";
   result?: DiagnosisResult;

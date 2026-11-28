@@ -11,6 +11,7 @@
   "description": "Huevos blancos, chicos, puestos de a uno en los estigmas frescos; al día siguiente muestran un anillo castaño rojizo. Las larvas chicas son verdosas con cabeza negra y pelos negros; las desarrolladas miden unos 4 cm, van de verde pálido o rosado a castaño, con cabeza anaranjada a castaño claro y franjas longitudinales claras y oscuras. Comen y cortan los estigmas y después los granos en formación en la punta de la espiga, donde dejan abundantes excrementos; facilitan la entrada de hongos.",
   "conditions": "Plaga de difícil manejo, con alta probabilidad de generar resistencia a insecticidas.",
   "phenology": "De R1 a R4.",
+  "spread": "media",
   "lookAlikes": [
     "cogollero-maiz",
     "podredumbre-espiga-fusarium-maiz",

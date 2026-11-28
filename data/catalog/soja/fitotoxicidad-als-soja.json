@@ -10,6 +10,7 @@
   "description": "Clorosis leve en las primeras hojas, que suele desaparecer a medida que avanza el ciclo. Con mayor daño: menor crecimiento, enrojecimiento de nervaduras, clorosis y necrosis de hojas.",
   "conditions": "Poco tiempo o pocas lluvias entre la aplicación del herbicida en presiembra y la siembra (por ejemplo, metsulfurón con menos de 120 días y 133-230 mm de lluvia).",
   "phenology": "Emergencia y primeras etapas (V1).",
+  "spread": "ninguna",
   "lookAlikes": ["fitotoxicidad-2-4-d-soja", "carencia-azufre-soja"],
   "management": {
     "practices": [

@@ -11,6 +11,7 @@
   "description": "Pulgones de 1 a 2 mm, pardo casi negro brillante y cubiertos de pelos, en la inserción de las hojas basales con el tallo. Producen clorosis en las hojas y, con ataques muy intensos, la muerte de la planta. Transmite virus.",
   "conditions": "Especie de aparición reciente en el país.",
   "phenology": "Etapas vegetativas.",
+  "spread": "media",
   "lookAlikes": ["pulgon-avena-trigo"],
   "management": {
     "practices": ["Revisar la base de las plantas al monitorear pulgones"]

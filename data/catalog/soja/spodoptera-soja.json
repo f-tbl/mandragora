@@ -11,6 +11,7 @@
   "description": "En etapas reproductivas prefieren comer las vainas antes que las hojas, dañando los granos y abriendo la entrada a patógenos. S. frugiperda (oruga militar tardía): desde el quinto estadio tiene una \"Y\" invertida blanca en la cabeza, y en el dorso tres líneas amarillas que encierran dos fajas castaño oscuro, con tubérculos con pelos en todo el cuerpo. S. ornithogalli (oruga del yuyo colorado): también con la \"Y\" invertida, gris rosada o negro aterciopelado, con dos manchas triangulares oscuras en el dorso de cada anillo y dos líneas amarillas interrumpidas por una mancha blanca. S. cosmiodes: negro ceniza con tres líneas amarillo anaranjadas y manchas triangulares negras. Consumen más hoja que otras defoliadoras (S. ornithogalli unos 300 cm², S. frugiperda unos 170 cm²).",
   "conditions": "La soja Intacta (Bt) no protege contra Spodoptera.",
   "phenology": "Etapa vegetativa y, sobre todo, reproductiva (vainas).",
+  "spread": "media",
   "lookAlikes": [
     "oruga-leguminosas-soja",
     "oruga-bolillera-soja",

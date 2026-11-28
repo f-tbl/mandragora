@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { CROP_LABELS } from "@/config/crops";
 import type { PublicDiagnosis } from "@/models/diagnosis";
+import type { FieldContext } from "@/models/field";
 import { DiagnosisPhotos } from "./diagnosis-photos";
 import { Disclaimer } from "./disclaimer";
 import { ProductCard } from "./product-card";
@@ -158,7 +159,41 @@ export function ResultView({
         </section>
       )}
 
+      {diagnosis.result.fieldContext && (
+        <FieldContextCard ctx={diagnosis.result.fieldContext} />
+      )}
+
       <Disclaimer text={disclaimer} />
+    </section>
+  );
+}
+
+/** What the diagnosis took into account about the field (SPEC §6.1). */
+function FieldContextCard({ ctx }: { ctx: FieldContext }) {
+  const flagged = [
+    ...ctx.history.map((h) => `${h.name}: diagnosticado antes en este campo`),
+    ...ctx.neighbors.map(
+      (n) =>
+        `${n.name}: ${n.cases} ${n.cases === 1 ? "caso" : "casos"} en ${n.fields} ${n.fields === 1 ? "campo vecino" : "campos vecinos"} a menos de ${n.radiusKm} km`,
+    ),
+  ];
+  return (
+    <section className="flex flex-col gap-2 rounded-lg border-2 border-amber-500/60 bg-amber-500/10 p-4">
+      <h2 className="text-lg font-semibold">Campo: {ctx.fieldName}</h2>
+      {flagged.length ? (
+        <>
+          <p className="text-base">Se tuvo en cuenta como factor de riesgo:</p>
+          <ul className="list-disc pl-5 text-base">
+            {flagged.map((f) => (
+              <li key={f}>{f}</li>
+            ))}
+          </ul>
+        </>
+      ) : (
+        <p className="text-base">
+          Sin problemas previos en el campo ni en campos vecinos.
+        </p>
+      )}
     </section>
   );
 }

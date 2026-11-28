@@ -10,6 +10,7 @@
   "description": "A las pocas horas de la exposición, pecíolos y tallos se curvan y retuercen (epinastia) y las hojas cuelgan. Las hojas nuevas salen angostas y alargadas, \"en tira\", con nervaduras casi paralelas y superficie arrugada; otras quedan enrolladas en forma de \"cucharita\" y los entrenudos se acortan; puede haber clorosis y callos en el tallo. El crecimiento se detiene. Suele deberse a deriva desde lotes vecinos o a residuos de aplicaciones de barbecho. El ahuecamiento marcado de las hojas (en copa) es más típico de dicamba.",
   "conditions": "La mayoría de los daños se deben a deriva de vapor de formulaciones éster. Las altas temperaturas, la baja humedad relativa, la humedad del suelo y las inversiones térmicas aumentan el riesgo.",
   "phenology": "En cualquier estadío expuesto a la deriva.",
+  "spread": "corta",
   "lookAlikes": [
     "mosaico-soja",
     "carencia-azufre-soja",

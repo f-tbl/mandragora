@@ -11,6 +11,7 @@
   "description": "Insecto saltador pequeño, de cuerpo amarillo claro, con dos marcas oscuras en el frente de la cabeza, entre los ojos. Pone los huevos insertos en el tejido de la hoja. No toda chicharrita es Dalbulus maidis: conviene confirmarla con lupa. Es el vector del achaparramiento (Spiroplasma, fitoplasma y virus del rayado fino).",
   "conditions": "Inviernos benignos, maíz guacho, siembras escalonadas o tardías; puede tener muchas generaciones por año (hasta 600 huevos por hembra).",
   "phenology": "Lo más crítico son los primeros 30 a 40 días desde la emergencia.",
+  "spread": "larga",
   "lookAlikes": ["achaparramiento-maiz"],
   "management": {
     "practices": [
