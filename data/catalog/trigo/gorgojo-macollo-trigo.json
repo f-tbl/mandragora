@@ -1,0 +1,27 @@
+{
+  "slug": "gorgojo-macollo-trigo",
+  "crops": ["trigo"],
+  "type": "plaga",
+  "name": "Gorgojo del macollo",
+  "scientificName": "Listronotus bonariensis",
+  "causalAgent": "insecto",
+  "organs": ["tallo", "planta-entera"],
+  "colors": [],
+  "symptomTypes": ["insectos", "marchitez"],
+  "description": "Las larvas minan la corona y destruyen las yemas de los macollos o las raíces: las plántulas se secan y después hay pérdida de macollos, vuelco y menos raíces. Los adultos, grises y de 3 mm, hacen pequeñas perforaciones en las hojas sin afectar el crecimiento.",
+  "conditions": "Pone huevos amarillentos en hilera bajo la epidermis del coleóptilo o de las vainas cercanas al suelo.",
+  "phenology": "Emergencia y macollaje.",
+  "lookAlikes": ["podredumbre-raiz-trigo"],
+  "management": {
+    "practices": [
+      "Buscar huevos durante emergencia y macollaje, mirando la transparencia de las vainas cerca de la base de los macollos",
+      "No hay umbrales de daño establecidos"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Uranga y Voisin. Trigo: manejo de plagas, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
+    }
+  ]
+}

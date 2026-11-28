@@ -1,0 +1,31 @@
+{
+  "crops": ["maiz"],
+  "slug": "mosaico-enanizante-maiz",
+  "type": "enfermedad",
+  "name": "Mosaico enanizante del maíz",
+  "scientificName": "Maize dwarf mosaic virus (MDMV)",
+  "causalAgent": "virus transmitido por pulgones",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["verde-palido", "amarillo", "marron-rojizo"],
+  "symptomTypes": ["amarillamiento", "deformacion"],
+  "description": "En las hojas nuevas, un moteado verde pálido o amarillento sobre un fondo verde más oscuro (mosaico), a veces con estrías amarillas de bordes irregulares entre las nervaduras. Las hojas cloróticas pueden tomar un color bronceado o rojizo. Las infecciones tempranas causan enanismo y espigas chicas y mal granadas.",
+  "conditions": "El sorgo de Alepo es fuente de infección.",
+  "phenology": "Más visible en hojas nuevas; más dañino con infecciones tempranas.",
+  "lookAlikes": [
+    "carencia-zinc-maiz",
+    "achaparramiento-maiz",
+    "rayado-bacteriano-maiz",
+    "mildiu-sorgo-maiz"
+  ],
+  "management": {
+    "practices": [
+      "Eliminar el sorgo de Alepo para reducir las infecciones iniciales"
+    ]
+  },
+  "sources": [
+    {
+      "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
+    }
+  ]
+}

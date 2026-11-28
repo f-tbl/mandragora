@@ -1,0 +1,28 @@
+{
+  "crops": ["maiz"],
+  "slug": "crazy-top-maiz",
+  "type": "enfermedad",
+  "name": "Crazy top o escoba de bruja",
+  "scientificName": "Sclerophthora macrospora",
+  "causalAgent": "oomycete",
+  "organs": ["fruto", "hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "blanco"],
+  "symptomTypes": ["deformacion", "amarillamiento"],
+  "description": "La panoja prolifera en pequeñas hojas rudimentarias hasta parecer una masa hojosa. Las hojas son más angostas, rígidas y erectas, con rayado clorótico y un micelio blanquecino tenue visible temprano a la mañana; el tejido clorótico termina necrosándose. Plantas más bajas o con enanismo marcado.",
+  "conditions": "Suelos saturados de agua (anegamiento) desde la siembra hasta que las plantas tienen unos 30 cm. Años Niño e inundaciones.",
+  "phenology": "Infección temprana; los síntomas se ven en floración.",
+  "lookAlikes": ["mildiu-sorgo-maiz", "carbon-panoja-maiz"],
+  "management": {
+    "practices": ["Evitar sembrar en bajos que se anegan"]
+  },
+  "sources": [
+    {
+      "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
+    },
+    {
+      "title": "Formento (INTA EEA Paraná, 2023). Maíz tardío: nuevos desafíos para viejas enfermedades",
+      "url": "https://posgrado.agro.unlp.edu.ar/pluginfile.php/138322/mod_folder/content/0/trabajos%20ma%C3%ADz%202023/2023%20Formento%20-%20MA%C3%8DZ%20TARD%C3%8DO%20~ENFERMEDADES.pdf?forcedownload=1"
+    }
+  ]
+}

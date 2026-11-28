@@ -10,7 +10,11 @@
   "description": "Plantas achaparradas en manchones, con tallos cortos y finos y hojas verde pálido. En hojas jóvenes a medias aparecen zonas amarillo pálido entre la nervadura central y el borde (a veces de un solo lado), que se extienden hacia la punta y la base; luego mueren y quedan gris pálido o castañas, formando líneas necróticas paralelas. La parte media de la hoja puede colapsar con aspecto quemado. A diferencia del nitrógeno, no empieza por las hojas viejas; a diferencia del mosaico estriado, no tiene estrías amarillo intenso hacia la punta. Más común en suelos alcalinos, encalados o arenosos.",
   "conditions": "Suelos con baja disponibilidad de zinc.",
   "phenology": "En cualquier estadío.",
-  "lookAlikes": ["carencia-nitrogeno-trigo", "mosaico-estriado-trigo"],
+  "lookAlikes": [
+    "carencia-nitrogeno-trigo",
+    "mosaico-estriado-trigo",
+    "carencia-azufre-trigo"
+  ],
   "management": {
     "practices": [
       "Confirmar con análisis de suelo o de planta antes de fertilizar"

@@ -1,0 +1,35 @@
+{
+  "slug": "carencia-azufre-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de azufre en soja",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["verde-palido", "amarillo"],
+  "symptomTypes": ["amarillamiento"],
+  "description": "El síntoma más común es que el verde pierde intensidad (menos clorofila). El amarillamiento aparece primero en las hojas jóvenes, a diferencia del nitrógeno, que afecta primero las hojas viejas.",
+  "conditions": "Más probable en soja de segunda, por la extracción del cultivo antecesor.",
+  "phenology": "Etapa vegetativa.",
+  "lookAlikes": [
+    "mosaico-soja",
+    "fitotoxicidad-2-4-d-soja",
+    "fitotoxicidad-als-soja"
+  ],
+  "management": {
+    "practices": ["Confirmar con análisis de suelo o la relación N:S en planta"]
+  },
+  "sources": [
+    {
+      "title": "Divito (UNMdP-INTA Balcarce). Diagnóstico de deficiencias de azufre, fósforo y potasio en soja",
+      "url": "https://fca.mdp.edu.ar/wp-content/uploads/2015/10/Divito_Primer_Avance.pdf"
+    },
+    {
+      "title": "UNRN. Deficiencias de nutrientes: conceptos básicos",
+      "url": "https://rid.unrn.edu.ar/bitstream/20.500.12049/11122/6/06%20-%20Deficiencias%20nutrientes.%20conceptos%20b%c3%a1sicos.%20Unidad%202.pdf"
+    },
+    {
+      "title": "Universidad de Arizona (2024). Síntomas de deficiencias de nutrientes en las plantas",
+      "url": "https://www.extension.arizona.edu/sites/default/files/2024-10/az1106S-2024.pdf"
+    }
+  ]
+}

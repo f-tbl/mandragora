@@ -11,7 +11,15 @@
   "description": "Estrías cloróticas que empiezan en la base de la hoja y se extienden hacia la punta. Bordes de las hojas rojizos o deformados. Entrenudos acortados (planta achaparrada), espigas malformadas y panojas estériles. Con temperaturas más bajas puede verse solo como bandas cloróticas-rojizas en los bordes de las hojas superiores.",
   "conditions": "Altas poblaciones de chicharrita, inviernos benignos, siembras escalonadas o tardías y maíz guacho. La sequía y el calor producen síntomas parecidos.",
   "phenology": "Las infecciones en los primeros 30 a 40 días desde la emergencia son las más dañinas. Conviene evaluar en R5.",
-  "lookAlikes": ["podredumbre-tallo-fusarium-maiz"],
+  "lookAlikes": [
+    "podredumbre-tallo-fusarium-maiz",
+    "carencia-nitrogeno-maiz",
+    "mal-de-rio-cuarto-maiz",
+    "rayado-bacteriano-maiz",
+    "carencia-zinc-maiz",
+    "chicharrita-maiz",
+    "mosaico-enanizante-maiz"
+  ],
   "management": {
     "practices": [
       "Eliminar el maíz guacho",

@@ -1,109 +1,11 @@
 "use client";
 
-import { AlertTriangle, ExternalLink } from "lucide-react";
 import { useState } from "react";
 import { CROP_LABELS } from "@/config/crops";
-import type { PublicDiagnosis, ResultProduct } from "@/models/diagnosis";
-
-const UNVERIFIED_WARNING: Record<
-  ResultProduct["verificationStatus"],
-  string | null
-> = {
-  verified: null,
-  mismatch:
-    "La información de este producto no coincide con el registro oficial. Revisa el marbete antes de aplicar.",
-  not_found:
-    "No pudimos verificar este producto en fuentes oficiales. Revisa el marbete antes de aplicar.",
-  pending:
-    "Este producto todavía no fue verificado. Revisa el marbete antes de aplicar.",
-};
-
-function Photos({ ids }: { ids: string[] }) {
-  if (!ids.length) return null;
-  return (
-    <ul className="grid grid-cols-3 gap-2">
-      {ids.map((id, i) => (
-        <li key={id}>
-          {/* biome-ignore lint/performance/noImgElement: private, session-gated photo; next/image would cache it server-side */}
-          <img
-            src={`/api/photos/${id}`}
-            alt={`Foto ${i + 1} del diagnóstico`}
-            className="aspect-square w-full rounded-lg object-cover"
-          />
-        </li>
-      ))}
-    </ul>
-  );
-}
-
-function Disclaimer({ text }: { text: string }) {
-  return (
-    <p
-      role="note"
-      className="rounded-lg border-2 border-primary bg-card p-4 text-base font-medium"
-    >
-      {text}
-    </p>
-  );
-}
-
-function ProductCard({
-  p,
-  technical,
-}: {
-  p: ResultProduct;
-  technical: boolean;
-}) {
-  const warning = UNVERIFIED_WARNING[p.verificationStatus];
-  return (
-    <li className="flex flex-col gap-2 rounded-lg border-2 border-border bg-card p-4">
-      <p className="text-lg font-semibold">{p.commercialName}</p>
-      <p className="text-base">
-        Dosis registrada:{" "}
-        <strong>
-          {p.dose} {p.unit}
-        </strong>
-      </p>
-      {technical && (
-        <>
-          <p className="text-base">
-            Principios activos: {p.activeIngredients.join(", ")}
-          </p>
-          {p.senasaRegistration && (
-            <p className="text-base">Registro SENASA: {p.senasaRegistration}</p>
-          )}
-        </>
-      )}
-      {p.usageNotes && <p className="text-base">{p.usageNotes}</p>}
-      {p.note && <p className="text-base">{p.note}</p>}
-      {warning && (
-        <p
-          role="alert"
-          className="flex gap-2 rounded-md border-2 border-amber-600 bg-amber-50 p-3 text-base font-medium text-amber-950"
-        >
-          <AlertTriangle className="mt-0.5 size-5 shrink-0" aria-hidden />
-          {warning}
-        </p>
-      )}
-      {technical && p.sources.length > 0 && (
-        <ul className="flex flex-col gap-1">
-          {p.sources.map((s) => (
-            <li key={s.url}>
-              <a
-                href={s.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-base underline"
-              >
-                Fuente <ExternalLink className="size-4" aria-hidden />
-              </a>
-            </li>
-          ))}
-        </ul>
-      )}
-    </li>
-  );
-}
+import type { PublicDiagnosis } from "@/models/diagnosis";
+import { DiagnosisPhotos } from "./diagnosis-photos";
+import { Disclaimer } from "./disclaimer";
+import { ProductCard } from "./product-card";
 
 export function ResultView({
   diagnosis,
@@ -124,7 +26,7 @@ export function ResultView({
     return (
       <section className="flex flex-col gap-4">
         {header}
-        <Photos ids={diagnosis.photoIds} />
+        <DiagnosisPhotos ids={diagnosis.photoIds} />
         <div
           role="alert"
           className="rounded-lg border-2 border-destructive bg-destructive/10 p-4"
@@ -161,7 +63,7 @@ export function ResultView({
   return (
     <section className="flex flex-col gap-6">
       {header}
-      <Photos ids={diagnosis.photoIds} />
+      <DiagnosisPhotos ids={diagnosis.photoIds} />
 
       <fieldset className="grid grid-cols-2 rounded-lg border-2 border-primary p-1">
         <legend className="sr-only">Nivel de detalle</legend>

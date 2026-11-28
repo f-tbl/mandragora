@@ -1,0 +1,27 @@
+{
+  "slug": "oruga-desgranadora-trigo",
+  "crops": ["trigo"],
+  "type": "plaga",
+  "name": "Oruga desgranadora",
+  "scientificName": "Faronta albilinea",
+  "causalAgent": "insecto",
+  "organs": ["fruto", "hoja-haz"],
+  "colors": [],
+  "symptomTypes": ["insectos"],
+  "description": "Orugas de 30 a 35 mm, con la cabeza lisa y más ancha que el cuerpo; el dorso es amarillo pajizo si comen granos lechosos y rosado si comen granos maduros. Además de defoliar, comen los granos lechosos y pastosos de la espiga.",
+  "conditions": "Complejo de isocas del trigo.",
+  "phenology": "Llenado de grano.",
+  "lookAlikes": ["oruga-militar-trigo"],
+  "management": {
+    "practices": [
+      "Muestrear espigas dañadas por m²",
+      "Umbral orientativo: 2 isocas/m²"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Uranga y Voisin. Trigo: manejo de plagas, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
+    }
+  ]
+}

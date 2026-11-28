@@ -9,12 +9,19 @@
   "colors": ["amarillo", "castaño"],
   "symptomTypes": ["amarillamiento", "necrosis", "marchitez"],
   "description": "Los síntomas en hoja aparecen sobre todo desde floración: primero manchas amarillas dispersas entre las nervaduras, que se agrandan y se vuelven castañas (necróticas), mientras la nervadura central y las principales quedan verdes. Los folíolos caen pero los pecíolos quedan adheridos al tallo. Las raíces están podridas; al cortar la raíz principal a lo largo, el tejido leñoso está gris claro a castaño, pero la médula del tallo sigue blanca. Con suelo húmedo puede verse un moho azulado sobre las raíces. Aparece en manchones; la muerte prematura de la planta se presenta en R4-R5.",
-  "conditions": "Causado por especies de Fusarium que habitan el suelo; en Argentina predomina F. tucumaniae.",
+  "conditions": "Temperaturas moderadas, alta humedad, suelos compactados o mal drenados, lotes con riego, siembras tempranas y años frescos y lluviosos.",
   "phenology": "Los síntomas foliares suelen aparecer desde la floración, aunque pueden verse en etapas vegetativas.",
-  "lookAlikes": ["cancro-del-tallo-soja", "podredumbre-humeda-tallo-soja"],
+  "lookAlikes": [
+    "cancro-del-tallo-soja",
+    "podredumbre-humeda-tallo-soja",
+    "podredumbre-carbonosa-soja"
+  ],
   "management": {
     "practices": [
-      "Elegir cultivares parcialmente resistentes, que muestran menor incidencia y severidad"
+      "Elegir cultivares parcialmente resistentes, que muestran menor incidencia y severidad",
+      "Ante síntomas foliares, revisar raíz y tallo y consultar a un especialista: una vez visibles, no hay control posible",
+      "Mejorar el drenaje, reducir la compactación y controlar el nematodo del quiste",
+      "Atrasar la fecha de siembra en lotes con antecedentes"
     ]
   },
   "sources": [
@@ -29,6 +36,14 @@
     {
       "title": "Crop Protection Network – Sudden Death Syndrome of Soybean",
       "url": "https://cropprotectionnetwork.org/encyclopedia/sudden-death-syndrome-of-soybean"
+    },
+    {
+      "title": "INTA vía Engormix. Cómo reducir el impacto de la muerte súbita de la soja",
+      "url": "https://www.engormix.com/agricultura/enfermedad-plagas-soja/como-reducir-muerte-subita_n19000/"
+    },
+    {
+      "title": "Lavilla. Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina, Tomo II (UNLP)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "slug": "carencia-potasio-trigo",
+  "crops": ["trigo"],
+  "type": "carencia",
+  "name": "Deficiencia de potasio en trigo",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz"],
+  "colors": ["amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis"],
+  "description": "Los síntomas aparecen en las hojas basales, porque el potasio se mueve dentro de la planta: los bordes y las puntas de las hojas más viejas amarillean y después se secan.",
+  "conditions": "Suelos con baja disponibilidad de potasio.",
+  "phenology": "En cualquier estadío.",
+  "lookAlikes": ["carencia-nitrogeno-trigo"],
+  "management": {
+    "practices": ["Confirmar con análisis de suelo o de planta"]
+  },
+  "sources": [
+    {
+      "title": "Golik. Trigo: fertilización y rotaciones, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
+    },
+    {
+      "title": "UNRN. Deficiencias de nutrientes: conceptos básicos",
+      "url": "https://rid.unrn.edu.ar/bitstream/20.500.12049/11122/6/06%20-%20Deficiencias%20nutrientes.%20conceptos%20b%c3%a1sicos.%20Unidad%202.pdf"
+    }
+  ]
+}

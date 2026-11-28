@@ -5,7 +5,7 @@ import { Suspense } from "react";
 import { buttonVariants } from "@/components/ui/button";
 import { DISCLAIMER, getDiagnosis } from "@/controllers/diagnoses";
 import { requireSession } from "@/lib/auth/require-session";
-import { ResultView } from "./result-view";
+import { ResultView } from "../_components/result-view";
 
 export const metadata: Metadata = { title: "Diagnóstico" };
 

@@ -14,7 +14,9 @@
   "lookAlikes": [
     "antracnosis-maiz",
     "podredumbre-seca-espiga-maiz",
-    "achaparramiento-maiz"
+    "achaparramiento-maiz",
+    "podredumbre-carbonosa-maiz",
+    "pudricion-bacteriana-tallo-maiz"
   ],
   "management": {
     "practices": [

@@ -1,0 +1,31 @@
+{
+  "slug": "oruga-leguminosas-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Oruga de las leguminosas",
+  "scientificName": "Anticarsia gemmatalis",
+  "causalAgent": "insecto",
+  "organs": ["hoja-haz", "fruto"],
+  "colors": [],
+  "symptomTypes": ["insectos"],
+  "description": "Orugas de 35 a 40 mm en dos formas: verde intenso, u oscuras a negras con líneas blancas longitudinales. Defolian (una larva come 100 a 110 cm² de hoja) y también comen total o parcialmente vainas que todavía no formaron granos. Las orugas atacadas por el hongo Nomuraea rileyi quedan blancas y pegadas a tallos y hojas.",
+  "conditions": "Adultos migrantes desde áreas tropicales; ataques más fuertes en años secos y calurosos. Con alta humedad, el hongo Nomuraea rileyi baja las poblaciones.",
+  "phenology": "En la región pampeana, de fines de febrero a abril, sobre todo en soja de segunda.",
+  "lookAlikes": ["oruga-medidora-soja", "spodoptera-soja", "tucuras-soja-maiz"],
+  "management": {
+    "practices": [
+      "Decidir según el porcentaje de defoliación y el número de orugas por metro de surco, contando solo las mayores de 10-15 mm",
+      "Tener en cuenta enemigos naturales y la humedad del suelo antes de aplicar"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA UEE San Francisco (2010). Anticarsia gemmatalis, oruga de las leguminosas. Infoplagas Nº 7",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/120-Anticarsia_gemmatalis.pdf"
+    },
+    {
+      "title": "Gamundi et al. (INTA) en FAVE Agrarias (UNL). Orugas defoliadoras de la soja",
+      "url": "https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/FAVEAgrarias/article/download/1308/2055/3433"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "carencia-potasio-vid",
+  "crops": ["vid"],
+  "type": "carencia",
+  "name": "Deficiencia de potasio en vid",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis"],
+  "description": "Cepas de porte achaparrado, con entrenudos cortos y yemas axilares poco desarrolladas. Los síntomas aparecen primero en las hojas más viejas: los bordes amarillean y después se necrosan.",
+  "conditions": "Suelos con baja disponibilidad de potasio.",
+  "phenology": "Verano, en hojas basales.",
+  "lookAlikes": [
+    "enrollamiento-vid",
+    "clorosis-ferrica-vid",
+    "carencia-boro-vid"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar con análisis foliar y de suelo: en INTA Mendoza advierten que las virosis dan síntomas muy parecidos a problemas nutricionales"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Vida Rural (2011). Nutrición del viñedo: carencias de macronutrientes",
+      "url": "https://mapa.gob.es/ministerio/pags/Biblioteca/Revistas/pdf%5FVrural%2FVrural%5F2011%5F328%5F22%5F25%2Epdf"
+    },
+    {
+      "title": "UNRN. Deficiencias de nutrientes: conceptos básicos",
+      "url": "https://rid.unrn.edu.ar/bitstream/20.500.12049/11122/6/06%20-%20Deficiencias%20nutrientes.%20conceptos%20b%c3%a1sicos.%20Unidad%202.pdf"
+    }
+  ]
+}

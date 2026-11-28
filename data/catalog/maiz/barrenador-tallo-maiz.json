@@ -8,14 +8,15 @@
   "organs": ["tallo", "fruto"],
   "colors": [],
   "symptomTypes": ["insectos", "marchitez"],
-  "description": "Las posturas son anaranjadas, en el envés de las hojas o en los tallos. Las larvas, con puntuaciones oscuras sobre el cuerpo, primero comen tejido de hoja y después perforan el tallo y hacen galerías. Desde afuera se ven pequeños orificios en tallos y espigas con restos parecidos a aserrín; al abrir el tallo aparecen galerías en varios entrenudos. Los tallos dañados se quiebran o vuelcan y las galerías favorecen el ingreso de patógenos. Con los maíces Bt pasó a ser una plaga secundaria o localizada.",
+  "description": "Larvas blanco amarillentas con abundantes manchas pardas. En plantas jóvenes comen las hojas del cogollo: al desplegarse, las hojas muestran una línea de orificios transversal a las nervaduras, y pueden matar el brote terminal. En plantas desarrolladas hacen galerías longitudinales en el tallo (2 o 3 entrenudos por larva), que se quiebra a distintas alturas, y perforan las espigas desde el pedúnculo, que se caen en la cosecha. El adulto es una mariposa pardo clara con manchas que forman una \"V\" en reposo.",
   "conditions": "Ataca a muchas especies vegetales.",
-  "phenology": "De V2 a R1.",
+  "phenology": "Desde la emergencia hasta grano lechoso; 4 a 5 generaciones por año.",
   "lookAlikes": [],
   "management": {
     "practices": [
       "Monitorear 10 sitios de 5 plantas cada uno",
-      "Controlar malezas y destruir residuos de cosecha"
+      "Controlar malezas y destruir residuos de cosecha",
+      "5 a 6 larvas por planta desde floración causan alrededor de 20 % de merma"
     ]
   },
   "sources": [
@@ -30,6 +31,10 @@
     {
       "title": "Engormix – Manejo del barrenador del tallo en maíz",
       "url": "https://www.engormix.com/agricultura/manejo-fitosanitarios/manejo-barrenador-tallo-maiz_a26576/"
+    },
+    {
+      "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
     }
   ]
 }

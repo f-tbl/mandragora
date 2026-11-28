@@ -27,13 +27,13 @@ bun run eval         # eval de diagnóstico: CONSUME CRÉDITOS DE LA API, pedir 
 ```
 src/
   app/              # rutas; la única API es api/photos
-    login/          # page.tsx + actions.ts (la action de login vive junto a la ruta que la usa)
+    login/          # page.tsx + actions.ts + _components/ (todo junto a la ruta que lo usa)
     (app)/          # vistas del usuario: diagnóstico, historial, productos
     admin/          # panel de administración
     api/photos/     # única route handler: fotos de GridFS
   controllers/      # lógica de negocio por recurso (auth, diagnoses, products, catalog); la llaman actions y Server Components
   models/           # schemas Zod + colecciones tipadas de Mongo: única fuente de verdad (Mongo, actions y structured output)
-  components/       # UI; components/ui = shadcn (no editar a mano salvo necesidad)
+  components/       # UI de toda la app; components/ui = shadcn (no editar a mano salvo necesidad)
   lib/              # infraestructura sin lógica de negocio
     ai/             # cliente Claude, prompts, diagnóstico, verificación de productos
     db/             # conexión Mongo y GridFS
@@ -50,6 +50,7 @@ eval/               # fotos etiquetadas + script del eval
 - Los tipos se derivan de Zod (`z.infer`); no se duplican interfaces a mano.
 - Toda entrada externa se valida con Zod en el borde: request, formData, respuesta de Claude, documentos leídos de Mongo cuando vienen de datos cargados por usuarios.
 - Server Components por defecto; `"use client"` solo donde hace falta.
+- **Componentes:** Los componentes de una ruta van en una carpeta `_components/` (privada: no genera rutas) dentro del segmento más alto que los usa: si los usan `diagnosticos/`, `diagnosticos/nuevo/` y `diagnosticos/[id]/`, van en `diagnosticos/_components/`; si solo los usa `nuevo/`, en `diagnosticos/nuevo/_components/`. Cuando un componente pasa a usarse en otra rama, se sube al padre común. `src/components/` queda para lo que usa toda la app (shadcn en `components/ui`).
 - **Sin API REST:** se lee desde Server Components y se escribe con Server Actions. Cada action va en un `actions.ts` dentro de la ruta que la usa (`app/login/actions.ts`); si la usan varias rutas, en el segmento padre común. La action solo hace auth → Zod → controller → devolver. Ver SPEC §10.
 - Secrets solo por `process.env`, leídos y validados en `src/lib/env.ts`. Nunca se exponen al cliente.
 - Comentarios solo para explicar el *por qué*.

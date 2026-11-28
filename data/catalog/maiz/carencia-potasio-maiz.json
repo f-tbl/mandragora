@@ -1,0 +1,27 @@
+{
+  "slug": "carencia-potasio-maiz",
+  "crops": ["maiz"],
+  "type": "carencia",
+  "name": "Deficiencia de potasio en maíz",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz"],
+  "colors": ["amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis"],
+  "description": "Los bordes y las puntas de las hojas más viejas amarillean y después se secan. Se parece a la falta de magnesio, pero se concentra en los bordes.",
+  "conditions": "Suelos con baja disponibilidad de potasio.",
+  "phenology": "En cualquier estadío.",
+  "lookAlikes": ["carencia-nitrogeno-maiz"],
+  "management": {
+    "practices": ["Confirmar con análisis de suelo o de planta"]
+  },
+  "sources": [
+    {
+      "title": "UNRN. Deficiencias de nutrientes: conceptos básicos",
+      "url": "https://rid.unrn.edu.ar/bitstream/20.500.12049/11122/6/06%20-%20Deficiencias%20nutrientes.%20conceptos%20b%c3%a1sicos.%20Unidad%202.pdf"
+    },
+    {
+      "title": "Universidad de Arizona (2024). Síntomas de deficiencias de nutrientes en las plantas",
+      "url": "https://www.extension.arizona.edu/sites/default/files/2024-10/az1106S-2024.pdf"
+    }
+  ]
+}

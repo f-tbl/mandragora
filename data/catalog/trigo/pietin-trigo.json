@@ -14,7 +14,9 @@
   "lookAlikes": [
     "podredumbre-raiz-trigo",
     "carencia-nitrogeno-trigo",
-    "fusariosis-espiga-trigo"
+    "fusariosis-espiga-trigo",
+    "pulgon-raiz-trigo",
+    "fitotoxicidad-als-trigo"
   ],
   "management": {
     "practices": ["Rotar con cultivos no hospedantes"]

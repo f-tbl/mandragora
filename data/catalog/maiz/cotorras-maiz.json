@@ -1,0 +1,24 @@
+{
+  "crops": ["maiz"],
+  "slug": "cotorras-maiz",
+  "type": "plaga",
+  "name": "Cotorras y loros en maíz",
+  "scientificName": "Myiopsitta monachus, Cyanoliseus patagonus",
+  "causalAgent": "aves",
+  "organs": ["fruto"],
+  "colors": [],
+  "symptomTypes": ["deformacion"],
+  "description": "Espigas deschaladas con los granos expuestos y comidos; granos caídos al pie de las plantas. Las aves llegan en bandada y dejan centinelas.",
+  "conditions": "Lotes cercanos a colonias de nidos (cotorras) o a barrancas (loros). El daño depende del tamaño de la bandada y de la frecuencia de visitas.",
+  "phenology": "Llenado de granos y madurez.",
+  "lookAlikes": ["oruga-espiga-maiz"],
+  "management": {
+    "practices": ["Ubicar las colonias de nidos cercanas"]
+  },
+  "sources": [
+    {
+      "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
+    }
+  ]
+}

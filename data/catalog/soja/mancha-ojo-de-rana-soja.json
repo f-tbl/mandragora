@@ -11,7 +11,11 @@
   "description": "Manchas de 1 a 5 mm, primero oscuras y de aspecto acuoso, sobre todo en el haz de las hojas superiores; maduras son circulares a angulares, con centro gris a castaño claro y margen marrón rojizo a púrpura bien marcado. En general no tienen halo, aunque en algunas variedades aparece uno verde claro a amarillo. Con humedad, en el envés el centro se cubre de un vello gris (esporas). Si son muchas dan aspecto de tizón y causan defoliación. Al final del ciclo, en tallos y vainas, manchas alargadas o circulares, algo hundidas, de borde oscuro y centro claro. La semilla se ve oscura, arrugada y resquebrajada.",
   "conditions": "Tiempo cálido (25 a 35 °C), húmedo, con lluvias abundantes o rocío.",
   "phenology": "En cualquier estadío, generalmente después de la floración y más evidente desde R3.",
-  "lookAlikes": ["tizon-cercospora-soja", "mancha-marron-soja"],
+  "lookAlikes": [
+    "tizon-cercospora-soja",
+    "mancha-marron-soja",
+    "mancha-anillada-soja"
+  ],
   "management": {
     "practices": [
       "Buscar manchas castaño rojizas con centro claro y margen oscuro desde R3",

@@ -3,18 +3,19 @@
   "crops": ["soja"],
   "type": "enfermedad",
   "name": "Cancro del tallo de la soja",
-  "scientificName": "Diaporthe caulivora",
+  "scientificName": "Diaporthe phaseolorum var. caulivora y var. meridionalis",
   "causalAgent": "hongo",
   "organs": ["tallo", "planta-entera", "hoja-haz"],
   "colors": ["castaño", "marron-rojizo", "naranja", "purpura"],
   "symptomTypes": ["marchitez", "manchas", "necrosis"],
   "description": "Los primeros síntomas suelen ser plantas muertas, en manchones, con hojas secas que quedan adheridas a los pecíolos. En el tallo, manchas chicas castaño rojizas en la base de una rama o de un pecíolo, cerca de los nudos inferiores, que se agrandan en cancros algo hundidos, castaño rojizos a anaranjados, con bordes rojizos; pueden quedar de un solo lado, abarcar varios nudos o rodear el tallo y matar la planta. Cerca del suelo suelen verse cancros púrpuras. Las toxinas del hongo pueden dar clorosis y necrosis entre nervaduras. A diferencia de la podredumbre húmeda, no hay micelio blanco algodonoso ni esclerocios.",
-  "conditions": "Temperatura media óptima de 21 °C. Se dispersa con lluvia y viento.",
+  "conditions": "Clima húmedo prolongado, sobre todo al comienzo de la temporada; menor labranza. Temperatura media óptima de 21 °C.",
   "phenology": "Desde mitad de la estación hasta la madurez (R3-R4).",
   "lookAlikes": [
     "podredumbre-humeda-tallo-soja",
     "tizon-vaina-tallo-soja",
-    "muerte-subita-soja"
+    "muerte-subita-soja",
+    "phytophthora-soja"
   ],
   "management": {
     "practices": [
@@ -30,6 +31,10 @@
     {
       "title": "Crop Protection Network – Stem Canker of Soybean",
       "url": "https://cropprotectionnetwork.org/encyclopedia/stem-canker-of-soybean"
+    },
+    {
+      "title": "Lavilla. Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina, Tomo II (UNLP)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
     }
   ]
 }

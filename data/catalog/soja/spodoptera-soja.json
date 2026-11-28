@@ -1,0 +1,39 @@
+{
+  "slug": "spodoptera-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Orugas militares (Spodoptera) en soja",
+  "scientificName": "Spodoptera frugiperda, Spodoptera cosmiodes, Spodoptera ornithogalli",
+  "causalAgent": "insecto",
+  "organs": ["fruto", "hoja-haz"],
+  "colors": [],
+  "symptomTypes": ["insectos"],
+  "description": "En etapas reproductivas prefieren comer las vainas antes que las hojas, dañando los granos y abriendo la entrada a patógenos. S. frugiperda (oruga militar tardía): desde el quinto estadio tiene una \"Y\" invertida blanca en la cabeza, y en el dorso tres líneas amarillas que encierran dos fajas castaño oscuro, con tubérculos con pelos en todo el cuerpo. S. ornithogalli (oruga del yuyo colorado): también con la \"Y\" invertida, gris rosada o negro aterciopelado, con dos manchas triangulares oscuras en el dorso de cada anillo y dos líneas amarillas interrumpidas por una mancha blanca. S. cosmiodes: negro ceniza con tres líneas amarillo anaranjadas y manchas triangulares negras. Consumen más hoja que otras defoliadoras (S. ornithogalli unos 300 cm², S. frugiperda unos 170 cm²).",
+  "conditions": "La soja Intacta (Bt) no protege contra Spodoptera.",
+  "phenology": "Etapa vegetativa y, sobre todo, reproductiva (vainas).",
+  "lookAlikes": [
+    "oruga-leguminosas-soja",
+    "oruga-bolillera-soja",
+    "oruga-medidora-soja"
+  ],
+  "management": {
+    "practices": [
+      "Monitorear con paño vertical en distintos puntos del lote",
+      "Usar los umbrales de INTA para defoliadoras de soja"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Red de Manejo de Plagas de Aapresid (REM) vía Infocampo. Spodoptera en soja",
+      "url": "https://www.infocampo.com.ar/?p=453173"
+    },
+    {
+      "title": "CONICET Digital – Chinches fitófagas en soja (Intacta no protege contra chinches ni Spodoptera)",
+      "url": "https://ri.conicet.gov.ar/bitstream/11336/124780/2/CONICET_Digital_Nro.14e8320a-97e2-49a1-9e3e-6770e3025f9a_A.pdf"
+    },
+    {
+      "title": "Saluso (INTA EEA Paraná, 2005). Intensos ataques de orugas en soja y gramíneas forrajeras",
+      "url": "https://www.produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/59-orugas_en_soja_y_gramineas_forrajeras.pdf"
+    }
+  ]
+}

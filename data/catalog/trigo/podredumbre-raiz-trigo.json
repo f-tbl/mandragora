@@ -8,13 +8,17 @@
   "organs": ["raiz", "tallo", "planta-entera"],
   "colors": ["castaño", "blanco"],
   "symptomTypes": ["necrosis", "marchitez"],
-  "description": "Menor germinación, podredumbre de semilla y raíces y plántulas débiles que pueden morir. Las plantas adultas quedan más bajas y con poco vigor, en manchones, a veces con espigas blancas sin grano o con grano chuzo; se quiebran y se arrancan fácilmente. Las raíces se vuelven marrones con zonas húmedas, mueren y se desprenden, y los tejidos del cuello se pudren. Con Fusarium la base de los macollos, bajo las vainas, y los primeros nudos toman color castaño miel, a veces con moho rosado; con Bipolaris hay lesiones castaño oscuras en el entrenudo subcoronal. A diferencia del pietín, la base no queda negra.",
-  "conditions": "Inviernos secos y fríos, suelos con poca humedad en verano, deficiencias nutricionales y daño por insectos.",
+  "description": "Menor germinación, podredumbre de semilla y raíces y plántulas débiles que pueden morir. Las plantas adultas quedan más bajas y con poco vigor, en manchones; se quiebran y se arrancan fácilmente. Las raíces se vuelven marrones con zonas húmedas, mueren y se desprenden, y los tejidos del cuello se pudren. Con Rhizoctonia solani: pudrición lateral de raíces y corona con heridas grandes al costado, lesiones marrón rojizas justo debajo de la superficie del suelo y un collar blanco de micelio en la base del tallo. Con Pythium: pudrición de raíces en plántulas, plántulas dobladas y amarillamiento de las puntas de las hojas.",
+  "conditions": "Inviernos secos y fríos, suelos con poca humedad en verano, deficiencias nutricionales y daño por insectos. Rhizoctonia: 22 a 25 °C y alta humedad. Pythium: 15 a 20 °C y exceso de agua.",
   "phenology": "Desde la implantación hasta planta adulta.",
   "lookAlikes": [
     "pietin-trigo",
     "mancha-borrosa-trigo",
-    "fusariosis-espiga-trigo"
+    "fusariosis-espiga-trigo",
+    "gorgojo-macollo-trigo",
+    "gusano-blanco-trigo",
+    "pulgon-raiz-trigo",
+    "fitotoxicidad-als-trigo"
   ],
   "management": {
     "practices": ["Usar semilla curada", "Rotar cultivos"]
@@ -27,6 +31,10 @@
     {
       "title": "DPIRD Western Australia – Diagnosing crown rot of cereals",
       "url": "https://www.agric.wa.gov.au/mycrop/diagnosing-crown-rot-cereals"
+    },
+    {
+      "title": "Lavilla. Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina, Tomo II (UNLP)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
     }
   ]
 }

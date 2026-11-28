@@ -9,11 +9,19 @@
   "colors": ["gris", "castaño", "amarillo"],
   "symptomTypes": ["manchas", "amarillamiento"],
   "description": "Aparece primero en las hojas inferiores, unas 2 a 3 semanas antes de panojar, como manchas chicas castaño claro. Luego forma lesiones largas (hasta 5 cm), angostas y rectangulares, castaño claro que pasan a gris, limitadas por las nervaduras: los bordes rectos y paralelos permiten diagnosticarla. Al unirse secan la hoja entera; también aparecen en las chalas. Puede inducir amarillamiento foliar.",
-  "conditions": "Clima húmedo. Sobrevive en los residuos de cosecha.",
+  "conditions": "Alta humedad y temperatura, períodos prolongados de lluvia. Sobrevive en los residuos de cosecha.",
   "phenology": "Etapa vegetativa y reproductiva.",
-  "lookAlikes": ["tizon-foliar-maiz"],
+  "lookAlikes": [
+    "tizon-foliar-maiz",
+    "mancha-blanca-maiz",
+    "rayado-bacteriano-maiz"
+  ],
   "management": {
-    "practices": ["Manejar los residuos de cosecha", "Considerar la rotación"]
+    "practices": [
+      "Manejar los residuos de cosecha",
+      "Considerar la rotación",
+      "Umbral orientativo: 3 a 5 lesiones rectangulares en la hoja de la espiga"
+    ]
   },
   "sources": [
     {
@@ -23,6 +31,10 @@
     {
       "title": "Crop Protection Network – Gray Leaf Spot of Corn",
       "url": "https://cropprotectionnetwork.org/encyclopedia/gray-leaf-spot-of-corn"
+    },
+    {
+      "title": "Lavilla. Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina, Tomo II (UNLP)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
     }
   ]
 }

@@ -13,7 +13,11 @@
   "lookAlikes": [
     "carencia-zinc-trigo",
     "enanismo-amarillo-trigo",
-    "pietin-trigo"
+    "pietin-trigo",
+    "carencia-fosforo-trigo",
+    "carencia-potasio-trigo",
+    "fitotoxicidad-als-trigo",
+    "carencia-azufre-trigo"
   ],
   "management": {
     "practices": [
@@ -28,6 +32,10 @@
     {
       "title": "DPIRD Western Australia – Diagnosing nitrogen deficiency in wheat",
       "url": "https://www.agric.wa.gov.au/mycrop/diagnosing-nitrogen-deficiency-wheat"
+    },
+    {
+      "title": "Golik. Trigo: fertilización y rotaciones, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
     }
   ]
 }

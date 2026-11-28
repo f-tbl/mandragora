@@ -1,0 +1,28 @@
+{
+  "slug": "pulgon-negro-trigo",
+  "crops": ["trigo"],
+  "type": "plaga",
+  "name": "Pulgón negro de los cereales",
+  "scientificName": "Sipha maydis",
+  "causalAgent": "insecto",
+  "organs": ["tallo", "hoja-haz"],
+  "colors": ["negro", "amarillo"],
+  "symptomTypes": ["insectos", "amarillamiento"],
+  "description": "Pulgones de 1 a 2 mm, pardo casi negro brillante y cubiertos de pelos, en la inserción de las hojas basales con el tallo. Producen clorosis en las hojas y, con ataques muy intensos, la muerte de la planta. Transmite virus.",
+  "conditions": "Especie de aparición reciente en el país.",
+  "phenology": "Etapas vegetativas.",
+  "lookAlikes": ["pulgon-avena-trigo"],
+  "management": {
+    "practices": ["Revisar la base de las plantas al monitorear pulgones"]
+  },
+  "sources": [
+    {
+      "title": "Uranga y Voisin. Trigo: manejo de plagas, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
+    },
+    {
+      "title": "INTA EEA Marcos Juárez (2024). Sistema de alarma de plagas agrícolas, informe 55 (Balbi y Flores)",
+      "url": "https://argentina.gob.ar/sites/default/files/2024/08/inta_crcordoba_eeamarcosjuarez_balbi_e_sistema55.pdf"
+    }
+  ]
+}

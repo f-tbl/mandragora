@@ -11,7 +11,12 @@
   "description": "Desde R3, lesiones gris a blanquecinas en los nudos que avanzan hacia arriba y abajo y pueden rodear el tallo. Con humedad se cubren de micelio blanco algodonoso, y dentro de él y del tallo se forman esclerocios negros y duros. Al principio las hojas toman un tono verde grisáceo entre las nervaduras; después se marchitan, se secan del todo y quedan adheridas al tallo. El tallo queda blanquecino desde el punto de avance y puede quebrarse. En las vainas la semilla queda chica, blanca y algodonosa, o es reemplazada por esclerocios.",
   "conditions": "Períodos largos lluviosos, húmedos y nublados, nieblas, rocío o mal drenaje. Las ascosporas se liberan con 5 a 15 °C y suelo húmedo.",
   "phenology": "Más frecuente desde la floración.",
-  "lookAlikes": ["cancro-del-tallo-soja", "tizon-vaina-tallo-soja"],
+  "lookAlikes": [
+    "cancro-del-tallo-soja",
+    "tizon-vaina-tallo-soja",
+    "phytophthora-soja",
+    "podredumbre-carbonosa-soja"
+  ],
   "management": {
     "practices": [
       "Desde inicio de floración, vigilar manchones de plantas marchitas",
@@ -26,6 +31,10 @@
     {
       "title": "Crop Protection Network – White Mold of Soybean",
       "url": "https://cropprotectionnetwork.org/encyclopedia/white-mold-of-soybean"
+    },
+    {
+      "title": "Lavilla. Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina, Tomo II (UNLP)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
     }
   ]
 }

@@ -3,6 +3,7 @@ import { z } from "zod";
 import {
   COLORS,
   DISTRIBUTIONS,
+  FORM_FIELDS,
   ORGANS,
   SYMPTOM_TYPES,
   values,
@@ -39,6 +40,7 @@ export const diagnosisFormSchema = z.object({
   weather: oneOf(values(WEATHER)),
 });
 export type DiagnosisForm = z.infer<typeof diagnosisFormSchema>;
+export const MAX_QUESTIONS = 3;
 
 export const photoSchema = z
   .instanceof(File)
@@ -65,6 +67,16 @@ export const createDiagnosisInputSchema = z.object({
 });
 export type CreateDiagnosisInput = z.infer<typeof createDiagnosisInputSchema>;
 
+export const answerRoundInputSchema = z.object({
+  id: z.string().regex(/^[0-9a-f]{24}$/),
+  form: diagnosisFormSchema,
+  // Index-aligned with the round's questions; null = not answered.
+  answers: z.array(z.string().trim().max(200).nullable()).max(MAX_QUESTIONS),
+  freeText: z.string().trim().max(2000).optional(),
+  photos: z.array(photoSchema).max(MAX_PHOTOS, `Máximo ${MAX_PHOTOS} fotos.`),
+});
+export type AnswerRoundInput = z.infer<typeof answerRoundInputSchema>;
+
 const emptyToUndefined = (v: FormDataEntryValue | null) =>
   typeof v === "string" && v.trim() !== "" ? v : undefined;
 
@@ -73,21 +85,37 @@ const numberOrUndefined = (v: FormDataEntryValue | null) => {
   return s === undefined ? undefined : Number(s);
 };
 
+const formFromFormData = (fd: FormData) => ({
+  organs: fd.getAll("organs"),
+  colors: fd.getAll("colors"),
+  symptomTypes: fd.getAll("symptomTypes"),
+  distribution: emptyToUndefined(fd.get("distribution")),
+  phenology: emptyToUndefined(fd.get("phenology")),
+  weather: fd.getAll("weather"),
+});
+
 export function parseCreateDiagnosisFormData(fd: FormData) {
   const lat = numberOrUndefined(fd.get("lat"));
   const lng = numberOrUndefined(fd.get("lng"));
   return createDiagnosisInputSchema.safeParse({
     crop: fd.get("crop"),
-    form: {
-      organs: fd.getAll("organs"),
-      colors: fd.getAll("colors"),
-      symptomTypes: fd.getAll("symptomTypes"),
-      distribution: emptyToUndefined(fd.get("distribution")),
-      phenology: emptyToUndefined(fd.get("phenology")),
-      weather: fd.getAll("weather"),
-    },
+    form: formFromFormData(fd),
     freeText: emptyToUndefined(fd.get("freeText")),
     location: lat !== undefined && lng !== undefined ? { lat, lng } : undefined,
+    photos: fd.getAll("photos"),
+  });
+}
+
+/** Question answers arrive as q0..q2 (radio groups in the chat). */
+export function parseAnswerRoundFormData(id: string, fd: FormData) {
+  return answerRoundInputSchema.safeParse({
+    id,
+    form: formFromFormData(fd),
+    answers: Array.from(
+      { length: MAX_QUESTIONS },
+      (_, i) => emptyToUndefined(fd.get(`q${i}`)) ?? null,
+    ),
+    freeText: emptyToUndefined(fd.get("freeText")),
     photos: fd.getAll("photos"),
   });
 }
@@ -138,15 +166,26 @@ const rejectedOutputSchema = z.object({
   status: z.literal("rejected"),
   reason: rejectionReasonSchema,
   message: z.string().describe("motivo explicado al usuario"),
+  detectedCrop: cropSchema
+    .nullable()
+    .describe(
+      "solo con cultivo_distinto: el cultivo que parece ser; null si no es ninguno de los cuatro o si el motivo es otro",
+    ),
 });
 
 const needsInfoOutputSchema = z.object({
   status: z.literal("needs_info"),
-  questions: z.array(
-    z.object({ question: z.string(), options: z.array(z.string()) }),
-  ),
+  askFields: z
+    .array(z.enum(FORM_FIELDS))
+    .describe(
+      "campos del formulario guiado que faltan y cambiarían el diagnóstico",
+    ),
+  questions: z
+    .array(z.object({ question: z.string(), options: z.array(z.string()) }))
+    .describe(`hasta ${MAX_QUESTIONS}, solo para lo que askFields no cubre`),
   photoRequests: z.array(z.string()),
 });
+export type NeedsInfoOutput = z.infer<typeof needsInfoOutputSchema>;
 
 // The last round's schema has no `needs_info`, so the server (not the prompt)
 // guarantees that round 2 ends with a final answer or a rejection.
@@ -208,7 +247,17 @@ export type DiagnosisResult = z.infer<typeof diagnosisResultSchema>;
 export const rejectionSchema = z.object({
   reason: rejectionReasonSchema,
   message: z.string(),
+  detectedCrop: cropSchema.optional(),
 });
+
+export const pendingRoundSchema = z.object({
+  askFields: z.array(z.enum(FORM_FIELDS)),
+  questions: z
+    .array(z.object({ question: z.string(), options: z.array(z.string()) }))
+    .max(MAX_QUESTIONS),
+  photoRequests: z.array(z.string()),
+});
+export type PendingRound = z.infer<typeof pendingRoundSchema>;
 
 export type UsageEntry = {
   inputTokens: number;
@@ -216,6 +265,13 @@ export type UsageEntry = {
   cacheReadTokens: number;
   cacheWriteTokens: number;
   costUsd: number;
+};
+
+export type RoundAnswers = {
+  form: DiagnosisForm;
+  questions: { question: string; answer: string }[];
+  freeText?: string;
+  photoIds: ObjectId[];
 };
 
 export type DiagnosisDoc = {
@@ -226,7 +282,7 @@ export type DiagnosisDoc = {
   form: DiagnosisForm;
   freeText?: string;
   location?: { type: "Point"; coordinates: [number, number] };
-  rounds: { output: DiagnosisOutput; answers?: unknown }[];
+  rounds: { output: DiagnosisOutput; answers?: RoundAnswers }[];
   status: "pending" | "rejected" | "final";
   result?: DiagnosisResult;
   rejection?: z.infer<typeof rejectionSchema>;
@@ -247,9 +303,22 @@ export const publicDiagnosisSchema = z.object({
   freeText: z.string().optional(),
   result: diagnosisResultSchema.optional(),
   rejection: rejectionSchema.optional(),
+  pendingRound: pendingRoundSchema.optional(),
   createdAt: z.string(),
 });
 export type PublicDiagnosis = z.infer<typeof publicDiagnosisSchema>;
+
+/** The unanswered needs_info round, if the diagnosis is waiting for one. Only round 1 can ask. */
+export function pendingRoundOf(doc: DiagnosisDoc): PendingRound | null {
+  const [first, ...rest] = doc.rounds;
+  if (doc.status !== "pending" || rest.length || first?.answers) return null;
+  if (first?.output.status !== "needs_info") return null;
+  return {
+    askFields: first.output.askFields,
+    questions: first.output.questions.slice(0, MAX_QUESTIONS),
+    photoRequests: first.output.photoRequests,
+  };
+}
 
 export function toPublicDiagnosis(doc: DiagnosisDoc): PublicDiagnosis {
   return publicDiagnosisSchema.parse({
@@ -262,11 +331,12 @@ export function toPublicDiagnosis(doc: DiagnosisDoc): PublicDiagnosis {
     freeText: doc.freeText ?? undefined,
     result: doc.result,
     rejection: doc.rejection,
+    pendingRound: pendingRoundOf(doc) ?? undefined,
     createdAt: doc.createdAt.toISOString(),
   });
 }
 
-// Events yielded by the createDiagnosis action's async generator.
+// Events yielded by the createDiagnosis and answerRound actions' async generators.
 export type DiagnosisEvent =
   | { type: "step"; step: string }
   | { type: "result"; diagnosis: PublicDiagnosis }

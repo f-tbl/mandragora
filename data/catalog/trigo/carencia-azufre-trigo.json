@@ -1,0 +1,33 @@
+{
+  "slug": "carencia-azufre-trigo",
+  "crops": ["trigo"],
+  "type": "carencia",
+  "name": "Deficiencia de azufre en trigo",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "verde-palido"],
+  "symptomTypes": ["amarillamiento"],
+  "description": "Amarillamiento que aparece primero en las hojas más jóvenes, a diferencia del nitrógeno, que afecta primero las hojas viejas. Reduce la eficiencia de uso del nitrógeno y el contenido de proteína y gluten del grano.",
+  "conditions": "Nutriente deficitario en algunos sistemas de la región pampeana, sobre todo en el sudeste bonaerense.",
+  "phenology": "Macollaje y encañazón.",
+  "lookAlikes": ["carencia-nitrogeno-trigo", "carencia-zinc-trigo"],
+  "management": {
+    "practices": [
+      "Confirmar con indicadores de suelo y planta (por ejemplo, índice de verdor o relación N:S)"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Mateos, Carciochi, Divito, Mateos Inchauspe y Sainz Rozas (INTA-UNMdP). Indicadores para diagnosticar deficiencias de azufre en trigo",
+      "url": "https://fca.mdp.edu.ar/wp-content/uploads/2019/07/Mateos_Julian_resumen_breve_tesis.pdf"
+    },
+    {
+      "title": "INTA Balcarce (Sainz Rozas) vía argentina.gob.ar. La nutrición impacta en el rendimiento y en la calidad del grano",
+      "url": "https://www.argentina.gob.ar/node/504991"
+    },
+    {
+      "title": "UNRN. Deficiencias de nutrientes: conceptos básicos",
+      "url": "https://rid.unrn.edu.ar/bitstream/20.500.12049/11122/6/06%20-%20Deficiencias%20nutrientes.%20conceptos%20b%c3%a1sicos.%20Unidad%202.pdf"
+    }
+  ]
+}

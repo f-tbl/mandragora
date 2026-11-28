@@ -14,7 +14,10 @@
   "lookAlikes": [
     "carencia-nitrogeno-trigo",
     "mosaico-estriado-trigo",
-    "pulgon-verde-trigo"
+    "pulgon-verde-trigo",
+    "pulgon-avena-trigo",
+    "pulgon-ruso-trigo",
+    "carencia-fosforo-trigo"
   ],
   "management": {
     "practices": ["Monitorear y manejar los pulgones vectores"]

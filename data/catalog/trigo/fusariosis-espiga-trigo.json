@@ -11,7 +11,12 @@
   "description": "Las espiguillas atacadas pierden el verde y se ven blanqueadas, en contraste con las sanas. Suele empezar en la parte central de la espiga y avanza hacia arriba y abajo; la porción superior puede secarse entera. En la base de las espiguillas pueden verse masas de esporas rosadas o anaranjadas y, más tarde, puntitos oscuros; también manchas acuosas marrones en las glumas o el raquis. Los granos quedan chuzos, arrugados, tizosos, blanco rosados y livianos, con micotoxinas (DON).",
   "conditions": "Condiciones predisponentes durante la floración: lluvias y humedad alta.",
   "phenology": "Floración y llenado de grano.",
-  "lookAlikes": ["brusone-trigo", "podredumbre-raiz-trigo", "pietin-trigo"],
+  "lookAlikes": [
+    "brusone-trigo",
+    "podredumbre-raiz-trigo",
+    "pietin-trigo",
+    "carbon-volador-trigo"
+  ],
   "management": {
     "practices": [
       "Seguir el pronóstico de lluvias durante la floración",

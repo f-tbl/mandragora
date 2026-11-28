@@ -11,17 +11,27 @@
   "description": "Pulgones de 1,7 a 2 mm, verde esmeralda con una franja verde más oscura en el dorso y sifones con la punta negra, ubicados en el envés de las hojas. Su saliva tóxica y la succión de savia producen clorosis, manchas y muerte de hojas. Transmite el virus del enanismo amarillo.",
   "conditions": "Los años secos aumentan las poblaciones; las lluvias las reducen.",
   "phenology": "Desde la emergencia hasta encañazón; los mayores daños en las dos semanas posteriores a la emergencia.",
-  "lookAlikes": ["pulgon-amarillo-trigo", "enanismo-amarillo-trigo"],
+  "lookAlikes": [
+    "pulgon-amarillo-trigo",
+    "enanismo-amarillo-trigo",
+    "pulgon-avena-trigo",
+    "pulgon-espiga-trigo"
+  ],
   "management": {
     "practices": [
       "Monitorear desde la emergencia, revisando el envés de las hojas",
-      "Considerar el tratamiento de semilla con insecticidas sistémicos"
+      "Considerar el tratamiento de semilla con insecticidas sistémicos",
+      "Umbral orientativo: 1 a 5 pulgones por planta a los 15 días de la emergencia y 15 en etapas posteriores"
     ]
   },
   "sources": [
     {
       "title": "Imwinkelried, Fava y Trumper (2004). Pulgones que atacan al cultivo de trigo. INTA EEA Manfredi, Boletín 7",
       "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/53-pulgones_que_atacan_trigo.pdf"
+    },
+    {
+      "title": "Uranga y Voisin. Trigo: manejo de plagas, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
     }
   ]
 }

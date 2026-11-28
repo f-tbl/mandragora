@@ -1,16 +1,24 @@
 "use server";
 
-import { createDiagnosis as runCreateDiagnosis } from "@/controllers/diagnoses";
+import type { ZodSafeParseResult } from "zod";
+import {
+  answerRound as runAnswerRound,
+  createDiagnosis as runCreateDiagnosis,
+} from "@/controllers/diagnoses";
 import { AuthError, requireSession } from "@/lib/auth/require-session";
+import type { Session } from "@/models/auth";
 import {
   type DiagnosisEvent,
+  parseAnswerRoundFormData,
   parseCreateDiagnosisFormData,
 } from "@/models/diagnosis";
 
-export async function* createDiagnosis(
-  formData: FormData,
+/** auth → Zod → controller, with the same error events for both actions. */
+async function* guarded<T>(
+  parse: () => ZodSafeParseResult<T>,
+  run: (session: Session, input: T) => AsyncGenerator<DiagnosisEvent>,
 ): AsyncGenerator<DiagnosisEvent> {
-  let session: Awaited<ReturnType<typeof requireSession>>;
+  let session: Session;
   try {
     session = await requireSession();
   } catch (err) {
@@ -19,25 +27,41 @@ export async function* createDiagnosis(
     return;
   }
 
-  const parsed = parseCreateDiagnosisFormData(formData);
+  const parsed = parse();
   if (!parsed.success) {
     const custom = parsed.error.issues.find(
       (i) => i.code === "custom" || i.code === "too_big",
     );
     yield {
       type: "error",
-      error: custom?.message ?? "Revisa los datos del formulario.",
+      error: custom?.message ?? "Revisa los datos enviados.",
     };
     return;
   }
 
   try {
-    yield* runCreateDiagnosis(session, parsed.data);
+    yield* run(session, parsed.data);
   } catch (err) {
-    console.error("createDiagnosis failed", err);
+    console.error("diagnosis action failed", err);
     yield {
       type: "error",
       error: "Ocurrió un error inesperado. Inténtalo de nuevo en unos minutos.",
     };
   }
+}
+
+export async function* createDiagnosis(
+  formData: FormData,
+): AsyncGenerator<DiagnosisEvent> {
+  yield* guarded(
+    () => parseCreateDiagnosisFormData(formData),
+    runCreateDiagnosis,
+  );
+}
+
+export async function* answerRound(
+  id: string,
+  formData: FormData,
+): AsyncGenerator<DiagnosisEvent> {
+  yield* guarded(() => parseAnswerRoundFormData(id, formData), runAnswerRound);
 }

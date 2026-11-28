@@ -3,7 +3,9 @@ import { describe, expect, it } from "vitest";
 import {
   type DiagnosisDoc,
   lastRoundOutputSchema,
+  parseAnswerRoundFormData,
   parseCreateDiagnosisFormData,
+  pendingRoundOf,
   toPublicDiagnosis,
 } from "./diagnosis";
 
@@ -71,8 +73,85 @@ describe("parseCreateDiagnosisFormData", () => {
 describe("lastRoundOutputSchema", () => {
   it("does not accept needs_info", () => {
     const r = lastRoundOutputSchema.safeParse({
-      outcome: { status: "needs_info", questions: [], photoRequests: [] },
+      outcome: {
+        status: "needs_info",
+        askFields: [],
+        questions: [],
+        photoRequests: [],
+      },
     });
     expect(r.success).toBe(false);
+  });
+});
+
+describe("parseAnswerRoundFormData", () => {
+  const id = new ObjectId().toHexString();
+
+  it("maps q0..q2 to index-aligned answers, null when unanswered", () => {
+    const fd = new FormData();
+    fd.set("q1", "Sí");
+    fd.set("q2", "");
+    fd.append("organs", "hoja-enves");
+    const r = parseAnswerRoundFormData(id, fd);
+    expect(r.data?.answers).toEqual([null, "Sí", null]);
+    expect(r.data?.form.organs).toEqual(["hoja-enves"]);
+  });
+
+  it("rejects an invalid id and unknown chips", () => {
+    expect(parseAnswerRoundFormData("nope", new FormData()).success).toBe(
+      false,
+    );
+    const fd = new FormData();
+    fd.append("weather", "nieve");
+    expect(parseAnswerRoundFormData(id, fd).success).toBe(false);
+  });
+});
+
+describe("pendingRoundOf", () => {
+  const needsInfo = {
+    status: "needs_info" as const,
+    askFields: ["phenology" as const],
+    questions: [1, 2, 3, 4].map((n) => ({
+      question: `¿Pregunta ${n}?`,
+      options: ["Sí", "No"],
+    })),
+    photoRequests: ["Foto del envés"],
+  };
+  const doc = (over: Partial<DiagnosisDoc>): DiagnosisDoc => ({
+    _id: new ObjectId(),
+    role: "user",
+    crop: "soja",
+    photoIds: [],
+    form: { organs: [], colors: [], symptomTypes: [], weather: [] },
+    rounds: [{ output: needsInfo }],
+    status: "pending",
+    usage: [],
+    createdAt: new Date(),
+    ...over,
+  });
+  const answers = {
+    form: { organs: [], colors: [], symptomTypes: [], weather: [] },
+    questions: [],
+    photoIds: [],
+  };
+
+  it("returns the unanswered round 1, capped at 3 questions", () => {
+    const r = pendingRoundOf(doc({}));
+    expect(r?.askFields).toEqual(["phenology"]);
+    expect(r?.questions).toHaveLength(3);
+    expect(toPublicDiagnosis(doc({})).pendingRound).toEqual(r);
+  });
+
+  // Round cut (AGENTS rule 6): once round 1 is answered nothing else can be asked.
+  it("is null once answered, after round 2 or when not pending", () => {
+    expect(
+      pendingRoundOf(doc({ rounds: [{ output: needsInfo, answers }] })),
+    ).toBeNull();
+    expect(
+      pendingRoundOf(
+        doc({ rounds: [{ output: needsInfo }, { output: needsInfo }] }),
+      ),
+    ).toBeNull();
+    expect(pendingRoundOf(doc({ status: "rejected" }))).toBeNull();
   });
 });

@@ -43,11 +43,13 @@ Sistema con IA que diagnostica enfermedades, plagas y carencias en cultivos de A
 [1. Carga] → [2. Validación] → [3. Análisis IA] ⇄ [4. Preguntas / pedido de fotos] → [5. Resultado] → [6. Feedback]
 ```
 
-### 3.1 Carga (cliente)
-- **Cultivo** (obligatorio): soja | maíz | trigo | vid.
+### 3.1 Carga (cliente): pantalla de chat
+La carga es una conversación, no un formulario: arriba se elige el cultivo, abajo hay un compositor (fotos + texto) y las respuestas de Claude (pasos, preguntas y resultado) aparecen como mensajes en el hilo.
+
+- **Cultivo** (obligatorio): soja | maíz | trigo | vid. Lo elige el usuario con chips; la app recuerda el último usado (`localStorage`). No se detecta con IA: el catálogo y el prefijo cacheado del prompt dependen del cultivo, y el usuario siempre sabe qué sembró. Claude lo valida (§3.3).
 - **Fotos:** de 0 a 5. Se redimensionan en el cliente (lado mayor 1568 px, JPEG con calidad 0,8) antes de subirlas.
   - Sin fotos se puede seguir, pero con un aviso visible: *"Sin fotos el diagnóstico es menos preciso"*.
-- **Formulario guiado** (todo opcional):
+- **Formulario guiado** (todo opcional, oculto detrás de "Agregar detalles" en el compositor; Claude también puede pedir campos puntuales, §3.4):
   - Órgano afectado: hoja (haz / envés), tallo, raíz, espiga / mazorca / vaina / racimo, planta entera.
   - Color de la lesión (chips múltiples).
   - Tipo de síntoma: manchas, pústulas, amarillamiento, marchitez, necrosis, deformación, polvillo, presencia de insectos.
@@ -55,7 +57,7 @@ Sistema con IA que diagnostica enfermedades, plagas y carencias en cultivos de A
   - Estado fenológico (por cultivo; ej. soja V/R, trigo Zadoks simplificado).
   - Clima reciente: lluvias, humedad alta, heladas, calor, sequía.
 - **Texto libre** (opcional).
-- **Ubicación GPS** (opcional; se pide permiso al navegador).
+- **Ubicación GPS** (se agrega por defecto: al abrir el chat se pide permiso al navegador; el estado está en "Agregar detalles", donde se puede quitar antes de enviar. Más adelante será una opción de configuración).
 
 ### 3.2 Validación (servidor)
 - Zod sobre todo el input; límite de 5 fotos, tamaño máximo por foto y solo tipos MIME de imagen.
@@ -74,15 +76,16 @@ Claude responde con **structured output** (schema Zod) en uno de tres estados:
 
 | `status` | Significado |
 |---|---|
-| `rejected` | La foto no es una planta, el cultivo no coincide con el elegido ("parece maíz, no soja"), o nada del catálogo coincide ("No identificado"). Devuelve el motivo. |
-| `needs_info` | La confianza es baja. Devuelve hasta 3 `questions` (con opciones sugeridas) y/o `photo_requests` (ej. "foto del envés de la hoja"). |
+| `rejected` | La foto no es una planta, el cultivo no coincide con el elegido ("parece maíz, no soja"), o nada del catálogo coincide ("No identificado"). Devuelve el motivo. Con `cultivo_distinto` devuelve además `detectedCrop` (uno de los 4 o `null`), y el chat ofrece "Cambiar a <cultivo>", que reenvía lo cargado con ese cultivo como un diagnóstico nuevo. |
+| `needs_info` | La información adicional cambiaría el diagnóstico. Devuelve `askFields` (campos del formulario guiado que faltan, ej. `phenology`; las opciones salen de `src/config/form-options.ts`, no de la IA), hasta 3 `questions` libres con opciones sugeridas y/o `photoRequests` (ej. "foto del envés de la hoja"). |
 | `final` | Diagnóstico terminado (§3.5). |
 
-- **Progreso:** la Server Action devuelve un async generator que emite los pasos a medida que pasan: *Subiendo fotos → Validando imagen → Comparando con el catálogo → Buscando casos cercanos → Generando diagnóstico*. Al final llega el resultado estructurado completo (`{type: "result"}`) o un error (`{type: "error"}`).
+- **Progreso:** la Server Action devuelve un async generator que emite los pasos a medida que pasan: *Subiendo fotos → Validando imagen → Comparando con el catálogo → Buscando casos cercanos → Generando diagnóstico*. Al final llega el resultado estructurado completo (`{type: "result"}`) o un error (`{type: "error"}`). Si Claude devolvió `needs_info`, el diagnóstico queda `pending` y el resultado trae `pendingRound` (preguntas, campos y fotos pedidas) para que el chat las muestre.
 
 ### 3.4 Preguntas y pedido de fotos
+- Las preguntas aparecen como un mensaje de Claude en el chat: los `askFields` y las `questions` como chips, y los `photoRequests` como pedidos de foto. Se responde con el mismo compositor (texto y fotos); "Saltear" envía sin respuestas.
 - El usuario puede responder todas, algunas o ninguna, y sumar las fotos pedidas o saltear ese paso.
-- Con lo que haya, se vuelve a llamar a Claude con la conversación completa.
+- Con lo que haya, se vuelve a llamar a Claude con la conversación completa (mensaje inicial con sus fotos releídas de GridFS → respuesta de Claude → respuestas). Las respuestas se guardan en `rounds[].answers`; `form` queda como se cargó al inicio.
 - Máximo **2 rondas**. En la segunda, Claude está obligado a devolver `final` o `rejected`.
 
 ### 3.5 Resultado (`final`)
@@ -201,7 +204,9 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
 {
   _id, role, crop, photoIds: ObjectId[] /* GridFS */,
   form: {...}, freeText?, location?: { type: "Point", coordinates: [lng, lat] },
-  rounds: { request, response, answers? }[],
+  rounds: { output /* structured output de Claude */,
+            answers?: { form: {...} /* solo los askFields respondidos */, questions: { question, answer }[],
+                        freeText?, photoIds: ObjectId[] /* también están en photoIds */ } }[],
   status: "pending"|"rejected"|"final", // pending = en curso o esperando respuestas de una ronda (needs_info)
   result?: { candidates: [...], management: {...}, nearbySummary? },
   feedback?: { vote: "up"|"down", correctCatalogId?, comment? },
@@ -235,12 +240,14 @@ La app no expone una API: **las lecturas las hacen Server Components** que consu
 | `login/` | `login` | Inicia sesión (redirige; funciona sin JS) |
 | `(app)/` | `logout` | Cierra sesión; la usa el layout de todas las vistas |
 | `(app)/diagnosticos/nuevo/` | `createDiagnosis(formData)` | Crea el diagnóstico; devuelve un async generator con los pasos y el resultado (§3.3). Las fotos viajan en el `FormData`: `serverActions.bodySizeLimit` es 11 MB (5 fotos de hasta 2 MB) |
-| `(app)/diagnosticos/[id]/` | `answerRound(id, formData)` | Respuestas y fotos de una ronda (mismo streaming) |
-| | `sendFeedback(id, input)` | 👍 / 👎 + corrección |
+| `(app)/diagnosticos/nuevo/` | `answerRound(id, formData)` | Respuestas y fotos de la ronda pendiente (mismo streaming); solo se puede responder una vez |
+| `(app)/diagnosticos/[id]/` | `sendFeedback(id, input)` | 👍 / 👎 + corrección |
 | Ruta de productos | `createProduct(input)` | Producto del usuario; dispara la verificación |
 | Cada sección de `admin/` | `saveCatalogEntry` · `deleteCatalogEntry` · `saveProduct` · `promoteProduct` · `reverifyProduct` · `reviewFeedback` | Panel de administración (rol `admin`) |
 
 **Única excepción:** `GET /api/photos/:id` sirve las fotos de GridFS. Un `<img>` necesita una URL, y el service worker la cachea para ver el historial sin conexión (§8). Solo sirve fotos de un diagnóstico que el rol de la sesión puede ver.
+
+**Componentes.** Los componentes de una ruta van en una carpeta `_components/` (privada: no genera rutas) dentro del segmento más alto que los usa: si los usan `diagnosticos/`, `diagnosticos/nuevo/` y `diagnosticos/[id]/`, van en `diagnosticos/_components/`; si solo los usa `nuevo/`, en `diagnosticos/nuevo/_components/`. Cuando un componente pasa a usarse en otra rama, se sube al padre común. `src/components/` queda para lo que usa toda la app (shadcn en `components/ui`).
 
 ---
 

@@ -16,7 +16,8 @@
     "practices": [
       "Monitorear desde emergencia cada 7 días",
       "Elegir variedades con buen comportamiento",
-      "En variedades susceptibles, aplicar antes de los primeros síntomas"
+      "En variedades susceptibles, aplicar antes de los primeros síntomas",
+      "Umbral de acción orientativo: 50 % de incidencia y 5 % de severidad, entre 20 días antes y 10 días después de la floración"
     ]
   },
   "sources": [
@@ -31,6 +32,10 @@
     {
       "title": "Crop Protection Network – Leaf Rust of Wheat",
       "url": "https://cropprotectionnetwork.org/encyclopedia/leaf-rust-of-wheat"
+    },
+    {
+      "title": "Lavilla. Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina, Tomo II (UNLP)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
     }
   ]
 }

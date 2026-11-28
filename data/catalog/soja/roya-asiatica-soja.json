@@ -8,9 +8,9 @@
   "organs": ["hoja-enves", "hoja-haz"],
   "colors": ["gris", "castaño", "marron-rojizo", "amarillo"],
   "symptomTypes": ["pustulas", "manchas", "polvillo"],
-  "description": "Más frecuente desde floración. Empieza en las hojas inferiores y sube hacia el tercio superior. Primero aparecen puntos grisáceos que se vuelven lesiones poligonales de 2 a 5 mm, castañas o marrón rojizas, dentro de áreas amarillentas que se ven translúcidas a contraluz. En el envés, cada lesión tiene una a varias pústulas pequeñas y elevadas (\"ampollas\") que liberan esporas; para verlas hace falta una lupa de al menos 20 aumentos. En el lote aparece en manchones y causa defoliación prematura.",
+  "description": "Empieza en las hojas inferiores con una decoloración amarilla en el haz y numerosos puntitos grisáceos que se oscurecen y se vuelven lesiones poligonales y angulares de 2 a 5 mm, limitadas por las nervaduras. No tiene colores vivos como las royas de los cereales. En el envés se forman pústulas pequeñas y elevadas (\"ampollas\") que liberan una masa de esporas claras; para verlas hace falta una lupa de al menos 20 aumentos. Hay dos tipos de lesión: TAN (marrón amarillentas, con muchas pústulas) y RB (marrón rojizas, áreas necróticas con pocas pústulas). Con ataques fuertes la hoja amarillea y cae.",
   "conditions": "Mojado foliar prolongado.",
-  "phenology": "Los síntomas se hacen más evidentes después de la floración.",
+  "phenology": "Los síntomas iniciales aparecen en plantas próximas a floración o en floración; progresa del tercio inferior hacia arriba.",
   "lookAlikes": [
     "mancha-marron-soja",
     "pustula-bacteriana-soja",
@@ -38,6 +38,10 @@
     {
       "title": "Crop Protection Network – Soybean Rust of Soybean",
       "url": "https://cropprotectionnetwork.org/encyclopedia/soybean-rust-of-soybean"
+    },
+    {
+      "title": "Ploper y Devani (EEAOC). La roya de la soja: principales aspectos de la enfermedad y consideraciones sobre su manejo",
+      "url": "https://agro.uba.ar/sites/default/files/documentos/publicaciones/principal.pdf"
     }
   ]
 }
