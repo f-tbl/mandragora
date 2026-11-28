@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { DISCLAIMER } from "@/controllers/diagnoses";
-import { DiagnosisChat } from "./diagnosis-chat";
+import { DiagnosisChat } from "./_components/diagnosis-chat";
 
 export const metadata: Metadata = { title: "Nuevo diagnóstico" };
 

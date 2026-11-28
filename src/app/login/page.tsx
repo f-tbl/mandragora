@@ -4,8 +4,8 @@ import { Suspense } from "react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { safeNextPath } from "@/lib/auth/session";
+import { SubmitButton } from "./_components/submit-button";
 import { login } from "./actions";
-import { SubmitButton } from "./submit-button";
 
 export const metadata: Metadata = { title: "Iniciar sesión" };
 

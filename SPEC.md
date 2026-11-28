@@ -247,6 +247,8 @@ La app no expone una API: **las lecturas las hacen Server Components** que consu
 
 **Única excepción:** `GET /api/photos/:id` sirve las fotos de GridFS. Un `<img>` necesita una URL, y el service worker la cachea para ver el historial sin conexión (§8). Solo sirve fotos de un diagnóstico que el rol de la sesión puede ver.
 
+**Componentes.** Los componentes de una ruta van en una carpeta `_components/` (privada: no genera rutas) dentro del segmento más alto que los usa: si los usan `diagnosticos/`, `diagnosticos/nuevo/` y `diagnosticos/[id]/`, van en `diagnosticos/_components/`; si solo los usa `nuevo/`, en `diagnosticos/nuevo/_components/`. Cuando un componente pasa a usarse en otra rama, se sube al padre común. `src/components/` queda para lo que usa toda la app (shadcn en `components/ui`).
+
 ---
 
 ## 11. Variables de entorno
