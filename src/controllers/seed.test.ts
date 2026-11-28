@@ -2,7 +2,20 @@ import { ObjectId } from "mongodb";
 import { describe, expect, it } from "vitest";
 import type { CatalogEntrySeed } from "@/models/catalog";
 import type { ProductSeed } from "@/models/product";
-import { planCatalog, productSeedToDoc } from "./seed";
+import { isLocalMongoUri, planCatalog, productSeedToDoc } from "./seed";
+
+describe("isLocalMongoUri", () => {
+  it("accepts only local hosts", () => {
+    expect(isLocalMongoUri("mongodb://localhost:27017/mandragora")).toBe(true);
+    expect(isLocalMongoUri("mongodb://127.0.0.1/mandragora")).toBe(true);
+    expect(isLocalMongoUri("mongodb://u:p@localhost:27017/m")).toBe(true);
+    expect(
+      isLocalMongoUri("mongodb+srv://u:p@cluster0.abc.mongodb.net/m"),
+    ).toBe(false);
+    expect(isLocalMongoUri("mongodb://localhost.evil.com/m")).toBe(false);
+    expect(isLocalMongoUri("mongodb://localhost,db.example.com/m")).toBe(false);
+  });
+});
 
 const entry = (slug: string) => ({ slug }) as CatalogEntrySeed;
 

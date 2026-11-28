@@ -1,12 +1,20 @@
 // bun run seed: loads data/ into Mongo. Bun reads .env on its own.
 // --check only validates data/ and doesn't connect to Mongo.
+// --approve-local marks the seeded entries as reviewed (local Mongo only).
 import path from "node:path";
-import { seedDatabase } from "@/controllers/seed";
+import { isLocalMongoUri, seedDatabase } from "@/controllers/seed";
 import { closeDb } from "@/lib/db/client";
-import { limitsEnv } from "@/lib/env";
+import { dbEnv, limitsEnv } from "@/lib/env";
 import { loadSeedData } from "@/lib/seed/load";
 
 const checkOnly = process.argv.includes("--check");
+const approveLocal = process.argv.includes("--approve-local");
+if (approveLocal && !isLocalMongoUri(dbEnv().MONGODB_URI)) {
+  console.error(
+    "--approve-local solo funciona contra un Mongo local (localhost). En Atlas aprueba el agrónomo.",
+  );
+  process.exit(1);
+}
 const { data, errors } = await loadSeedData(path.join(process.cwd(), "data"));
 
 if (errors.length > 0) {
@@ -22,6 +30,7 @@ if (checkOnly) process.exit(0);
 try {
   const r = await seedDatabase(data, {
     ttlDays: limitsEnv().PRODUCT_VERIFICATION_TTL_DAYS,
+    approveLocal,
   });
   const list = (xs: string[]) => (xs.length ? ` (${xs.join(", ")})` : "");
   console.log(
@@ -39,7 +48,11 @@ try {
   console.log(
     `           ${r.products.skippedExisting.length} sin tocar (ya existían)${list(r.products.skippedExisting)}`,
   );
-  if (r.catalog.inserted.length > 0)
+  if (approveLocal)
+    console.log(
+      "Entradas marcadas como aprobadas (reviewedBy: seed --approve-local), solo para probar en local.",
+    );
+  else if (r.catalog.inserted.length > 0)
     console.log(
       "Las entradas nuevas no se usan hasta que el agrónomo las apruebe en /admin/catalog.",
     );

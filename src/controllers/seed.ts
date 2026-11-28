@@ -65,11 +65,28 @@ export function productSeedToDoc(
   };
 }
 
+/**
+ * --approve-local marks seeded entries as reviewed so diagnoses can be tried before
+ * the admin panel exists. Only against a local database: in Atlas the agronomist approves.
+ */
+export function isLocalMongoUri(uri: string): boolean {
+  const match = uri.match(/^mongodb:\/\/(?:[^@/]*@)?([^/?]+)/);
+  if (!match) return false;
+  return match[1]
+    .split(",")
+    .every((host) => /^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/.test(host));
+}
+
+export const LOCAL_APPROVER = "seed --approve-local";
+
 export async function seedDatabase(
   data: SeedData,
-  opts: { ttlDays: number; now?: Date },
+  opts: { ttlDays: number; now?: Date; approveLocal?: boolean },
 ): Promise<SeedReport> {
   const now = opts.now ?? new Date();
+  const approval = opts.approveLocal
+    ? { reviewed: true, reviewedBy: LOCAL_APPROVER }
+    : { reviewed: false };
   await ensureIndexes();
   const catalogCol = await catalogEntries();
   const productCol = await products();
@@ -81,14 +98,14 @@ export async function seedDatabase(
   if (plan.insert.length > 0)
     await catalogCol.insertMany(
       plan.insert.map(
-        (seed) => ({ ...seed, reviewed: false, updatedAt: now }) as never,
+        (seed) => ({ ...seed, ...approval, updatedAt: now }) as never,
       ),
     );
   for (const seed of plan.update)
     await catalogCol.updateOne(
       // reviewed: false in the filter so an approval made meanwhile is not overwritten.
       { slug: seed.slug, reviewed: false },
-      { $set: { ...seed, updatedAt: now } },
+      { $set: { ...seed, ...approval, updatedAt: now } },
     );
 
   const ids = new Map(
