@@ -11,7 +11,7 @@
   "description": "El extremo del grano donde está el embrión se vuelve castaño oscuro; a veces todo el grano se mancha o se arruga. Las espigas parecen normales, pero puede haber lesiones oscuras dentro de las glumas. Reduce la germinación y el vigor.",
   "conditions": "Aumentó con la siembra directa y la fertilización nitrogenada.",
   "phenology": "Llenado de grano y cosecha.",
-  "lookAlikes": [],
+  "lookAlikes": ["mancha-alternaria-trigo"],
   "management": {
     "practices": ["Usar semilla sana o curada"]
   },

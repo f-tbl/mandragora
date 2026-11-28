@@ -11,7 +11,7 @@
   "description": "Lesiones castaño muy oscuro, pequeñas al inicio, que se alargan a forma ovalada, a veces con halo clorótico, en hojas y vainas. Al envejecer, el centro se vuelve bronceado o tostado, rodeado por un anillo oscuro poco definido. En plántula produce lesiones en raíces.",
   "conditions": "Ambientes templado-cálidos y húmedos.",
   "phenology": "Desde plántula, más frecuente en estadios avanzados.",
-  "lookAlikes": ["mancha-amarilla-trigo"],
+  "lookAlikes": ["mancha-amarilla-trigo", "mancha-alternaria-trigo"],
   "management": {
     "practices": ["Usar semilla sana o curada", "Rotar cultivos"]
   },
