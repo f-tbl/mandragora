@@ -1,0 +1,59 @@
+{
+  "slug": "nomolt-teflubenzuron",
+  "origin": "internal",
+  "commercialName": "Nomolt (BASF)",
+  "activeIngredients": ["teflubenzuron 15 g/100 cm³"],
+  "senasaRegistration": "30.967",
+  "uses": [
+    {
+      "crop": "maiz",
+      "catalogSlug": "cogollero-maiz",
+      "dose": "100",
+      "unit": "cm³/ha",
+      "notes": "Aplicar cuando se observe un 15% de plantas atacadas con larvas en los primeros estadios (L1 y L2)."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-medidora-soja",
+      "dose": "100",
+      "unit": "cm³/ha",
+      "notes": "Aplicar ante las primeras observaciones de larvas en los primeros estadíos (L1 y L2), con un porcentaje promedio de área dañada del 15%."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-leguminosas-soja",
+      "dose": "100",
+      "unit": "cm³/ha",
+      "notes": "Aplicar ante las primeras observaciones de larvas en los primeros estadíos (L1 y L2), con un porcentaje promedio de área dañada del 15%."
+    },
+    {
+      "crop": "vid",
+      "catalogSlug": "lobesia-botrana-vid",
+      "dose": "50",
+      "unit": "cm³/hl",
+      "notes": "Primera generación: 1ª aplicación con brotes de 5 a 7 cm y 2ª entre 7 y 15 días después; no más de dos aplicaciones por ciclo. Seguir el servicio de alarma."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe081fd580eb3/es/AR_-_Marbete_Nomolt%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Inscripto en SENASA bajo el Nº 30.967"
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe081fd580eb3/es/AR_-_Marbete_Nomolt%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "MAIZ | Oruga militar (Spodoptera frugiperda) | 100 cm3/ha | Aplicar cuando se observe un 15 % de plantas atacadas (\"raspado\" de vainas foliares) con larvas en los primeros estadios (L1 y L2)."
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe081fd580eb3/es/AR_-_Marbete_Nomolt%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "SOJA | Isoca medidora (Rachiplusia nu), Oruga de las leguminosas (Anticarsia gemmatalis) | 100 cm3/ha | Aplicar ante las primeras observaciones de larvas en los primeros estadíos (L1 y L2), con un porcentaje promedio de área dañada del 15%."
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe081fd580eb3/es/AR_-_Marbete_Nomolt%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "VID | Polilla de la vid Lobesia botrana | 50 cm3/hl | Aplicar NOMOLT en la primera generación de la plaga [...] Realizar la primera aplicación con 5 a 7 cm de largo de brotes y la segunda aplicación entre los 7 y 15 días posteriores. No realizar más de dos aplicaciones de NOMOLT por ciclo del cultivo."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

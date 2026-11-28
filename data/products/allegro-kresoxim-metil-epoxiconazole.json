@@ -1,0 +1,61 @@
+{
+  "slug": "allegro-kresoxim-metil-epoxiconazole",
+  "origin": "internal",
+  "commercialName": "Allegro (BASF)",
+  "activeIngredients": [
+    "epoxiconazole 12,5 g/100 cm³",
+    "kresoxim metil 12,5 g/100 cm³"
+  ],
+  "senasaRegistration": "33.596",
+  "uses": [
+    {
+      "crop": "trigo",
+      "catalogSlug": "roya-hoja-trigo",
+      "dose": "0,75-1",
+      "unit": "l/ha",
+      "notes": "Aplicar a la aparición de los primeros síntomas."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "roya-amarilla-trigo",
+      "dose": "0,75-1",
+      "unit": "l/ha",
+      "notes": "Aplicar a la aparición de los primeros síntomas."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "septoriosis-trigo",
+      "dose": "0,75-1",
+      "unit": "l/ha",
+      "notes": "Aplicar a la aparición de los primeros síntomas."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "mancha-amarilla-trigo",
+      "dose": "0,75-1",
+      "unit": "l/ha",
+      "notes": "Aplicar a la aparición de los primeros síntomas."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "oidio-trigo",
+      "dose": "0,75-1",
+      "unit": "l/ha",
+      "notes": "Aplicar a la aparición de los primeros síntomas."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://download.basf.com/p1/8a8081c57fd4b609017fe080b86b7e26/es/AR_-_Marbete_Allegro%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Inscripto en SENASA con el Nº 33.596"
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8081c57fd4b609017fe080b86b7e26/es/AR_-_Marbete_Allegro%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Trigo | Roya de la hoja (Puccinia tritici), Roya amarilla (Puccinia striiformis), Septoriosis de la hoja (Septoria tritici), Mancha amarilla (Dreschlera tritici repentis), Oídio (Erysiphe graminis) | 0,75 - 1 l/ha | Aplicar a la aparición de los primeros síntomas."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "expedition-sulfoxaflor-lambdacialotrina",
+  "origin": "internal",
+  "commercialName": "Expedition (Corteva)",
+  "activeIngredients": ["sulfoxaflor 10 g", "lambdacialotrina 15 g"],
+  "senasaRegistration": "38247",
+  "uses": [
+    {
+      "crop": "maiz",
+      "catalogSlug": "chicharrita-maiz",
+      "dose": "300",
+      "unit": "cc/ha",
+      "notes": "Fuente: listado SENASA de productos autorizados para chicharrita del maíz (septiembre 2024). Ver marbete para momento de aplicación."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://argentina.gob.ar/sites/default/files/situacion_de_agroquimicos_para_d._maidis_30-09-2024_1.pdf",
+        "excerpt": "Productos autorizados Chicharrita del Maíz (Dalbulus maydis) | Corteva | Expedition* | Sulfoxaflor 10 g + lambdacialotrina 15 g | 38247 | Maíz, Maíz dulce | 300 cc/ha"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

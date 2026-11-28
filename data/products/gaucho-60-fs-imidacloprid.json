@@ -1,0 +1,26 @@
+{
+  "slug": "gaucho-60-fs-imidacloprid",
+  "origin": "internal",
+  "commercialName": "Gaucho 60 FS (Bayer)",
+  "activeIngredients": ["imidacloprid 60%"],
+  "senasaRegistration": "32815",
+  "uses": [
+    {
+      "crop": "maiz",
+      "catalogSlug": "chicharrita-maiz",
+      "dose": "800",
+      "unit": "cc/100 kg de semilla",
+      "notes": "Tratamiento de semilla. Fuente: listado SENASA de productos autorizados para chicharrita del maíz (septiembre 2024). Ver marbete para momento de aplicación."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://argentina.gob.ar/sites/default/files/situacion_de_agroquimicos_para_d._maidis_30-09-2024_1.pdf",
+        "excerpt": "Productos autorizados Chicharrita del Maíz (Dalbulus maydis) | Bayer | Gaucho 60 FS | Imidacloprid 60% | 32815 | Maiz | 800 cc/100 kg de Semilla"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "fastac-alfacipermetrina",
+  "origin": "internal",
+  "commercialName": "Fastac (BASF)",
+  "activeIngredients": ["alfacipermetrina 10 g/100 cm³"],
+  "senasaRegistration": "39.959",
+  "uses": [
+    {
+      "crop": "maiz",
+      "catalogSlug": "orugas-cortadoras-maiz",
+      "dose": "80-100",
+      "unit": "cm³/ha",
+      "notes": "En mezcla con herbicidas de presiembra o preemergencia, o al observar la plaga o daños; aplicar al atardecer dirigido a la línea de siembra."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "cogollero-maiz",
+      "dose": "250",
+      "unit": "cm³/ha",
+      "notes": "Aplicar cuando se observe 10% de plantas atacadas, a inicio de ataque (\"raspado\" de vainas foliares)."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "chinches-soja",
+      "dose": "250-300",
+      "unit": "cm³/ha",
+      "notes": "Desde 0,4 chinches/m (adultos + ninfas mayores a 0,5 cm), con el cultivo en inicio de formación de vainas (R3). Dosis mayor con más presión."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-medidora-soja",
+      "dose": "150",
+      "unit": "cm³/ha",
+      "notes": "Antes de floración: 15 isocas por metro lineal y más de 25% de daño al follaje. Desde floración: 10-15 orugas por metro lineal y más de 10% de daño."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-leguminosas-soja",
+      "dose": "150",
+      "unit": "cm³/ha",
+      "notes": "Antes de floración: 15 isocas por metro lineal y más de 25% de daño al follaje. Desde floración: 10-15 orugas por metro lineal y más de 10% de daño."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "oruga-militar-trigo",
+      "dose": "140",
+      "unit": "cm³/ha",
+      "notes": "Cuando se observan 4 a 5 orugas por metro cuadrado o el 20% del follaje dañado."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe08176cb0e08/es/AR_-_Marbete_Fastac%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Inscripto en SENASA bajo el Nº 39.959"
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe08176cb0e08/es/AR_-_Marbete_Fastac%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "GIRASOL MAIZ SORGO | Gusano cortador pardo (Porosagrotis gypaetina), Gusano grasiento (Agrotis ipsilon), Gusano áspero (Agrotis malefida) | 80 – 100 cm³/ha"
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe08176cb0e08/es/AR_-_Marbete_Fastac%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Maíz | Oruga militar tardía (Spodoptera frugiperda) | 250 cm³/ha | Aplicar cuando se observe 10% de plantas atacadas, a inicio de ataque (\"raspado\" de vainas foliares)"
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe08176cb0e08/es/AR_-_Marbete_Fastac%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Soja | Chinche de la alfalfa (Piezodorus guildinii), Chinche verde (Nezara viridula), Chinche de los cuernos (Dichelops furcatus), Alquiche chico (Edessa meditabunda), Chinche marrón Euchistus heros | 250 – 300 cm³/ha | Comenzar aplicaciones a inicio de ataque, siguiendo los umbrales establecidos por INTA, desde 0,4 chinches/m"
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe08176cb0e08/es/AR_-_Marbete_Fastac%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Soja | Complejo orugas defoliadoras en soja: Isoca medidora (Rachiplusia nu), Falsa medidora (Chrysodeixis includens), Oruga de las leguminosas (Anticarsia gemmatalis) | 150 cm³/ha | Antes de floración aplicar al observar 15 isocas por metro lineal de surco y más de 25 % de daño al follaje. Desde floración aplicar al observar 10-15 orugas por metro lineal de surco y más de 10 % de daño al follaje"
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe08176cb0e08/es/AR_-_Marbete_Fastac%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "TRIGO | Oruga militar verdadera (Pseudaletia adultera) | 140 cm³/ha | Cuando se observan 4 a 5 orugas por metro cuadrado o el 20% del follaje dañado."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}
