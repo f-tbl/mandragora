@@ -45,6 +45,6 @@ export function proxy(request: NextRequest) {
 export const config = {
   // Static assets, PWA files and metadata images stay public so the app can be installed.
   matcher: [
-    "/((?!_next/static|_next/image|icons/|favicon.ico|icon.svg|apple-icon.png|opengraph-image.png|manifest.webmanifest|sw.js).*)",
+    "/((?!_next/static|_next/image|icons/|favicon.ico|icon.svg|mandrake.svg|apple-icon.png|opengraph-image.png|manifest.webmanifest|sw.js).*)",
   ],
 };

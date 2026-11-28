@@ -1,78 +1,78 @@
-import { Plus } from "lucide-react";
+import { MapPinned, Plus } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { buttonVariants } from "@/components/ui/button";
-import { CROP_LABELS } from "@/config/crops";
 import { listFields } from "@/controllers/fields";
 import { requireSession } from "@/lib/auth/require-session";
-import { FieldsOverview } from "./_components/fields-overview";
+import { FieldsBrowser } from "./_components/fields-browser";
 
 export const metadata: Metadata = { title: "Mis campos" };
-
-const ha = (n: number) =>
-  `${n.toLocaleString("es-AR", { maximumFractionDigits: 1 })} ha`;
 
 async function Fields() {
   const session = await requireSession();
   const fields = await listFields(session);
   if (!fields.length)
     return (
-      <p className="rounded-lg border-2 border-border bg-card p-4 text-base">
-        Todavía no marcaste ningún campo. Dibújalo en el mapa para guardar su
-        historial y sumar como riesgo lo que aparezca en los campos vecinos.
-      </p>
+      <div className="flex flex-1 flex-col items-center justify-center gap-4 rounded-2xl border-2 border-dashed border-primary/25 bg-card/60 px-6 py-14 text-center">
+        <span className="flex size-14 items-center justify-center rounded-full bg-primary text-primary-foreground">
+          <MapPinned className="size-7" aria-hidden />
+        </span>
+        <p className="text-xl font-semibold">
+          Todavía no marcaste ningún campo
+        </p>
+        <p className="max-w-md text-base text-muted-foreground">
+          Dibuja el contorno en el mapa para guardar su historial y sumar como
+          riesgo lo que aparezca en los campos vecinos.
+        </p>
+        <Link
+          href="/campos/nuevo"
+          className={buttonVariants({ className: "mt-2 h-12 px-5 text-base" })}
+        >
+          <Plus className="size-5" aria-hidden /> Marcar mi primer campo
+        </Link>
+      </div>
     );
-  return (
-    <>
-      <FieldsOverview fields={fields} className="h-72" />
-      <ul className="flex flex-col gap-2">
-        {fields.map((f) => (
-          <li key={f.id}>
-            <Link
-              href={`/campos/${f.id}`}
-              className="flex min-h-14 items-center justify-between gap-3 rounded-lg border-2 border-border bg-card px-4 py-3 text-base hover:bg-accent"
-            >
-              <span className="font-semibold">{f.name}</span>
-              <span className="text-muted-foreground">
-                {[f.crop && CROP_LABELS[f.crop], ha(f.areaHa)]
-                  .filter(Boolean)
-                  .join(" · ")}
-              </span>
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </>
-  );
+  return <FieldsBrowser fields={fields} />;
 }
 
 export default function FieldsPage() {
   return (
-    <main className="mx-auto flex w-full max-w-md flex-1 flex-col gap-4 px-4 py-6">
-      <h1 className="text-2xl font-semibold">Mis campos</h1>
+    <main className="mx-auto flex w-full max-w-7xl flex-1 flex-col gap-5 px-4 py-5 sm:px-6 lg:gap-6 lg:px-10 lg:py-8">
+      <header className="flex items-end justify-between gap-4">
+        <div className="flex flex-col gap-1">
+          <p className="eyebrow">Perfiles de campo</p>
+          <h1 className="text-3xl font-semibold tracking-tight lg:text-4xl">
+            Mis campos
+          </h1>
+        </div>
+        <Link
+          href="/campos/nuevo"
+          className={buttonVariants({
+            className: "h-12 shrink-0 px-4 text-base",
+          })}
+        >
+          <Plus className="size-5" aria-hidden />
+          Nuevo<span className="max-sm:sr-only"> campo</span>
+        </Link>
+      </header>
       <Suspense
         fallback={
-          <div className="h-72 animate-pulse rounded-2xl bg-primary/10" />
+          <div className="grid flex-1 gap-6 lg:grid-cols-[minmax(0,1fr)_22rem]">
+            <div className="h-[52vh] animate-pulse rounded-2xl bg-primary/10 lg:h-[calc(100dvh-12rem)]" />
+            <div className="flex flex-col gap-2">
+              {[0, 1, 2].map((i) => (
+                <div
+                  key={i}
+                  className="h-16 animate-pulse rounded-xl bg-primary/10"
+                />
+              ))}
+            </div>
+          </div>
         }
       >
         <Fields />
       </Suspense>
-      <Link
-        href="/campos/nuevo"
-        className={buttonVariants({ className: "h-14 text-lg" })}
-      >
-        <Plus className="size-5" aria-hidden /> Nuevo campo
-      </Link>
-      <Link
-        href="/"
-        className={buttonVariants({
-          variant: "outline",
-          className: "h-12 text-base",
-        })}
-      >
-        Volver al inicio
-      </Link>
     </main>
   );
 }

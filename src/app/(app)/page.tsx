@@ -1,34 +1,50 @@
-import Link from "next/link";
-import { Button, buttonVariants } from "@/components/ui/button";
-import { logout } from "./actions";
+import type { Metadata } from "next";
+import { Suspense } from "react";
+import { DISCLAIMER } from "@/controllers/diagnoses";
+import { listFieldNames } from "@/controllers/fields";
+import { requireSession } from "@/lib/auth/require-session";
+import { DiagnosisChat } from "./_components/chat/diagnosis-chat";
+import { HowItWorks } from "./_components/how-it-works";
 
-export default function Home() {
+export const metadata: Metadata = { title: "Nuevo diagnóstico" };
+
+async function Chat({ searchParams }: Pick<PageProps<"/">, "searchParams">) {
+  const session = await requireSession();
+  const [fields, { campo }] = await Promise.all([
+    listFieldNames(session),
+    searchParams,
+  ]);
+  const initialField =
+    typeof campo === "string" && fields.some((f) => f.id === campo)
+      ? campo
+      : undefined;
   return (
-    <main className="mx-auto flex w-full max-w-sm flex-1 flex-col items-center justify-center gap-6 px-6 py-10 text-center">
-      <h1 className="text-2xl font-semibold">Mandrágora</h1>
-      <p className="text-lg">
-        Saca una foto del cultivo y te ayudamos a identificar el problema.
-      </p>
-      <Link
-        href="/diagnosticos/nuevo"
-        className={buttonVariants({ className: "h-14 w-full text-lg" })}
+    <DiagnosisChat
+      disclaimer={DISCLAIMER}
+      fields={fields}
+      initialField={initialField}
+    />
+  );
+}
+
+/** The app opens straight into a new diagnosis. */
+export default function Home({ searchParams }: PageProps<"/">) {
+  return (
+    <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col gap-5 px-4 pt-5 sm:px-6 lg:pt-8">
+      <header className="flex flex-col gap-1">
+        <p className="eyebrow">Diagnóstico</p>
+        <h1 className="text-3xl font-semibold tracking-tight lg:text-4xl">
+          ¿Qué ves en el cultivo?
+        </h1>
+      </header>
+      <HowItWorks />
+      <Suspense
+        fallback={
+          <div className="h-40 animate-pulse rounded-lg bg-primary/10" />
+        }
       >
-        Nuevo diagnóstico
-      </Link>
-      <Link
-        href="/campos"
-        className={buttonVariants({
-          variant: "outline",
-          className: "h-14 w-full text-lg",
-        })}
-      >
-        Mis campos
-      </Link>
-      <form action={logout}>
-        <Button type="submit" variant="outline" className="h-12 px-6 text-base">
-          Cerrar sesión
-        </Button>
-      </form>
+        <Chat searchParams={searchParams} />
+      </Suspense>
     </main>
   );
 }
