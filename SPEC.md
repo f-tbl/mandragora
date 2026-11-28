@@ -170,7 +170,7 @@ Todos los productos son **internos**: los carga el equipo en `data/products/` (s
 ### 6.1 Perfiles de campo
 El usuario marca sus campos en un mapa y los divide en lotes (§6.2). Cada campo tiene un perfil con su historial para dar contexto a los diagnósticos siguientes.
 
-- **Mapa:** [Leaflet](https://leafletjs.com) con teselas de OpenStreetMap (gratis, sin API key). El contorno se dibuja tocando el mapa punto por punto (con "Deshacer" y "Borrar"), sin plugins. Leaflet se carga solo en `/campos` (import dinámico dentro de un efecto, sin SSR), así no pesa en el chat. Con la capa satelital de Esri World Imagery (gratis con atribución) se ven mejor los límites de los lotes. Hay un buscador de localidades con Nominatim (gratis, con su política de uso: máximo 1 pedido por segundo y User-Agent propio).
+- **Mapa:** [Leaflet](https://leafletjs.com) con teselas de OpenStreetMap (gratis, sin API key). El contorno se dibuja tocando el mapa punto por punto (con "Deshacer" y "Borrar"), sin plugins: cada vértice se puede arrastrar y los puntos intermedios agregan un vértice entre dos. En el celular el mapa pasa a pantalla completa para dibujar. Cada campo se pinta según su cultivo, con su nombre y superficie encima (los nombres se ocultan al alejarse). Leaflet se carga solo en `/campos` (import dinámico dentro de un efecto, sin SSR), así no pesa en el chat. Con la capa satelital de Esri World Imagery (gratis con atribución) se ven mejor los límites de los lotes. Hay un buscador de localidades con Nominatim (gratis, con su política de uso: máximo 1 pedido por segundo y User-Agent propio).
 - **Crear un campo:** se dibuja el contorno como polígono (máximo 200 vértices, sin autointersecciones; lo valida el servidor con Zod y una verificación geométrica) y se carga el nombre y notas libres; el cultivo va en cada lote (§6.2). El servidor calcula la superficie (ha) y el centroide. Se puede editar el contorno y los datos, o borrar el campo; los diagnósticos asociados conservan su `fieldId` pero dejan de mostrarse en un perfil.
 - **Asociación con el diagnóstico (§3.1):** el chat manda `field`: `auto` (por defecto), `none` o el id de un campo, y `lots`: ids de lotes de ese campo (0 o más). Con `auto`, el servidor busca con `$geoIntersects` el lote del rol que contiene el GPS y toma su campo; si no cae en un lote, busca el campo. Si hay dos superpuestos, elige el de menor superficie. Así el chat no necesita la geometría. Un id de un campo de otro rol, o un lote que no es de ese campo, devuelve error.
 - **Campos vecinos (factor de riesgo):** son los campos de **cualquier rol** (propios o de otros productores). La distancia que cuenta **depende del problema**: cada entrada del catálogo tiene un nivel de dispersión (`spread`), y un caso de un campo vecino solo suma si ese campo está dentro de la distancia de su nivel (`src/config/spread.ts`):
@@ -292,6 +292,7 @@ La app no expone una API: **las lecturas las hacen Server Components** que consu
 
 | Pantalla | Datos |
 |---|---|
+| Inicio = nuevo diagnóstico (`/`; `/diagnosticos/nuevo` redirige acá) | Ids y nombres de los campos del rol, sin contorno. La primera vez muestra "Cómo funciona" hasta que se cierra o se envía el primer diagnóstico (se recuerda en `localStorage`) |
 | Historial (`/diagnosticos`) y detalle (`/diagnosticos/[id]`) | Diagnósticos del rol agrupados por campo, con sus lotes, sin `location` |
 | Productos | Productos internos (solo lectura) |
 | Campos (`/campos`, `/campos/[id]`) | Campos y lotes del rol con su contorno; en el perfil, diagnósticos del campo (sin `location`) y resumen de casos cercanos |
@@ -302,8 +303,8 @@ La app no expone una API: **las lecturas las hacen Server Components** que consu
 |---|---|---|
 | `login/` | `login` | Inicia sesión (redirige; funciona sin JS) |
 | `(app)/` | `logout` | Cierra sesión; la usa el layout de todas las vistas |
-| `(app)/diagnosticos/nuevo/` | `createDiagnosis(formData)` | Crea el diagnóstico; devuelve un async generator con los pasos y el resultado (§3.3). Las fotos viajan en el `FormData`: `serverActions.bodySizeLimit` es 11 MB (5 fotos de hasta 2 MB) |
-| `(app)/diagnosticos/nuevo/` | `answerRound(id, formData)` | Respuestas y fotos de la ronda pendiente (mismo streaming); cada ronda se responde una sola vez |
+| `(app)/` | `createDiagnosis(formData)` | Crea el diagnóstico; devuelve un async generator con los pasos y el resultado (§3.3). Las fotos viajan en el `FormData`: `serverActions.bodySizeLimit` es 11 MB (5 fotos de hasta 2 MB) |
+| `(app)/` | `answerRound(id, formData)` | Respuestas y fotos de la ronda pendiente (mismo streaming); cada ronda se responde una sola vez |
 | `(app)/diagnosticos/[id]/` | `sendFeedback(id, input)` | 👍 / 👎 + corrección |
 | `(app)/campos/` | `saveField(input)` · `deleteField(id)` | Crea o edita un campo (contorno, nombre, notas) y lo borra con sus lotes (§6.1) |
 | `(app)/campos/` | `saveLot(fieldId, input)` · `deleteLot(id)` | Crea o edita un lote (contorno, nombre, cultivo, notas) y lo borra (§6.2) |

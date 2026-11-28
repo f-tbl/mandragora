@@ -46,6 +46,15 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+  --color-ink-muted: var(--ink-muted);
+  --color-pollen: var(--pollen);
+  --color-crop-soja: #8fcf5c;
+  --color-crop-maiz: #f5c451;
+  --color-crop-trigo: #e39a4f;
+  --color-crop-vid: #c07bb0;
+  --color-crop-none: #c9e3b5;
 }
 
 :root {
@@ -82,6 +91,11 @@
   --sidebar-accent-foreground: #14261a;
   --sidebar-border: #d3d9cf;
   --sidebar-ring: #3b483e;
+  /* Dark brand surfaces (nav, login panel) and the one warm accent. */
+  --ink: #14261a;
+  --ink-foreground: #f2f5ef;
+  --ink-muted: #a9b5aa;
+  --pollen: #f5c451;
 }
 
 .dark {
@@ -130,4 +144,117 @@
   html {
     @apply font-sans;
   }
+}
+
+@layer components {
+  /* Mono label above headings, like the tagline in brand/cover.png. */
+  .eyebrow {
+    @apply font-mono text-xs font-medium tracking-[0.14em] text-muted-foreground uppercase;
+  }
+
+  /* The engraving as a mask, so it takes the current text color. */
+  .mandrake {
+    background-color: currentColor;
+    -webkit-mask: url("/mandrake.svg") center / contain no-repeat;
+    mask: url("/mandrake.svg") center / contain no-repeat;
+  }
+
+  /* Faint paper grain over the sage background. */
+  .paper {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .08 0 0 0 0 .15 0 0 0 0 .1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .rise {
+    animation: rise 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+}
+
+/* ---------- Leaflet, in the brand's colors ---------- */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: #1d2a21;
+}
+
+.leaflet-container .leaflet-control-attribution.leaflet-control {
+  font-size: 10px;
+  background: rgb(20 38 26 / 70%);
+  color: #d7ddd4;
+  border-top-left-radius: 6px;
+}
+
+.leaflet-container .leaflet-control-attribution a {
+  color: #f2f5ef;
+}
+
+.leaflet-control-scale-line {
+  border-color: #f2f5ef;
+  background: rgb(20 38 26 / 70%);
+  color: #f2f5ef;
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.leaflet-tooltip.mg-label {
+  padding: 2px 8px;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(20 38 26 / 85%);
+  color: #f2f5ef;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 25%);
+  white-space: nowrap;
+}
+
+.leaflet-tooltip.mg-label::before {
+  display: none;
+}
+
+.leaflet-tooltip.mg-label small {
+  margin-left: 4px;
+  font-family: var(--font-mono);
+  font-weight: 400;
+  opacity: 0.75;
+}
+
+.leaflet-tooltip.mg-draft-label {
+  background: #f2f5ef;
+  color: #14261a;
+}
+
+/* Names would cover each other when the whole province is in view. */
+.mg-far .leaflet-tooltip.mg-label:not(.mg-draft-label) {
+  display: none;
+}
+
+.mg-vertex {
+  border: 2px solid #14261a;
+  border-radius: 999px;
+  background: #f2f5ef;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 40%);
+  cursor: grab;
+}
+
+.mg-vertex.mg-first {
+  background: #f5c451;
+}
+
+.mg-midpoint {
+  border: 2px solid #f2f5ef;
+  border-radius: 999px;
+  background: rgb(20 38 26 / 55%);
+  cursor: copy;
 }

@@ -1,8 +1,16 @@
 "use client";
 
-import { Loader2, LocateFixed, Search, Trash2, Undo2 } from "lucide-react";
+import {
+  Loader2,
+  LocateFixed,
+  MousePointerClick,
+  Search,
+  Trash2,
+  Undo2,
+} from "lucide-react";
+import Link from "next/link";
 import { useState, useTransition } from "react";
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
@@ -10,10 +18,9 @@ import { CROP_LABELS, CROPS, type Crop } from "@/config/crops";
 import { areaHa, type LngLat, MAX_VERTICES } from "@/lib/geo/polygon";
 import type { PublicField } from "@/models/field";
 import { saveField } from "../actions";
+import { CROP_COLORS } from "./crop-colors";
+import { CropSwatch } from "./crop-legend";
 import { FieldMap, type MapFocus } from "./field-map";
-
-const selectClass =
-  "h-12 w-full rounded-lg border-2 border-input bg-background px-3 text-base";
 
 /** Nominatim: free, max 1 request per second, so it runs only on submit. */
 async function searchPlace(q: string) {
@@ -33,6 +40,10 @@ async function searchPlace(q: string) {
   return [s, w, n, e] as [number, number, number, number];
 }
 
+const glass =
+  "bg-ink/85 text-ink-foreground shadow-lg backdrop-blur outline-none";
+const glassBtn = `${glass} flex size-11 shrink-0 items-center justify-center rounded-xl transition-colors hover:bg-ink focus-visible:ring-3 focus-visible:ring-pollen/70 disabled:opacity-40`;
+
 export function FieldEditor({
   field,
   others,
@@ -49,10 +60,12 @@ export function FieldEditor({
   const [query, setQuery] = useState("");
   const [focus, setFocus] = useState<MapFocus>();
   const [searching, setSearching] = useState(false);
+  const [locating, setLocating] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
 
   const ha = points.length >= 3 ? areaHa(points) : 0;
+  const haText = ha.toLocaleString("es-AR", { maximumFractionDigits: 1 });
 
   async function onSearch(e: React.FormEvent) {
     e.preventDefault();
@@ -72,13 +85,21 @@ export function FieldEditor({
   }
 
   function goToMe() {
-    navigator.geolocation?.getCurrentPosition(
-      (pos) =>
+    if (!navigator.geolocation)
+      return setError("Este dispositivo no permite obtener la ubicación.");
+    setLocating(true);
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        setLocating(false);
         setFocus({
           point: { lat: pos.coords.latitude, lng: pos.coords.longitude },
           key: Date.now(),
-        }),
-      () => setError("No pudimos obtener tu ubicación."),
+        });
+      },
+      () => {
+        setLocating(false);
+        setError("No pudimos obtener tu ubicación.");
+      },
       { timeout: 15000 },
     );
   }
@@ -100,76 +121,117 @@ export function FieldEditor({
     });
   }
 
-  return (
-    <div className="flex flex-col gap-4">
-      <form onSubmit={onSearch} className="flex gap-2">
-        <Input
+  const searchBar = (
+    <form onSubmit={onSearch} className="flex w-full max-w-md gap-2">
+      <div
+        className={`${glass} flex h-11 min-w-0 flex-1 items-center rounded-xl pr-1 pl-3 focus-within:ring-3 focus-within:ring-pollen/70`}
+      >
+        <Search className="size-4 shrink-0 text-ink-muted" aria-hidden />
+        <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Buscar localidad (ej. Pergamino)"
+          placeholder="Buscar localidad"
           aria-label="Buscar localidad"
-          className="h-12 text-base"
+          enterKeyHint="search"
+          className="h-full min-w-0 flex-1 bg-transparent px-2 text-base text-ink-foreground outline-none placeholder:text-ink-muted"
         />
-        <Button
-          type="submit"
-          variant="outline"
-          className="h-12 shrink-0"
-          disabled={searching}
-          aria-label="Buscar"
-        >
-          {searching ? (
-            <Loader2 className="size-5 animate-spin" aria-hidden />
-          ) : (
-            <Search className="size-5" aria-hidden />
-          )}
-        </Button>
-        <Button
-          type="button"
-          variant="outline"
-          className="h-12 shrink-0"
-          onClick={goToMe}
-          aria-label="Ir a mi ubicación"
-        >
+        {searching && (
+          <Loader2 className="size-4 shrink-0 animate-spin" aria-hidden />
+        )}
+      </div>
+      <button
+        type="button"
+        className={glassBtn}
+        onClick={goToMe}
+        disabled={locating}
+        aria-label="Ir a mi ubicación"
+        title="Mi ubicación"
+      >
+        {locating ? (
+          <Loader2 className="size-5 animate-spin" aria-hidden />
+        ) : (
           <LocateFixed className="size-5" aria-hidden />
-        </Button>
-      </form>
+        )}
+      </button>
+    </form>
+  );
 
-      <FieldMap
-        fields={others}
-        draft={points}
-        onDraftChange={(p) => setPoints(p.slice(0, MAX_VERTICES))}
-        focus={focus}
-        className="h-[55vh] min-h-80"
-      />
+  const drawBar = (
+    <div className="flex max-w-full items-center gap-2">
+      <p
+        aria-live="polite"
+        className={`${glass} flex h-11 items-center gap-2 rounded-xl px-3 text-sm font-medium`}
+      >
+        {points.length < 3 ? (
+          <>
+            <MousePointerClick
+              className="size-4 shrink-0 text-pollen"
+              aria-hidden
+            />
+            <span>
+              Toca el borde{" "}
+              <span className="font-mono text-ink-muted">
+                {points.length}/3
+              </span>
+            </span>
+          </>
+        ) : (
+          <span className="font-mono whitespace-nowrap">
+            {haText} ha
+            <span className="text-ink-muted"> · {points.length} pts</span>
+          </span>
+        )}
+      </p>
+      <button
+        type="button"
+        className={glassBtn}
+        disabled={!points.length}
+        onClick={() => setPoints((p) => p.slice(0, -1))}
+        aria-label="Deshacer el último punto"
+        title="Deshacer"
+      >
+        <Undo2 className="size-5" aria-hidden />
+      </button>
+      <button
+        type="button"
+        className={glassBtn}
+        disabled={!points.length}
+        onClick={() => setPoints([])}
+        aria-label="Borrar contorno"
+        title="Borrar contorno"
+      >
+        <Trash2 className="size-5" aria-hidden />
+      </button>
+    </div>
+  );
 
-      <div className="flex items-center gap-2 text-base">
-        <span className="flex-1">
-          {points.length < 3
-            ? `Toca el mapa para marcar el contorno del campo (${points.length} de al menos 3 puntos).`
-            : `${points.length} puntos · ${ha.toLocaleString("es-AR", { maximumFractionDigits: 1 })} ha`}
-        </span>
-        <Button
-          type="button"
-          variant="outline"
-          className="h-11"
-          disabled={!points.length}
-          onClick={() => setPoints((p) => p.slice(0, -1))}
-        >
-          <Undo2 className="size-5" aria-hidden /> Deshacer
-        </Button>
-        <Button
-          type="button"
-          variant="outline"
-          className="h-11"
-          disabled={!points.length}
-          onClick={() => setPoints([])}
-          aria-label="Borrar contorno"
-        >
-          <Trash2 className="size-5" aria-hidden />
-        </Button>
+  return (
+    <div className="grid flex-1 gap-6 lg:grid-cols-[minmax(0,1fr)_23rem] xl:grid-cols-[minmax(0,1fr)_26rem]">
+      <div className="flex flex-col gap-2 lg:sticky lg:top-6 lg:h-[calc(100dvh-9.5rem)]">
+        <FieldMap
+          fields={others}
+          draft={points}
+          onDraftChange={(p) => setPoints(p.slice(0, MAX_VERTICES))}
+          focus={focus}
+          topLeft={searchBar}
+          bottomLeft={drawBar}
+          expandable
+          className="h-[62vh] min-h-96 lg:h-auto lg:flex-1"
+        />
+        <p className="text-sm text-muted-foreground">
+          Arrastra un punto para moverlo. Toca un punto intermedio para agregar
+          uno nuevo entre dos.
+        </p>
       </div>
 
-      <form onSubmit={onSubmit} className="flex flex-col gap-4">
+      <form
+        onSubmit={onSubmit}
+        className="flex flex-col gap-5 self-start rounded-2xl border-2 border-border bg-card p-4 sm:p-5"
+      >
+        <div className="flex items-baseline justify-between gap-3">
+          <p className="eyebrow">Datos del campo</p>
+          <p className="font-mono text-sm">{ha ? `${haText} ha` : "— ha"}</p>
+        </div>
         <div className="flex flex-col gap-2">
           <Label htmlFor="field-name" className="text-base font-semibold">
             Nombre
@@ -181,30 +243,42 @@ export function FieldEditor({
             maxLength={60}
             required
             placeholder="Ej. Lote 4 – La Esperanza"
-            className="h-12 text-base"
+            className="h-12 bg-background text-base"
           />
         </div>
-        <div className="flex flex-col gap-2">
-          <Label htmlFor="field-crop" className="text-base font-semibold">
-            Cultivo actual (opcional)
-          </Label>
-          <select
-            id="field-crop"
-            value={crop}
-            onChange={(e) => setCrop(e.target.value as Crop | "")}
-            className={selectClass}
-          >
-            <option value="">Sin indicar</option>
-            {CROPS.map((c) => (
-              <option key={c} value={c}>
-                {CROP_LABELS[c]}
-              </option>
+        <fieldset className="flex flex-col gap-2">
+          <legend className="mb-2 text-base font-semibold">
+            Cultivo actual{" "}
+            <span className="font-normal text-muted-foreground">
+              (opcional)
+            </span>
+          </legend>
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-2">
+            {[...CROPS, "" as const].map((c) => (
+              <label
+                key={c || "none"}
+                className="flex min-h-12 cursor-pointer items-center gap-2 rounded-lg border-2 border-border bg-background px-3 text-base font-medium transition-colors hover:border-primary/50 has-checked:border-primary has-checked:bg-primary has-checked:text-primary-foreground has-focus-visible:ring-3 has-focus-visible:ring-ring/50"
+              >
+                <input
+                  type="radio"
+                  name="field-crop"
+                  value={c}
+                  checked={crop === c}
+                  onChange={() => setCrop(c)}
+                  className="sr-only"
+                />
+                <CropSwatch color={CROP_COLORS[c || "none"]} />
+                {c ? CROP_LABELS[c] : "Sin indicar"}
+              </label>
             ))}
-          </select>
-        </div>
+          </div>
+        </fieldset>
         <div className="flex flex-col gap-2">
           <Label htmlFor="field-notes" className="text-base font-semibold">
-            Notas (opcional)
+            Notas{" "}
+            <span className="font-normal text-muted-foreground">
+              (opcional)
+            </span>
           </Label>
           <Textarea
             id="field-notes"
@@ -212,7 +286,7 @@ export function FieldEditor({
             onChange={(e) => setNotes(e.target.value)}
             maxLength={500}
             placeholder="Ej. antecesor maíz, siembra directa, bajo con anegamiento"
-            className="min-h-24 text-base"
+            className="min-h-24 bg-background text-base"
           />
         </div>
         {error && (
@@ -223,10 +297,21 @@ export function FieldEditor({
             {error}
           </p>
         )}
-        <Button type="submit" className="h-14 text-lg" disabled={pending}>
-          {pending && <Loader2 className="size-5 animate-spin" aria-hidden />}
-          {field ? "Guardar cambios" : "Guardar campo"}
-        </Button>
+        <div className="flex flex-col gap-2">
+          <Button type="submit" className="h-14 text-lg" disabled={pending}>
+            {pending && <Loader2 className="size-5 animate-spin" aria-hidden />}
+            {field ? "Guardar cambios" : "Guardar campo"}
+          </Button>
+          <Link
+            href={field ? `/campos/${field.id}` : "/campos"}
+            className={buttonVariants({
+              variant: "ghost",
+              className: "h-12 text-base",
+            })}
+          >
+            Cancelar
+          </Link>
+        </div>
       </form>
     </div>
   );

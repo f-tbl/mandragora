@@ -18,8 +18,9 @@ import {
   type PendingRound,
   type PublicDiagnosis,
 } from "@/models/diagnosis";
-import { ResultView } from "../../_components/result-view";
-import { answerRound, createDiagnosis } from "../actions";
+import { answerRound, createDiagnosis } from "../../actions";
+import { markIntroSeen } from "../how-it-works";
+import { ResultView } from "../result/result-view";
 import { BotBubble } from "./bot-bubble";
 import {
   type Fields,
@@ -261,6 +262,7 @@ export function DiagnosisChat({
     }
     fd.set("field", fieldChoice);
     firstSend.current = { fd, msg };
+    markIntroSeen();
     void send(fd, msg, { kind: "create" });
   }
 
@@ -375,7 +377,7 @@ export function DiagnosisChat({
       </div>
 
       {phase.kind === "done" ? (
-        <div className="sticky bottom-0 -mx-4 flex flex-col gap-2 border-t bg-background/95 px-4 py-3 backdrop-blur">
+        <div className="sticky bottom-0 -mx-4 flex flex-col gap-2 border-t bg-background/95 px-4 py-3 backdrop-blur sm:-mx-6 sm:px-6 lg:bottom-4 lg:mx-0 lg:rounded-2xl lg:border-2 lg:shadow-[0_12px_32px_-16px_rgb(20_38_26/0.45)]">
           <ErrorAlert error={error} />
           <Button
             type="button"
@@ -400,7 +402,7 @@ export function DiagnosisChat({
           id={FORM_ID}
           ref={formRef}
           onSubmit={onSubmit}
-          className="sticky bottom-0 -mx-4 flex flex-col gap-2 border-t bg-background/95 px-4 py-3 backdrop-blur"
+          className="sticky bottom-0 -mx-4 flex flex-col gap-2 border-t bg-background/95 px-4 py-3 backdrop-blur sm:-mx-6 sm:px-6 lg:bottom-4 lg:mx-0 lg:rounded-2xl lg:border-2 lg:shadow-[0_12px_32px_-16px_rgb(20_38_26/0.45)]"
         >
           <ErrorAlert error={error} />
           <PhotoTray photos={photos} onRemove={removePhoto} disabled={busy} />
