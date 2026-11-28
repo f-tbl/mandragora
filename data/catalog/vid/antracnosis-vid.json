@@ -10,6 +10,7 @@
   "symptomTypes": ["manchas", "deformacion", "necrosis"],
   "description": "En brotes jóvenes, pequeñas manchas aisladas marrón rojizas a marrón negruzcas; los brotes se deforman y parecen quemados. En hojas, manchas irregulares de aspecto húmedo que después tienen el centro grisáceo o rosado y un borde oscuro neto; en pecíolos y nervaduras las lesiones son alargadas. En las bayas, manchas hundidas con centro gris blanquecino y margen marrón oscuro a púrpura, como un ojo de pájaro; los granos se deforman, se agrietan o se momifican.",
   "conditions": "Ataca tejidos verdes y jóvenes con clima húmedo. Hay registros en Argentina, incluida Córdoba.",
+  "humidity": ["alta"],
   "phenology": "Brotación y crecimiento de brotes; bayas en desarrollo.",
   "spread": "corta",
   "lookAlikes": ["peronospora-vid", "excoriosis-vid", "oidio-vid"],
