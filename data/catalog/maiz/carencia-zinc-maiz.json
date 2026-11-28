@@ -1,0 +1,33 @@
+{
+  "slug": "carencia-zinc-maiz",
+  "crops": ["maiz"],
+  "type": "carencia",
+  "name": "Deficiencia de zinc en maíz",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz"],
+  "colors": ["amarillo", "blanco"],
+  "symptomTypes": ["amarillamiento"],
+  "description": "Franjas cloróticas en las hojas jóvenes, a ambos lados de la nervadura central. A veces la aparición de los síntomas no coincide con el inicio del problema.",
+  "conditions": "Cerca del 66 % de los suelos pampeanos tiene niveles medios a bajos de zinc; el maíz es de los cultivos más sensibles.",
+  "phenology": "Etapas vegetativas tempranas.",
+  "lookAlikes": [
+    "carencia-nitrogeno-maiz",
+    "rayado-bacteriano-maiz",
+    "achaparramiento-maiz"
+  ],
+  "management": {
+    "practices": [
+      "Medir zinc extraíble en suelo (0-20 cm) antes de la siembra, con 25 a 35 submuestras por lote"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Agrofy News (2026). Franjas amarillas en las hojas del maíz: la señal de que el cultivo puede estar perdiendo rinde",
+      "url": "https://news.agrofy.com.ar/noticia/216869/franjas-amarillas-hojas-maiz-senal-cultivo-puede-estar-perdiendo-rinde-evitarlo"
+    },
+    {
+      "title": "INTA Balcarce vía Engormix. Zinc y eficiencia en maíz",
+      "url": "https://www.engormix.com/agricultura/micronutrientes-cultivos-extensivos/argentina-zinc-eficiencia-maiz_n19925/"
+    }
+  ]
+}

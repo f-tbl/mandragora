@@ -15,7 +15,8 @@
     "podredumbre-tallo-fusarium-maiz",
     "carencia-nitrogeno-maiz",
     "mal-de-rio-cuarto-maiz",
-    "rayado-bacteriano-maiz"
+    "rayado-bacteriano-maiz",
+    "carencia-zinc-maiz"
   ],
   "management": {
     "practices": [

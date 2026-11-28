@@ -7,13 +7,16 @@
   "organs": ["hoja-haz", "planta-entera"],
   "colors": ["amarillo", "verde-palido"],
   "symptomTypes": ["amarillamiento"],
-  "description": "Clorosis que aparece primero en las hojas más viejas (inferiores), porque el nitrógeno es móvil dentro de la planta.",
+  "description": "Amarillamiento y clorosis que aparecen primero en las hojas más viejas (inferiores), porque el nitrógeno se mueve dentro de la planta. Con deficiencia severa, las hojas inferiores se marchitan y toda la planta queda clorótica, con menos macollos y senescencia más rápida después de la floración.",
   "conditions": "Suelos con baja disponibilidad de nitrógeno.",
   "phenology": "En cualquier estadío; más visible en macollaje y encañazón.",
   "lookAlikes": [
     "carencia-zinc-trigo",
     "enanismo-amarillo-trigo",
-    "pietin-trigo"
+    "pietin-trigo",
+    "carencia-fosforo-trigo",
+    "carencia-potasio-trigo",
+    "fitotoxicidad-als-trigo"
   ],
   "management": {
     "practices": [
@@ -24,6 +27,10 @@
     {
       "title": "IPNI – Manual del cultivo de trigo: síntomas de deficiencias nutricionales",
       "url": "https://core.ac.uk/download/516016348.pdf"
+    },
+    {
+      "title": "Golik. Trigo: fertilización y rotaciones, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
     }
   ]
 }

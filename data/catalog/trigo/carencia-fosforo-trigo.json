@@ -1,0 +1,29 @@
+{
+  "slug": "carencia-fosforo-trigo",
+  "crops": ["trigo"],
+  "type": "carencia",
+  "name": "Deficiencia de fósforo en trigo",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["purpura", "marron-rojizo"],
+  "symptomTypes": ["manchas"],
+  "description": "Hojas verde oscuro apagado que después toman un color rojizo o púrpura característico y llegan a secarse, empezando por las hojas inferiores. Las plantas crecen menos, con menos macollos y raíces secundarias, entrenudos cortos y tallos débiles.",
+  "conditions": "Suelos con baja disponibilidad de fósforo.",
+  "phenology": "Implantación y macollaje.",
+  "lookAlikes": ["carencia-nitrogeno-trigo", "enanismo-amarillo-trigo"],
+  "management": {
+    "practices": [
+      "Confirmar con análisis de suelo: los síntomas visuales no son inequívocos"
+    ]
+  },
+  "sources": [
+    {
+      "title": "IPNI – Manual del cultivo de trigo: síntomas de deficiencias nutricionales",
+      "url": "https://core.ac.uk/download/516016348.pdf"
+    },
+    {
+      "title": "UNRN. Deficiencias de nutrientes: conceptos básicos",
+      "url": "https://rid.unrn.edu.ar/bitstream/20.500.12049/11122/6/06%20-%20Deficiencias%20nutrientes.%20conceptos%20b%c3%a1sicos.%20Unidad%202.pdf"
+    }
+  ]
+}

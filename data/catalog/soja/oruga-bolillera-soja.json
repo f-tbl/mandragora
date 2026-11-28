@@ -11,7 +11,11 @@
   "description": "Al principio puede cortar plántulas o brotes apicales; en la etapa reproductiva come directamente los granos dentro de las vainas. Predomina en soja no Bt; la soja Bt no presentó infestaciones.",
   "conditions": "Especie endémica del Cono Sur; plaga de cultivos extensivos y hortícolas del centro del país.",
   "phenology": "Desde la emergencia (como cortadora) hasta el llenado de granos.",
-  "lookAlikes": ["oruga-medidora-soja", "barrenador-brote-soja"],
+  "lookAlikes": [
+    "oruga-medidora-soja",
+    "barrenador-brote-soja",
+    "spodoptera-soja"
+  ],
   "management": {
     "practices": [
       "Umbrales orientativos: 1 a 2 orugas por metro lineal como cortadora de brotes y 0,5 por metro lineal en etapa reproductiva"

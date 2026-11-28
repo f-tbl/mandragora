@@ -1,0 +1,31 @@
+{
+  "slug": "tucuras-soja-maiz",
+  "crops": ["soja", "maiz"],
+  "type": "plaga",
+  "name": "Tucuras",
+  "scientificName": "Dichroplus maculipennis, Dichroplus elongatus y otros acridios",
+  "causalAgent": "insecto",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": [],
+  "symptomTypes": ["insectos"],
+  "description": "Insectos saltadores (tucuras) que comen el follaje de gramíneas, leguminosas y cultivos. En soja defolian; en maíz, con ataques fuertes, pueden dejar solo los tallos.",
+  "conditions": "Sequía, altas temperaturas y suelos sin remover (campos naturales cercanos), que favorecen la supervivencia de los desoves en el suelo.",
+  "phenology": "Verano, sobre todo en años secos.",
+  "lookAlikes": ["oruga-leguminosas-soja", "cogollero-maiz"],
+  "management": {
+    "practices": [
+      "Contar tucuras por m²: se consideran plaga entre 6 y 10 por m²",
+      "En soja, 20 a 40 tucuras por m² producen mermas del 12 al 38 %"
+    ]
+  },
+  "sources": [
+    {
+      "title": "AER INTA Coronel Pringles – EEA Bordenave (2017). Cuadernillo de actualización técnica sobre tucuras",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/194-tucuras.pdf"
+    },
+    {
+      "title": "Engormix. Invasión de tucuras en soja",
+      "url": "https://www.engormix.com/agricultura/manejo-fitosanitarios/argentina-soja-invasion-tucuras_n13993/"
+    }
+  ]
+}

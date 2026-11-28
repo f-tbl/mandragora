@@ -11,7 +11,11 @@
   "description": "Lesiones acuosas entre las nervaduras, primero cloróticas y después necróticas, que dan un aspecto de rayas o estrías en la hoja. La lesión es más ancha que una estría bacteriana típica y blanquecina.",
   "conditions": "Primer reporte en Córdoba (2018); en aumento de incidencia y severidad.",
   "phenology": "Etapa vegetativa y reproductiva.",
-  "lookAlikes": ["mancha-gris-maiz", "achaparramiento-maiz"],
+  "lookAlikes": [
+    "mancha-gris-maiz",
+    "achaparramiento-maiz",
+    "carencia-zinc-maiz"
+  ],
   "management": {
     "practices": [
       "Confirmar en laboratorio: se confunde con enfermedades fúngicas y daños abióticos",

@@ -1,0 +1,26 @@
+{
+  "slug": "fitotoxicidad-als-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Fitotoxicidad por herbicidas ALS en soja",
+  "causalAgent": "herbicidas inhibidores de la ALS aplicados en presiembra (metsulfurón, clorsulfurón, imazetapir, clorimurón, diclosulam)",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "marron-rojizo"],
+  "symptomTypes": ["amarillamiento", "necrosis"],
+  "description": "Clorosis leve en las primeras hojas, que suele desaparecer a medida que avanza el ciclo. Con mayor daño: menor crecimiento, enrojecimiento de nervaduras, clorosis y necrosis de hojas.",
+  "conditions": "Poco tiempo o pocas lluvias entre la aplicación del herbicida en presiembra y la siembra (por ejemplo, metsulfurón con menos de 120 días y 133-230 mm de lluvia).",
+  "phenology": "Emergencia y primeras etapas (V1).",
+  "lookAlikes": ["fitotoxicidad-2-4-d-soja", "carencia-azufre-soja"],
+  "management": {
+    "practices": [
+      "Respetar los intervalos entre la aplicación en presiembra y la siembra",
+      "Llevar registro de los herbicidas aplicados en el lote"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Principiano (UNLP). Persistencia de herbicidas residuales inhibidores de la ALS y su incidencia en cultivos sensibles del NO bonaerense (tesis)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/86007/Documento_completo.pdf?sequence=1"
+    }
+  ]
+}

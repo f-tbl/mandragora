@@ -16,7 +16,8 @@
     "mosaico-estriado-trigo",
     "pulgon-avena-trigo",
     "pulgon-ruso-trigo",
-    "pulgon-verde-trigo"
+    "pulgon-verde-trigo",
+    "carencia-fosforo-trigo"
   ],
   "management": {
     "practices": ["Monitorear y manejar los pulgones vectores"]

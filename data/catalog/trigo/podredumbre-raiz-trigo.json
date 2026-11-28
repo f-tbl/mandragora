@@ -15,7 +15,8 @@
     "pietin-trigo",
     "gorgojo-macollo-trigo",
     "gusano-blanco-trigo",
-    "pulgon-raiz-trigo"
+    "pulgon-raiz-trigo",
+    "fitotoxicidad-als-trigo"
   ],
   "management": {
     "practices": ["Usar semilla curada", "Rotar cultivos"]

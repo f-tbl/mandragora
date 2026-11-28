@@ -10,7 +10,11 @@
   "description": "Clorosis, epinastia (hojas y pecíolos curvados hacia abajo), retorcimiento de tallos y detención del crecimiento. Suele deberse a deriva desde lotes vecinos o a residuos de aplicaciones de barbecho.",
   "conditions": "La mayoría de los daños se deben a deriva de vapor de formulaciones éster. Las altas temperaturas, la baja humedad relativa, la humedad del suelo y las inversiones térmicas aumentan el riesgo.",
   "phenology": "En cualquier estadío expuesto a la deriva.",
-  "lookAlikes": ["mosaico-soja", "carencia-azufre-soja"],
+  "lookAlikes": [
+    "mosaico-soja",
+    "carencia-azufre-soja",
+    "fitotoxicidad-als-soja"
+  ],
   "management": {
     "practices": [
       "Evitar aplicar 2,4-D éster con calor, baja humedad o inversión térmica",
