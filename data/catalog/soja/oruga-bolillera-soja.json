@@ -1,0 +1,34 @@
+{
+  "slug": "oruga-bolillera-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Oruga bolillera",
+  "scientificName": "Helicoverpa gelotopoeon",
+  "causalAgent": "insecto",
+  "organs": ["tallo", "fruto", "planta-entera"],
+  "colors": [],
+  "symptomTypes": ["insectos"],
+  "description": "Al principio puede cortar plántulas o brotes apicales; en la etapa reproductiva come directamente los granos dentro de las vainas. Predomina en soja no Bt; la soja Bt no presentó infestaciones.",
+  "conditions": "Especie endémica del Cono Sur; plaga de cultivos extensivos y hortícolas del centro del país.",
+  "phenology": "Desde la emergencia (como cortadora) hasta el llenado de granos.",
+  "lookAlikes": [
+    "oruga-medidora-soja",
+    "barrenador-brote-soja",
+    "spodoptera-soja"
+  ],
+  "management": {
+    "practices": [
+      "Umbrales orientativos: 1 a 2 orugas por metro lineal como cortadora de brotes y 0,5 por metro lineal en etapa reproductiva"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Bichos de Campo. Bolillera: la isoca más golosa ataca directamente los granos de soja",
+      "url": "https://bichosdecampo.com/bolillera-la-isoca-mas-golosa-no-conforme-con-las-hojas-ni-bien-puede-ataca-directamente-los-granos-de-soja"
+    },
+    {
+      "title": "INTA y colaboradores. Molecular identification for Helicoverpa spp. in Bt and non-Bt crops in central Argentina",
+      "url": "https://repositoriosdigitales.mincyt.gob.ar/vufind/Record/INTADig_f891dceaccccb9c6b1dcfec15cd1e9dc"
+    }
+  ]
+}

@@ -11,7 +11,12 @@
   "description": "En ambas caras de la hoja, numerosas manchas marrón oscuro rodeadas por un halo clorótico, que pueden cubrir gran parte del folíolo. Las hojas amarillean y caen prematuramente desde el canopeo inferior. Sobre las lesiones viejas se ven puntos negros (picnidios). En tallos, hojas y vainas hay manchas necróticas irregulares, desde pequeñas hasta de varios centímetros.",
   "conditions": "Tiempo templado-cálido y húmedo. La lluvia aumenta la severidad y el tiempo seco frena la diseminación. Se distribuye al azar en el lote.",
   "phenology": "Puede aparecer en cualquier estadío: en cotiledones y hojas unifoliadas desde V2-V3, y en trifolioladas sobre todo entre R1 y R5. Se considera enfermedad de fin de ciclo.",
-  "lookAlikes": ["roya-asiatica-soja", "tizon-cercospora-soja"],
+  "lookAlikes": [
+    "roya-asiatica-soja",
+    "tizon-cercospora-soja",
+    "mancha-anillada-soja",
+    "mancha-ojo-de-rana-soja"
+  ],
   "management": {
     "practices": [
       "Evaluar entre R1 y R5 en la mitad del tercio inferior de la planta",

@@ -11,7 +11,7 @@
   "description": "Falta de plantas por pudrición de la semilla antes de emerger, o plántulas que mueren después de emerger. Si hay micelio blanco puede ser Phomopsis; si es rosa o púrpura, Fusarium; con alta humedad y micelio en el hipocótile, Pythium.",
   "conditions": "Pythium, Phytophthora y Rhizoctonia en campañas frías y muy húmedas; Fusarium en cálidas y húmedas; Phomopsis con condiciones más secas.",
   "phenology": "Emergencia y primeros estadios vegetativos.",
-  "lookAlikes": [],
+  "lookAlikes": ["phytophthora-soja"],
   "management": {
     "practices": ["Vigilar la germinación a pocos días de la siembra"]
   },

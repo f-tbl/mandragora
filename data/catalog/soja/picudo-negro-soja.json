@@ -1,0 +1,30 @@
+{
+  "slug": "picudo-negro-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Picudo negro de la soja",
+  "scientificName": "Rhyssomatus subtilis",
+  "causalAgent": "insecto",
+  "organs": ["tallo", "fruto"],
+  "colors": ["negro"],
+  "symptomTypes": ["insectos", "necrosis"],
+  "description": "Los adultos comen cotiledones, tallos y brotes tiernos, y pueden comprometer la estructura de la planta. Las hembras ponen los huevos dentro de las vainas, donde el sitio de postura queda necrosado, y las larvas comen los granos.",
+  "conditions": "Presente en el NOA (Tucumán, Santiago del Estero); más daño en variedades de hábito indeterminado.",
+  "phenology": "Etapa vegetativa (adultos) y llenado de vainas (larvas).",
+  "lookAlikes": ["barrenador-brote-soja", "chinches-soja"],
+  "management": {
+    "practices": [
+      "Revisar vainas con puntos necrosados y abrirlas en busca de larvas"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EEAOC / CONICET. Picudo negro de la soja (Rhyssomatus subtilis) en el NOA",
+      "url": "https://ri.conicet.gov.ar/bitstream/11336/76637/2/CONICET_Digital_Nro.6864080c-251a-4374-aa0b-a6be18017e00_A.pdf"
+    },
+    {
+      "title": "Agrofy News. El picudo negro amenaza a la soja",
+      "url": "https://news.agrofy.com.ar/noticia/88691/el-picudo-negro-amenaza-la-soja-y-no-hay-como-controlarlo"
+    }
+  ]
+}

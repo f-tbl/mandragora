@@ -8,13 +8,16 @@
   "organs": ["hoja-haz", "raiz", "planta-entera"],
   "colors": ["amarillo", "castaño"],
   "symptomTypes": ["amarillamiento", "necrosis", "marchitez"],
-  "description": "Clorosis entre las nervaduras (internerval) en las hojas, defoliación prematura y muerte de plantas. La muerte prematura de la planta se presenta en R4-R5.",
-  "conditions": "Causado por especies de Fusarium que habitan el suelo; en Argentina predomina F. tucumaniae.",
+  "description": "El hongo infecta solo las raíces y la base del tallo, pero produce toxinas que llegan a las hojas: moteado clorótico, rugosidad y ampollado, y después manchas cloróticas entre las nervaduras que se necrosan (las nervaduras quedan verdes), con defoliación prematura y muerte de plantas en R4-R5. En la base del tallo hay pigmentación rojiza, la raíz se pudre y pueden verse esporodoquios azules sobre las raíces. Como otras enfermedades dan síntomas foliares parecidos, hay que revisar raíz y tallo.",
+  "conditions": "Temperaturas moderadas, alta humedad, suelos compactados o mal drenados, lotes con riego, siembras tempranas y años frescos y lluviosos.",
   "phenology": "Los síntomas foliares suelen aparecer desde la floración, aunque pueden verse en etapas vegetativas.",
-  "lookAlikes": ["cancro-del-tallo-soja"],
+  "lookAlikes": ["cancro-del-tallo-soja", "podredumbre-carbonosa-soja"],
   "management": {
     "practices": [
-      "Elegir cultivares parcialmente resistentes, que muestran menor incidencia y severidad"
+      "Elegir cultivares parcialmente resistentes, que muestran menor incidencia y severidad",
+      "Ante síntomas foliares, revisar raíz y tallo y consultar a un especialista: una vez visibles, no hay control posible",
+      "Mejorar el drenaje, reducir la compactación y controlar el nematodo del quiste",
+      "Atrasar la fecha de siembra en lotes con antecedentes"
     ]
   },
   "sources": [
@@ -25,6 +28,14 @@
     {
       "title": "FAUBA – Aislamiento, identificación y daños asociados al síndrome de la muerte súbita en soja en Argentina",
       "url": "https://repositoriosdigitales.mincyt.gob.ar/vufind/Record/FAUBA_840b5270cd50a0a05451e704a9178068"
+    },
+    {
+      "title": "INTA vía Engormix. Cómo reducir el impacto de la muerte súbita de la soja",
+      "url": "https://www.engormix.com/agricultura/enfermedad-plagas-soja/como-reducir-muerte-subita_n19000/"
+    },
+    {
+      "title": "Lavilla. Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina, Tomo II (UNLP)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
     }
   ]
 }

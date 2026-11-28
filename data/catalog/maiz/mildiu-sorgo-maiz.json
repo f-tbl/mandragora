@@ -1,0 +1,26 @@
+{
+  "crops": ["maiz"],
+  "slug": "mildiu-sorgo-maiz",
+  "type": "enfermedad",
+  "name": "Mildiu del sorgo en maíz (downy mildew)",
+  "scientificName": "Peronosclerospora sorghi",
+  "causalAgent": "oomycete",
+  "organs": ["hoja-haz", "hoja-enves", "planta-entera"],
+  "colors": ["amarillo", "blanco"],
+  "symptomTypes": ["amarillamiento", "polvillo", "deformacion"],
+  "description": "Plantas infectadas totalmente: cloróticas, achaparradas y propensas a quebrarse. Las hojas son más angostas y erectas, a veces con bandas longitudinales amarillo claro, y con mucha humedad se cubren de un polvillo blanquecino. La primera hoja enferma muestra un límite neto entre tejido sano y enfermo. Las lesiones locales son manchas cloróticas alargadas en las hojas inferiores. Las plantas enfermas casi no producen semilla.",
+  "conditions": "Atmósfera saturada de humedad.",
+  "phenology": "Etapas vegetativas.",
+  "lookAlikes": ["crazy-top-maiz", "mosaico-enanizante-maiz"],
+  "management": {
+    "practices": [
+      "Usar semilla tratada y rotar con cultivos no hospedantes (sorgo es hospedante)"
+    ]
+  },
+  "sources": [
+    {
+      "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
+    }
+  ]
+}

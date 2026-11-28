@@ -1,0 +1,27 @@
+{
+  "slug": "nematodos-agalladores-vid",
+  "crops": ["vid"],
+  "type": "plaga",
+  "name": "Nematodos agalladores",
+  "scientificName": "Meloidogyne spp. (M. incognita, M. arenaria, M. hapla, M. javanica)",
+  "causalAgent": "nematodo",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["marchitez", "amarillamiento", "deformacion"],
+  "description": "Agallas en las raíces, siempre presentes en plantas infestadas. Arriba los síntomas son inespecíficos: falta de vigor, crecimiento lento, amarillamiento, marchitez y poca tolerancia a la sequía, que se confunden con estrés hídrico o carencias.",
+  "conditions": "Los síntomas aparecen más rápido en verano. En Mendoza se ven daños con más de 200 individuos de Meloidogyne.",
+  "phenology": "Todo el ciclo; más visible en verano.",
+  "lookAlikes": ["filoxera-vid", "clorosis-ferrica-vid"],
+  "management": {
+    "practices": [
+      "Revisar raíces en busca de agallas y hacer análisis nematológico",
+      "Usar portainjertos tolerantes"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Dagatti, Becerra y Herrera (INTA Mendoza, 2014). Daños producidos por Meloidogyne spp. en la vid en Mendoza",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/5104136.pdf"
+    }
+  ]
+}

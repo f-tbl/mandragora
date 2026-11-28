@@ -1,0 +1,27 @@
+{
+  "slug": "pudricion-bacteriana-tallo-maiz",
+  "crops": ["maiz"],
+  "type": "enfermedad",
+  "name": "Pudrición bacteriana del tallo",
+  "scientificName": "Dickeya zeae y otras bacterias",
+  "causalAgent": "bacteria",
+  "organs": ["tallo", "planta-entera"],
+  "colors": ["castaño"],
+  "symptomTypes": ["necrosis", "marchitez"],
+  "description": "Decoloración de la vaina foliar y de los nudos del tallo, que se pudre por completo con olor desagradable. La parte superior de la planta se separa fácilmente del resto. Retraso y detención del crecimiento.",
+  "conditions": "Lluvias intensas intermitentes seguidas de alta temperatura y humedad.",
+  "phenology": "Etapa vegetativa y reproductiva.",
+  "lookAlikes": [
+    "podredumbre-tallo-fusarium-maiz",
+    "podredumbre-carbonosa-maiz"
+  ],
+  "management": {
+    "practices": ["Confirmar en laboratorio aislando la bacteria"]
+  },
+  "sources": [
+    {
+      "title": "Lavilla. Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina, Tomo II (UNLP)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
+    }
+  ]
+}

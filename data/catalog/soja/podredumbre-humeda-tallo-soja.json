@@ -8,10 +8,14 @@
   "organs": ["tallo", "fruto", "planta-entera"],
   "colors": ["blanco", "negro"],
   "symptomTypes": ["marchitez", "necrosis"],
-  "description": "Micelio blanco algodonoso y esclerocios negros sobre los tallos y dentro de ellos. La infección empieza en entrenudos inferiores, ramas o vainas y causa una pudrición húmeda. Las hojas superiores se marchitan y quedan adheridas. El tallo queda blanquecino desde el punto de avance y puede quebrarse. La semilla se arruga o es reemplazada por esclerocios.",
+  "description": "Tallos muertos, blanquecinos y quebradizos, con las hojas marchitas que quedan adheridas; las lesiones suelen estar en la parte media y superior del tallo, en ramas y vainas. Con alta humedad aparece micelio blanco algodonoso y esclerocios negros y duros, de forma y tamaño variable, por fuera y dentro del tallo. Las vainas quedan vanas o con granos chicos y deformes; la semilla puede ser reemplazada por esclerocios.",
   "conditions": "Períodos largos lluviosos, húmedos y nublados, nieblas, rocío o mal drenaje. Las ascosporas se liberan con 5 a 15 °C y suelo húmedo.",
   "phenology": "Más frecuente desde la floración.",
-  "lookAlikes": ["cancro-del-tallo-soja"],
+  "lookAlikes": [
+    "cancro-del-tallo-soja",
+    "phytophthora-soja",
+    "podredumbre-carbonosa-soja"
+  ],
   "management": {
     "practices": [
       "Desde inicio de floración, vigilar manchones de plantas marchitas",
@@ -22,6 +26,10 @@
     {
       "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
       "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    },
+    {
+      "title": "Lavilla. Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina, Tomo II (UNLP)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
     }
   ]
 }

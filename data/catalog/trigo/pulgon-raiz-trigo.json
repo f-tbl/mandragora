@@ -1,0 +1,26 @@
+{
+  "slug": "pulgon-raiz-trigo",
+  "crops": ["trigo"],
+  "type": "plaga",
+  "name": "Pulgones de la raíz",
+  "scientificName": "Rhopalosiphum rufiabdominalis, Geoica lucifuga",
+  "causalAgent": "insecto",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["blanco"],
+  "symptomTypes": ["insectos", "marchitez"],
+  "description": "Colonias bajo el suelo, en las raíces de los primeros centímetros. Atacan por manchones y las plantas quedan con menor desarrollo. Geoica lucifuga es globular, amarillenta y cubierta de cera blanca.",
+  "conditions": "Favorecidos por la falta de remoción del suelo.",
+  "phenology": "Etapas vegetativas.",
+  "lookAlikes": ["podredumbre-raiz-trigo", "pietin-trigo"],
+  "management": {
+    "practices": [
+      "En manchones de plantas atrasadas, arrancar plantas y revisar las raíces"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Uranga y Voisin. Trigo: manejo de plagas, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
+    }
+  ]
+}

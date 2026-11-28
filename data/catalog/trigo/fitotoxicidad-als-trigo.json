@@ -1,0 +1,35 @@
+{
+  "slug": "fitotoxicidad-als-trigo",
+  "crops": ["trigo"],
+  "type": "fitotoxicidad",
+  "name": "Fitotoxicidad por residuos de herbicidas ALS en trigo",
+  "causalAgent": "residuos en el suelo de herbicidas inhibidores de la ALS (imazapir, imazapic, metsulfurón, diclosulam, entre otros)",
+  "organs": ["planta-entera", "hoja-haz", "raiz"],
+  "colors": ["amarillo", "marron-rojizo"],
+  "symptomTypes": ["amarillamiento", "necrosis", "deformacion"],
+  "description": "Plantas atrasadas y de menor crecimiento, con raíces más cortas. En plantas sensibles hay enrojecimiento de nervaduras, clorosis y necrosis de hojas, y en casos graves muerte de plantas. Suele aparecer en todo el lote o en franjas que siguen las pasadas de aplicación del cultivo anterior.",
+  "conditions": "Herbicidas ALS aplicados en el barbecho o en el cultivo anterior (girasol, maíz, soja), sobre todo en secuencias de varias aplicaciones (efecto acumulado), dosis altas o pocas lluvias desde la aplicación. Trigo y cebada son afectados con frecuencia en el sudeste bonaerense.",
+  "phenology": "Desde la emergencia y en las primeras etapas vegetativas.",
+  "lookAlikes": [
+    "carencia-nitrogeno-trigo",
+    "podredumbre-raiz-trigo",
+    "pietin-trigo"
+  ],
+  "management": {
+    "practices": [
+      "Revisar el registro de herbicidas del lote y respetar los períodos de restricción a la siembra",
+      "Ante la duda, hacer bioensayos con suelo del lote antes de sembrar",
+      "Evitar secuencias de herbicidas con el mismo modo de acción"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Panaggio, Gianelli y Bedmar (Unidad Integrada Balcarce INTA-FCA UNMdP, 2022). Fitotoxicidad de herbicidas en cultivos invernales: residualidad",
+      "url": "https://fca.mdp.edu.ar/wp-content/uploads/2023/09/IDE-6-22-FITOTOXICIDAD-DE-HERBICIDAS.pdf"
+    },
+    {
+      "title": "Principiano (UNLP). Persistencia de herbicidas residuales inhibidores de la ALS y su incidencia en cultivos sensibles del NO bonaerense (tesis)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/86007/Documento_completo.pdf?sequence=1"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "bicho-bolita-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Bicho bolita",
+  "scientificName": "Armadillidium vulgare",
+  "causalAgent": "crustáceo terrestre",
+  "organs": ["planta-entera", "tallo"],
+  "colors": ["gris"],
+  "symptomTypes": ["insectos"],
+  "description": "Pequeños crustáceos grises que se enrollan en bolita. En condiciones controladas comen plántulas de soja en emergencia, pero a campo muchas veces solo aprovechan el daño hecho por otras plagas; no hay evaluaciones de daño económico ni umbral.",
+  "conditions": "Muy sensibles a la sequía; abundan en siembra directa con humedad y rastrojo acumulado.",
+  "phenology": "Emergencia.",
+  "lookAlikes": ["babosas-trigo", "orugas-cortadoras-maiz"],
+  "management": {
+    "practices": [
+      "Antes de aplicar, confirmar que sean la causa del daño y no otras plagas (babosas, cortadoras)"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Carmona (Zoología Agrícola, Unidad Integrada Balcarce INTA, 2001). Plagas emergentes en siembra directa",
+      "url": "https://www.produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/22-plagas_emergentes_siembra_directa.pdf"
+    }
+  ]
+}

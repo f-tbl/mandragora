@@ -10,7 +10,7 @@
   "description": "La vid es particularmente sensible a los fenoxiderivados: muestra fuertes deformaciones foliares, aserrado marginal, proliferación y engrosamiento o rigidez de los tejidos vasculares de la hoja. Suele deberse a la deriva de aplicaciones en lotes vecinos.",
   "conditions": "Deriva de herbicidas hormonales volátiles, en especial formulaciones éster.",
   "phenology": "Durante el crecimiento de brotes y hojas.",
-  "lookAlikes": ["hoja-de-malvon-vid"],
+  "lookAlikes": ["hoja-de-malvon-vid", "hoja-en-abanico-vid"],
   "management": {
     "practices": [
       "Registrar las aplicaciones en lotes vecinos para confirmar el diagnóstico",

@@ -1,0 +1,26 @@
+{
+  "crops": ["maiz"],
+  "slug": "chinche-verde-maiz",
+  "type": "plaga",
+  "name": "Chinche verde en maíz",
+  "scientificName": "Nezara viridula",
+  "causalAgent": "insecto",
+  "organs": ["fruto"],
+  "colors": [],
+  "symptomTypes": ["insectos"],
+  "description": "Adultos de 14 a 15 mm, verde esmeralda uniforme o con una franja ocre transversal en la parte anterior del tórax. Se alimentan de los granos en estado lechoso y pastoso, sobre todo en la parte superior de la espiga, y el endosperma vítreo se vuelve almidonoso. Reduce mucho el poder germinativo de la semilla.",
+  "conditions": "Inverna como adulto en cortezas y hojarasca; 3 a 4 generaciones por año.",
+  "phenology": "Llenado de granos (lechoso y pastoso).",
+  "lookAlikes": ["oruga-espiga-maiz"],
+  "management": {
+    "practices": [
+      "Niveles críticos orientativos: 5 chinches por espiga en grano lechoso y 10 en grano pastoso; en semilleros, más de 1 por espiga"
+    ]
+  },
+  "sources": [
+    {
+      "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
+    }
+  ]
+}

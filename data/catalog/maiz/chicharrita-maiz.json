@@ -1,0 +1,40 @@
+{
+  "slug": "chicharrita-maiz",
+  "crops": ["maiz"],
+  "type": "plaga",
+  "name": "Chicharrita del maíz",
+  "scientificName": "Dalbulus maidis",
+  "causalAgent": "insecto",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["insectos"],
+  "description": "Insecto saltador pequeño, de cuerpo amarillo claro, con dos marcas oscuras en el frente de la cabeza, entre los ojos. Pone los huevos insertos en el tejido de la hoja. No toda chicharrita es Dalbulus maidis: conviene confirmarla con lupa. Es el vector del achaparramiento (Spiroplasma, fitoplasma y virus del rayado fino).",
+  "conditions": "Inviernos benignos, maíz guacho, siembras escalonadas o tardías; puede tener muchas generaciones por año (hasta 600 huevos por hembra).",
+  "phenology": "Lo más crítico son los primeros 30 a 40 días desde la emergencia.",
+  "lookAlikes": ["achaparramiento-maiz"],
+  "management": {
+    "practices": [
+      "Monitorear con trampas amarillas y revisando el cogollo desde la siembra hasta V8-V10",
+      "Eliminar el maíz guacho y acortar la ventana de siembra",
+      "Confirmar la especie con lupa antes de aplicar"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA EEA Salta (2025). Guía práctica para la identificación de adultos de Dalbulus maidis, chicharrita del maíz",
+      "url": "https://repositorio.inta.gob.ar/xmlui/handle/20.500.12123/25141"
+    },
+    {
+      "title": "Canal 26 (2026). Detectan la presencia de la chicharrita en el maíz: qué riesgos implica y qué medidas tomar",
+      "url": "https://www.canal26.com/general/2026/01/29/detectan-la-presencia-de-la-chicharrita-en-el-maiz-que-riesgos-implica-y-que-medidas-tomar/"
+    },
+    {
+      "title": "Varón de Agudelo et al. Manual de enfermedades y plagas del maíz (Advanta / Alliance Bioversity-CIAT)",
+      "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/fdb73c97-4dd3-41a2-8aee-1b6c9c724f30/content"
+    },
+    {
+      "title": "INTA / Secretaría de Bioeconomía (2024). Informe técnico sobre la enfermedad del achaparramiento del maíz",
+      "url": "https://www.argentina.gob.ar/sites/default/files/informe_a4._tecnico_sobre_la_enfermedad_del_achaparramiento_del_maiz_digital.pdf"
+    }
+  ]
+}

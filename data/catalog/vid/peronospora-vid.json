@@ -8,7 +8,7 @@
   "organs": ["hoja-haz", "fruto"],
   "colors": ["amarillo", "verde-palido"],
   "symptomTypes": ["manchas"],
-  "description": "Afecta todas las partes verdes, sobre todo hojas y racimos. En hojas nuevas se ven \"manchas de aceite\" en la cara superior; en hojas adultas las manchas quedan delimitadas por las nervaduras (\"punto de tapicería\"). Cerca de la madurez puede haber caída parcial o total de hojas e insolación de racimos. En el racimo atacado el raquis queda duro.",
+  "description": "Afecta todas las partes verdes, sobre todo hojas y racimos. En hojas nuevas se ven \"manchas de aceite\" en la cara superior; en hojas adultas las manchas quedan delimitadas por las nervaduras (\"punto de tapicería\"). Cerca de la madurez puede haber caída parcial o total de hojas e insolación de racimos. En el racimo atacado el raquis queda duro. Con humedad aparece en el envés, justo debajo de cada mancha, un crecimiento blanco y denso (esporangios). Las lesiones viejas se vuelven café y las hojas caen; los frutitos se necrosan pero quedan unidos al racimo, y en frutos formados quedan manchas café.",
   "conditions": "Temperaturas de 12 a 24 °C, humedad relativa superior al 70 % y agua libre.",
   "phenology": "Todo el ciclo; crítica cerca de la cosecha.",
   "lookAlikes": ["oidio-vid"],
@@ -28,6 +28,10 @@
     {
       "title": "INTA AER Caucete vía Diario de Cuyo (2011). INTA alerta a productores por ataques de oídio en vides",
       "url": "https://www.diariodecuyo.com.ar/suplementos/INTA-alerta-a-productores-por-ataques-de-oidio-en-vides-20111210-0156.html"
+    },
+    {
+      "title": "ICA Colombia (2012). Manejo fitosanitario del cultivo de la vid",
+      "url": "https://www.ica.gov.co/getattachment/cfd74811-9005-41ca-87b3-57b7984c5afb/Manejo-fitosanitario-del-cultivo-de-la-vid.pdf"
     }
   ]
 }

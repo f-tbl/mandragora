@@ -1,0 +1,31 @@
+{
+  "slug": "hormigas-podadoras-vid",
+  "crops": ["vid"],
+  "type": "plaga",
+  "name": "Hormigas podadoras o cortadoras",
+  "scientificName": "Acromyrmex striatus, Acromyrmex lobicornis",
+  "causalAgent": "insecto",
+  "organs": ["hoja-haz", "tallo", "planta-entera"],
+  "colors": [],
+  "symptomTypes": ["insectos"],
+  "description": "Cortan hojas y brotes tiernos y pueden defoliar plantas enteras. Hay retraso del crecimiento, ruptura de la dominancia apical y hasta muerte de vides jóvenes. Se ven hormigas acarreando trozos de hojas y hormigueros cerca.",
+  "conditions": "Viñedos orgánicos, jóvenes o lindantes con monte nativo o desmontes; activas con más de 20 °C.",
+  "phenology": "Desde la brotación.",
+  "lookAlikes": [],
+  "management": {
+    "practices": [
+      "Ubicar y monitorear los hormigueros",
+      "Dejar otras fuentes de alimento reduce el ataque sobre la vid"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Dagatti y Becerra (INTA Mendoza). Presencia de hormigas cortadoras de hojas en el cultivo de la vid",
+      "url": "https://www.argentina.gob.ar/sites/default/files/hormigaspodadoras.pdf"
+    },
+    {
+      "title": "Los Andes (2022), con datos de INTA. Las hormigas cortadoras son la principal plaga en los viñedos orgánicos",
+      "url": "https://www.losandes.com.ar/fincas/las-hormigas-cortadoras-son-la-principal-plaga-en-los-vinedos-organicos/"
+    }
+  ]
+}

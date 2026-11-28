@@ -1,0 +1,39 @@
+{
+  "slug": "phytophthora-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Podredumbre de la raíz y base del tallo por Phytophthora",
+  "scientificName": "Phytophthora sojae",
+  "causalAgent": "oomycete",
+  "organs": ["raiz", "tallo", "planta-entera"],
+  "colors": ["castaño"],
+  "symptomTypes": ["marchitez", "necrosis"],
+  "description": "Desde la siembra hasta la madurez: pudrición de semilla y muerte de plántulas antes o después de emerger, o pudrición de raíz y tallo con marchitamiento y muerte de plantas adultas. El tallo toma una coloración pardo oscura que sube desde la base hasta 15-20 cm de altura, continua desde la superficie del suelo; por dentro la corteza y los vasos están decolorados. Las plantas enfermas aparecen sueltas o, más seguido, en áreas que se anegan.",
+  "conditions": "Suelo a 5-15 °C con alta humedad, canopeo denso, monocultivo, labranza cero o mínima, cultivares susceptibles y mal drenaje.",
+  "phenology": "Desde la emergencia; también en plantas adultas.",
+  "lookAlikes": [
+    "cancro-del-tallo-soja",
+    "podredumbre-humeda-tallo-soja",
+    "damping-off-soja"
+  ],
+  "management": {
+    "practices": [
+      "Elegir cultivares resistentes o tolerantes",
+      "Mejorar el drenaje del lote"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
+      "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    },
+    {
+      "title": "Ploper y Devani (EEAOC). La roya de la soja: principales aspectos de la enfermedad y consideraciones sobre su manejo",
+      "url": "https://agro.uba.ar/sites/default/files/documentos/publicaciones/principal.pdf"
+    },
+    {
+      "title": "Lavilla. Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina, Tomo II (UNLP)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
+    }
+  ]
+}

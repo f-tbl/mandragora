@@ -11,7 +11,10 @@
   "description": "Manchas irregulares en las hojas y podredumbre de la base del tallo, con manchas negras alrededor que lo pudren y provocan el vuelco. También puede secar la parte superior de la planta (muerte del ápice o top dieback).",
   "conditions": "Aumenta con sequía, en siembras tardías por más inóculo y menos luz. El hongo sobrevive en el rastrojo y varias malezas lo hospedan.",
   "phenology": "Hojas en etapa vegetativa; pudrición de tallo hacia el final del ciclo.",
-  "lookAlikes": ["podredumbre-tallo-fusarium-maiz"],
+  "lookAlikes": [
+    "podredumbre-tallo-fusarium-maiz",
+    "podredumbre-carbonosa-maiz"
+  ],
   "management": {
     "practices": [
       "Elegir híbridos resistentes",
