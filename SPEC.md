@@ -206,6 +206,13 @@ Un campo se divide en **lotes**: la unidad que se siembra y se diagnostica. El h
 - **Historial** (`/diagnosticos`): agrupado por campo, del más reciente al más viejo, con un grupo "Sin campo" para los diagnósticos sin campo. Cada diagnóstico muestra sus lotes.
 - **Campos vecinos:** el riesgo por vecinos (§6.1) se sigue calculando por campo, no por lote.
 
+### 6.3 Riesgo (`/riesgo`)
+Una pantalla en el menú, debajo de "Mis campos", que junta para todos los campos del rol el riesgo por campos vecinos que hoy está en cada perfil.
+
+- **Alertas de campos cercanos:** el mismo cálculo de campos vecinos (§6.1: campos de cualquier rol, distancia según el `spread` de cada problema, anónimo) se corre para cada campo propio y se agrupa por problema. Cada alerta muestra el nombre, tipo, cultivos, la distancia de dispersión, la fecha del último caso y **qué campos propios** tienen casos a su alcance ("El Bajo: 3 casos en 2 campos vecinos"). Nunca sale el nombre, el id ni la ubicación de un campo vecino.
+- **Activas:** las que tienen un caso en los últimos `ALERT_ACTIVE_DAYS` (30, `src/config/spread.ts`) van primero, con el aviso "mantente alerta y revisa tus lotes" y un botón para diagnosticar en ese campo. Las más viejas (hasta `FIELD_NEIGHBOR_DAYS`) quedan plegadas en "Casos anteriores".
+- **Aviso en el menú:** "Riesgo" lleva un contador de alertas activas nuevas: las que tienen un caso posterior a la última visita a `/riesgo` (se guarda en `localStorage`). Al cliente solo llegan las fechas de las alertas.
+
 ---
 
 ## 7. Clima de la zona
@@ -295,6 +302,7 @@ La app no expone una API: **las lecturas las hacen Server Components** que consu
 | Inicio = nuevo diagnóstico (`/`; `/diagnosticos/nuevo` redirige acá) | Ids y nombres de los campos del rol, sin contorno. La primera vez muestra "Cómo funciona" hasta que se cierra o se envía el primer diagnóstico (se recuerda en `localStorage`) |
 | Historial (`/diagnosticos`) y detalle (`/diagnosticos/[id]`) | Diagnósticos del rol agrupados por campo, con sus lotes, sin `location` |
 | Productos | Productos internos (solo lectura) |
+| Riesgo (`/riesgo`) | Alertas de campos vecinos agrupadas por problema, con los campos propios afectados (§6.3). Sin coordenadas ni datos de campos ajenos |
 | Campos (`/campos`, `/campos/[id]`) | Campos y lotes del rol con su contorno; en el perfil, diagnósticos del campo (sin `location`) y resumen de casos cercanos |
 
 **Escrituras (Server Actions)**

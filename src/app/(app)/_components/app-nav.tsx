@@ -1,14 +1,51 @@
 "use client";
 
-import { LogOut, Map as MapIcon, Stethoscope } from "lucide-react";
+import { LogOut, Map as MapIcon, ShieldAlert, Stethoscope } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
+import type { RiskPulse } from "@/models/risk";
 import { logout } from "../actions";
+import { RISK_SEEN_EVENT, unseenCount } from "./risk-seen";
 
 const LINKS = [
   { href: "/", label: "Diagnosticar", icon: Stethoscope },
   { href: "/campos", label: "Mis campos", icon: MapIcon },
+  { href: "/riesgo", label: "Riesgo", icon: ShieldAlert },
 ] as const;
+
+/** Alerts newer than the last visit to /riesgo; 0 until localStorage is read. */
+function useNewAlerts(pulse: RiskPulse | null | undefined) {
+  const [count, setCount] = useState(0);
+  useEffect(() => {
+    const dates = pulse?.activeAlertDates ?? [];
+    const sync = () => setCount(unseenCount(dates));
+    sync();
+    window.addEventListener(RISK_SEEN_EVENT, sync);
+    return () => window.removeEventListener(RISK_SEEN_EVENT, sync);
+  }, [pulse]);
+  return count;
+}
+
+function Badge({
+  count,
+  className = "",
+}: {
+  count: number;
+  className?: string;
+}) {
+  if (!count) return null;
+  return (
+    <span
+      className={`flex h-5 min-w-5 items-center justify-center rounded-full bg-pollen px-1.5 font-mono text-[11px] font-semibold text-ink ${className}`}
+    >
+      {count}
+      <span className="sr-only">
+        {count === 1 ? " alerta nueva" : " alertas nuevas"}
+      </span>
+    </span>
+  );
+}
 
 function isActive(pathname: string | null, href: string) {
   if (pathname === null) return false;
@@ -41,12 +78,19 @@ function Wordmark({ compact }: { compact?: boolean }) {
  * Phones get a slim top bar (the chat composer owns the bottom edge);
  * desktops get a fixed side rail.
  */
-export function AppNav() {
-  return <NavShell pathname={usePathname()} />;
+export function AppNav({ pulse }: { pulse?: RiskPulse | null }) {
+  const alerts = useNewAlerts(pulse);
+  return <NavShell pathname={usePathname()} alerts={alerts} />;
 }
 
 /** Rendered without an active item while the pathname isn't known yet. */
-export function NavShell({ pathname }: { pathname: string | null }) {
+export function NavShell({
+  pathname,
+  alerts = 0,
+}: {
+  pathname: string | null;
+  alerts?: number;
+}) {
   return (
     <>
       <header className="sticky top-0 z-40 flex h-14 items-center justify-between gap-2 bg-ink px-3 text-ink-foreground lg:hidden">
@@ -61,7 +105,15 @@ export function NavShell({ pathname }: { pathname: string | null }) {
                 aria-current={active ? "page" : undefined}
                 className={`flex h-11 items-center gap-1.5 rounded-lg px-2.5 text-sm font-medium outline-none focus-visible:ring-3 focus-visible:ring-pollen/60 ${active ? "bg-ink-foreground/15 text-ink-foreground" : "text-ink-muted hover:text-ink-foreground"}`}
               >
-                <Icon className="size-5" aria-hidden />
+                <span className="relative">
+                  <Icon className="size-5" aria-hidden />
+                  {href === "/riesgo" && (
+                    <Badge
+                      count={alerts}
+                      className="absolute -top-2 -right-2.5 h-4 min-w-4 px-1 text-[10px]"
+                    />
+                  )}
+                </span>
                 <span className="max-sm:sr-only">{label}</span>
               </Link>
             );
@@ -104,6 +156,9 @@ export function NavShell({ pathname }: { pathname: string | null }) {
                 />
                 <Icon className="size-5" aria-hidden />
                 {label}
+                {href === "/riesgo" && (
+                  <Badge count={alerts} className="ml-auto" />
+                )}
               </Link>
             );
           })}

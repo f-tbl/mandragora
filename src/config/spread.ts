@@ -30,3 +30,10 @@ export function spreadKmOf(entry: { spread?: SpreadLevel; type: string }) {
       : "corta");
   return SPREAD[level].km;
 }
+
+/**
+ * A neighbor's problem diagnosed within these days is an active alert on /riesgo
+ * (SPEC §6.3); older cases still count as risk for the diagnosis, up to
+ * FIELD_NEIGHBOR_DAYS.
+ */
+export const ALERT_ACTIVE_DAYS = 30;

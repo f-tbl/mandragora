@@ -259,7 +259,7 @@ async function spreadRadii(docs: NeighborDiagnosis[]) {
     spreadKmOf(byId.get(catalogId) ?? { type });
 }
 
-async function neighborProblems(field: FieldDoc, now: Date) {
+export async function neighborProblems(field: FieldDoc, now: Date) {
   const { FIELD_NEIGHBOR_DAYS: days } = limitsEnv();
   const distances = await neighborFields(field);
   const docs = distances.size
