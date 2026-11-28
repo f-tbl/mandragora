@@ -9,7 +9,7 @@
   "colors": ["marron-rojizo", "negro"],
   "symptomTypes": ["pustulas", "polvillo"],
   "description": "Aparece sobre todo en tallos y vainas; en ataques severos también en hojas y espigas. Pústulas alargadas (unos 3 mm de ancho por 10 mm de largo) que al romper la epidermis dejan salir masas pulverulentas castaño rojizas. Después aparecen pústulas negras.",
-  "conditions": "Mojado de hoja de 6 a 10 h; las esporas germinan entre 15 y 30 °C.",
+  "conditions": "Aparece al final del ciclo, porque requiere temperaturas más altas que las otras royas (19-22 °C) y 8 a 10 h de mojado por lluvia o rocío.",
   "phenology": "Temprano (plántula o macollaje) o tardío (antesis y llenado). Su prevalencia es baja y muy regionalizada.",
   "lookAlikes": ["roya-hoja-trigo", "roya-amarilla-trigo"],
   "management": {
@@ -26,6 +26,10 @@
     {
       "title": "INTA Pergamino (2023). Trigo y cebada: qué hacer frente a las enfermedades foliares",
       "url": "https://www.argentina.gob.ar/node/402329"
+    },
+    {
+      "title": "Lavilla. Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina, Tomo II (UNLP)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
     }
   ]
 }
