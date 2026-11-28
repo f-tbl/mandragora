@@ -1,0 +1,24 @@
+{
+  "crops": ["maiz"],
+  "slug": "mancha-ocular-maiz",
+  "type": "enfermedad",
+  "name": "Mancha ocular del maíz",
+  "scientificName": "Kabatiella zeae",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz", "tallo", "fruto"],
+  "colors": ["castaño", "purpura"],
+  "symptomTypes": ["manchas", "necrosis"],
+  "description": "Numerosas manchas pequeñas y redondeadas, de 1 a 3 mm, pardas, rodeadas generalmente de un anillo o halo oscuro o púrpura (aspecto de ojo). Con ataques severos se unen en áreas necróticas. Empieza en las hojas superiores y, hacia la madurez, también afecta el tallo y las chalas.",
+  "conditions": "Prevalencia baja en Argentina.",
+  "phenology": "Desde la floración hasta la madurez fisiológica.",
+  "lookAlikes": ["mancha-blanca-maiz", "roya-comun-maiz"],
+  "management": {
+    "practices": ["Rotar cultivos y manejar el rastrojo"]
+  },
+  "sources": [
+    {
+      "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
+    }
+  ]
+}

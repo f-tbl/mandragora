@@ -1,0 +1,24 @@
+{
+  "crops": ["maiz"],
+  "slug": "mosca-semilla-maiz",
+  "type": "plaga",
+  "name": "Mosca de la semilla",
+  "scientificName": "Delia platura",
+  "causalAgent": "insecto",
+  "organs": ["raiz", "planta-entera"],
+  "colors": [],
+  "symptomTypes": ["insectos"],
+  "description": "Larvas amarillentas, sin patas y aguzadas adelante, que entran a la semilla por la zona germinal y destruyen el embrión. Se ven fallas de emergencia; los ataques intensos pueden obligar a resembrar.",
+  "conditions": "Ponen los huevos en los surcos de siembra; las siembras escalonadas permiten reinfestar el lote.",
+  "phenology": "Siembra y germinación.",
+  "lookAlikes": ["orugas-cortadoras-maiz", "chinche-cuernos-maiz"],
+  "management": {
+    "practices": ["Revisar las semillas no emergidas en los surcos con fallas"]
+  },
+  "sources": [
+    {
+      "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
+    }
+  ]
+}

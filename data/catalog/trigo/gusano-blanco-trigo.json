@@ -1,6 +1,6 @@
 {
   "slug": "gusano-blanco-trigo",
-  "crops": ["trigo"],
+  "crops": ["trigo", "maiz"],
   "type": "plaga",
   "name": "Gusano blanco o bicho torito",
   "scientificName": "Diloboderus abderus",
@@ -8,7 +8,7 @@
   "organs": ["raiz", "planta-entera"],
   "colors": ["blanco"],
   "symptomTypes": ["insectos", "marchitez"],
-  "description": "Larvas blancas en forma de \"C\", con la cabeza rojiza, mandíbulas grandes y el final del abdomen oscuro (acumula tierra). Comen la semilla antes de emerger y después hojas y raíces, matando plántulas. Aparecen en manchones de plantas faltantes.",
+  "description": "Larvas blancas en forma de \"C\", con la cabeza rojiza, mandíbulas grandes y el final del abdomen oscuro (acumula tierra). Comen la semilla antes de emerger y después hojas y raíces, matando plántulas. Aparecen en manchones de plantas faltantes. El adulto (bicho torito) es un escarabajo negro de 2 cm; los machos tienen un cuerno en la cabeza y otro en el tórax que forman un gancho. En maíz comen semillas, hojas y raíces, y desde las seis hojas el daño se limita a las raíces. El daño es mayor cuando el cultivo sigue a una pastura.",
   "conditions": "Una generación por año; el último estadio larval (desde marzo) es el que más consume.",
   "phenology": "Siembra y emergencia; vuelven a alimentarse en espigazón.",
   "lookAlikes": ["babosas-trigo", "podredumbre-raiz-trigo"],
@@ -23,6 +23,10 @@
     {
       "title": "Uranga y Voisin. Trigo: manejo de plagas, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
       "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
+    },
+    {
+      "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
     }
   ]
 }

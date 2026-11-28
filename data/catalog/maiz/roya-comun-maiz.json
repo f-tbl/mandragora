@@ -8,10 +8,14 @@
   "organs": ["hoja-haz", "hoja-enves"],
   "colors": ["marron-rojizo", "negro"],
   "symptomTypes": ["pustulas", "polvillo"],
-  "description": "Primero puntos cloróticos y después pústulas en el haz y el envés, alargadas a ovales, pulverulentas, castaño rojizas, ubicadas en bandas. La epidermis se rompe y libera las esporas. Al final de la campaña aparecen pústulas oscuras a negras.",
+  "description": "Primero pequeñas manchas amarillas o puntos cloróticos, y después pústulas pardo rojizas (castaño rojizas), alargadas a ovales y pulverulentas, en el haz y el envés, a menudo en bandas. La epidermis se rompe y libera el polvo de esporas. Hacia el final del ciclo las pústulas se vuelven negras.",
   "conditions": "Temperaturas de 15 a 25 °C, clima húmedo y períodos largos de mojado foliar. Se perpetúa en maíces voluntarios y en el vinagrillo (Oxalis), su hospedante alterno.",
   "phenology": "Más visible cerca de la floración, entre R3 y R4. Las plantas jóvenes son más susceptibles.",
-  "lookAlikes": ["tizon-foliar-maiz", "roya-polisora-maiz"],
+  "lookAlikes": [
+    "tizon-foliar-maiz",
+    "roya-polisora-maiz",
+    "mancha-ocular-maiz"
+  ],
   "management": {
     "practices": [
       "Desde V8, revisar la hoja de la espiga, la superior y la inferior",
@@ -27,6 +31,10 @@
     {
       "title": "Formento (INTA EEA Paraná, 2023). Maíz tardío: nuevos desafíos para viejas enfermedades",
       "url": "https://posgrado.agro.unlp.edu.ar/pluginfile.php/138322/mod_folder/content/0/trabajos%20ma%C3%ADz%202023/2023%20Formento%20-%20MA%C3%8DZ%20TARD%C3%8DO%20~ENFERMEDADES.pdf?forcedownload=1"
+    },
+    {
+      "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
     }
   ]
 }

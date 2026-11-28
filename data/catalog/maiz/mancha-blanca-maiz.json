@@ -11,7 +11,7 @@
   "description": "Primero aparecen pequeñas manchas blanquecinas y redondeadas en las hojas, con o sin halo, que empiezan en las hojas inferiores y avanzan rápido hacia las superiores. Con el avance se vuelven manchas blanco grisáceas rodeadas por un halo oscuro, que pueden unirse y afectar grandes sectores de la hoja.",
   "conditions": "Lluvias recurrentes, alta humedad y temperaturas moderadas; siembras tardías, horas de mojado foliar y rastrojo en superficie (siembra directa).",
   "phenology": "Desde estadios vegetativos tempranos.",
-  "lookAlikes": ["tizon-foliar-maiz", "mancha-gris-maiz"],
+  "lookAlikes": ["tizon-foliar-maiz", "mancha-gris-maiz", "mancha-ocular-maiz"],
   "management": {
     "practices": [
       "Elegir híbridos de buen comportamiento",

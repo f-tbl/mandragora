@@ -8,10 +8,10 @@
   "organs": ["tallo", "planta-entera"],
   "colors": [],
   "symptomTypes": ["insectos", "marchitez"],
-  "description": "Plántulas de maíz, soja o girasol cortadas o barrenadas a nivel del cuello por orugas de cuarto estadio en adelante, que se esconden en el suelo. Las larvas grandes miden de 4 a 6 cm.",
+  "description": "Plántulas de maíz, soja o girasol cortadas casi al ras del suelo o por debajo, generalmente de noche. Como suelen cortar 2 o 3 plantas seguidas, dejan claros en la línea de siembra. Las larvas grandes, de 4 a 6 cm, se esconden en el suelo junto a las plantas cortadas.",
   "conditions": "Primaveras húmedas con siembra directa o labranza reducida, sobre todo en bajos. La plaga ya está en el lote antes de sembrar.",
   "phenology": "Emergencia de los cultivos de verano (septiembre a noviembre).",
-  "lookAlikes": ["chinche-cuernos-maiz"],
+  "lookAlikes": ["chinche-cuernos-maiz", "mosca-semilla-maiz"],
   "management": {
     "practices": [
       "Monitorear antes de la siembra (cebos, trampas de luz en otoño) y en postemergencia",
@@ -22,6 +22,10 @@
     {
       "title": "Pioneer Argentina. Orugas cortadoras en el cultivo de maíz",
       "url": "https://www.pioneer.com/CMRoot/International/Argentina_Intl/AGRONOMIA/PIONEER_cortadoras_de_maiz.pdf"
+    },
+    {
+      "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
     }
   ]
 }

@@ -11,7 +11,7 @@
   "description": "La panoja y la espiga quedan reemplazadas por masas de esporas negras (soros de carbón). A veces hay filodia: los órganos florales se transforman en estructuras parecidas a hojas. A diferencia del carbón común, no forma agallas en hojas y tallos.",
   "conditions": "Las esporas sobreviven en el suelo; la infección ocurre en plántula y se expresa en la floración.",
   "phenology": "Visible desde la floración.",
-  "lookAlikes": ["carbon-comun-maiz"],
+  "lookAlikes": ["carbon-comun-maiz", "crazy-top-maiz"],
   "management": {
     "practices": [
       "Diferenciarlo del carbón común antes de decidir",
