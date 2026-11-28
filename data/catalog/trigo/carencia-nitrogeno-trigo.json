@@ -16,7 +16,8 @@
     "pietin-trigo",
     "carencia-fosforo-trigo",
     "carencia-potasio-trigo",
-    "fitotoxicidad-als-trigo"
+    "fitotoxicidad-als-trigo",
+    "carencia-azufre-trigo"
   ],
   "management": {
     "practices": [

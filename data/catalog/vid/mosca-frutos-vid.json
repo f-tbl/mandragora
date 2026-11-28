@@ -1,0 +1,27 @@
+{
+  "slug": "mosca-frutos-vid",
+  "crops": ["vid"],
+  "type": "plaga",
+  "name": "Mosca de los frutos en uva",
+  "scientificName": "Ceratitis capitata",
+  "causalAgent": "insecto",
+  "organs": ["fruto"],
+  "colors": [],
+  "symptomTypes": ["insectos"],
+  "description": "La hembra inserta el ovipositor en la baya y pone los huevos; las larvas comen la pulpa y, al terminar, salen del fruto y se entierran en el suelo para empupar. Se ven picaduras en las bayas y larvas dentro.",
+  "conditions": "Plaga de importancia cuarentenaria; en San Juan y parte de Mendoza hay áreas bajo control o de escasa prevalencia.",
+  "phenology": "Maduración de la uva.",
+  "lookAlikes": ["lobesia-botrana-vid", "podredumbre-acida-vid"],
+  "management": {
+    "practices": [
+      "Es una plaga bajo programa oficial del SENASA: denunciar su presencia",
+      "Destruir la fruta caída o con larvas"
+    ]
+  },
+  "sources": [
+    {
+      "title": "SENASA – Moscas de los frutos (Programa Nacional de Control y Erradicación)",
+      "url": "https://www.argentina.gob.ar/frutales-produccion-primaria/mosca-de-los-frutos"
+    }
+  ]
+}
