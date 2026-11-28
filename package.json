@@ -8,7 +8,9 @@
     "start": "next start",
     "check": "next typegen && tsc --noEmit && biome check",
     "format": "biome format --write",
-    "test": "vitest run"
+    "test": "vitest run",
+    "db": "docker compose up -d",
+    "db:down": "docker compose down"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",

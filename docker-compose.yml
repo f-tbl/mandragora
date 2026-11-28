@@ -1,0 +1,15 @@
+# MongoDB local para desarrollo. En producción se usa MongoDB Atlas (SPEC §13).
+# Levantar: bun run db  ·  Bajar: bun run db:down
+# URI para .env: MONGODB_URI=mongodb://localhost:27017/mandragora
+services:
+  mongo:
+    image: mongo:8.0
+    container_name: mandragora-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+volumes:
+  mongo-data:

@@ -14,6 +14,7 @@ PWA que diagnostica enfermedades, plagas y carencias de cultivos argentinos (soj
 ## Comandos
 ```bash
 bun install
+bun run db           # MongoDB local en Docker (docker-compose.yml); db:down para bajarlo
 bun run dev          # servidor de desarrollo
 bun run check        # tsc --noEmit + biome check
 bun run format       # biome format --write
