@@ -1,0 +1,28 @@
+{
+  "slug": "gusano-blanco-trigo",
+  "crops": ["trigo"],
+  "type": "plaga",
+  "name": "Gusano blanco o bicho torito",
+  "scientificName": "Diloboderus abderus",
+  "causalAgent": "insecto (larva de escarabajo)",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["blanco"],
+  "symptomTypes": ["insectos", "marchitez"],
+  "description": "Larvas blancas en forma de \"C\", con la cabeza rojiza, mandíbulas grandes y el final del abdomen oscuro (acumula tierra). Comen la semilla antes de emerger y después hojas y raíces, matando plántulas. Aparecen en manchones de plantas faltantes.",
+  "conditions": "Una generación por año; el último estadio larval (desde marzo) es el que más consume.",
+  "phenology": "Siembra y emergencia; vuelven a alimentarse en espigazón.",
+  "lookAlikes": ["babosas-trigo", "podredumbre-raiz-trigo"],
+  "management": {
+    "practices": [
+      "Muestrear 10 a 15 días antes de la siembra con pozos de 25 x 50 cm y 30 cm de profundidad",
+      "Umbral orientativo: 6 a 8 larvas por m²",
+      "Considerar curasemillas para las plagas de los primeros estadios"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Uranga y Voisin. Trigo: manejo de plagas, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
+    }
+  ]
+}

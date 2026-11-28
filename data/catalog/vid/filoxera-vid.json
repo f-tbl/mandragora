@@ -1,0 +1,28 @@
+{
+  "slug": "filoxera-vid",
+  "crops": ["vid"],
+  "type": "plaga",
+  "name": "Filoxera",
+  "scientificName": "Daktulosphaira vitifoliae",
+  "causalAgent": "insecto",
+  "organs": ["raiz", "planta-entera"],
+  "colors": [],
+  "symptomTypes": ["insectos", "deformacion"],
+  "description": "En Vitis vinifera ataca las raíces: nudosidades en las raicillas y tuberosidades en raíces viejas, con debilitamiento y brotes más cortos. En vides americanas también forma agallas en el envés de las hojas.",
+  "conditions": "Suelos arcillosos muestran más síntomas en raíz.",
+  "phenology": "Todo el ciclo.",
+  "lookAlikes": ["nematodos-agalladores-vid"],
+  "management": {
+    "practices": ["Usar portainjertos resistentes"]
+  },
+  "sources": [
+    {
+      "title": "UNCuyo / CONICET (2019). Efecto del riego y la textura del suelo sobre la filoxera en Vitis vinifera",
+      "url": "https://revistas.uncu.edu.ar/ojs3/index.php/RFCA/article/download/2730/1975"
+    },
+    {
+      "title": "Ministerio de Agricultura de España. Ficha: filoxera de la vid",
+      "url": "https://www.mapa.gob.es/ministerio/pags/plataforma_conocimiento/fichas/pdf/fd_354.pdf"
+    }
+  ]
+}

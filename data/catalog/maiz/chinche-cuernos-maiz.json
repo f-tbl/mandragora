@@ -1,0 +1,27 @@
+{
+  "slug": "chinche-cuernos-maiz",
+  "crops": ["maiz"],
+  "type": "plaga",
+  "name": "Chinche de los cuernos en maíz",
+  "scientificName": "Dichelops furcatus",
+  "causalAgent": "insecto",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["insectos", "deformacion"],
+  "description": "Inyecta toxinas en el pseudotallo de las plántulas. Las hojas crecen anormales y, al desplegarse, muestran perforaciones simétricas con bordes amarillentos. Las plántulas se retuercen, se detiene su crecimiento, aparecen macollos y pueden morir. El daño se ve en manchones.",
+  "conditions": "Inverna en malezas y rastrojo; ataca maíces de siembra temprana.",
+  "phenology": "Desde la emergencia hasta V5; lo más susceptible es hasta V3.",
+  "lookAlikes": ["cogollero-maiz"],
+  "management": {
+    "practices": [
+      "Revisar el lote desde antes de la siembra y en la emergencia, sobre todo bajos y zonas con más rastrojo",
+      "Con poblaciones altas, combinar curasemilla e insecticida foliar"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Cassano et al. (2019). Daño producido por Dichelops furcatus en maíz en el sur de Córdoba. Ab Intus (UNRC)",
+      "url": "https://www.ayv.unrc.edu.ar/ojs/index.php/Ab_Intus/article/download/91/106/347"
+    }
+  ]
+}

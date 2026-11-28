@@ -1,0 +1,24 @@
+{
+  "slug": "aranuela-vid",
+  "crops": ["vid"],
+  "type": "plaga",
+  "name": "Arañuela de la vid",
+  "scientificName": "Tetranychus urticae",
+  "causalAgent": "ácaro",
+  "organs": ["hoja-enves", "hoja-haz"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["insectos", "manchas", "amarillamiento"],
+  "description": "Ácaros en el envés de las hojas, bajo una red de seda. Vista al trasluz, la hoja muestra áreas amarillo verdosas con puntitos necróticos. A medida que crece la vid pasan de las hojas viejas a las jóvenes.",
+  "conditions": "Altas temperaturas y tiempo seco.",
+  "phenology": "Verano; evaluar en las hojas terminales en envero.",
+  "lookAlikes": ["trips-vid"],
+  "management": {
+    "practices": ["Revisar el envés con lupa en busca de ácaros y tela"]
+  },
+  "sources": [
+    {
+      "title": "Ministerio de Agricultura de España. Ácaros tetraníquidos de la vid",
+      "url": "https://mapa.gob.es/ministerio/pags/Biblioteca/Revistas/pdf%5FFSV%2FFSV%5F1983%5F1%5F1%5F8%2Epdf"
+    }
+  ]
+}

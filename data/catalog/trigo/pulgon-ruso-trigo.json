@@ -14,13 +14,18 @@
   "lookAlikes": ["enanismo-amarillo-trigo"],
   "management": {
     "practices": [
-      "Monitorear la parte superior de las plantas desde fin de macollaje"
+      "Monitorear la parte superior de las plantas desde fin de macollaje",
+      "Umbral orientativo (plantas atacadas): 10 % de emergencia a 21 días, 20 % en macollaje y 5-10 % en encañazón"
     ]
   },
   "sources": [
     {
       "title": "Imwinkelried, Fava y Trumper (2004). Pulgones que atacan al cultivo de trigo. INTA EEA Manfredi, Boletín 7",
       "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/53-pulgones_que_atacan_trigo.pdf"
+    },
+    {
+      "title": "Uranga y Voisin. Trigo: manejo de plagas, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
     }
   ]
 }

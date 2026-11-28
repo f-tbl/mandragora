@@ -15,13 +15,18 @@
   "management": {
     "practices": [
       "Monitorear desde la emergencia, revisando el envés de las hojas",
-      "Considerar el tratamiento de semilla con insecticidas sistémicos"
+      "Considerar el tratamiento de semilla con insecticidas sistémicos",
+      "Umbral orientativo: 1 a 5 pulgones por planta a los 15 días de la emergencia y 15 en etapas posteriores"
     ]
   },
   "sources": [
     {
       "title": "Imwinkelried, Fava y Trumper (2004). Pulgones que atacan al cultivo de trigo. INTA EEA Manfredi, Boletín 7",
       "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/53-pulgones_que_atacan_trigo.pdf"
+    },
+    {
+      "title": "Uranga y Voisin. Trigo: manejo de plagas, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
     }
   ]
 }

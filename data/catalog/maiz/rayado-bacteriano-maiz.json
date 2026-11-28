@@ -1,0 +1,31 @@
+{
+  "slug": "rayado-bacteriano-maiz",
+  "crops": ["maiz"],
+  "type": "enfermedad",
+  "name": "Rayado bacteriano del maíz",
+  "scientificName": "Xanthomonas vasicola pv. vasculorum",
+  "causalAgent": "bacteria",
+  "organs": ["hoja-haz"],
+  "colors": ["amarillo", "blanco", "castaño"],
+  "symptomTypes": ["manchas", "necrosis"],
+  "description": "Lesiones acuosas entre las nervaduras, primero cloróticas y después necróticas, que dan un aspecto de rayas o estrías en la hoja. La lesión es más ancha que una estría bacteriana típica y blanquecina.",
+  "conditions": "Primer reporte en Córdoba (2018); en aumento de incidencia y severidad.",
+  "phenology": "Etapa vegetativa y reproductiva.",
+  "lookAlikes": ["mancha-gris-maiz", "achaparramiento-maiz"],
+  "management": {
+    "practices": [
+      "Confirmar en laboratorio: se confunde con enfermedades fúngicas y daños abióticos",
+      "Elegir híbridos de buen comportamiento"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Plazas et al. (2018). First report of Xanthomonas vasicola pv. vasculorum causing bacterial leaf streak of maize in Argentina (CONICET)",
+      "url": "https://ri.conicet.gov.ar/handle/11336/150564"
+    },
+    {
+      "title": "INTA Pergamino (2024). Rayado bacteriano del maíz (póster)",
+      "url": "https://repositorio.inta.gob.ar/xmlui/handle/20.500.12123/19143"
+    }
+  ]
+}

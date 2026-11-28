@@ -13,12 +13,19 @@
   "phenology": "Primavera; reduce sobre todo el número de granos por espiga.",
   "lookAlikes": ["pulgon-verde-trigo"],
   "management": {
-    "practices": ["Revisar el envés de las hojas inferiores en primavera"]
+    "practices": [
+      "Revisar el envés de las hojas inferiores en primavera",
+      "Umbral orientativo: 10 por planta en macollaje, 15-20 en encañazón y 40-50 en hoja bandera-espigazón"
+    ]
   },
   "sources": [
     {
       "title": "Imwinkelried, Fava y Trumper (2004). Pulgones que atacan al cultivo de trigo. INTA EEA Manfredi, Boletín 7",
       "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/53-pulgones_que_atacan_trigo.pdf"
+    },
+    {
+      "title": "Uranga y Voisin. Trigo: manejo de plagas, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
     }
   ]
 }

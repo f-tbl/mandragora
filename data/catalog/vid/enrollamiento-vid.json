@@ -1,0 +1,32 @@
+{
+  "slug": "enrollamiento-vid",
+  "crops": ["vid"],
+  "type": "enfermedad",
+  "name": "Enrollamiento de la hoja (virosis)",
+  "scientificName": "Grapevine leafroll-associated viruses (GLRaV)",
+  "causalAgent": "virus transmitidos por cochinillas e injertos",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["purpura", "marron-rojizo", "amarillo"],
+  "symptomTypes": ["deformacion", "amarillamiento"],
+  "description": "Hojas enrolladas hacia el envés. En variedades tintas la lámina se vuelve rojo púrpura o violácea con las nervaduras verdes; en blancas, amarillo pálido con leve clorosis entre nervaduras. Empieza en las hojas basales y se ve en toda la planta.",
+  "conditions": "Es la virosis más importante del país; se dispersa con material de propagación infectado. Más severa en tintas de ciclo largo.",
+  "phenology": "Visible sobre todo entre verano y otoño.",
+  "lookAlikes": ["hoja-de-malvon-vid", "clorosis-ferrica-vid"],
+  "management": {
+    "practices": [
+      "Plantar material libre de virus de viveros certificados",
+      "Confirmar en laboratorio: hay plantas infectadas sin síntomas",
+      "Controlar las cochinillas vectoras"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Germano et al. (IBAM-CONICET, UNCuyo, INV). Influencia del virus GLRV en vinos Bonarda de Mendoza",
+      "url": "https://www.argentina.gob.ar/sites/default/files/virus_glv.pdf"
+    },
+    {
+      "title": "Diario de Cuyo (2024). Virus: alerta sanitaria por su gran impacto en vides locales",
+      "url": "https://www.diariodecuyo.com.ar/suplementos/Virus-alerta-sanitario-por-su-gran-impacto-en-vides-locales-20240322-0090.html"
+    }
+  ]
+}

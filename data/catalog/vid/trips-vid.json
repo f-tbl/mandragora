@@ -1,0 +1,30 @@
+{
+  "slug": "trips-vid",
+  "crops": ["vid"],
+  "type": "plaga",
+  "name": "Trips de la vid",
+  "scientificName": "Frankliniella occidentalis, Frankliniella australis",
+  "causalAgent": "insecto",
+  "organs": ["fruto"],
+  "colors": ["blanco"],
+  "symptomTypes": ["insectos", "manchas"],
+  "description": "Al poner los huevos en las bayas en desarrollo dejan un halo blanco que persiste hasta la cosecha; es más visible en variedades blancas como Italia. En floración pueden colonizar los racimos florales.",
+  "conditions": "En San Juan se registró F. australis.",
+  "phenology": "Floración y cuajado.",
+  "lookAlikes": ["oidio-vid"],
+  "management": {
+    "practices": [
+      "Monitorear trips por racimo en floración; umbral orientativo de 3 trips por racimo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Portal Frutícola (2021). Manejo de trips de California en vides",
+      "url": "https://www.portalfruticola.com/noticias/2021/10/27/manejo-de-trips-de-california-en-vides"
+    },
+    {
+      "title": "INIA Uruguay (2016). Manual de frutales: trips",
+      "url": "https://www.inia.uy/sites/default/files/publications/2024-10/ManualAfrupiFrutales2016-Insectos-plaga-Trips.pdf"
+    }
+  ]
+}

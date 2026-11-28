@@ -1,0 +1,27 @@
+{
+  "slug": "oruga-militar-trigo",
+  "crops": ["trigo"],
+  "type": "plaga",
+  "name": "Oruga militar verdadera",
+  "scientificName": "Pseudaletia adultera",
+  "causalAgent": "insecto",
+  "organs": ["hoja-haz", "fruto"],
+  "colors": [],
+  "symptomTypes": ["insectos"],
+  "description": "Orugas de hasta 40 mm, con un dibujo en la cabeza que recuerda a un panal de abejas y el dorso marrón a negro con dos franjas castaño oscuro y una blanca angosta en el medio. Comen las hojas; aunque se las encuentre en las espigas, no comen los granos.",
+  "conditions": "Complejo de isocas del trigo.",
+  "phenology": "Desde encañazón hasta grano pastoso.",
+  "lookAlikes": ["oruga-desgranadora-trigo"],
+  "management": {
+    "practices": [
+      "Muestrear una vez por semana 10 estaciones de 1 m²",
+      "Umbral orientativo: 5 isocas/m² en grano acuoso-lechoso y 15 en pastoso blando, o 15-20 % de defoliación de la hoja bandera"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Uranga y Voisin. Trigo: manejo de plagas, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
+    }
+  ]
+}
