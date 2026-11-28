@@ -35,7 +35,7 @@ export default function LoginPage({ searchParams }: PageProps<"/login">) {
       <div className="flex flex-1 flex-col items-center justify-center gap-3 text-center">
         <Image src="/icon.svg" alt="" width={96} height={96} priority />
         <h1 className="text-3xl font-semibold tracking-tight">Mandrágora</h1>
-        <p className="text-base text-foreground/80">
+        <p className="font-mono text-sm text-muted-foreground">
           Diagnóstico de cultivos a partir de fotos
         </p>
       </div>
@@ -55,7 +55,7 @@ export default function LoginPage({ searchParams }: PageProps<"/login">) {
             autoComplete="username"
             autoCapitalize="none"
             required
-            className="h-12 bg-white text-base"
+            className="h-12 bg-card text-base"
           />
         </div>
 
@@ -69,7 +69,7 @@ export default function LoginPage({ searchParams }: PageProps<"/login">) {
             type="password"
             autoComplete="current-password"
             required
-            className="h-12 bg-white text-base"
+            className="h-12 bg-card text-base"
           />
         </div>
 
