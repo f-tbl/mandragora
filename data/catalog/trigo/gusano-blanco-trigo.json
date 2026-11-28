@@ -11,7 +11,12 @@
   "description": "Larvas blancas en forma de \"C\", con la cabeza rojiza, mandíbulas grandes y el final del abdomen oscuro (acumula tierra). Comen la semilla antes de emerger y después hojas y raíces, matando plántulas. Aparecen en manchones de plantas faltantes. El adulto (bicho torito) es un escarabajo negro de 2 cm; los machos tienen un cuerno en la cabeza y otro en el tórax que forman un gancho. En maíz comen semillas, hojas y raíces, y desde las seis hojas el daño se limita a las raíces. El daño es mayor cuando el cultivo sigue a una pastura.",
   "conditions": "Una generación por año; el último estadio larval (desde marzo) es el que más consume.",
   "phenology": "Siembra y emergencia; vuelven a alimentarse en espigazón.",
-  "lookAlikes": ["babosas-trigo", "podredumbre-raiz-trigo"],
+  "lookAlikes": [
+    "babosas-trigo",
+    "podredumbre-raiz-trigo",
+    "gorgojos-suelo-maiz",
+    "gusano-alambre-maiz"
+  ],
   "management": {
     "practices": [
       "Muestrear 10 a 15 días antes de la siembra con pozos de 25 x 50 cm y 30 cm de profundidad",

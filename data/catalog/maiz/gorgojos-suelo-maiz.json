@@ -1,0 +1,26 @@
+{
+  "slug": "gorgojos-suelo-maiz",
+  "crops": ["maiz"],
+  "type": "plaga",
+  "name": "Gorgojos del suelo (curculiónidos)",
+  "scientificName": "Curculionidae",
+  "causalAgent": "insecto",
+  "organs": ["raiz", "tallo"],
+  "colors": ["blanco"],
+  "symptomTypes": ["insectos", "marchitez"],
+  "description": "Larvas blancas sin patas, con pelos cortos y finos y pliegues en el cuerpo; la cabeza queda metida en el tórax y solo se ven un par de mandíbulas negras fuertes. Comen las raíces y la parte inferior del tallo.",
+  "conditions": "Complejo de insectos de suelo en la implantación.",
+  "phenology": "Implantación.",
+  "lookAlikes": ["gusano-blanco-trigo", "gusano-alambre-maiz"],
+  "management": {
+    "practices": [
+      "Las larvas son poco sensibles a los insecticidas; los adultos sí lo son"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Manetti (UNMdP – Unidad Integrada Balcarce, 2004). Plagas asociadas al cultivo de maíz en implantación y su control",
+      "url": "https://www.produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/26-plagas_cultivo_maiz_en_implantacion.pdf"
+    }
+  ]
+}

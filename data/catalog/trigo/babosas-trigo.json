@@ -1,6 +1,6 @@
 {
   "slug": "babosas-trigo",
-  "crops": ["trigo"],
+  "crops": ["trigo", "soja", "maiz"],
   "type": "plaga",
   "name": "Babosas",
   "scientificName": "Deroceras reticulatum, Deroceras laeve, Milax gagates",
@@ -8,12 +8,13 @@
   "organs": ["hoja-haz", "planta-entera"],
   "colors": [],
   "symptomTypes": ["deformacion"],
-  "description": "Comen la semilla y las primeras hojas. Las hojas quedan comidas en sentido longitudinal y deshilachadas. Hay menos plantas o plantas poco desarrolladas. Las babosas miden hasta 6 cm y dejan mucus (blanco lechoso o translúcido según la especie).",
-  "conditions": "Aumentaron con la siembra directa; ponen los huevos en grietas o bajo el rastrojo.",
+  "description": "Comen la semilla (la vacían) y las plántulas, total o parcialmente; las hojas quedan comidas y deshilachadas. Se ven líneas de baba brillante, huevos esféricos transparentes de unos 2 mm en grupos y babosas bajo el rastrojo. La babosa gris grande (Deroceras reticulatum) es crema pálida a grisácea con manchas y estrías oscuras, de hasta 3,5 cm, y suelta mucus blanco lechoso; la babosa gris chica (D. laeve) es castaño oscuro, de hasta 2 cm, con mucus transparente; la babosa carenada (Milax gagates) tiene una quilla en el dorso.",
+  "conditions": "Primaveras muy lluviosas y siembra directa con rastrojo. En soja y girasol causaron pérdidas de hasta 80 % de las plantas; el maíz se recupera mejor porque su yema está bajo el suelo hasta la quinta hoja.",
   "phenology": "Siembra, emergencia y primeras hojas.",
-  "lookAlikes": ["gusano-blanco-trigo"],
+  "lookAlikes": ["gusano-blanco-trigo", "bicho-bolita-soja"],
   "management": {
     "practices": [
+      "Monitorear con trampas de caída (vasos enterrados al ras con cerveza como cebo)",
       "Revisar bajo el rastrojo en siembra directa",
       "Usar molusquicidas registrados si hay daño"
     ]
@@ -22,6 +23,10 @@
     {
       "title": "Uranga y Voisin. Trigo: manejo de plagas, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
       "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
+    },
+    {
+      "title": "Carmona (Zoología Agrícola, Unidad Integrada Balcarce INTA, 2001). Plagas emergentes en siembra directa",
+      "url": "https://www.produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/22-plagas_emergentes_siembra_directa.pdf"
     }
   ]
 }

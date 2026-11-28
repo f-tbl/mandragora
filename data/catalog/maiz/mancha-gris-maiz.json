@@ -8,8 +8,8 @@
   "organs": ["hoja-haz"],
   "colors": ["gris", "amarillo"],
   "symptomTypes": ["manchas", "amarillamiento"],
-  "description": "Lesiones de forma rectangular, limitadas por las nervaduras secundarias, lo que permite diagnosticarla. Al unirse, toda la lámina se seca prematuramente. Puede inducir amarillamiento foliar.",
-  "conditions": "Clima húmedo. Sobrevive en los residuos de cosecha.",
+  "description": "Lesiones de forma rectangular, limitadas por las nervaduras secundarias, lo que permite diagnosticarla; de color gris, negro, rojizo púrpura o marrón oscuro. Al unirse forman zonas necróticas y la lámina se seca prematuramente; las hojas se marchitan. Puede inducir amarillamiento foliar.",
+  "conditions": "Alta humedad y temperatura, períodos prolongados de lluvia. Sobrevive en los residuos de cosecha.",
   "phenology": "Etapa vegetativa y reproductiva.",
   "lookAlikes": [
     "tizon-foliar-maiz",
@@ -17,12 +17,20 @@
     "rayado-bacteriano-maiz"
   ],
   "management": {
-    "practices": ["Manejar los residuos de cosecha", "Considerar la rotación"]
+    "practices": [
+      "Manejar los residuos de cosecha",
+      "Considerar la rotación",
+      "Umbral orientativo: 3 a 5 lesiones rectangulares en la hoja de la espiga"
+    ]
   },
   "sources": [
     {
       "title": "Varón de Agudelo et al. Manual de enfermedades y plagas del maíz (Advanta / Alliance Bioversity-CIAT)",
       "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/fdb73c97-4dd3-41a2-8aee-1b6c9c724f30/content"
+    },
+    {
+      "title": "Lavilla. Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina, Tomo II (UNLP)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
     }
   ]
 }

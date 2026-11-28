@@ -11,7 +11,11 @@
   "description": "Larvas amarillentas, sin patas y aguzadas adelante, que entran a la semilla por la zona germinal y destruyen el embrión. Se ven fallas de emergencia; los ataques intensos pueden obligar a resembrar.",
   "conditions": "Ponen los huevos en los surcos de siembra; las siembras escalonadas permiten reinfestar el lote.",
   "phenology": "Siembra y germinación.",
-  "lookAlikes": ["orugas-cortadoras-maiz", "chinche-cuernos-maiz"],
+  "lookAlikes": [
+    "orugas-cortadoras-maiz",
+    "chinche-cuernos-maiz",
+    "gusano-alambre-maiz"
+  ],
   "management": {
     "practices": ["Revisar las semillas no emergidas en los surcos con fallas"]
   },

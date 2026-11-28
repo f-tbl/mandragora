@@ -11,7 +11,11 @@
   "description": "Plántulas de maíz, soja o girasol cortadas casi al ras del suelo o por debajo, generalmente de noche. Como suelen cortar 2 o 3 plantas seguidas, dejan claros en la línea de siembra. Las larvas grandes, de 4 a 6 cm, se esconden en el suelo junto a las plantas cortadas.",
   "conditions": "Primaveras húmedas con siembra directa o labranza reducida, sobre todo en bajos. La plaga ya está en el lote antes de sembrar.",
   "phenology": "Emergencia de los cultivos de verano (septiembre a noviembre).",
-  "lookAlikes": ["chinche-cuernos-maiz", "mosca-semilla-maiz"],
+  "lookAlikes": [
+    "chinche-cuernos-maiz",
+    "mosca-semilla-maiz",
+    "bicho-bolita-soja"
+  ],
   "management": {
     "practices": [
       "Monitorear antes de la siembra (cebos, trampas de luz en otoño) y en postemergencia",
