@@ -33,6 +33,12 @@ Sistema con IA que diagnostica enfermedades, plagas y carencias en cultivos de A
 
 **Tamaño inicial:** ~20 entradas por cultivo; soja se amplía a partir del relevamiento de `.raw/soja.csv`, sin los agentes no citados en Argentina. Claude genera un borrador con fuentes citadas y el agrónomo del equipo lo valida. Una entrada solo se usa en diagnósticos si `reviewed: true`.
 
+**Clima que favorece el problema** (campos `temperature` y `humidity`, `src/config/climate.ts`): categorías en vez de grados, para poder compararlas con el clima que carga el usuario y con el clima de la zona (§7). Las dos son listas (un problema puede darse con más de un clima) y quedan vacías si ninguna fuente lo dice; los grados citados siguen en `conditions`.
+- `temperature`: `frio` (media menor a 15 °C) · `templado` (media de 15 a 25 °C) · `calido` (media mayor a 25 °C). Las heladas (mínima ≤ 0 °C) y el calor extremo (máxima ≥ 35 °C) son marcas aparte del resumen de §7, no categorías: ninguna enfermedad necesita una helada para aparecer.
+- `humidity`: `alta` (lluvias, rocío, mojado foliar o suelo saturado) · `baja` (sequía o suelo seco).
+- Equivalencias con el formulario (§3.1): `heladas` → `frio`, `calor` → `calido`, `lluvias` y `humedad-alta` → `alta`, `sequia` → `baja`.
+- Como el contexto del campo, es un factor de riesgo en la etapa C: nunca justifica un candidato que no coincide con lo observado, y una entrada sin datos de clima no se descarta por el clima. No suma puntaje en la preselección (B).
+
 **Aprobación:** no hay panel de administración. El agrónomo aprueba una entrada en el JSON (`reviewed: true` y `reviewedBy`) en un PR, y el JSON de `data/` es la única fuente de verdad del catálogo.
 
 **Semilla:** `bun run seed` carga `data/catalog/` y `data/products/` en Mongo. Las entradas se insertan o se actualizan desde el JSON, incluido `reviewed`. Solo para probar en local, `bun run seed --approve-local` marca como aprobadas las entradas que no lo están, con `reviewedBy: "seed --approve-local"`, y se niega a correr si `MONGODB_URI` no apunta a `localhost`; esa aprobación no cuenta como la del agrónomo. Los productos se insertan solo si su `slug` no existe, y `expiresAt` se calcula como `checkedAt + PRODUCT_VERIFICATION_TTL_DAYS`.
@@ -223,7 +229,7 @@ Si el diagnóstico tiene ubicación (`location`: el GPS o el centroide del lote 
 - **Privacidad:** las coordenadas se redondean a 2 decimales (~1 km) antes de mandarlas. Al cliente solo llega el resumen, sin coordenadas.
 - **Resumen** (`src/lib/weather/`, se calcula en el servidor): temperatura mínima, media y máxima; días con helada (mínima ≤ 0 °C) y con calor (máxima ≥ 35 °C); lluvia acumulada y días con lluvia ≥ 1 mm; humedad relativa media y horas con humedad ≥ 90 % (aproximación al mojado foliar). Se separan los últimos 3 días del resto del período.
 - **Cuándo:** una vez por diagnóstico, en la ronda 1, en paralelo con la extracción (no suma un paso al progreso). Las rondas siguientes reusan lo guardado. Con timeout de 5 s; si falla, el diagnóstico sigue sin clima.
-- **Uso (etapa C):** va después del breakpoint de caché, como **factor de riesgo**: sube la confianza o desempata entre candidatos cuyas `conditions` del catálogo coinciden con el clima y que además coinciden con lo observado, y se menciona en `matchReasons`. Nunca justifica un candidato que no coincide con las fotos. Si el clima que cargó el usuario en el formulario contradice los datos, se pasan los dos y Claude lo tiene en cuenta.
+- **Uso (etapa C):** va después del breakpoint de caché, como **factor de riesgo**: sube la confianza o desempata entre candidatos cuyo clima del catálogo (`temperature` y `humidity`, §2; y `conditions` cuando trae más detalle) coincide con el resumen y que además coinciden con lo observado, y se menciona en `matchReasons`. Nunca justifica un candidato que no coincide con las fotos. Si el clima que cargó el usuario en el formulario contradice los datos, se pasan los dos y Claude lo tiene en cuenta.
 - Se guarda en `diagnosis.weather` y el resultado lo muestra (*"Clima de la zona, últimos 14 días: 9 días con lluvia, 62 h con humedad ≥ 90 %, mínima 11 °C"*).
 
 ---
@@ -237,7 +243,8 @@ Si el diagnóstico tiene ubicación (`location`: el GPS o el centroide del lote 
   _id, crops: ("soja"|"maiz"|"trigo"|"vid")[], type: "enfermedad"|"plaga"|"carencia"|"fitotoxicidad"|"maleza"|"abiotico",
   name, scientificName?, causalAgent?,
   organs: string[], colors: string[], symptomTypes: string[],
-  description, conditions, phenology, spread: "ninguna"|"corta"|"media"|"larga" /* §6.1 */,
+  description, conditions, temperature: ("frio"|"templado"|"calido")[], humidity: ("alta"|"baja")[] /* §2 */,
+  phenology, spread: "ninguna"|"corta"|"media"|"larga" /* §6.1 */,
   lookAlikes: ObjectId[], management: { practices: string[] },
   sources: { title, url }[], reviewed: boolean, reviewedBy?, updatedAt
 }
@@ -382,4 +389,5 @@ Registro de usuarios, panel de administración (el catálogo se aprueba en `data
 - Hosting de Mongo: MongoDB Atlas (free tier), aunque Railway también ofrece Mongo.
 - Mapa de campos con Leaflet + OpenStreetMap: la política de uso de las teselas de OSM alcanza para la demo; si la app crece, hay que pasar a un proveedor con plan gratuito (MapTiler, Stadia) que pide API key.
 - El contexto del campo para Claude usa hasta 5 diagnósticos de los últimos 3 años.
+- Cortes de las categorías de clima del catálogo (§2): frío < 15 °C, templado 15–25 °C y cálido > 25 °C de temperatura media. Falta definir cuántas horas con humedad ≥ 90 % o días con lluvia del resumen (§7) cuentan como humedad `alta`, y cuándo cuenta como `baja`.
 - Clima con Open-Meteo: el plan gratis es para uso no comercial; si la app pasa a producción, hay que contratar su plan pago o cambiar de proveedor. Ventana de 14 días.

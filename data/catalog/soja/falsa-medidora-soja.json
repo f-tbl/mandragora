@@ -10,6 +10,8 @@
   "symptomTypes": ["insectos"],
   "description": "Oruga verde, de verde claro a verde oscuro, de cuerpo delgado y ahusado, angosto adelante y más ancho atrás, de unos 30 mm en su último estadio, con bandas dorsales blancas fusionadas y líneas blancas a los costados. Tiene solo tres pares de patas falsas (dos abdominales y el anal), por lo que avanza arqueando el cuerpo como la oruga medidora. Se distingue de la oruga medidora (Rachiplusia nu) con lupa: la falsa medidora tiene el tegumento liso, sin microespinas, y los pináculos (bases de las cerdas) son negros, el doble de grandes y muy evidentes; R. nu tiene microespinas y pináculos chicos, blancos y poco visibles. A veces tiene las patas torácicas negras, mientras que la medidora del repollo (Trichoplusia ni) las tiene verdes. Se diferencia de la oruga de las leguminosas (Anticarsia gemmatalis) porque esta tiene cuatro pares de patas falsas abdominales, el par anal en forma de V y la cabeza amarillo limón. Come la lámina de la hoja respetando las nervaduras y le deja un aspecto de red, sin comer pecíolos. El ataque empieza en el tercio inferior y medio del canopeo y sube, así que puede pasar desapercibido hasta que se defolia la parte superior. Con poblaciones altas también come vainas.",
   "conditions": "Las temperaturas y la humedad altas favorecen su actividad.",
+  "temperature": ["calido"],
+  "humidity": ["alta"],
   "phenology": "En el NOA predomina de febrero a marzo, en estados reproductivos; en Las Breñas (Chaco) las larvas aparecieron recién en marzo.",
   "spread": "media",
   "lookAlikes": [

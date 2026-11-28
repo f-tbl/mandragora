@@ -24,6 +24,8 @@ Las entradas en `data/catalog/<cultivo>/<slug>.json` son **semilla**. El agróno
      "symptomTypes": ["pustulas", "manchas"],
      "description": "Lesiones pequeñas y angulares, primero en hojas inferiores; pústulas en el envés que liberan un polvillo claro.",
      "conditions": "Mojado foliar prolongado y temperaturas de 15 a 28 °C.",
+     "temperature": ["templado", "calido"],
+     "humidity": ["alta"],
      "phenology": "Más frecuente desde R1.",
      "lookAlikes": ["mancha-marron-soja", "pustula-bacteriana-soja"],
      "management": { "practices": ["Monitorear el tercio inferior desde R1", "Aplicar ante los primeros síntomas en zonas con antecedentes"] },
@@ -35,6 +37,7 @@ Las entradas en `data/catalog/<cultivo>/<slug>.json` son **semilla**. El agróno
    - En `description` escribí lo **visible**: forma, tamaño, color, ubicación, progresión.
    - `lookAlikes` son slugs y tienen que existir o crearse. Ahí está lo que más ayuda a desempatar.
    - Los valores de `organs`, `colors` y `symptomTypes` salen de `src/config/form-options.ts`. No inventes valores nuevos sin agregarlos ahí.
+   - `temperature` (`frio` < 15 °C, `templado` 15–25 °C, `calido` > 25 °C de media) y `humidity` (`alta` o `baja`) salen de `src/config/climate.ts` (SPEC §2). Se completan con lo que dicen `conditions` y las fuentes; si ninguna lo dice, van vacías. "Fresco" en las fuentes suele ser `templado` (el oídio es de "estaciones frescas" con 18 a 24 °C). Los grados citados se dejan en `conditions`.
 5. **Productos y dosis no van acá.** Se cargan con la skill `add-product`.
 6. **Validar:** `bun run check` (incluye la validación de `data/` contra Zod).
 7. **PR:** usá `feat(catalog): <nombre>` y listá las fuentes. Recordale al agrónomo que la aprobación se hace marcando `reviewed: true` en el JSON.

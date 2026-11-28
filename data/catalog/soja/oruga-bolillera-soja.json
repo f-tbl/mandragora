@@ -9,7 +9,8 @@
   "colors": [],
   "symptomTypes": ["insectos"],
   "description": "Al principio puede cortar plántulas o brotes apicales; en la etapa reproductiva come directamente los granos dentro de las vainas. Predomina en soja no Bt; la soja Bt no presentó infestaciones.",
-  "conditions": "Especie endémica del Cono Sur; plaga de cultivos extensivos y hortícolas del centro del país.",
+  "conditions": "Especie endémica del Cono Sur; plaga de cultivos extensivos y hortícolas del centro del país. La sequía favorece su aparición, sobre todo en zonas con predominio de leguminosas.",
+  "humidity": ["baja"],
   "phenology": "Desde la emergencia (como cortadora) hasta el llenado de granos.",
   "spread": "media",
   "lookAlikes": [

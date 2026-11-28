@@ -10,6 +10,8 @@
   "symptomTypes": ["necrosis", "marchitez"],
   "description": "Se ve como falta de plantas: la semilla se pudre en el suelo antes de emerger (damping-off de preemergencia) o la plántula muere poco después de nacer (posemergencia). Al desenterrar las semillas podridas se ve micelio rosado a púrpura sobre ellas, que es lo que distingue a Fusarium; si el micelio es blanco, la causa más probable es Phomopsis, y si hay micelio en el hipocótile con alta humedad, Pythium. Las plantas que sobreviven a la infección inicial quedan con menos vigor. En el lote de semilla, Fusarium se asocia a semillas deterioradas por cosecha demorada, junto con Alternaria. Es un invasor secundario u oportunista que aprovecha semillas o plantas estresadas.",
   "conditions": "Más frecuente en campañas cálidas y húmedas; favorecido por estrés, alta humedad relativa y temperaturas de 25 a 30 °C. La cosecha demorada aumenta el deterioro de la semilla.",
+  "temperature": ["calido"],
+  "humidity": ["alta"],
   "phenology": "Siembra y emergencia (VE-V3). La infección de la semilla puede ocurrir desde floración hasta madurez.",
   "spread": "ninguna",
   "lookAlikes": [

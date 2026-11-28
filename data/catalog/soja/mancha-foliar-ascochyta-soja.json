@@ -10,6 +10,8 @@
   "symptomTypes": ["manchas", "necrosis"],
   "description": "Las manchas empiezan como puntitos castaño rojizos en los folíolos y crecen hasta lesiones circulares, grandes y redondeadas, de hasta 1,5 cm. Al agrandarse, el centro se vuelve castaño claro y contrasta con un borde castaño rojizo bien marcado. En la parte clara del centro se ven puntitos diminutos castaño oscuros a negros, que son los picnidios del hongo; con agua liberan las esporas en cirros. El centro seco se rompe con facilidad y la hoja queda agujereada o desgarrada; con ataques intensos puede haber defoliación. Suele aparecer en manchones dentro del lote. A diferencia de la mancha ojo de rana, las lesiones son más grandes (hasta 1,5 cm) y tienen los picnidios en el centro; a diferencia de la mancha anillada, no muestran anillos concéntricos.",
   "conditions": "Tiempo cálido y lluvioso; las esporas se dispersan con el agua.",
+  "temperature": ["calido"],
+  "humidity": ["alta"],
   "phenology": "",
   "spread": "corta",
   "lookAlikes": [

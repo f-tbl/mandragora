@@ -10,6 +10,7 @@
   "symptomTypes": ["manchas", "necrosis", "deformacion"],
   "description": "En hojas empieza con manchas oscuras, irregulares y extensas que pronto muestran anillos concéntricos; las lesiones se fusionan en grandes manchas y el follaje toma aspecto atizonado. En plantas jóvenes puede causar marchitamiento. En semillas, sobre todo con cosecha demorada, los granos quedan más chicos y deformados y con humedad alta se cubren de un micelio algodonoso pardo verdoso oscuro. Se diferencia de la podredumbre de semilla por Fusarium porque en esta el micelio es blanco o rojizo. Los anillos concéntricos la acercan a la mancha anillada (Corynespora), que tiene lesiones marrón rojizas con halo amarillento; la confirmación requiere ver en laboratorio los conidios en forma de maza, oscuros y multitabicados. A. alternata actúa en general como parásito débil sobre tejidos estresados o senescentes.",
   "conditions": "Lluvias frecuentes y alta humedad relativa cuando la cosecha se demora favorecen el deterioro de la semilla.",
+  "humidity": ["alta"],
   "phenology": "En hojas se observa después de floración; el deterioro de semilla ocurre en madurez con cosecha demorada.",
   "spread": "corta",
   "lookAlikes": [

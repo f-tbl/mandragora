@@ -10,6 +10,8 @@
   "symptomTypes": ["insectos"],
   "description": "Insectos saltadores (tucuras) que comen el follaje de gramíneas, leguminosas y cultivos. En soja defolian; en maíz, con ataques fuertes, pueden dejar solo los tallos.",
   "conditions": "Sequía, altas temperaturas y suelos sin remover (campos naturales cercanos), que favorecen la supervivencia de los desoves en el suelo.",
+  "temperature": ["calido"],
+  "humidity": ["baja"],
   "phenology": "Verano, sobre todo en años secos.",
   "spread": "larga",
   "lookAlikes": ["oruga-leguminosas-soja", "cogollero-maiz"],

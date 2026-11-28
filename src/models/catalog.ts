@@ -1,5 +1,6 @@
 import type { ObjectId } from "mongodb";
 import { z } from "zod";
+import { HUMIDITY_LEVELS, TEMPERATURE_LEVELS } from "@/config/climate";
 import { CROPS } from "@/config/crops";
 import { SPREAD_LEVELS } from "@/config/spread";
 
@@ -27,6 +28,10 @@ export const catalogEntrySeedSchema = z.object({
   symptomTypes: z.array(z.string()),
   description: z.string().min(1),
   conditions: z.string(),
+  // Weather that favors it, as categories (src/config/climate.ts). Empty when no
+  // source says so; the degrees, if any, stay in `conditions`.
+  temperature: z.array(z.enum(TEMPERATURE_LEVELS)).default([]),
+  humidity: z.array(z.enum(HUMIDITY_LEVELS)).default([]),
   phenology: z.string(),
   // How far it travels between fields (src/config/spread.ts, SPEC §6.1).
   spread: z.enum(SPREAD_LEVELS),

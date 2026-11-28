@@ -10,6 +10,7 @@
   "symptomTypes": ["manchas", "necrosis"],
   "description": "La lesión empieza como una mancha circular verde clara y evoluciona a manchas redondeadas de 3 a 5 mm que luego se vuelven irregulares y extensas, de hasta unos 2,5 cm. En el haz tienen centro castaño claro a pardo grisáceo y margen castaño oscuro; en el envés el color es castaño oscuro uniforme. Las lesiones avanzan a los lados de las nervaduras y al unirse forman áreas atizonadas en el folíolo. El signo típico, sobre todo con alta humedad, son esporodoquios negros y brillantes, en forma de cojinete, rodeados por un borde de micelio blanco, como pequeños copos de algodón con una masa negra o verde oliva oscura de esporas en el centro. Puede afectar toda la parte aérea, aunque es más común en hojas. Se confunde con la mancha por Phyllosticta, la mancha ojo de rana y la mancha anillada; los cojinetes negros con borde blanco la distinguen.",
   "conditions": "Alta humedad; las esporas se dispersan con la lluvia y el viento. Los tejidos jóvenes son más susceptibles. Suele empezar en manchones.",
+  "humidity": ["alta"],
   "phenology": "",
   "spread": "corta",
   "lookAlikes": [

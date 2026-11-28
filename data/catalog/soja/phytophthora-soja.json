@@ -10,6 +10,8 @@
   "symptomTypes": ["marchitez", "necrosis"],
   "description": "Desde la siembra hasta la madurez: pudrición de semilla y muerte de plántulas antes o después de emerger, o pudrición de raíz y tallo con marchitamiento y muerte de plantas adultas. El tallo toma una coloración pardo oscura que sube desde la base hasta 15-20 cm de altura, continua desde la superficie del suelo; por dentro la corteza y los vasos están decolorados. Las plantas enfermas aparecen sueltas o, más seguido, en áreas que se anegan.",
   "conditions": "Suelo a 5-15 °C con alta humedad, canopeo denso, monocultivo, labranza cero o mínima, cultivares susceptibles y mal drenaje.",
+  "temperature": ["frio"],
+  "humidity": ["alta"],
   "phenology": "Desde la emergencia; también en plantas adultas.",
   "spread": "ninguna",
   "lookAlikes": [

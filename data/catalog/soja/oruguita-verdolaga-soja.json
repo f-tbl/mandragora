@@ -10,6 +10,8 @@
   "symptomTypes": ["insectos"],
   "description": "Larvas verde claro a verde amarillento, de hasta 20-22 mm, que tejen una tela de seda envolviendo las hojas de soja y forman un refugio donde se esconden y comen el mesófilo.",
   "conditions": "Ataques masivos con altas temperaturas y sequía; empiezan en malezas hospedantes (verdolaga, yuyo colorado) y después pasan al cultivo.",
+  "temperature": ["calido"],
+  "humidity": ["baja"],
   "phenology": "Verano.",
   "spread": "media",
   "lookAlikes": [

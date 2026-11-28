@@ -10,6 +10,8 @@
   "symptomTypes": ["manchas", "necrosis"],
   "description": "Empieza en las hojas jóvenes del tercio superior. Manchas chicas, angulares, primero translúcidas y de aspecto acuoso, rodeadas por un halo amarillo; el centro se seca y se vuelve marrón rojizo a oscuro. En hojas viejas las manchas se unen en grandes áreas muertas cuyo centro se cae, y con viento y lluvia la hoja queda rota y deshilachada. También en tallos, pecíolos y vainas. Es común después de tormentas con viento y con tiempo fresco.",
   "conditions": "Clima fresco y lluvias. El tiempo seco y caluroso detiene su avance.",
+  "temperature": ["templado"],
+  "humidity": ["alta"],
   "phenology": "En cualquier momento del ciclo.",
   "spread": "corta",
   "lookAlikes": ["pustula-bacteriana-soja", "roya-asiatica-soja"],
