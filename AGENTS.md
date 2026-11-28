@@ -25,17 +25,19 @@ bun run eval         # eval de diagnóstico: CONSUME CRÉDITOS DE LA API, pedir 
 ## Estructura
 ```
 src/
-  app/              # rutas y route handlers (api/)
+  app/              # rutas; la única API es api/photos
+    login/          # page.tsx + actions.ts (la action de login vive junto a la ruta que la usa)
     (app)/          # vistas del usuario: diagnóstico, historial, productos
     admin/          # panel de administración
-    api/
+    api/photos/     # única route handler: fotos de GridFS
+  controllers/      # lógica de negocio por recurso (auth, diagnoses, products, catalog); la llaman actions y Server Components
+  models/           # schemas Zod + colecciones tipadas de Mongo: única fuente de verdad (Mongo, actions y structured output)
   components/       # UI; components/ui = shadcn (no editar a mano salvo necesidad)
-  lib/
+  lib/              # infraestructura sin lógica de negocio
     ai/             # cliente Claude, prompts, diagnóstico, verificación de productos
-    db/             # conexión Mongo, colecciones tipadas, GridFS
-    schemas/        # schemas Zod: única fuente de verdad (API, Mongo y structured output)
+    db/             # conexión Mongo y GridFS
     geo/            # casos cercanos
-    auth/           # sesión y middleware
+    auth/           # sesión y requireSession
   config/           # constantes (verification-domains.ts, cultivos, opciones del formulario)
 data/               # catálogo y productos semilla (JSON) validados por el agrónomo
 eval/               # fotos etiquetadas + script del eval
@@ -46,20 +48,21 @@ eval/               # fotos etiquetadas + script del eval
 - Los tipos se derivan de Zod (`z.infer`); no se duplican interfaces a mano.
 - Toda entrada externa se valida con Zod en el borde: request, formData, respuesta de Claude, documentos leídos de Mongo cuando vienen de datos cargados por usuarios.
 - Server Components por defecto; `"use client"` solo donde hace falta.
+- **Sin API REST:** se lee desde Server Components y se escribe con Server Actions. Cada action va en un `actions.ts` dentro de la ruta que la usa (`app/login/actions.ts`); si la usan varias rutas, en el segmento padre común. La action solo hace auth → Zod → controller → devolver. Ver SPEC §10.
 - Secrets solo por `process.env`, leídos y validados en `src/lib/env.ts`. Nunca se exponen al cliente.
 - Comentarios solo para explicar el *por qué*.
 
 ## Reglas de dominio (no negociables)
 1. **La IA nunca inventa productos ni dosis.** Solo cita productos de la colección `products`, sean internos o del usuario. Cualquier prompt o schema que permita lo contrario es un bug.
 2. **Solo se diagnostica lo que está en el catálogo** (`catalog_entries` con `reviewed: true`). Si nada coincide, Claude devuelve `rejected` con motivo "No identificado".
-3. **Ninguna respuesta de la API devuelve coordenadas.** Los casos cercanos solo salen como resumen agregado. Hay un test que lo verifica; no lo borres.
+3. **Nada que llegue al cliente lleva coordenadas** (retornos de Server Actions ni props de Client Components). Los casos cercanos solo salen como resumen agregado. Hay un test que lo verifica; no lo borres.
 4. Los productos con verificación `mismatch` o `not_found` se muestran **con aviso**. Si la verificación está vencida o en `pending`, se verifica antes de usarse.
 5. Todo resultado lleva el disclaimer de consultar a un ingeniero agrónomo.
 6. Las rondas de preguntas tienen un máximo de 2. En la última, Claude tiene que devolver `final` o `rejected`.
 
 ## Claude API
 - Se llama siempre a través de `src/lib/ai/client.ts`, nunca con `new Anthropic()` suelto.
-- Structured outputs con `client.messages.parse` + `zodOutputFormat`, con los schemas de `lib/schemas`.
+- Structured outputs con `client.messages.parse` + `zodOutputFormat`, con los schemas de `src/models`.
 - `output_config.effort: "high"` para el diagnóstico. Thinking adaptativo: no se puede desactivar en Opus 5.5, así que no mandes `thinking: {type: "disabled"}` ni `budget_tokens`.
 - Fallbacks del servidor habilitados (`betas: ["server-side-fallback-2026-07-01"]`, `fallbacks: "default"`). Revisá siempre `stop_reason` (`refusal`, `max_tokens`) antes de leer el contenido.
 - `tool_choice` forzado (`any`/`tool`) devuelve 400 en este modelo; usá `auto`.
@@ -68,7 +71,7 @@ eval/               # fotos etiquetadas + script del eval
 - Verificación de productos: `web_search_20260209` + `web_fetch_20260209` con `allowed_domains` de `src/config/verification-domains.ts`.
 
 ## Testing
-- Lógica pura en `src/lib` con tests Vitest al lado (`*.test.ts`).
+- Lógica pura en `src/controllers` y `src/lib` con tests Vitest al lado (`*.test.ts`).
 - Cubrir siempre: vencimiento de verificación, casos cercanos (incluido que no salgan coordenadas), límite diario, armado del prompt y corte de rondas.
 - Los tests no llaman a la API real de Claude: se mockea `src/lib/ai/client.ts`.
 
@@ -79,7 +82,7 @@ eval/               # fotos etiquetadas + script del eval
 - `data/` es semilla: las entradas nuevas las aprueba el agrónomo desde `/admin/catalog` (`reviewed` vive en Mongo). El seed nunca pisa entradas ya aprobadas en Mongo.
 
 ## Skills
-En `.agents/skills/` (`.claude/skills` es un symlink): `catalog-entry`, `add-product`, `api-route`, `prompt-change`, `run-eval`, `eval-case`, `ui-screen`, `demo-prep`. Usá la que corresponda antes de empezar la tarea.
+En `.agents/skills/` (`.claude/skills` es un symlink): `catalog-entry`, `add-product`, `server-action`, `prompt-change`, `run-eval`, `eval-case`, `ui-screen`, `demo-prep`. Usá la que corresponda antes de empezar la tarea.
 - Nunca commitees `.env` ni credenciales.
 
 ## Definición de terminado

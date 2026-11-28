@@ -3,7 +3,7 @@
 Sistema con IA que diagnostica enfermedades, plagas y carencias en cultivos de Argentina a partir de fotos y síntomas, y recomienda el manejo con productos y dosis verificados.
 
 - **Hackatón:** 1 semana · equipo de 2-3 personas (dev + agrónomo)
-- **Stack:** Next.js (App Router, TypeScript) · MongoDB (driver nativo + Zod) · Claude API (`@anthropic-ai/sdk`) · Tailwind + shadcn/ui · PWA
+- **Stack:** Next.js (App Router, TypeScript, Server Actions) · MongoDB (driver nativo + Zod) · Claude API (`@anthropic-ai/sdk`) · Tailwind + shadcn/ui · PWA
 - **Deploy:** Railway o Render (servidor Node persistente) + MongoDB Atlas
 - **Idioma de la app:** español neutro
 
@@ -16,8 +16,10 @@ Sistema con IA que diagnostica enfermedades, plagas y carencias en cultivos de A
 | `user` | `APP_USER` / `APP_PASSWORD` en `.env` | Diagnosticar, ver su historial, dar feedback, cargar productos propios |
 | `admin` | `ADMIN_USER` / `ADMIN_PASSWORD` en `.env` | Todo lo anterior + panel de administración (§7) |
 
-- Login con formulario → cookie de sesión HTTP-only firmada con `SESSION_SECRET`.
-- Un middleware protege todas las rutas excepto `/login`, y las rutas `/admin/*` y `/api/admin/*` exigen rol `admin`.
+- Login con formulario → cookie de sesión HTTP-only firmada con `SESSION_SECRET` (HMAC, dura 30 días).
+- Login y logout son Server Actions (§10); el formulario funciona incluso sin JS. El servidor responde con redirecciones y, si se entró desde otra ruta, vuelve a ella (`?next=`, solo rutas internas).
+- Un proxy (`src/proxy.ts`, el ex middleware de Next 16) protege todas las rutas excepto `/login`, y `/admin/*` exige rol `admin`.
+- El proxy no alcanza: **cada Server Action verifica la sesión y el rol por su cuenta** (`requireSession()` / `requireSession("admin")`), porque una action se puede invocar desde cualquier página.
 - No hay registro ni gestión de usuarios.
 - Simplificación de hackatón: todos los que entran con `APP_USER` comparten la misma cuenta, así que ven el mismo historial y los mismos productos de usuario.
 
@@ -55,7 +57,7 @@ Sistema con IA que diagnostica enfermedades, plagas y carencias en cultivos de A
 
 ### 3.2 Validación (servidor)
 - Zod sobre todo el input; límite de 5 fotos, tamaño máximo por foto y solo tipos MIME de imagen.
-- Límite diario `MAX_DIAGNOSES_PER_DAY`, **global** (suma todos los usuarios): al superarlo, la API responde 429 con un mensaje claro.
+- Límite diario `MAX_DIAGNOSES_PER_DAY`, **global** (suma todos los usuarios): al superarlo, la Server Action devuelve un error con un mensaje claro y no llama a Claude.
 - Las fotos se guardan en **MongoDB GridFS**.
 
 ### 3.3 Análisis con IA
@@ -74,7 +76,7 @@ Claude responde con **structured output** (schema Zod) en uno de tres estados:
 | `needs_info` | La confianza es baja. Devuelve hasta 3 `questions` (con opciones sugeridas) y/o `photo_requests` (ej. "foto del envés de la hoja"). |
 | `final` | Diagnóstico terminado (§3.5). |
 
-- **Progreso:** la API transmite pasos por streaming (NDJSON): *Subiendo fotos → Validando imagen → Comparando con el catálogo → Buscando casos cercanos → Generando diagnóstico*. Al final llega el resultado estructurado completo.
+- **Progreso:** la Server Action devuelve un async generator que emite los pasos a medida que pasan: *Subiendo fotos → Validando imagen → Comparando con el catálogo → Buscando casos cercanos → Generando diagnóstico*. Al final llega el resultado estructurado completo (`{type: "result"}`) o un error (`{type: "error"}`).
 
 ### 3.4 Preguntas y pedido de fotos
 - El usuario puede responder todas, algunas o ninguna, y sumar las fotos pedidas o saltear ese paso.
@@ -142,7 +144,7 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
 - El usuario configura el **radio** (km) y la **ventana** (días) con sliders. Los valores por defecto están en `.env` (`NEARBY_DEFAULT_RADIUS_KM`, `NEARBY_DEFAULT_DAYS`).
 - Se consultan con `$geoNear` los diagnósticos `final` dentro del radio y la ventana, agrupados por diagnóstico principal.
 - **Lo único que se muestra es el resumen agregado:** *"3 casos de roya asiática a menos de 50 km en los últimos 30 días"*.
-- **Ninguna API devuelve coordenadas al cliente**, ni siquiera las del propio usuario en el historial. No hay mapa.
+- **Nada que llegue al cliente lleva coordenadas** (ni lo que devuelve una Server Action ni las props de un Client Component), ni siquiera las del propio usuario en el historial. No hay mapa.
 - El resumen también se pasa a Claude como contexto, con la consigna de usarlo como indicio y no como prueba.
 
 ---
@@ -164,7 +166,7 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
 ## 8. PWA y modo offline
 
 - Manifest + service worker (Serwist) para que la app sea instalable.
-- **Cola offline:** sin señal, el diagnóstico (fotos ya comprimidas + formulario + ubicación) se guarda en IndexedDB con estado "pendiente". Al recuperar la conexión se envía solo (evento `online` + Background Sync donde esté disponible) y se notifica el resultado.
+- **Cola offline:** sin señal, el diagnóstico (fotos ya comprimidas + formulario + ubicación) se guarda en IndexedDB con estado "pendiente". Al recuperar la conexión, la app la envía sola (evento `online`, con la app abierta) llamando a la misma Server Action, y avisa el resultado. No se usa Background Sync: el service worker no puede invocar Server Actions.
 - **Historial cacheado:** los últimos diagnósticos y sus miniaturas se pueden ver sin conexión.
 - El panel de administración requiere conexión.
 
@@ -208,22 +210,35 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
 // índices: diagnoses.location (2dsphere), diagnoses.createdAt, diagnoses.crop
 ```
 
-Los schemas Zod viven en un único lugar (`src/lib/schemas/`) y sirven para validar la API, los documentos de Mongo y el structured output de Claude.
+Los schemas Zod viven en un único lugar (`src/models/`, junto a las colecciones tipadas) y sirven para validar la entrada de las Server Actions, los documentos de Mongo y el structured output de Claude.
 
 ---
 
-## 10. API
+## 10. Acceso a datos (sin API REST)
 
-| Método | Ruta | Descripción |
+La app no expone una API: **las lecturas las hacen Server Components** que consultan Mongo directo, y **las escrituras son Server Actions** en un `actions.ts` dentro de la ruta que las usa (si las usan varias rutas, en el segmento padre común). Cada action: verifica sesión y rol → valida con Zod (`src/models`) → llama al controller de `src/controllers` → devuelve un objeto serializable (sin documentos de Mongo crudos ni coordenadas).
+
+**Lecturas (Server Components)**
+
+| Pantalla | Datos |
+|---|---|
+| Historial y detalle | Diagnósticos del rol, sin `location` |
+| Productos | Internos + del usuario |
+| `/admin/*` | Catálogo, productos, feedback pendiente y estadísticas |
+
+**Escrituras (Server Actions)**
+
+| Dónde vive (`src/app/…/actions.ts`) | Action | Descripción |
 |---|---|---|
-| POST | `/api/auth/login` · `/api/auth/logout` | Sesión |
-| POST | `/api/diagnoses` | Crea un diagnóstico (multipart); responde con stream NDJSON de progreso + resultado |
-| POST | `/api/diagnoses/:id/answers` | Respuestas y fotos de una ronda de preguntas (stream) |
-| GET | `/api/diagnoses` · `/api/diagnoses/:id` | Historial y detalle (sin coordenadas) |
-| POST | `/api/diagnoses/:id/feedback` | 👍 / 👎 + corrección |
-| GET | `/api/photos/:id` | Foto desde GridFS |
-| GET/POST | `/api/products` | Productos del usuario; el POST dispara la verificación |
-| * | `/api/admin/catalog` · `/api/admin/products` · `/api/admin/feedback` · `/api/admin/stats` | Panel de administración |
+| `login/` | `login` | Inicia sesión (redirige; funciona sin JS) |
+| `(app)/` | `logout` | Cierra sesión; la usa el layout de todas las vistas |
+| Ruta de nuevo diagnóstico | `createDiagnosis(formData)` | Crea el diagnóstico; devuelve un async generator con los pasos y el resultado (§3.3) |
+| Ruta del diagnóstico | `answerRound(id, formData)` | Respuestas y fotos de una ronda (mismo streaming) |
+| | `sendFeedback(id, input)` | 👍 / 👎 + corrección |
+| Ruta de productos | `createProduct(input)` | Producto del usuario; dispara la verificación |
+| Cada sección de `admin/` | `saveCatalogEntry` · `deleteCatalogEntry` · `saveProduct` · `promoteProduct` · `reverifyProduct` · `reviewFeedback` | Panel de administración (rol `admin`) |
+
+**Única excepción:** `GET /api/photos/:id` sirve las fotos de GridFS. Un `<img>` necesita una URL, y el service worker la cachea para ver el historial sin conexión (§8).
 
 ---
 

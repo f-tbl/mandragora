@@ -10,7 +10,7 @@ Las entradas en `data/catalog/<cultivo>/<slug>.json` son **semilla**. El agróno
 ## Pasos
 1. **Evitar duplicados.** Buscá si ya existe: `grep -ril "<nombre o agente>" data/catalog`. Si el problema afecta varios cultivos, es **una sola entrada** con `crops: [...]`. Guardala en la carpeta del cultivo principal.
 2. **Investigar en fuentes confiables**, en este orden: INTA (`inta.gob.ar`), SENASA (`argentina.gob.ar/senasa`), universidades nacionales (UNR, UBA-FAUBA, UNLP), Bolsa de Cereales / BCR. Cada dato de síntomas o condiciones tiene que estar respaldado por al menos una fuente en `sources`.
-3. **Escribir el JSON** con el schema `CatalogEntrySchema` de `src/lib/schemas/catalog.ts`. Si el schema y este ejemplo no coinciden, manda el schema.
+3. **Escribir el JSON** con el schema `CatalogEntrySchema` de `src/models/catalog.ts`. Si el schema y este ejemplo no coinciden, manda el schema.
    ```json
    {
      "slug": "roya-asiatica-soja",

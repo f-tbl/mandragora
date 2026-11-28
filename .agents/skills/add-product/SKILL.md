@@ -13,7 +13,7 @@ Una dosis equivocada es la falla más grave posible en esta app. **Ningún dato 
    - Número de registro SENASA y si está vigente.
    - Principios activos y concentración.
    - Para cada uso: cultivo, plaga o enfermedad, dosis, unidad y momento o restricciones.
-3. **Escribir** `data/products/<slug>.json` con `ProductSchema` (`src/lib/schemas/product.ts`):
+3. **Escribir** `data/products/<slug>.json` con `ProductSchema` (`src/models/product.ts`):
    ```json
    {
      "slug": "ejemplo-azoxistrobina-ciproconazole",
