@@ -1,0 +1,45 @@
+{
+  "slug": "nematodos-lanceta-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Nematodos lanceta de la soja",
+  "scientificName": "Hoplolaimus spp. (H. columbus, H. galeatus, H. magnistylus, H. stephanus)",
+  "causalAgent": "nematodo",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["castaño", "amarillo"],
+  "symptomTypes": ["necrosis", "amarillamiento"],
+  "description": "Nematodos grandes para el grupo (1 a 1,5 mm), con estilete robusto. Se alimentan desde afuera, con la cabeza enterrada o dentro de la raíz, según la especie, y al moverse dejan lesiones necróticas grandes y desprendimiento de la corteza de la raíz. En el lote se ven menor implantación y plantas achaparradas y cloróticas, localizadas en las zonas con poblaciones altas. No forman agallas ni masas de huevos visibles. Los síntomas no permiten distinguirlos de otros nematodos: hace falta laboratorio.",
+  "conditions": "En Argentina el género se encontró en el sudeste bonaerense, asociado sobre todo a pasturas y no a lotes de soja, y hay un registro de H. galeatus. Los síntomas se agravan con sequía y baja fertilidad.",
+  "phenology": "",
+  "spread": "ninguna",
+  "lookAlikes": ["nematodos-lesionadores-soja", "nematodos-espiralados-soja"],
+  "management": {
+    "practices": [
+      "Confirmar con análisis nematológico de suelo y raíces en laboratorio: el género no se reconoce a simple vista",
+      "Tomar muestras compuestas de suelo cerca de las raíces, en zigzag y a unos 25 cm de profundidad, separando plantas de manchones afectados y de zonas sanas",
+      "Descartar antes compactación, carencias, sequía y enfermedades de raíz, que dan el mismo aspecto aéreo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ecología Austral 34 (2024). Caracterización de la comunidad de nematodos de suelo en cuatro sistemas productivos del sudeste bonaerense (INTA Balcarce)",
+      "url": "https://ojs.ecologiaaustral.com.ar/index.php/Ecologia_Austral/article/view/2237"
+    },
+    {
+      "title": "USDA ARS Nematode Collection. Espécimen 44106, Hoplolaimus galeatus, Argentina (2013)",
+      "url": "https://apps.ars.usda.gov/index.php/specimen/44106"
+    },
+    {
+      "title": "Crop Protection Network. Other nematodes of soybean (sting, lesion, reniform and lance)",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/other-nematodes-of-soybean-sting-lesion-reniform-and-lance"
+    },
+    {
+      "title": "Wikipedia. Hoplolaimus (nematodos lanceta)",
+      "url": "https://en.wikipedia.org/wiki/Hoplolaimus"
+    },
+    {
+      "title": "Wikipedia. Hoplolaimus galeatus",
+      "url": "https://en.wikipedia.org/wiki/Hoplolaimus_galeatus"
+    }
+  ]
+}

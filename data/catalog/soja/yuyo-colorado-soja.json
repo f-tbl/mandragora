@@ -1,0 +1,48 @@
+{
+  "slug": "yuyo-colorado-soja",
+  "crops": ["soja"],
+  "type": "maleza",
+  "name": "Yuyo colorado",
+  "scientificName": "Amaranthus hybridus (sin. A. quitensis) y Amaranthus palmeri",
+  "causalAgent": "maleza",
+  "organs": ["planta-entera"],
+  "colors": ["marron-rojizo", "purpura"],
+  "symptomTypes": [],
+  "description": "Latifoliada anual de verano, erguida, de hasta 2 m (A. hybridus) o 2,5 a 3 m (A. palmeri), con tallos ramificados, a menudo rojizos o con rayas longitudinales verde amarillentas y marrón rojizas. Hojas alternas, pecioladas, ovadas a romboidales. Las plántulas de A. hybridus tienen nervaduras profundas y hojas onduladas y rugosas; las de A. palmeri, hojas lisas con nervaduras poco marcadas, un pequeño mucrón (espina) en la punta y a veces envés rojizo o una mancha blanca en forma de V. En A. palmeri el pecíolo es igual o más largo que la lámina y las hojas se agrupan en la parte superior formando una roseta vista desde arriba; además es dioica, con inflorescencias femeninas terminales largas (hasta 50 cm) y espinosas al tacto. A. hybridus es monoica, con espigas o panículas rojizas o verdosas, densas, erectas o péndulas, y hojas y tallos glabros o pilosos. En el lote forma manchones que sobrepasan y sombrean a la soja; las semillas, lenticulares, castaño rojizas y brillantes, de 1 a 1,3 mm, pueden aparecer mezcladas con el grano cosechado.",
+  "conditions": "Especie C4 de crecimiento muy rápido (2 a 4 cm por día en A. palmeri), tolerante a sequía y altas temperaturas; emergencia prolongada y escalonada desde la primavera, en cohortes sucesivas. Una planta de A. palmeri puede producir hasta 600.000 semillas. En Argentina hay biotipos de A. hybridus resistentes a glifosato, inhibidores de ALS, hormonales (2,4-D, dicamba) y PPO, y de A. palmeri resistentes a glifosato y ALS (REM-Aapresid, SENASA).",
+  "phenology": "Emerge en barbecho y durante todo el ciclo de la soja; compite desde los estadios vegetativos y semilla durante el llenado de granos.",
+  "spread": "corta",
+  "lookAlikes": [],
+  "management": {
+    "practices": [
+      "Monitorear el lote desde el barbecho y actuar sobre plantas de menos de 10 cm, porque crecen muy rápido y la ventana de control es corta",
+      "Identificar la especie (pecíolo vs. lámina, inflorescencia espinosa) para anticipar resistencias",
+      "Usar cultivos de cobertura (por ejemplo, centeno) y acortar la distancia entre surcos para que el cultivo cierre antes",
+      "Rotar cultivos y modos de acción de herbicidas, combinando residuales con aplicaciones posemergentes",
+      "Evitar cosechar los manchones y limpiar cosechadoras, camiones y maquinaria al salir del lote",
+      "Controlar banquinas, caminos y alambrados y no usar semilla contaminada"
+    ]
+  },
+  "sources": [
+    {
+      "title": "SENASA – Ficha Amaranthus hybridus (syn. quitensis)",
+      "url": "https://argentina.gob.ar/sites/default/files/amaranthus_hybridus.pdf"
+    },
+    {
+      "title": "Tuesca, Papa y Morichetti (2016). Manejo de malezas problema: Amaranthus palmeri. REM-Aapresid",
+      "url": "https://aapresid.org.ar/rem-malezas/mapa-malezas/archivos/emergencias/documentos/tuesca-papa-y-morichetti-manejo-de-malezas-problema-amaranthus-palmeri-s-watson.pdf"
+    },
+    {
+      "title": "Montoya, Garay y Cervellini (2015). Amarantáceas en la Región Semiárida Central Argentina. INTA Anguil",
+      "url": "https://www.aapresid.org.ar/rem-malezas/mapa-malezas/archivos/emergencias/documentos/montoya-garay-y-cervellini-amaranthaceas-en-la-region-semiarida-central-argentina.pdf"
+    },
+    {
+      "title": "SENASA – Casos confirmados de malezas resistentes en Argentina",
+      "url": "https://www.argentina.gob.ar/casos-confirmados-de-malezas-resistentes-en-argentina"
+    },
+    {
+      "title": "REM-Aapresid – Guía visual de malezas",
+      "url": "https://www.aapresid.org.ar/rem-malezas/mapa-malezas/guia-visual"
+    }
+  ]
+}

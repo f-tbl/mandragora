@@ -1,0 +1,40 @@
+{
+  "slug": "moteado-mani-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Moteado del maní en soja",
+  "scientificName": "Peanut mottle virus (PeMoV, también abreviado PMV), género Potyvirus",
+  "causalAgent": "virus",
+  "organs": ["hoja-haz"],
+  "colors": ["verde-palido", "amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "manchas", "deformacion", "necrosis"],
+  "description": "En soja produce un moteado clorótico sistémico o un mosaico suave en los folíolos; según la variedad y la cepa del virus puede haber además enrulado y deformación de las hojas, de leve a severo. En algunas variedades aparecen lesiones locales cloróticas o necróticas. Los síntomas son poco específicos y se parecen a los del mosaico de la soja (SMV) y a los de otros potyvirus, por lo que no se puede identificar a simple vista: se confirma con serología (ELISA) en laboratorio. En Argentina el virus es muy frecuente en el maní de Córdoba, donde también aparece en plantas sin síntomas.",
+  "conditions": "Lo transmiten varias especies de pulgones; no se transmite por semilla de soja, pero sí en baja proporción por semilla de maní. El maní infectado es la principal fuente del virus.",
+  "phenology": "",
+  "spread": "media",
+  "lookAlikes": [
+    "mosaico-soja",
+    "mosaico-amarillo-poroto-soja",
+    "fitotoxicidad-2-4-d-soja"
+  ],
+  "management": {
+    "practices": [
+      "Tener en cuenta la cercanía de lotes de maní, que son la principal fuente del virus",
+      "Ante moteados o mosaicos en hojas, enviar muestras a un laboratorio para identificar el virus por serología"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Laguna, Arneodo, Rodríguez Pardina y Fiorona (2006). Cowpea mild mottle virus infecting soybean crops in northwestern Argentina. Fitopatologia Brasileira 31(3) (lista PMV entre los virus detectados en soja en Argentina)",
+      "url": "https://www.scielo.br/j/fb/a/9YyGcCS4SCYm9kMGjbM6vNQ/?lang=en"
+    },
+    {
+      "title": "de Breuil, Nievas, Giolitti, Giorda y Lenardon (2008). Occurrence, prevalence, and distribution of viruses infecting peanut in Argentina. Plant Disease 92: 1237-1240 (IFFIVE-INTA)",
+      "url": "https://apsnet.org/publications/plantdisease/2008/August/Pages/92_8_1237.aspx"
+    },
+    {
+      "title": "DPVweb – Descriptions of Plant Viruses N.º 141: Peanut mottle virus",
+      "url": "https://www.dpvweb.net/dpv/showdpv/?dpvno=141"
+    }
+  ]
+}

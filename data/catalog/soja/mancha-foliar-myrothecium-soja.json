@@ -1,0 +1,40 @@
+{
+  "slug": "mancha-foliar-myrothecium-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Mancha foliar por Myrothecium",
+  "scientificName": "Myrothecium roridum",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz", "hoja-enves", "fruto"],
+  "colors": ["castaño", "gris", "negro", "blanco"],
+  "symptomTypes": ["manchas", "necrosis"],
+  "description": "La lesión empieza como una mancha circular verde clara y evoluciona a manchas redondeadas de 3 a 5 mm que luego se vuelven irregulares y extensas, de hasta unos 2,5 cm. En el haz tienen centro castaño claro a pardo grisáceo y margen castaño oscuro; en el envés el color es castaño oscuro uniforme. Las lesiones avanzan a los lados de las nervaduras y al unirse forman áreas atizonadas en el folíolo. El signo típico, sobre todo con alta humedad, son esporodoquios negros y brillantes, en forma de cojinete, rodeados por un borde de micelio blanco, como pequeños copos de algodón con una masa negra o verde oliva oscura de esporas en el centro. Puede afectar toda la parte aérea, aunque es más común en hojas. Se confunde con la mancha por Phyllosticta, la mancha ojo de rana y la mancha anillada; los cojinetes negros con borde blanco la distinguen.",
+  "conditions": "Alta humedad; las esporas se dispersan con la lluvia y el viento. Los tejidos jóvenes son más susceptibles. Suele empezar en manchones.",
+  "phenology": "",
+  "spread": "corta",
+  "lookAlikes": [
+    "mancha-anillada-soja",
+    "mancha-ojo-de-rana-soja",
+    "mancha-foliar-ascochyta-soja"
+  ],
+  "management": {
+    "practices": [
+      "Buscar con lupa los esporodoquios negros con borde de micelio blanco para separarla de otras manchas foliares",
+      "Por los bajos niveles de ocurrencia no se recomiendan medidas de control específicas"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Cabrera et al. (2008). Detección de Myrothecium roridum en manchas foliares de soja en cultivos de Corrientes, Argentina. Summa Phytopathologica 34(2)",
+      "url": "https://www.scielo.br/j/sp/a/Jfm8f9QwN84CrZrhnmfpgGM/?lang=es"
+    },
+    {
+      "title": "SENASA – SINAVIMO. Myrothecium roridum",
+      "url": "https://www.sinavimo.gob.ar/plaga/myrothecium-roridum"
+    },
+    {
+      "title": "Embrapa Soja (2024). Documentos 466 – Soybean Disease Identification Guide (Myrothecium leaf spot)",
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1168245/1/Doc-466-ingles.pdf"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "inhibidores-carotenoides-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Fitotoxicidad por clomazone en soja",
+  "scientificName": "Clomazone (inhibidor de la DXP sintasa, grupo 13 HRAC/WSSA)",
+  "causalAgent": "herbicida inhibidor de la síntesis de carotenoides (clomazone)",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["blanco", "amarillo"],
+  "symptomTypes": ["amarillamiento", "manchas"],
+  "description": "Impide formar los carotenoides, así que el tejido sale blanco. En la emergencia aparecen cotiledones y hojas jóvenes blanqueados, con bordes o sectores blancos, o plántulas totalmente albinas; también puede haber mala emergencia, enanismo y muerte del punto de crecimiento. El daño se ve sobre todo en los bordes de las hojas jóvenes y temprano en el ciclo. Es casi indistinguible del daño por inhibidores de HPPD (mesotrione, isoxaflutole). Si el daño es leve, las plantas recuperan el color verde con el tiempo.",
+  "conditions": "Aplicación sobre suelos fríos, húmedos o arenosos, deriva y carryover. En el lote puede aparecer en forma uniforme, al azar, en lomas o en bordes.",
+  "phenology": "Emergencia y primeros estados vegetativos (VE-V3).",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "inhibidores-hppd-soja",
+    "deficiencia-hierro-soja",
+    "deriva-soja",
+    "residualidad-herbicidas-soja"
+  ],
+  "management": {
+    "practices": [
+      "Revisar si se aplicó clomazone en el lote o en lotes vecinos antes de la siembra",
+      "Observar si los síntomas siguen el viento desde un lote vecino o zonas de suelo arenoso",
+      "Esperar unas semanas antes de evaluar resiembra: el daño leve suele revertir"
+    ]
+  },
+  "sources": [
+    {
+      "title": "SDSU Extension (Clay) – iGrow Soybean, capítulo 32: Soybean Herbicide Injury",
+      "url": "https://extension.sdstate.edu/sites/default/files/2020-03/S-0004-32-Soybean.pdf"
+    },
+    {
+      "title": "NC State Soybean Diagnostic Key – Clomazone Injury",
+      "url": "https://diagnosis.ces.ncsu.edu/soybean/disorder/detail/clomazone-injury"
+    },
+    {
+      "title": "University of Illinois (farmdoc) – Soybean Injury from Soil-Applied Herbicides",
+      "url": "https://farmdoc.illinois.edu/field-crop-production/weeds/soybean-injury-from-soil-applied-herbicides.html"
+    }
+  ]
+}

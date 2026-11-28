@@ -1,0 +1,50 @@
+{
+  "slug": "deficiencia-nitrogeno-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de nitrógeno en soja",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "planta-entera", "raiz"],
+  "colors": ["verde-palido", "amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis"],
+  "description": "Plantas chicas, de crecimiento lento y achaparradas, con un color verde pálido a amarillo verdoso bastante uniforme en toda la lámina. Como el nitrógeno es móvil, el síntoma aparece primero y con más intensidad en las hojas inferiores (más viejas); esas hojas pueden ponerse amarillas y después castañas. En algunos casos la clorosis avanza entre las nervaduras y aparecen manchas necróticas en el margen. Al arrancar plantas suele verse mala nodulación: pocos nódulos o nódulos sin color rosado por dentro. En el lote es típico ver manchones pálidos junto a plantas verdes bien noduladas. Se distingue de la deficiencia de azufre porque esta amarillea primero las hojas nuevas, y de la de potasio porque esa empieza por el borde de la hoja.",
+  "conditions": "Mala nodulación por suelos fríos y húmedos, anegamiento, sequía (sobre todo desde mitad de ciclo en suelos arenosos con poca materia orgánica), pH bajo y lotes sin historia reciente de soja o sin inoculación.",
+  "phenology": "Puede verse desde etapas vegetativas tempranas; la demanda de nitrógeno es máxima desde floración hasta llenado de vainas.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "falta-nodulacion-o-nodulos-inefectivos-soja",
+    "deficiencia-molibdeno-soja",
+    "carencia-azufre-soja",
+    "nematodo-quiste-soja"
+  ],
+  "management": {
+    "practices": [
+      "Arrancar plantas con pala y revisar nódulos: número, ubicación y color interno (rosado o rojo si fijan nitrógeno)",
+      "Confirmar el diagnóstico visual con análisis de suelo y de tejido foliar, comparando plantas con y sin síntomas",
+      "Medir el pH del suelo: el pH bajo afecta la nodulación",
+      "En lotes sin soja en los últimos años, inocular la semilla en la próxima siembra"
+    ]
+  },
+  "sources": [
+    {
+      "title": "NC State Extension (2025). Mid-Season Soybean Nitrogen (N) Deficiency",
+      "url": "https://content.ces.ncsu.edu/mid-season-soybean-nitrogen-deficiency"
+    },
+    {
+      "title": "University of Nebraska-Lincoln, CropWatch. Soybean Management Guide: Soils - Nutrient Deficiencies",
+      "url": "https://cropwatch.unl.edu/soybean-management/soils-nutrient-deficiencies/"
+    },
+    {
+      "title": "Ruiz Diaz, D. K-State Agronomy eUpdate 1110 (2026). Identifying Nutrient Deficiency Symptoms in Soybeans",
+      "url": "https://www.agronomy.k-state.edu/eupdates/2026/issue-1110-july-2/nutrient-deficiencies-soybeans-2026.html"
+    },
+    {
+      "title": "Yara. Nitrogen deficiency - Soya bean",
+      "url": "https://www.yara.co.uk/crop-nutrition/soybean/nutrient-deficiencies-soybean/nitrogen-deficiency-soybean/"
+    },
+    {
+      "title": "Slaton, Roberts y Ross (2013). Arkansas Soybean Production Handbook, cap. 5: Fertilization and liming practices",
+      "url": "https://www.uaex.uada.edu/publications/pdf/mp197/chapter5.pdf"
+    }
+  ]
+}

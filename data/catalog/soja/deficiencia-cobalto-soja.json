@@ -1,0 +1,36 @@
+{
+  "slug": "deficiencia-cobalto-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de cobalto en soja (falla de fijación de nitrógeno)",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "planta-entera", "raiz"],
+  "colors": ["verde-palido", "amarillo"],
+  "symptomTypes": ["amarillamiento"],
+  "description": "El cobalto no es esencial para la planta en sí sino para la nodulación y la fijación de nitrógeno, así que su falta se ve como una deficiencia de nitrógeno: plantas pálidas, verde claro a amarillo, con síntomas primero en las hojas inferiores, y nodulación pobre. No tiene un síntoma propio que permita distinguirla a simple vista de la deficiencia de nitrógeno, de la de molibdeno o de una mala inoculación. En la región pampeana, cobalto y molibdeno en soja están entre las combinaciones de nutriente y cultivo con respuestas más consistentes, con trabajos de INTA Rafaela sobre su efecto en la nodulación.",
+  "conditions": "",
+  "phenology": "Etapas vegetativas, cuando la planta depende de la nodulación.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "deficiencia-molibdeno-soja",
+    "deficiencia-nitrogeno-soja",
+    "falta-nodulacion-o-nodulos-inefectivos-soja"
+  ],
+  "management": {
+    "practices": [
+      "Revisar nódulos: número, ubicación y color interno",
+      "Confirmar el diagnóstico visual con análisis de suelo y de tejido foliar, comparando plantas con y sin síntomas",
+      "Descartar primero una falla de inoculación, el pH ácido y la falta de molibdeno"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ferraris (INTA Pergamino) vía Engormix (2017). Micronutrientes en la región pampeana argentina",
+      "url": "https://www.engormix.com/agricultura/articulos/micronutrientes-region-pampeana-argentina-t41069.htm"
+    },
+    {
+      "title": "NC State Extension (2025). Mid-Season Soybean Nitrogen (N) Deficiency",
+      "url": "https://content.ces.ncsu.edu/mid-season-soybean-nitrogen-deficiency"
+    }
+  ]
+}

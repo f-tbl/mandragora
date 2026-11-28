@@ -1,0 +1,52 @@
+{
+  "slug": "contaminacion-tanque-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Daño por contaminación del pulverizador en soja",
+  "scientificName": "Restos de herbicidas de una aplicación anterior en tanque, cañerías, filtros o botalón",
+  "causalAgent": "contaminación del equipo pulverizador",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "castaño", "marron-rojizo"],
+  "symptomTypes": ["deformacion", "amarillamiento", "necrosis"],
+  "description": "El patrón en el lote muestra que fue el equipo: el daño cubre todo lo que se pulverizó, suele ser más fuerte donde se superpusieron pasadas, y quedan sanas las esquinas o zonas que la máquina no cubrió. Se ven franjas rectas de plantas achaparradas del ancho exacto del botalón siguiendo el recorrido. Si el resto estaba en el botalón, el daño es máximo en la entrada al lote, en todo el ancho, y se va angostando y atenuando a medida que el equipo avanza y se lava el contaminante, formando una V, W o M. El síntoma en cada planta es el del producto contaminante: deformación de hojas nuevas si eran auxínicos, enanismo y nervaduras rojizas si eran ALS (que se usan en dosis muy bajas, por eso pocos restos alcanzan), o amarillamiento del brote si era glifosato sobre soja no tolerante. Se diferencia de la deriva porque no hay gradiente desde un borde vecino.",
+  "conditions": "Lavado interno insuficiente del equipo entre productos; los restos quedan donde no se ven (filtros, picos, cañerías, botalón). Muy frecuente cuando se pasa de herbicidas hormonales o ALS a soja.",
+  "phenology": "Cualquier estado con plantas emergidas.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "deriva-soja",
+    "superposicion-pasadas-soja",
+    "fitotoxicidad-2-4-d-soja",
+    "fitotoxicidad-als-soja",
+    "glifosato-soja"
+  ],
+  "management": {
+    "practices": [
+      "Buscar el inicio del daño en la entrada del equipo y medir si las franjas coinciden con el ancho del botalón",
+      "Registrar qué productos llevó el equipo en las aplicaciones anteriores",
+      "Hacer un lavado interno profundo (tanque, cañerías, filtros y picos) al cambiar de producto o de cultivo",
+      "Tomar fotos del patrón en el lote y muestras de plantas apenas aparecen los síntomas"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Purdue PPDL – Diagnosing Herbicide Injury on Field Crops (Picture of the Week 2021)",
+      "url": "https://ag.purdue.edu/department/btny/ppdl/potw-dept-folder/2021/herbicide-injury.html"
+    },
+    {
+      "title": "Iowa State University Extension – Identifying Common Herbicide Symptoms in Soybean",
+      "url": "https://crops.extension.iastate.edu/post/identifying-common-herbicide-symptoms-soybean"
+    },
+    {
+      "title": "SDSU Extension (Clay) – iGrow Soybean, capítulo 32: Soybean Herbicide Injury",
+      "url": "https://extension.sdstate.edu/sites/default/files/2020-03/S-0004-32-Soybean.pdf"
+    },
+    {
+      "title": "MGAP Uruguay – Capacitación de operarios: tecnología de aplicación práctica (higiene del equipo e inversión térmica)",
+      "url": "https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/sites/ministerio-ganaderia-agricultura-pesca/files/documentos/publicaciones/Capacitaci%C3%B3n%20Operarios%20III_compressed_compressed-1.pdf"
+    },
+    {
+      "title": "Bichos de Campo – Recomendaciones de la REM de Aapresid ante derivas de herbicidas hormonales (2026)",
+      "url": "https://bichosdecampo.com/aapresid-tomo-cartas-en-el-asunto-de-las-derivas-de-herbicidas-hormonales-y-recomendo-acciones-para-evitar-problemas-con-los-vecinos/"
+    }
+  ]
+}

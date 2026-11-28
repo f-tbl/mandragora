@@ -1,0 +1,38 @@
+{
+  "slug": "nematodo-daga-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Nematodo daga de la soja",
+  "scientificName": "Xiphinema americanum (sensu lato), Xiphinema spp.",
+  "causalAgent": "nematodo",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["amarillo", "marron-rojizo", "negro"],
+  "symptomTypes": ["amarillamiento", "marchitez", "necrosis"],
+  "description": "Ectoparásito migratorio grande (1,3 a 3 mm) con un estilete largo con el que se alimenta en las puntas de las raíces sin entrar en ellas. Los síntomas son los comunes a los nematodos ectoparásitos: plantas con poco crecimiento o achaparradas, follaje amarillento o marchito y sistema de raíces reducido, con necrosis, pocas raicillas y, a veces, mechones de raicillas cortas; en los puntos de alimentación pueden quedar lesiones marrón rojizas que se vuelven negras. Algunas especies transmiten nepovirus, como el de la mancha anular del tabaco, que también afecta a la soja. No se distingue de otros nematodos por síntomas: se confirma en laboratorio.",
+  "conditions": "El género tiene numerosos registros en Argentina, sobre todo en Córdoba, y también en Buenos Aires, Santa Fe y Catamarca; X. americanum, X. index y X. krugi son las especies más frecuentes de la región. Prefiere suelos con pH de 6 o más y no mantiene poblaciones altas en suelos labrados con frecuencia.",
+  "phenology": "",
+  "spread": "ninguna",
+  "lookAlikes": ["nematodos-espiralados-soja", "nematodo-raiz-atrofiada-soja"],
+  "management": {
+    "practices": [
+      "Confirmar con análisis nematológico de suelo y raíces en laboratorio: el género no se reconoce a simple vista",
+      "Tomar muestras compuestas de suelo cerca de las raíces, en zigzag y a unos 25 cm de profundidad, separando plantas de manchones afectados y de zonas sanas",
+      "Descartar antes compactación, carencias, sequía y enfermedades de raíz, que dan el mismo aspecto aéreo",
+      "Si además hay síntomas de virus (mosaicos o anillos en hojas), mencionarlo al laboratorio: algunas especies transmiten nepovirus"
+    ]
+  },
+  "sources": [
+    {
+      "title": "GBIF. Registros de Xiphinema en Argentina (Córdoba, Buenos Aires, Santa Fe, Catamarca)",
+      "url": "https://www.gbif.org/occurrence/search?taxon_key=2282732&country=AR"
+    },
+    {
+      "title": "Magunacelaya y Doucet (UNC). El género Xiphinema en el Neotrópico. Resúmenes XXXIX ONTA, Nematropica 37(2), 2007",
+      "url": "https://journals.flvc.org/nematropica/en/article/download/64424/62092"
+    },
+    {
+      "title": "Wikipedia. Xiphinema americanum",
+      "url": "https://en.wikipedia.org/wiki/Xiphinema_americanum"
+    }
+  ]
+}

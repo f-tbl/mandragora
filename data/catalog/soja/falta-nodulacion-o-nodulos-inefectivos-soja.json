@@ -1,0 +1,45 @@
+{
+  "slug": "falta-nodulacion-o-nodulos-inefectivos-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Falta de nodulación o nódulos inefectivos en soja",
+  "causalAgent": "nutricional (falla de la fijación biológica de nitrógeno)",
+  "organs": ["raiz", "planta-entera", "hoja-haz"],
+  "colors": ["verde-palido", "amarillo"],
+  "symptomTypes": ["amarillamiento"],
+  "description": "En la parte aérea se ve como una deficiencia de nitrógeno: plantas achaparradas, verde claro a amarillas, empezando por las hojas inferiores, a menudo en manchones entre plantas verdes bien noduladas. El diagnóstico está en la raíz: hay que desenterrar la planta con pala, porque al arrancarla se cortan las raíces. Una planta bien nodulada tiene unos 5 a 7 nódulos en la raíz principal dos semanas después de la emergencia; los nódulos en la raíz principal suelen venir de la inoculación y los de las raíces laterales, de bacterias del suelo. Al cortar el nódulo, el interior rosado o rojo indica que fija nitrógeno; blanco indica que todavía es inmaduro, y castaño, verde o gris y blando indica que no fija.",
+  "conditions": "Lotes sin soja en los últimos años o recién desmontados (en Chaco y Corrientes la nodulación es deficiente en esas situaciones), inoculante vencido o mal conservado, pH del suelo bajo, anegamiento de 7 días o más y compactación.",
+  "phenology": "Se evalúa desde V2, unas 5 a 6 semanas después de la siembra; el número y tamaño de nódulos debe aumentar hasta R5.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "deficiencia-nitrogeno-soja",
+    "deficiencia-molibdeno-soja",
+    "deficiencia-cobalto-soja"
+  ],
+  "management": {
+    "practices": [
+      "Desenterrar plantas con pala, lavar las raíces en un balde y contar nódulos y su color interno",
+      "Si los nódulos son blancos, volver a evaluar en una semana",
+      "Inocular la semilla en lotes sin historia reciente de soja, respetando vencimiento y conservación del inoculante",
+      "Corregir el pH ácido y la compactación en los lotes con antecedentes"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Penn State Extension. Evaluating Nodulation in Soybeans",
+      "url": "https://extension.psu.edu/evaluating-nodulation-in-soybeans"
+    },
+    {
+      "title": "Sotelo, Leconte e Iglesias (FCA-UNNE). Agrotecnia 20 (2010). Efecto de la inoculación al cultivo antecesor sobre la nodulación de la soja en suelos de desmonte",
+      "url": "https://revistas.unne.edu.ar/index.php/agr/article/view/354/308"
+    },
+    {
+      "title": "Slaton, Roberts y Ross (2013). Arkansas Soybean Production Handbook, cap. 5: Fertilization and liming practices",
+      "url": "https://www.uaex.uada.edu/publications/pdf/mp197/chapter5.pdf"
+    },
+    {
+      "title": "NC State Extension (2025). Mid-Season Soybean Nitrogen (N) Deficiency",
+      "url": "https://content.ces.ncsu.edu/mid-season-soybean-nitrogen-deficiency"
+    }
+  ]
+}

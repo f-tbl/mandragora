@@ -1,0 +1,50 @@
+{
+  "slug": "pie-gallina-soja",
+  "crops": ["soja"],
+  "type": "maleza",
+  "name": "Pie de gallina (pata de ganso, grama carraspera)",
+  "scientificName": "Eleusine indica",
+  "causalAgent": "maleza",
+  "organs": ["planta-entera"],
+  "colors": ["verde-palido", "blanco"],
+  "symptomTypes": [],
+  "description": "Gramínea anual de verano que forma matas bajas, verde claras, en roseta aplanada contra el suelo, de hasta unos 80 cm de diámetro, o matas erectas de 50 a 90 cm. Los tallos y las vainas son marcadamente aplanados y aquillados, algo carnosos en la base, y la vaina es blanquecina en la base, alrededor del cuello. Las láminas, a menudo plegadas, miden hasta 30 cm por 9 mm, casi glabras salvo pelos largos en la base y un mechón en la garganta; la lígula es una membrana corta, ciliada y dentada, frecuentemente partida al medio, sin aurículas. La inflorescencia es muy característica: de 2 a 10 espigas rígidas, de 3 a 15 cm, que salen digitadas del extremo del tallo como los dedos de una pata de ave, a veces con una o dos espigas más abajo; las espiguillas se apretujan en dos hileras sobre un raquis ancho. Se distingue de Chloris por la base blanca y aplanada y las espigas gruesas y rígidas (en Chloris virgata las espigas miden hasta 7 cm, salen todas juntas en verticilo y tienen aristas), y del capín por tener lígula.",
+  "conditions": "Emergencia prolongada en primavera y verano, con flujos tras las lluvias (por ejemplo, alrededor de 70 % de la emergencia en noviembre en San Luis); temperatura base de germinación cercana a 16 °C. Resiste el pisoteo. En Argentina hay biotipos resistentes a glifosato (Córdoba, 2012), a inhibidores de ACCasa (Tucumán, 2016) y biotipos con resistencia múltiple a glifosato y ACCasa (INTA Manfredi, SENASA, REM-Aapresid).",
+  "phenology": "Emerge desde la siembra de la soja y durante los estadios vegetativos, en flujos sucesivos.",
+  "spread": "corta",
+  "lookAlikes": ["capin-soja"],
+  "management": {
+    "practices": [
+      "Monitorear los nacimientos desde la siembra y controlar sobre plantas chicas, antes del macollaje",
+      "Diferenciar el género (Eleusine, Chloris, Echinochloa) antes de elegir la estrategia de control",
+      "Combinar herbicidas residuales con posemergentes y rotar modos de acción",
+      "Ante fallas de control, enviar muestras para confirmar resistencia"
+    ]
+  },
+  "sources": [
+    {
+      "title": "UC IPM – Goosegrass, Weeds Identification Gallery",
+      "url": "https://ipm.ucanr.edu/PMG/WEEDS/goosegrass.html"
+    },
+    {
+      "title": "Wikipedia – Eleusine indica (descripción morfológica)",
+      "url": "https://es.wikipedia.org/wiki/Eleusine_indica"
+    },
+    {
+      "title": "Alonso y Bornand. Dinámica de emergencia de malezas primavero-estivales en Villa Mercedes, San Luis (REM-Aapresid)",
+      "url": "https://www.aapresid.org.ar/rem-malezas/mapa-malezas/archivos/emergencias/documentos/alonso-y-bornand-dinamica-de-emergencia-de-malezas-primaveroestivales-en-villa-mercedes-san-luis-argentina.pdf"
+    },
+    {
+      "title": "Leguizamón et al. (2009). Modelling the emergence pattern of six summer annual weed grasses under no tillage in Argentina",
+      "url": "https://www.aapresid.org.ar/rem-malezas/mapa-malezas/archivos/emergencias/documentos/Leguizamon_Modelling-the-emergence-pattern-of-six-summer-annual-weed-grasses-under-no-tillage-systems-in-Argentina.pdf"
+    },
+    {
+      "title": "SENASA – Casos confirmados de malezas resistentes en Argentina",
+      "url": "https://www.argentina.gob.ar/casos-confirmados-de-malezas-resistentes-en-argentina"
+    },
+    {
+      "title": "REM-Aapresid – Guía visual de malezas",
+      "url": "https://www.aapresid.org.ar/rem-malezas/mapa-malezas/guia-visual"
+    }
+  ]
+}

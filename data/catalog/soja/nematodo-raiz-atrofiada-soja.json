@@ -1,0 +1,33 @@
+{
+  "slug": "nematodo-raiz-atrofiada-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Nematodos de la raíz atrofiada de la soja",
+  "scientificName": "Paratrichodorus minor, Paratrichodorus spp., Trichodorus spp.",
+  "causalAgent": "nematodo",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["amarillamiento", "marchitez", "deformacion"],
+  "description": "Ectoparásitos chicos (hasta unos 0,7 mm) que se alimentan en las puntas de las raíces y frenan su crecimiento: el sistema de raíces queda corto y achaparrado, con raicillas romas, de ahí el nombre. La planta absorbe menos agua y nutrientes, queda más chica, se marchita y muestra síntomas parecidos a una carencia; en el lote aparecen manchones de plantas debilitadas. Transmiten virus a algunos cultivos. No hay agallas ni quistes; el diagnóstico se confirma en laboratorio.",
+  "conditions": "En el sudeste bonaerense se encontraron Paratrichodorus (en papa) y Trichodorus (en soja) en bajas densidades; no se encontró cita de P. minor en Argentina. Son más abundantes en suelos de textura gruesa.",
+  "phenology": "",
+  "spread": "ninguna",
+  "lookAlikes": ["nematodo-daga-soja", "carencia-potasio-soja"],
+  "management": {
+    "practices": [
+      "Confirmar con análisis nematológico de suelo y raíces en laboratorio: el género no se reconoce a simple vista",
+      "Tomar muestras compuestas de suelo cerca de las raíces, en zigzag y a unos 25 cm de profundidad, separando plantas de manchones afectados y de zonas sanas",
+      "Descartar antes compactación, carencias, sequía y enfermedades de raíz, que dan el mismo aspecto aéreo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ecología Austral 34 (2024). Caracterización de la comunidad de nematodos de suelo en cuatro sistemas productivos del sudeste bonaerense (INTA Balcarce)",
+      "url": "https://ojs.ecologiaaustral.com.ar/index.php/Ecologia_Austral/article/view/2237"
+    },
+    {
+      "title": "Wikipedia. Paratrichodorus minor",
+      "url": "https://en.wikipedia.org/wiki/Paratrichodorus_minor"
+    }
+  ]
+}

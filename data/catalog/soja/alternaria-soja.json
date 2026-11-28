@@ -1,0 +1,38 @@
+{
+  "slug": "alternaria-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Mancha foliar por Alternaria, necrosis de vaina y podredumbre de semilla",
+  "scientificName": "Alternaria tenuissima, A. alternata (Alternaria spp.)",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz", "fruto"],
+  "colors": ["castaño", "negro", "verde-palido"],
+  "symptomTypes": ["manchas", "necrosis", "deformacion"],
+  "description": "En hojas empieza con manchas oscuras, irregulares y extensas que pronto muestran anillos concéntricos; las lesiones se fusionan en grandes manchas y el follaje toma aspecto atizonado. En plantas jóvenes puede causar marchitamiento. En semillas, sobre todo con cosecha demorada, los granos quedan más chicos y deformados y con humedad alta se cubren de un micelio algodonoso pardo verdoso oscuro. Se diferencia de la podredumbre de semilla por Fusarium porque en esta el micelio es blanco o rojizo. Los anillos concéntricos la acercan a la mancha anillada (Corynespora), que tiene lesiones marrón rojizas con halo amarillento; la confirmación requiere ver en laboratorio los conidios en forma de maza, oscuros y multitabicados. A. alternata actúa en general como parásito débil sobre tejidos estresados o senescentes.",
+  "conditions": "Lluvias frecuentes y alta humedad relativa cuando la cosecha se demora favorecen el deterioro de la semilla.",
+  "phenology": "En hojas se observa después de floración; el deterioro de semilla ocurre en madurez con cosecha demorada.",
+  "spread": "corta",
+  "lookAlikes": [
+    "mancha-anillada-soja",
+    "mancha-marron-soja",
+    "podredumbre-semilla-fusarium-soja",
+    "tizon-vaina-tallo-soja"
+  ],
+  "management": {
+    "practices": [
+      "Evitar demoras en la cosecha cuando la soja llega a madurez con clima lluvioso",
+      "Hacer análisis sanitario de la semilla antes de sembrarla",
+      "Enviar muestras al laboratorio para confirmar el agente: las lesiones con anillos se confunden con otras manchas foliares"
+    ]
+  },
+  "sources": [
+    {
+      "title": "UNNE – Microorganismos de la soja en Corrientes (Comunicaciones Científicas y Tecnológicas 2003, A-018)",
+      "url": "https://www.agro.uba.ar/sites/default/files/documentos/publicaciones/roya_corrientes.pdf"
+    },
+    {
+      "title": "Ivancovich (INTA Pergamino). Enfermedades de soja: diagnóstico y manejo",
+      "url": "https://repositorio.inta.gob.ar/xmlui/bitstream/handle/20.500.12123/15954/INTA_CRBsAsNorte_EEAPergamino_Ivancovich_A_Enfermedades_soja_diagnotico_tratamiento.pdf?sequence=1&isAllowed=y"
+    }
+  ]
+}

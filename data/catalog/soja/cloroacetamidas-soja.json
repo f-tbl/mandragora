@@ -1,0 +1,50 @@
+{
+  "slug": "cloroacetamidas-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Fitotoxicidad por cloroacetamidas en soja",
+  "scientificName": "Inhibidores de ácidos grasos de cadena muy larga (grupo 15 HRAC/WSSA): S-metolacloro, acetoclor",
+  "causalAgent": "herbicidas cloroacetamidas",
+  "organs": ["hoja-haz", "raiz", "planta-entera"],
+  "colors": ["castaño"],
+  "symptomTypes": ["deformacion", "manchas"],
+  "description": "El síntoma típico son folíolos \"en corazón\" o \"en jareta\": la nervadura central queda más corta y la punta de la hoja se frunce hacia adentro, con la lámina arrugada. Aparece en la o las dos hojas que salen después de la aplicación y no afecta por igual a los tres folíolos (es asimétrico). Puede haber mala emergencia o plántulas que mueren al emerger, enanismo y raíces cortas. Aplicadas en posemergencia junto con herbicidas foliares, las formulaciones concentrado emulsionable pueden dejar un punteado necrótico en las hojas expuestas. Se confunde con daño por auxínicos, pero estos dan hojas acucharadas o en tira, con nervaduras paralelas y síntomas simétricos. El daño es pasajero y rara vez reduce el rendimiento.",
+  "conditions": "Dosis altas o sobredosis y suelos fríos y húmedos.",
+  "phenology": "Emergencia y primeros trifolios; también en plantas establecidas si se aplica en posemergencia como residual.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "fitotoxicidad-2-4-d-soja",
+    "dinitroanilinas-soja",
+    "superposicion-pasadas-soja",
+    "mosaico-soja"
+  ],
+  "management": {
+    "practices": [
+      "Comparar la simetría de los folíolos para descartar auxínicos antes de culpar a una deriva",
+      "Ajustar la dosis al tipo de suelo y evitar superposiciones",
+      "Evaluar de nuevo a las 2 o 3 semanas: las hojas nuevas suelen salir normales"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Crop Protection Network – Seedling Shoot Growth Inhibitor (HG 15) Herbicide Injury in Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/seedling-shoot-growth-inhibitor-hg-15-herbicide-injury-in-soybean"
+    },
+    {
+      "title": "NC State Soybean Diagnostic Key – Chloroacetamide Injury",
+      "url": "https://diagnosis.ces.ncsu.edu/soybean/disorder/detail/chloroacetamide-injury"
+    },
+    {
+      "title": "SDSU Extension (Clay) – iGrow Soybean, capítulo 32: Soybean Herbicide Injury",
+      "url": "https://extension.sdstate.edu/sites/default/files/2020-03/S-0004-32-Soybean.pdf"
+    },
+    {
+      "title": "Ohio State University C.O.R.N. Newsletter 2023-22 – Herbicide Injury",
+      "url": "https://agcrops.osu.edu/newsletter/corn-newsletter/2023-22/herbicide-injury"
+    },
+    {
+      "title": "Iowa State University Extension – Identifying Common Herbicide Symptoms in Soybean",
+      "url": "https://crops.extension.iastate.edu/post/identifying-common-herbicide-symptoms-soybean"
+    }
+  ]
+}

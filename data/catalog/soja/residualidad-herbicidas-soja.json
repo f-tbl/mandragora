@@ -1,0 +1,56 @@
+{
+  "slug": "residualidad-herbicidas-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Fitotoxicidad por residuos de herbicidas en el suelo (carryover) en soja",
+  "scientificName": "Herbicidas residuales del barbecho o del cultivo anterior (ALS, triazinas, HPPD, clomazone, auxínicos persistentes, PPO)",
+  "causalAgent": "residuos de herbicidas en el suelo",
+  "organs": ["hoja-haz", "raiz", "planta-entera"],
+  "colors": ["amarillo", "blanco", "marron-rojizo", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis", "deformacion"],
+  "description": "Los síntomas aparecen desde la emergencia hasta V1-V2, en cotiledones y primeras hojas, y en el lote no forman un patrón tan nítido como la deriva o la contaminación del equipo: siguen tipos de suelo (lomas arenosas, bajos húmedos, zonas de poca materia orgánica o pH extremo) o forman franjas y manchones irregulares donde se superpusieron pasadas del herbicida anterior. El aspecto depende del modo de acción: ALS (metsulfurón, clorimurón, imazetapir) da enanismo, clorosis, enrojecimiento de nervaduras y raíces en \"cepillo\"; triazinas (atrazina) dan clorosis y necrosis desde el borde en las hojas más viejas; HPPD y clomazone blanquean las hojas nuevas; picloram, clopiralid o aminopiralid dan hojas acucharadas o en tira. También puede haber emergencia despareja y raíces malformadas. Para diagnosticarlo conviene cruzar los síntomas con el historial de aplicaciones del lote.",
+  "conditions": "Pocas lluvias o poco tiempo entre la aplicación y la siembra, sequía, otoños secos y aplicaciones tardías. Las sulfonilureas y la atrazina persisten más en suelos de pH alto y las imidazolinonas en suelos ácidos. La persistencia depende de la vida media, la retención en la materia orgánica y la movilidad de cada herbicida. Aplicar varios residuales seguidos (\"apilamiento\") puede sumar o potenciar la fitotoxicidad. En el NO bonaerense, la soja no mostró daño a los 60 días de una aplicación de metsulfurón ni a los 120 días de metsulfurón con clorsulfurón.",
+  "phenology": "Emergencia a primeros trifolios (VE-V3).",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "fitotoxicidad-als-soja",
+    "inhibidores-fotosistema-ii-soja",
+    "inhibidores-hppd-soja",
+    "superposicion-pasadas-soja",
+    "deficiencia-hierro-soja"
+  ],
+  "management": {
+    "practices": [
+      "Llevar registro de los herbicidas, dosis y fechas aplicados en el barbecho y en el cultivo anterior",
+      "Respetar los intervalos entre aplicación y siembra, y considerar las lluvias ocurridas en ese período",
+      "Cruzar el mapa de síntomas con mapas de suelo, pH y registros de lluvia",
+      "Evitar apilar herbicidas residuales del mismo grupo en la rotación"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Purdue PPDL – Diagnosing Herbicide Injury on Field Crops (Picture of the Week 2021)",
+      "url": "https://ag.purdue.edu/department/btny/ppdl/potw-dept-folder/2021/herbicide-injury.html"
+    },
+    {
+      "title": "Iowa State University Extension – Identifying Common Herbicide Symptoms in Soybean",
+      "url": "https://crops.extension.iastate.edu/post/identifying-common-herbicide-symptoms-soybean"
+    },
+    {
+      "title": "Principiano y Acciaresi (UNNOBA-INTA Pergamino) – Residualidad de la aplicación secuencial de herbicidas ALS en el barbecho 2: estudio en campo",
+      "url": "https://www.engormix.com/agricultura/articulos/residualidad-aplicacion-secuencial-herbicidas-t41762.htm"
+    },
+    {
+      "title": "Principiano (UNLP). Persistencia de herbicidas residuales inhibidores de la ALS y su incidencia en cultivos sensibles del NO bonaerense (tesis)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/86007/Documento_completo.pdf?sequence=1"
+    },
+    {
+      "title": "INTA Pergamino (Acciaresi y Principiano) – Herbicidas: propiedades químicas y comportamiento edáfico",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2024/03/inta_crbsasnorte_eeapergamino_propiedades_quimicas_comportamiento_edafico.pdf"
+    },
+    {
+      "title": "SDSU Extension (Clay) – iGrow Soybean, capítulo 32: Soybean Herbicide Injury",
+      "url": "https://extension.sdstate.edu/sites/default/files/2020-03/S-0004-32-Soybean.pdf"
+    }
+  ]
+}

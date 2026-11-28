@@ -1,0 +1,50 @@
+{
+  "slug": "deficiencia-hierro-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de hierro (clorosis férrica) en soja",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "verde-palido", "blanco", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis"],
+  "description": "Clorosis internerval de las hojas nuevas (superiores): el tejido entre las nervaduras se vuelve amarillo pálido mientras las nervaduras siguen verdes. Suele empezar entre el primer y el tercer trifolio; no aparece en cotiledones ni en hojas unifoliadas. La clorosis arranca en la base de la hoja y avanza a lo largo de la nervadura central. En casos severos toda la hoja, incluidas las nervaduras, se pone amarilla a blanca, aparecen manchas necróticas castañas o blanquecinas cerca del borde, la planta se achaparra y puede morir el punto de crecimiento. Las plantas pueden recuperarse y salir de la clorosis. Es muy difícil de distinguir a simple vista de la deficiencia de manganeso; también se confunde con daño por nematodo del quiste.",
+  "conditions": "Suelos calcáreos y alcalinos (pH alto con carbonato de calcio), suelos húmedos o mal aireados, con mucho nitrato o sales solubles; en Argentina se citó sobre suelos alcalinos en Rojas (noreste de Buenos Aires). Las variedades difieren en tolerancia.",
+  "phenology": "Etapas vegetativas tempranas, desde el primer trifolio.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "deficiencia-manganeso-soja",
+    "deficiencia-zinc-soja",
+    "nematodo-quiste-soja",
+    "glifosato-soja"
+  ],
+  "management": {
+    "practices": [
+      "Elegir variedades con buena tolerancia a clorosis férrica en lotes con antecedentes",
+      "Mapear los manchones y medir pH, carbonatos y sales en esas zonas",
+      "Densidades de siembra más altas reducen la clorosis",
+      "Confirmar el diagnóstico visual con análisis de suelo y de tejido foliar, comparando plantas con y sin síntomas"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Crop Protection Network. Iron (Fe) Deficiency Chlorosis (IDC) of Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/iron-fe-deficiency-chlorosis-idc-of-soybean"
+    },
+    {
+      "title": "Yara. Iron deficiency - Soya bean",
+      "url": "https://www.yara.co.uk/crop-nutrition/soybean/nutrient-deficiencies-soybean/iron-deficiency-soybean/"
+    },
+    {
+      "title": "University of Nebraska-Lincoln, CropWatch. Soybean Management Guide: Soils - Nutrient Deficiencies",
+      "url": "https://cropwatch.unl.edu/soybean-management/soils-nutrient-deficiencies/"
+    },
+    {
+      "title": "Ferraris (INTA Pergamino) vía Engormix (2017). Micronutrientes en la región pampeana argentina",
+      "url": "https://www.engormix.com/agricultura/articulos/micronutrientes-region-pampeana-argentina-t41069.htm"
+    },
+    {
+      "title": "Bayer Crop Science. Late Season Soybean Nutrient Deficiency Identification",
+      "url": "https://www.cropscience.bayer.us/articles/bayer/late-season-soybean-nutrient-deficiency-identification"
+    }
+  ]
+}

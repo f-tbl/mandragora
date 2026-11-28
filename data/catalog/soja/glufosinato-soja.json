@@ -1,0 +1,51 @@
+{
+  "slug": "glufosinato-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Fitotoxicidad por glufosinato de amonio en soja",
+  "scientificName": "Glufosinato de amonio (inhibidor de la glutamino sintetasa, grupo 10 HRAC/WSSA)",
+  "causalAgent": "herbicida (glufosinato de amonio)",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "castaño", "purpura", "naranja"],
+  "symptomTypes": ["manchas", "amarillamiento", "marchitez", "necrosis"],
+  "description": "Es un herbicida de contacto que casi no se transloca: el daño aparece solo donde cayeron las gotas y las hojas que salen después están sanas. A los 3 a 5 días se ven lesiones de aspecto acuoso que pasan a clorosis y marchitez, y luego a quemado y necrosis de la lámina; las hojas pueden quedar amarillo pálido (parecido a falta de nitrógeno) o purpúreas (parecido a falta de fósforo), y el daño suele tener un tono anaranjado. En sojas no tolerantes (RR o STS) puede ir de un daño pasajero a la muerte de la planta según la dosis; en sojas tolerantes (Liberty Link, Enlist E3) solo produce clorosis y algo de necrosis pasajeras. Se distingue del glifosato porque es rápido y no empieza por el brote, y del paraquat porque este actúa en horas y deja puntos necróticos con halo rojizo. La clorosis entre nervaduras puede confundirse con muerte súbita.",
+  "conditions": "Daño mayor con alta humedad, alta temperatura, sol intenso y suelo húmedo. En un ensayo de INTA Pergamino (Alberti), glufosinato con fertilizante foliar sobre una variedad no Enlist llegó a 73 % de fitotoxicidad a los 14 días, mientras que la variedad Enlist no mostró síntomas. No tiene residualidad en el suelo.",
+  "phenology": "Plantas emergidas expuestas a la aplicación o a la deriva.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "bipiridilos-soja",
+    "inhibidores-ppo-soja",
+    "muerte-subita-soja",
+    "deficiencia-nitrogeno-soja",
+    "deficiencia-fosforo-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar que la variedad tiene tolerancia a glufosinato antes de aplicarlo en posemergencia",
+      "Evitar aplicar sobre soja con calor y humedad alta, y evaluar la mezcla con fertilizantes foliares",
+      "Revisar que las hojas nuevas salgan sanas: indica un daño de contacto ya superado"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Crop Protection Network – Glutamine Synthetase Inhibitor (HG 10) Herbicide Injury in Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/glutamine-synthetase-inhibitor-hg-10-herbicide-injury-in-soybean"
+    },
+    {
+      "title": "NC State Soybean Diagnostic Key – Glufosinate Injury",
+      "url": "https://diagnosis.ces.ncsu.edu/soybean/disorder/detail/gluphosinate-injury"
+    },
+    {
+      "title": "SDSU Extension (Clay) – iGrow Soybean, capítulo 32: Soybean Herbicide Injury",
+      "url": "https://extension.sdstate.edu/sites/default/files/2020-03/S-0004-32-Soybean.pdf"
+    },
+    {
+      "title": "Ohio State University C.O.R.N. Newsletter 2023-22 – Herbicide Injury",
+      "url": "https://agcrops.osu.edu/newsletter/corn-newsletter/2023-22/herbicide-injury"
+    },
+    {
+      "title": "INTA Pergamino (Melión, Buratovich, Acciaresi) – Productividad en soja Enlist y su relación con distintos tratamientos herbicidas",
+      "url": "https://argentina.gob.ar/sites/default/files/2024/06/03_0.pdf"
+    }
+  ]
+}

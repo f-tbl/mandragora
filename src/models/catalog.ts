@@ -9,6 +9,9 @@ export const problemTypeSchema = z.enum([
   "plaga",
   "carencia",
   "fitotoxicidad",
+  "maleza",
+  // Weather, soil, physiological and mechanical damage: no causal organism.
+  "abiotico",
 ]);
 
 // Seed shape in data/catalog/. `reviewed` is not here: it lives only in Mongo.

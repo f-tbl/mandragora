@@ -1,0 +1,37 @@
+{
+  "slug": "mosaico-euphorbia-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Mosaico de Euphorbia en soja",
+  "scientificName": "Euphorbia mosaic virus (EuMV), género Begomovirus",
+  "causalAgent": "virus",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "verde-palido"],
+  "symptomTypes": ["amarillamiento", "deformacion"],
+  "description": "Begomovirus transmitido por mosca blanca, detectado en soja del noroeste argentino. En soja los begomovirus producen mosaico amarillo o dorado intenso, moteado clorótico, ampollado y deformación de las hojas, y enanismo de la planta. Estos síntomas son comunes a todos los begomovirus de la soja (el más frecuente en el NOA es el mosaico ampollado, SbBMV), así que EuMV solo se identifica con análisis molecular. Se diferencia del mosaico de la soja (SMV), transmitido por pulgones, por el amarillo más vivo y la presencia de mosca blanca en el envés.",
+  "conditions": "Lo transmite la mosca blanca Bemisia tabaci de forma persistente. En el NOA, las temperaturas altas a fines del invierno y antes de la siembra y las lluvias escasas en primavera anticipan una alta incidencia de begomovirus en soja.",
+  "phenology": "",
+  "spread": "media",
+  "lookAlikes": ["mosaico-soja", "mosaico-amarillo-poroto-soja"],
+  "management": {
+    "practices": [
+      "Monitorear poblaciones de mosca blanca en el cultivo, sobre todo en el NOA",
+      "En el NOA, considerar el riesgo de alta incidencia de begomovirus cuando el fin de invierno y la presiembra fueron cálidos y la primavera seca",
+      "Confirmar el virus con análisis molecular en laboratorio"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Reyna, Suarez, Balzarini y Rodríguez Pardina (2023). Influence of climatic variables on incidence of whitefly-transmitted begomovirus in soybean and bean crops in North-Western Argentina. Viruses 15: 462 (IPAVE-INTA)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9963925/"
+    },
+    {
+      "title": "Rodríguez Pardina, Zerbini y Ducasse (2006). Genetic diversity of begomoviruses infecting soybean, bean and associated weeds in Northwestern Argentina. Fitopatologia Brasileira 31(4)",
+      "url": "https://www.scielo.br/j/fb/a/mB9cBTnpkqTfcdgKCrxk3bw/?lang=en"
+    },
+    {
+      "title": "EPPO Global Database – Euphorbia mosaic virus: distribución mundial (Argentina: presente, distribución restringida)",
+      "url": "https://gd.eppo.int/taxon/EUMV00/distribution"
+    }
+  ]
+}

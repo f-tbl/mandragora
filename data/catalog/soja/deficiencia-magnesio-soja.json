@@ -1,0 +1,51 @@
+{
+  "slug": "deficiencia-magnesio-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de magnesio en soja",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz"],
+  "colors": ["verde-palido", "amarillo", "castaño", "blanco"],
+  "symptomTypes": ["amarillamiento", "necrosis", "deformacion"],
+  "description": "Clorosis internerval verde claro a amarillo en las hojas inferiores (más viejas), con las nervaduras verdes que dibujan un reticulado grueso; la base de la hoja es lo último en amarillear. Con el avance, el síntoma sube a las hojas del tercio medio y, en casos graves y con sol directo, hasta el tercio superior durante el llenado de granos. Las hojas pueden verse moteadas o bronceadas, con bordes blanquecinos o decolorados, manchas necróticas blanquecinas a castaño claro en las zonas internervales y marginales, y la lámina curvada hacia abajo. A diferencia de la deficiencia de potasio, no empieza como un amarillamiento del borde sino entre las nervaduras, y a diferencia del hierro y el manganeso afecta primero las hojas viejas.",
+  "conditions": "Suelos arenosos, ácidos (pH menor a 5,5) y con poco magnesio; la favorecen el exceso de potasio, amonio o calcio y los períodos fríos y húmedos.",
+  "phenology": "Puede aparecer desde etapas iniciales hasta el llenado de granos, pero es más frecuente en etapa reproductiva, durante el llenado.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "carencia-potasio-soja",
+    "deficiencia-manganeso-soja",
+    "deficiencia-zinc-soja",
+    "toxicidad-manganeso-soja",
+    "nematodo-quiste-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar el diagnóstico visual con análisis de suelo y de tejido foliar, comparando plantas con y sin síntomas",
+      "Revisar la relación entre calcio, magnesio y potasio en el análisis de suelo",
+      "Cuando se encale y el magnesio del suelo sea bajo, preferir calcáreo dolomítico",
+      "Mantener el pH en el rango recomendado para soja"
+    ]
+  },
+  "sources": [
+    {
+      "title": "NC State Extension (2025). Mid-Season Soybean Magnesium (Mg) Deficiency",
+      "url": "https://content.ces.ncsu.edu/mid-season-soybean-magnesium-deficiency"
+    },
+    {
+      "title": "Embrapa Soja (2020). Documentos 430: Magnésio, manejo para o equilíbrio nutricional da soja",
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1125328/1/DOCUMENTO-430-online.pdf"
+    },
+    {
+      "title": "Yara. Magnesium deficiency - Soya bean",
+      "url": "https://www.yara.co.uk/crop-nutrition/soybean/nutrient-deficiencies-soybean/magnesium-deficiency-soybean/"
+    },
+    {
+      "title": "University of Nebraska-Lincoln, CropWatch. Soybean Management Guide: Soils - Nutrient Deficiencies",
+      "url": "https://cropwatch.unl.edu/soybean-management/soils-nutrient-deficiencies/"
+    },
+    {
+      "title": "Bayer Crop Science. Late Season Soybean Nutrient Deficiency Identification",
+      "url": "https://www.cropscience.bayer.us/articles/bayer/late-season-soybean-nutrient-deficiency-identification"
+    }
+  ]
+}

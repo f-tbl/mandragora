@@ -1,0 +1,49 @@
+{
+  "slug": "fitotoxicidad-otros-productos-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Fitotoxicidad por fungicidas, fertilizantes foliares y otros productos en soja",
+  "scientificName": "Fungicidas triazoles (DMI, FRAC 3), tiofanato metílico, fertilizantes foliares (UAN), aceites y coadyuvantes en mezclas",
+  "causalAgent": "productos fitosanitarios y fertilizantes no herbicidas",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "castaño", "blanco"],
+  "symptomTypes": ["amarillamiento", "manchas", "necrosis"],
+  "description": "Fungicidas triazoles (protioconazol, propiconazol, tebuconazol, tetraconazol): clorosis entre nervaduras en las hojas del tercio superior, 21 a 28 días después de la aplicación; en los casos severos el tejido entre nervaduras se necrosa y queda castaño, y puede afectar hasta la mitad de las hojas del lote, sin pérdida de rendimiento informada. Se confunde con muerte súbita, que también da clorosis y necrosis entre nervaduras, pero en ese caso hay podredumbre en la raíz y los síntomas no siguen la fecha de una aplicación. Fertilizantes foliares como UAN: manchas necróticas irregulares, castañas a blanquecinas, solo donde el líquido tocó la hoja, a veces con enanismo; se confunde con el punteado de los PPO. Aceites y fertilizantes en mezcla con herbicidas pueden aumentar el daño de estos, como con metribuzín, bentazón o glufosinato.",
+  "conditions": "Triazoles: el daño varía según el principio activo (más severo con protioconazol), la dosis de coadyuvante, la formulación de glifosato si se mezcla, el ambiente y la variedad. Fertilizantes foliares: concentración alta y contacto directo con el follaje.",
+  "phenology": "Estados vegetativos y reproductivos, según el momento de aplicación de cada producto.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "muerte-subita-soja",
+    "inhibidores-ppo-soja",
+    "glufosinato-soja"
+  ],
+  "management": {
+    "practices": [
+      "Relacionar la fecha de aparición de los síntomas con las aplicaciones de fungicidas o fertilizantes de las semanas previas",
+      "Arrancar plantas y revisar raíz y médula para descartar muerte súbita",
+      "Revisar las dosis de coadyuvantes y la compatibilidad de la mezcla antes de aplicar"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Crop Protection Network – Fungicide Phytotoxicity on Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/fungicide-phytotoxicity-on-soybean"
+    },
+    {
+      "title": "Crop Protection Network – Fertilizer Injury (UAN) of Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/fertilizer-injury-uan-of-soybean"
+    },
+    {
+      "title": "NC State Soybean Diagnostic Key – Fertilizer Burn",
+      "url": "https://diagnosis.ces.ncsu.edu/soybean/disorder/detail/fertilizer-burn"
+    },
+    {
+      "title": "SDSU Extension (Clay) – iGrow Soybean, capítulo 32: Soybean Herbicide Injury",
+      "url": "https://extension.sdstate.edu/sites/default/files/2020-03/S-0004-32-Soybean.pdf"
+    },
+    {
+      "title": "INTA Pergamino (Melión, Buratovich, Acciaresi) – Productividad en soja Enlist y su relación con distintos tratamientos herbicidas",
+      "url": "https://argentina.gob.ar/sites/default/files/2024/06/03_0.pdf"
+    }
+  ]
+}

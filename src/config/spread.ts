@@ -25,7 +25,7 @@ export const MAX_SPREAD_KM = Math.max(
 export function spreadKmOf(entry: { spread?: SpreadLevel; type: string }) {
   const level =
     entry.spread ??
-    (entry.type === "carencia" || entry.type === "fitotoxicidad"
+    (["carencia", "fitotoxicidad", "abiotico"].includes(entry.type)
       ? "ninguna"
       : "corta");
   return SPREAD[level].km;

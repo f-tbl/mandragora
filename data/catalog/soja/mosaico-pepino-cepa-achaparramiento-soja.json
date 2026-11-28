@@ -1,0 +1,40 @@
+{
+  "slug": "mosaico-pepino-cepa-achaparramiento-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Mosaico del pepino en soja (achaparramiento de la soja)",
+  "scientificName": "Cucumber mosaic virus (CMV), género Cucumovirus; la cepa del achaparramiento de la soja (CMV-SS) tiene como sinónimo Soybean stunt virus",
+  "causalAgent": "virus",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["verde-palido", "amarillo"],
+  "symptomTypes": ["amarillamiento", "deformacion"],
+  "description": "En soja el síntoma principal es el achaparramiento: plantas más bajas que las vecinas, acompañado de mosaico en las hojas. Es un virus de rango de huéspedes amplísimo que en muchas especies produce mosaico y enanismo, y los síntomas varían según la cepa y la variedad. A simple vista no se distingue del mosaico de la soja (SMV) ni del virus del mosaico de la alfalfa: hace falta un análisis de laboratorio. El CMV figura entre los virus detectados en soja en Argentina; la cepa CMV-SS descrita en Japón no tiene citas en el país.",
+  "conditions": "Lo transmiten numerosas especies de pulgones de forma no persistente, y en algunos huéspedes también la semilla. En Córdoba se lo detectó en maní, a veces en infección mixta con el virus del moteado del maní.",
+  "phenology": "",
+  "spread": "media",
+  "lookAlikes": ["mosaico-soja", "moteado-mani-soja"],
+  "management": {
+    "practices": [
+      "Ante plantas achaparradas con mosaico, enviar muestras a un laboratorio para identificar el virus",
+      "Monitorear pulgones en el cultivo y en los huéspedes vecinos (maní, alfalfa, malezas)"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Laguna, Arneodo, Rodríguez Pardina y Fiorona (2006). Cowpea mild mottle virus infecting soybean crops in northwestern Argentina. Fitopatologia Brasileira 31(3) (lista CMV entre los virus detectados en soja en Argentina)",
+      "url": "https://www.scielo.br/j/fb/a/9YyGcCS4SCYm9kMGjbM6vNQ/?lang=en"
+    },
+    {
+      "title": "DPVweb – Descriptions of Plant Viruses N.º 400: Cucumber mosaic virus",
+      "url": "https://www.dpvweb.net/dpv/showdpv/?dpvno=400"
+    },
+    {
+      "title": "de Breuil y col. (2008). Occurrence, prevalence, and distribution of viruses infecting peanut in Argentina. Plant Disease 92: 1237-1240",
+      "url": "https://apsnet.org/publications/plantdisease/2008/August/Pages/92_8_1237.aspx"
+    },
+    {
+      "title": "APS – Diseases of Soybean (common names): Cucumber mosaic (Soybean stunt)",
+      "url": "https://www.apsnet.org/edcenter/resources/commonnames/Pages/Soybean.aspx"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "deficiencia-molibdeno-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de molibdeno en soja",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "planta-entera", "raiz"],
+  "colors": ["verde-palido", "amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis", "deformacion"],
+  "description": "Se ve igual que la deficiencia de nitrógeno: plantas achaparradas, con hojas verde pálido a amarillas, primero en las hojas inferiores, porque el molibdeno es indispensable para que los rizobios fijen nitrógeno. Las hojas pueden retorcerse y la clorosis se reparte en forma irregular sobre la lámina en hojas de distintas edades. Con el avance se necrosan los márgenes, la nervadura central y las zonas internervales de las hojas bajas, con pequeñas manchas castañas que se agrandan y blanquean con un borde oscuro fino. Las raíces tienen pocos o ningún nódulo. El pH del suelo ayuda a separarla de la falta de rizobios: el molibdeno falta sobre todo en suelos ácidos.",
+  "conditions": "Suelos ácidos, muy meteorizados y lavados, con poca materia orgánica; a diferencia de otros micronutrientes, su disponibilidad aumenta con el pH. En la región pampeana, cobalto y molibdeno en soja están entre las combinaciones con respuestas más consistentes.",
+  "phenology": "Etapas vegetativas, cuando la planta depende de la nodulación; el diagnóstico temprano importa porque la fijación tarda en recuperarse.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "deficiencia-nitrogeno-soja",
+    "falta-nodulacion-o-nodulos-inefectivos-soja",
+    "deficiencia-cobalto-soja",
+    "carencia-azufre-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar el diagnóstico visual con análisis de suelo y de tejido foliar, comparando plantas con y sin síntomas",
+      "Medir el pH del suelo para separar la falta de molibdeno de la falta de rizobios",
+      "Revisar nódulos: número y color interno",
+      "No usar el molibdeno en la semilla como reemplazo del encalado de suelos ácidos"
+    ]
+  },
+  "sources": [
+    {
+      "title": "NC State Extension (2025). Mid-Season Soybean Molybdenum (Mo) Deficiency",
+      "url": "https://content.ces.ncsu.edu/mid-season-soybean-molybdenum-deficiency"
+    },
+    {
+      "title": "Slaton, Roberts y Ross (2013). Arkansas Soybean Production Handbook, cap. 5: Fertilization and liming practices",
+      "url": "https://www.uaex.uada.edu/publications/pdf/mp197/chapter5.pdf"
+    },
+    {
+      "title": "Yara. Molybdenum deficiency - Soya bean",
+      "url": "https://www.yara.co.uk/crop-nutrition/soybean/nutrient-deficiencies-soybean/molybdenum-deficiency-soybean/"
+    },
+    {
+      "title": "Bayer Crop Science. Late Season Soybean Nutrient Deficiency Identification",
+      "url": "https://www.cropscience.bayer.us/articles/bayer/late-season-soybean-nutrient-deficiency-identification"
+    },
+    {
+      "title": "Ferraris (INTA Pergamino) vía Engormix (2017). Micronutrientes en la región pampeana argentina",
+      "url": "https://www.engormix.com/agricultura/articulos/micronutrientes-region-pampeana-argentina-t41069.htm"
+    }
+  ]
+}

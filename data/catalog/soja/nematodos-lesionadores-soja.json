@@ -1,0 +1,50 @@
+{
+  "slug": "nematodos-lesionadores-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Nematodos lesionadores de la raíz de la soja",
+  "scientificName": "Pratylenchus spp. (P. brachyurus, P. agilis, P. alleni, P. coffeae, P. crenatus, P. hexincisus, P. neglectus, P. penetrans, P. pratensis, P. scribneri, P. sefaensis, P. teres, P. thornei, P. vulnus, P. zeae)",
+  "causalAgent": "nematodo",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["castaño", "negro", "amarillo"],
+  "symptomTypes": ["necrosis", "amarillamiento"],
+  "description": "Endoparásito migratorio: entra y se mueve dentro de la corteza de la raíz, sin formar agallas ni quistes. Las raíces atacadas se ven parcial o totalmente oscurecidas, con lesiones castañas a negras, menos raicillas y menor desarrollo, porque el nematodo destruye las células de la corteza al alimentarse y moverse. En el lote aparecen manchones al azar con plantas más bajas que, en muchos casos, siguen verdes; en otros hay clorosis, desuniformidad y menor implantación. Las lesiones de la raíz facilitan la entrada de hongos de suelo. Se diferencia del nematodo de la agalla porque la raíz no se engrosa, y del nematodo del quiste porque no hay esferas blancas pegadas a la raíz; el diagnóstico seguro requiere laboratorio.",
+  "conditions": "Es el género más frecuente en varios relevamientos de soja en Argentina: en Coronel Suárez fue el 42 % de los nematodos fitófagos (hasta 130 por 100 g de suelo) y en el sudeste bonaerense quedó asociado a los lotes de soja; en el noroeste aparece con frecuencia en plantas afectadas por otros patógenos. Los síntomas se agravan con sequía, baja fertilidad y suelos arenosos.",
+  "phenology": "Todo el ciclo.",
+  "spread": "ninguna",
+  "lookAlikes": ["nematodos-agalla-soja", "nematodo-quiste-soja"],
+  "management": {
+    "practices": [
+      "Confirmar con análisis de suelo y de raíces: el recuento en raíz es clave porque vive adentro",
+      "Rotar con especies que lo multipliquen poco; maíz, girasol, avena y muchas malezas también lo multiplican",
+      "En lotes con poblaciones altas, sembrar los cultivares que menos lo multiplican, ya que no se conocen sojas resistentes",
+      "Mejorar la fertilidad y la infiltración para reducir el estrés de la raíz dañada"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Moreno Kiernan, López y Roán (UNLP-SENASA, 2023). Nematofauna fitófaga edáfica asociada al cultivo de la soja en Coronel Suárez. Revista SNS 12",
+      "url": "https://revistasns.senasa.gob.ar/ojs/index.php/RevistaSNS/article/view/16"
+    },
+    {
+      "title": "Ecología Austral 34 (2024). Caracterización de la comunidad de nematodos de suelo en cuatro sistemas productivos del sudeste bonaerense (INTA Balcarce)",
+      "url": "https://ojs.ecologiaaustral.com.ar/index.php/Ecologia_Austral/article/view/2237"
+    },
+    {
+      "title": "Coronel, N. B. (EEAOC). Nematodos fitoparásitos del cultivo de soja en el noroeste argentino. Resúmenes XXXIX ONTA, Nematropica 37(2), 2007",
+      "url": "https://journals.flvc.org/nematropica/en/article/download/64424/62092"
+    },
+    {
+      "title": "Roán y Echegaray (FCAyF UNLP). Utilidad de dos microorganismos benéficos para el control de nemátodos fitófagos del cultivo de soja",
+      "url": "http://sedici.unlp.edu.ar/bitstream/handle/10915/66652/Documento_completo.pdf-PDFA.pdf?sequence=1&isAllowed=y"
+    },
+    {
+      "title": "Embrapa Soja (Dias et al., 2010). Nematoides em soja: identificação e controle. Circular Técnica 76",
+      "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/854178/1/CT76eletronica.pdf"
+    },
+    {
+      "title": "Crop Protection Network. Other nematodes of soybean (sting, lesion, reniform and lance)",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/other-nematodes-of-soybean-sting-lesion-reniform-and-lance"
+    }
+  ]
+}

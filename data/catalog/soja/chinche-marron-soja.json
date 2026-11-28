@@ -1,0 +1,45 @@
+{
+  "slug": "chinche-marron-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Chinche marrón de la soja",
+  "scientificName": "Euschistus heros (Fabricius, 1798)",
+  "causalAgent": "insecto",
+  "organs": ["fruto", "planta-entera"],
+  "colors": [],
+  "symptomTypes": ["insectos", "deformacion"],
+  "description": "Chinche con forma de escudo, de unos 10 a 11 mm, color castaño oscuro uniforme (dorso y abdomen marrones), con los ángulos del pronoto prolongados en dos espinas laterales y una mancha clara en forma de media luna en el extremo del escutelo. En verano las espinas son más largas y oscuras; los adultos de otoño e invierno son castaño rojizos y con espinas redondeadas. Los huevos son amarillos, en grupos chicos de 5 a 8 en dos hileras sobre hojas o vainas, y se vuelven rosados antes de la eclosión. Las ninfas recién nacidas miden 1,3 mm, tienen cuerpo anaranjado y cabeza negra y se quedan agrupadas sobre la postura; de tercer a quinto estadio son grises a marrones. Adultos y ninfas desde el tercer estadio pican vainas y granos: granos arrugados y chicos, y retención foliar al final del ciclo. Se distingue de Dichelops furcatus porque no tiene la cabeza bifurcada ni el vientre verde, y de las chinches verdes del complejo (chinches-soja) por el color; la chinche marrón marmolada es más grande (unos 17 mm), con bandas claras en antenas y bordes del abdomen.",
+  "conditions": "Típica de ambientes cálidos (norte de Santa Fe y Chaco). Pasa el otoño y el invierno en hibernación parcial bajo rastrojo y hojarasca en el entorno de los lotes.",
+  "phenology": "En la región pampeana aparece al final del ciclo (marzo y abril); en zonas extrapampeanas, de enero a principios de marzo. Las ninfas dañan los granos a partir del tercer estadio.",
+  "spread": "media",
+  "lookAlikes": ["chinches-soja"],
+  "management": {
+    "practices": [
+      "Monitorear desde la transición de vegetativo a reproductivo, cuando las chinches ingresan al lote, y durante formación y llenado de vainas",
+      "Revisar con más atención los bordes del lote: los adultos pasan el invierno bajo rastrojo en el entorno y colonizan desde allí",
+      "Confirmar la especie antes de decidir: no confundirla con la chinche de los cuernos (Dichelops furcatus), que tiene la cabeza bifurcada"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Panizzi, Bueno y Silva (2012). Insetos que atacam vagens e grãos. En: Soja: manejo integrado de insetos e outros artrópodes-praga. Embrapa",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/945514/1/Capitulo5.pdf"
+    },
+    {
+      "title": "Embrapa Trigo (2017). Percevejos (Heteroptera) fitófagos e predadores associados à cultura da canola, Documentos 167",
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1068905/1/ID440572017DO167.pdf"
+    },
+    {
+      "title": "Saluso et al. (2011). An invasive pentatomid pest in Argentina: neotropical brown stink bug, Euschistus heros. Neotropical Entomology 40(6)",
+      "url": "https://scielo.br/j/ne/a/gHKrXBBJHbKFxzpCv5YV6Vm/?lang=en"
+    },
+    {
+      "title": "BIODAR (UNLP) – Euschistus (Euschistus) heros: distribución en Argentina",
+      "url": "https://biodar.unlp.edu.ar/pentatomomorpha/es/info/22049.html"
+    },
+    {
+      "title": "Engormix – Complejo de chinches de la soja (2014)",
+      "url": "https://www.engormix.com/agricultura/enfermedad-plagas-soja/complejo-chinches-soya-soja_a30836/"
+    }
+  ]
+}

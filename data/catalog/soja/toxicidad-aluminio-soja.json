@@ -1,0 +1,40 @@
+{
+  "slug": "toxicidad-aluminio-soja",
+  "crops": ["soja"],
+  "type": "abiotico",
+  "name": "Toxicidad por aluminio en soja",
+  "causalAgent": "suelo ácido (aluminio intercambiable)",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["verde-palido", "amarillo"],
+  "symptomTypes": ["deformacion", "amarillamiento"],
+  "description": "La parte aérea muestra plantas muy achaparradas y poco vigorosas, sin un síntoma foliar propio. El daño principal está en la raíz: puntas de raíces deformes, sistema radical poco desarrollado que no explora las capas profundas, y nodulación escasa o nula. Por eso las plantas pueden mostrar síntomas de deficiencias de fósforo, calcio y magnesio (el análisis de tejido suele dar niveles bajos de esos nutrientes) y de nitrógeno por mala nodulación, mientras los micronutrientes pueden estar altos. Suele coincidir con toxicidad por manganeso en el mismo suelo ácido.",
+  "conditions": "Suelos con pH menor a 5,5, salvo los orgánicos; en suelos arenosos y franco limosos las pérdidas aparecen por debajo de pH 5,5.",
+  "phenology": "Desde la implantación; una vez detectada en el ciclo, el cultivo difícilmente se recupera.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "toxicidad-manganeso-soja",
+    "deficiencia-calcio-soja",
+    "falta-nodulacion-o-nodulos-inefectivos-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar con análisis de suelo: pH y acidez intercambiable",
+      "Revisar raíces: puntas deformes y poca nodulación",
+      "Encalar según análisis de suelo antes de los próximos cultivos"
+    ]
+  },
+  "sources": [
+    {
+      "title": "NC State Extension (2025). Aluminum (Al) Toxicity in Soybean",
+      "url": "https://content.ces.ncsu.edu/aluminum-toxicity-in-soybean"
+    },
+    {
+      "title": "Slaton, Roberts y Ross (2013). Arkansas Soybean Production Handbook, cap. 5: Fertilization and liming practices",
+      "url": "https://www.uaex.uada.edu/publications/pdf/mp197/chapter5.pdf"
+    },
+    {
+      "title": "Embrapa Soja (2020). Documentos 430: Magnésio, manejo para o equilíbrio nutricional da soja",
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1125328/1/DOCUMENTO-430-online.pdf"
+    }
+  ]
+}

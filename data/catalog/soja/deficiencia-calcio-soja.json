@@ -1,0 +1,36 @@
+{
+  "slug": "deficiencia-calcio-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de calcio en soja",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["castaño", "amarillo", "blanco"],
+  "symptomTypes": ["deformacion", "necrosis", "manchas"],
+  "description": "El calcio casi no se mueve dentro de la planta, así que el daño se ve en las hojas más nuevas y los puntos de crecimiento. Las hojas jóvenes se expanden poco y las primeras hojas suelen salir acucharadas. Aparecen pequeñas manchas castañas en hojas jóvenes que se unen en necrosis entre las nervaduras, a veces con clorosis internerval previa; también se describen manchas en forma de gota, blanquecinas a azuladas, y necrosis del mismo color que avanzan por el margen. Las hojas nuevas pueden necrosarse y envejecer antes de tiempo. Se diferencia de las carencias de potasio o magnesio, que empiezan en hojas viejas.",
+  "conditions": "Más común en suelos ácidos, arenosos y con poca materia orgánica; también en suelos con mucho aluminio o sodio y con sequía. El exceso de potasio o magnesio puede desbalancear su absorción.",
+  "phenology": "",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "deficiencia-boro-soja",
+    "toxicidad-aluminio-soja",
+    "carencia-potasio-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar el diagnóstico visual con análisis de suelo y de tejido foliar, comparando plantas con y sin síntomas",
+      "Medir pH y aluminio intercambiable: la carencia suele estar asociada a suelos ácidos",
+      "Corregir la acidez con encalado según análisis de suelo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Yara. Calcium deficiency - Soya bean",
+      "url": "https://www.yara.co.uk/crop-nutrition/soybean/nutrient-deficiencies-soybean/calcium-deficiency-soybean/"
+    },
+    {
+      "title": "Bayer Crop Science. Late Season Soybean Nutrient Deficiency Identification",
+      "url": "https://www.cropscience.bayer.us/articles/bayer/late-season-soybean-nutrient-deficiency-identification"
+    }
+  ]
+}

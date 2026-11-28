@@ -1,0 +1,48 @@
+{
+  "slug": "deficiencia-zinc-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de zinc en soja",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["verde-palido", "amarillo", "castaño", "gris"],
+  "symptomTypes": ["amarillamiento", "necrosis", "deformacion"],
+  "description": "Plantas verde pálido con tallos y entrenudos cortos en plantas jóvenes. Aparece clorosis o moteado internerval, según NC State y Yara en las hojas más jóvenes (superiores); Nebraska lo describe primero en hojas viejas. Con el avance el tejido afectado se necrosa con tono bronceado, las nervaduras pueden ponerse castañas y al final hojas enteras quedan castañas o grises y se caen antes de tiempo. Se puede confundir con la deficiencia de hierro.",
+  "conditions": "Suelos con pH alto y calcáreo libre, con poca materia orgánica, erosionados o decapitados, suelos fríos, y suelos con mucho fósforo o con fertilización fosfatada alta. En la región pampeana el zinc es uno de los principales micronutrientes limitantes.",
+  "phenology": "Plantas jóvenes; más visible con suelos fríos al inicio del ciclo.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "deficiencia-hierro-soja",
+    "deficiencia-manganeso-soja",
+    "deficiencia-magnesio-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar el diagnóstico visual con análisis de suelo y de tejido foliar, comparando plantas con y sin síntomas",
+      "Revisar zonas erosionadas o decapitadas del lote y suelos con pH alto",
+      "Considerar el zinc de toda la rotación (maíz, trigo), que deja zinc residual para la soja"
+    ]
+  },
+  "sources": [
+    {
+      "title": "NC State Extension (2025). Mid-Season Soybean Zinc (Zn) Deficiency",
+      "url": "https://content.ces.ncsu.edu/mid-season-soybean-zinc-deficiency"
+    },
+    {
+      "title": "Yara. Zinc deficiency - Soya bean",
+      "url": "https://www.yara.co.uk/crop-nutrition/soybean/nutrient-deficiencies-soybean/zinc-deficiency-soybean/"
+    },
+    {
+      "title": "University of Nebraska-Lincoln, CropWatch. Soybean Management Guide: Soils - Nutrient Deficiencies",
+      "url": "https://cropwatch.unl.edu/soybean-management/soils-nutrient-deficiencies/"
+    },
+    {
+      "title": "Bayer Crop Science. Late Season Soybean Nutrient Deficiency Identification",
+      "url": "https://www.cropscience.bayer.us/articles/bayer/late-season-soybean-nutrient-deficiency-identification"
+    },
+    {
+      "title": "Ferraris (INTA Pergamino) vía Engormix (2017). Micronutrientes en la región pampeana argentina",
+      "url": "https://www.engormix.com/agricultura/articulos/micronutrientes-region-pampeana-argentina-t41069.htm"
+    }
+  ]
+}

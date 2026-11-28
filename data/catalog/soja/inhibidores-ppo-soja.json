@@ -1,0 +1,56 @@
+{
+  "slug": "inhibidores-ppo-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Fitotoxicidad por herbicidas inhibidores de la PPO en soja",
+  "scientificName": "Inhibidores de la protoporfirinógeno oxidasa (grupo 14 HRAC/WSSA): fomesafén, lactofén, acifluorfén, sulfentrazone, flumioxazín, saflufenacil, carfentrazone",
+  "causalAgent": "herbicidas inhibidores de la PPO",
+  "organs": ["hoja-haz", "tallo", "planta-entera"],
+  "colors": ["castaño", "marron-rojizo", "amarillo"],
+  "symptomTypes": ["manchas", "necrosis", "deformacion"],
+  "description": "Son herbicidas de contacto de acción rápida: el tejido muere donde lo toca el producto y las hojas nuevas salen sanas. En preemergencia (sulfentrazone, flumioxazín, saflufenacil) el daño está en el hipocótilo y los cotiledones: lesiones necróticas en el hipocótilo cerca de la superficie del suelo, manchas rojizas o castañas en hipocótilo y cotiledones, y bordes de cotiledones y primeras hojas quemados. Si el hipocótilo queda estrangulado la plántula muere o se quiebra con lluvia o viento; si el cuello sigue firme y los cotiledones son verdes por dentro, la planta se recupera. Con metabolismo lento las hojas pueden salir arrugadas como papel estrujado, y el bronceado o punteado necrótico de los trifolios nuevos puede durar semanas. En posemergencia (fomesafén, lactofén, acifluorfén) aparece un punteado necrótico castaño, bronceado o enrojecimiento en las hojas que recibieron la aplicación, con algo de enanismo. Se confunde con tizón por Cercospora, mancha ojo de rana, mancha marrón y enfermedades de plántula; lo distingue que todas las manchas tienen la misma edad y no hay lesiones en las hojas nuevas.",
+  "conditions": "En preemergencia: lluvias fuertes después de la aplicación que salpican o lavan suelo tratado sobre la plántula, mal cierre del surco, suelos mal drenados, fríos y húmedos, encostrados, de textura gruesa y con poca materia orgánica; hay diferencias de sensibilidad entre cultivares a sulfentrazone, saflufenacil y flumioxazín. Aplicar flumioxazín con la soja ya emergiendo causa daño severo. En posemergencia: aplicaciones con calor y humedad alta, o seguidas de un período frío.",
+  "phenology": "Emergencia (hipocótilo en gancho, cotiledones) con aplicaciones preemergentes; estados vegetativos con aplicaciones posemergentes. Los síntomas en posemergencia remiten en 7 a 14 días.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "tizon-cercospora-soja",
+    "mancha-ojo-de-rana-soja",
+    "mancha-marron-soja",
+    "damping-off-soja",
+    "bipiridilos-soja"
+  ],
+  "management": {
+    "practices": [
+      "Al evaluar el daño, abrir los cotiledones y revisar el cuello: si está firme y el interior es verde, la plántula sobrevive",
+      "Asegurar el cierre del surco y una profundidad de siembra adecuada antes de aplicar en preemergencia",
+      "No aplicar preemergentes del grupo con la soja ya emergiendo ni en suelos mal drenados",
+      "Evitar aplicaciones posemergentes en horas de calor y humedad alta"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Crop Protection Network – PPO Inhibitor (HG 14) Herbicide Injury in Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/protoporphyrinogen-oxidase-ppo-inhibitor-hg-14-herbicide-injury-in-soybean"
+    },
+    {
+      "title": "NC State Soybean Diagnostic Key – PPO Injury",
+      "url": "https://diagnosis.ces.ncsu.edu/soybean/disorder/detail/ppo-injury"
+    },
+    {
+      "title": "UNL CropWatch – PPO-Inhibiting Herbicides and Soybean Seedling Injuries",
+      "url": "https://cropwatch.unl.edu/2017/ppo-inhibiting-herbicides-and-soybean-seedling-injuries"
+    },
+    {
+      "title": "University of Illinois (farmdoc) – Soybean Injury from Soil-Applied Herbicides",
+      "url": "https://farmdoc.illinois.edu/field-crop-production/weeds/soybean-injury-from-soil-applied-herbicides.html"
+    },
+    {
+      "title": "SDSU Extension (Clay) – iGrow Soybean, capítulo 32: Soybean Herbicide Injury",
+      "url": "https://extension.sdstate.edu/sites/default/files/2020-03/S-0004-32-Soybean.pdf"
+    },
+    {
+      "title": "University of Wisconsin IPCM – Herbicide injury during and after emergence in soybean",
+      "url": "https://ipcm.wisc.edu/blog/2015/06/herbicide-injury-during-and-after-emergence-in-soybean"
+    }
+  ]
+}

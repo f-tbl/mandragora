@@ -1,0 +1,52 @@
+{
+  "slug": "glifosato-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Fitotoxicidad por glifosato en soja no tolerante",
+  "scientificName": "Glifosato (inhibidor de la EPSPS, grupo 9 HRAC/WSSA)",
+  "causalAgent": "herbicida (glifosato)",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "marchitez", "necrosis"],
+  "description": "El glifosato es sistémico y se mueve por el floema, así que el daño empieza en el brote: las hojas más nuevas y el meristema apical se ponen amarillos, la planta se marchita y después esas hojas se secan y toman color castaño, hasta que muere el punto de crecimiento y se afecta toda la planta. Los síntomas son lentos: aparecen a los 7 a 10 días y pueden tardar hasta dos semanas según la dosis. Al principio se confunde con una carencia nutricional (por ejemplo, de potasio) o con daño por nematodo del quiste. Solo se ve en sojas sin tolerancia al glifosato (convencionales o tolerantes solo a glufosinato); las RR y Enlist no se dañan. En soja RR puede aparecer un amarillamiento pasajero de las hojas recién expandidas (\"yellow flash\") en dosis altas o zonas de superposición, que desaparece en unas tres semanas. A diferencia de los herbicidas de contacto (paraquat, glufosinato, PPO), no deja manchas puntuales en las hojas viejas.",
+  "conditions": "Deriva desde lotes vecinos, contaminación del tanque o aplicación por error sobre variedades no tolerantes. No tiene actividad residual en el suelo, así que no hay daño por carryover ni en plántulas que emergen. El calor extremo, el frío o la sequía, que frenan el crecimiento, reducen el efecto.",
+  "phenology": "Plantas emergidas expuestas a la aplicación, en cualquier estado.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "carencia-potasio-soja",
+    "nematodo-quiste-soja",
+    "glufosinato-soja",
+    "deriva-soja",
+    "contaminacion-tanque-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar la tecnología de la variedad sembrada antes de cualquier aplicación posemergente",
+      "Revisar si el daño se concentra en el borde vecino a un lote aplicado (deriva) o en franjas del ancho del botalón (contaminación del equipo)",
+      "Aplicar con viento moderado y fuera de horarios con inversión térmica para evitar la deriva",
+      "Tomar fotos del patrón en el lote y muestras apenas aparecen los síntomas"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Crop Protection Network – EPSPS Inhibitor (HG 9) Herbicide Injury in Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/epsps-inhibitor-hg-9-herbicide-injury-in-soybean"
+    },
+    {
+      "title": "NC State Soybean Diagnostic Key – Glyphosate Injury",
+      "url": "https://diagnosis.ces.ncsu.edu/soybean/disorder/detail/glyphosate-injury"
+    },
+    {
+      "title": "SDSU Extension (Clay) – iGrow Soybean, capítulo 32: Soybean Herbicide Injury",
+      "url": "https://extension.sdstate.edu/sites/default/files/2020-03/S-0004-32-Soybean.pdf"
+    },
+    {
+      "title": "Ohio State University C.O.R.N. Newsletter 2023-22 – Herbicide Injury",
+      "url": "https://agcrops.osu.edu/newsletter/corn-newsletter/2023-22/herbicide-injury"
+    },
+    {
+      "title": "INTA Pergamino (Melión, Buratovich, Acciaresi) – Productividad en soja Enlist y su relación con distintos tratamientos herbicidas",
+      "url": "https://argentina.gob.ar/sites/default/files/2024/06/03_0.pdf"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "superposicion-pasadas-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Daño por superposición de pasadas de herbicida en soja",
+  "scientificName": "Dosis doble o mayor del herbicida aplicado al propio cultivo",
+  "causalAgent": "sobredosis por superposición de pasadas o mala calibración",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "manchas", "deformacion", "necrosis"],
+  "description": "El daño se ordena en franjas angostas y paralelas al sentido de avance, donde dos pasadas del equipo se solaparon, y en las zonas donde el equipo giró o cruzó sobre lo ya aplicado; entre franjas el cultivo está normal o con daño leve. Los síntomas son los del herbicida usado en el lote, pero más intensos por la dosis extra: amarillamiento de las hojas nuevas en soja RR tratada con glifosato (\"yellow flash\", más común en zonas de superposición), punteado y bronceado con PPO, hojas en corazón con cloroacetamidas, o clorosis y necrosis desde el borde con metribuzín. Con residuales aplicados al barbecho, la superposición deja franjas o formas raras de daño en la soja siguiente. Se distingue de la contaminación del equipo porque el daño no está en toda la superficie aplicada sino en las franjas dobladas, y de la deriva porque no hay gradiente desde un borde.",
+  "conditions": "Pasadas mal marcadas, errores de guiado, calibración inadecuada y dosis excesivas. Con residuales, las sequías y los suelos de alto riesgo de persistencia acentúan el daño en las franjas.",
+  "phenology": "Cualquier estado expuesto a la aplicación; en residuales, desde la emergencia.",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "contaminacion-tanque-soja",
+    "residualidad-herbicidas-soja",
+    "deriva-soja",
+    "inhibidores-ppo-soja",
+    "cloroacetamidas-soja"
+  ],
+  "management": {
+    "practices": [
+      "Medir el ancho y la separación de las franjas dañadas y compararlos con el ancho de trabajo del equipo",
+      "Revisar los mapas de aplicación o el guiado satelital para ubicar solapamientos",
+      "Calibrar el pulverizador y controlar el marcado de las pasadas para evitar superposiciones"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Iowa State University Extension – Identifying Common Herbicide Symptoms in Soybean",
+      "url": "https://crops.extension.iastate.edu/post/identifying-common-herbicide-symptoms-soybean"
+    },
+    {
+      "title": "Ohio State University C.O.R.N. Newsletter 2023-22 – Herbicide Injury",
+      "url": "https://agcrops.osu.edu/newsletter/corn-newsletter/2023-22/herbicide-injury"
+    },
+    {
+      "title": "Purdue PPDL – Diagnosing Herbicide Injury on Field Crops (Picture of the Week 2021)",
+      "url": "https://ag.purdue.edu/department/btny/ppdl/potw-dept-folder/2021/herbicide-injury.html"
+    }
+  ]
+}

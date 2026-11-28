@@ -1,0 +1,39 @@
+{
+  "slug": "langosta-sudamericana-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Langosta sudamericana",
+  "scientificName": "Schistocerca cancellata",
+  "causalAgent": "insecto",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": [],
+  "symptomTypes": ["insectos"],
+  "description": "Acridio grande: las hembras adultas miden de 39 a 66 mm y los machos de 28 a 49 mm. El adulto es castaño a verde oliva; los gregarios inmaduros son rojizos y se vuelven amarillo pálido al madurar. Tiene una banda crema que corre desde la cabeza por el dorso del tórax y las alas, alas anteriores con manchas castaño oscuras, y en las patas traseras una franja blanca en la cara externa y espinas blancas de punta negra. Las ninfas no tienen alas y solo saltan; las solitarias son verdes y las gregarias muestran amarillo, rojo, naranja y negro. Mastica la parte aérea de gramíneas y leguminosas y ataca plántulas y plantas jóvenes, a las que impide rebrotar; la defoliación es masiva y ocurre por la llegada de bandas de ninfas (mosquitas y saltonas) o de mangas de adultos voladores. Se distingue de las tucuras porque forma mangas que se desplazan cientos de kilómetros y porque, vista panza arriba, los lóbulos del tórax a la altura del segundo par de patas terminan en punta (redondeados en las tucuras); las ninfas de tucura suelen ser negras con bandas amarillas o anaranjadas.",
+  "conditions": "Plaga migratoria y cíclica, con brotes cada cierto período. Los inviernos benignos adelantan el nacimiento de las ninfas y aceleran su desarrollo. Las hembras ponen los huevos agrupados en el suelo desnudo. Desde 2015 hubo rebrotes en Santiago del Estero, Tucumán y Catamarca, dentro de la zona de cría permanente que va del norte de Córdoba al sur de Tucumán.",
+  "phenology": "Dos generaciones por año: una corta en primavera y otra larga desde el verano; los adultos invernan en diapausa hasta las primeras lluvias. Ataca en cualquier estado del cultivo, con más impacto en plántulas y plantas jóvenes.",
+  "spread": "larga",
+  "lookAlikes": ["tucuras-soja-maiz", "oruga-leguminosas-soja"],
+  "management": {
+    "practices": [
+      "Recorrer el campo cada dos o tres días observando cultivos, árboles, arbustos, malezas y pastizales en busca de acridios agrupados en gran número",
+      "Capturar ejemplares y confirmar si es langosta o tucura mirando la forma de los lóbulos ventrales del tórax",
+      "Denunciar los focos al SENASA, que coordina el Programa Nacional de Acridios con las provincias",
+      "El control es preventivo y se concentra en los estados de ninfa (mosquita y saltona), antes de que se formen las mangas",
+      "Consultar a un ingeniero agrónomo matriculado antes de cualquier control"
+    ]
+  },
+  "sources": [
+    {
+      "title": "SINAVIMO (SENASA). Schistocerca cancellata, langosta sudamericana",
+      "url": "https://www.sinavimo.gob.ar/plaga/schistocerca-cancellata"
+    },
+    {
+      "title": "INTA EEA Sáenz Peña. Schistocerca cancellata, langosta voladora: una plaga de la historia",
+      "url": "https://www.produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/196-schistocerca_cancellata.pdf"
+    },
+    {
+      "title": "Trumper (INTA EEA Manfredi, 2016). Langosta voladora (Schistocerca cancellata)",
+      "url": "https://www.produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/190-LANGOSTA_VOLADORA.pdf"
+    }
+  ]
+}

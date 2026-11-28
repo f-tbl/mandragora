@@ -1,0 +1,46 @@
+{
+  "slug": "inhibidores-fotosistema-ii-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Fitotoxicidad por herbicidas inhibidores del fotosistema II en soja",
+  "scientificName": "Inhibidores del fotosistema II (grupo 5 HRAC/WSSA): atrazina, metribuzín, diurón",
+  "causalAgent": "herbicidas inhibidores del fotosistema II",
+  "organs": ["hoja-haz", "raiz", "planta-entera"],
+  "colors": ["amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis"],
+  "description": "Se mueven por el xilema y se acumulan en las hojas expandidas, así que el daño se ve en las hojas más viejas (unifoliadas y primer trifolio) mientras las nuevas se ven sanas. Los síntomas aparecen recién cuando la plántula empieza a fotosintetizar: clorosis entre nervaduras que deja las nervaduras verdes y avanza desde los bordes hacia el centro de la hoja, seguida de necrosis castaña de los márgenes y luego de la lámina; las hojas pueden caer y la planta queda achaparrada. Las raíces pueden verse malformadas, y con dosis altas de atrazina residual la soja muere antes o poco después de emerger. Por exposición foliar (deriva o contaminación del tanque) aparece quemado de hojas a los tres días. El daño de atrazina y metribuzín es casi indistinguible. A diferencia de los inhibidores de HPPD, no blanquea las hojas nuevas; a diferencia de los ALS, no enrojece nervaduras ni afecta primero el brote.",
+  "conditions": "Atrazina: carryover desde un maíz o sorgo previo, más probable con pH del suelo alto (mayor a 7,8) y con el año anterior fresco y seco; también por deriva o contaminación del tanque. Metribuzín: suelos arenosos, de pH alto y poca materia orgánica, cultivares sensibles, condiciones frías y húmedas que frenan el crecimiento, y agregado de aceite si se aplica en posemergencia; el daño se agrava si hay residuos de atrazina.",
+  "phenology": "Emergencia a primeros trifolios (VE-V3).",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "inhibidores-hppd-soja",
+    "fitotoxicidad-als-soja",
+    "carencia-potasio-soja",
+    "residualidad-herbicidas-soja"
+  ],
+  "management": {
+    "practices": [
+      "Revisar los registros de atrazina del cultivo anterior y el pH del lote antes de sembrar soja",
+      "Ajustar el uso de metribuzín según textura del suelo y sensibilidad del cultivar",
+      "Mirar si los síntomas siguen manchones de suelo arenoso o de pH alto, típicos del carryover"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Crop Protection Network – Photosystem II Inhibitor (HG 5) Herbicide Injury in Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/photosystem-ii-inhibitor-hg-5-herbicide-injury-in-soybean"
+    },
+    {
+      "title": "NC State Soybean Diagnostic Key – PSII Injury",
+      "url": "https://diagnosis.ces.ncsu.edu/soybean/disorder/detail/psii-injury"
+    },
+    {
+      "title": "SDSU Extension (Clay) – iGrow Soybean, capítulo 32: Soybean Herbicide Injury",
+      "url": "https://extension.sdstate.edu/sites/default/files/2020-03/S-0004-32-Soybean.pdf"
+    },
+    {
+      "title": "Iowa State University Extension – Identifying Common Herbicide Symptoms in Soybean",
+      "url": "https://crops.extension.iastate.edu/post/identifying-common-herbicide-symptoms-soybean"
+    }
+  ]
+}

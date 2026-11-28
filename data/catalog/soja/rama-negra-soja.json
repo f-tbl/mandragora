@@ -1,0 +1,51 @@
+{
+  "slug": "rama-negra-soja",
+  "crops": ["soja"],
+  "type": "maleza",
+  "name": "Rama negra",
+  "scientificName": "Conyza bonariensis y Conyza sumatrensis (sin. C. bonariensis var. microcephala)",
+  "causalAgent": "maleza",
+  "organs": ["planta-entera"],
+  "colors": ["gris", "verde-palido", "blanco"],
+  "symptomTypes": [],
+  "description": "Latifoliada (compuesta) anual, a veces bianual. La plántula tiene cotiledones ovados de ápice redondeado o truncado, sin pecíolo diferenciado; las hojas siguientes son alternas, con uno o más dientes en el margen, y forman una roseta basal pegada al suelo. Luego elonga un tallo erguido, cilíndrico y subleñoso, muy hojoso, con hojas oblanceoladas, pubescentes, las basales de margen lobulado a crenado-dentado y las superiores lineares y más cortas. C. bonariensis es verde grisácea, muy pubescente, de 0,4 a 1,2 m, ramificada en su parte media y con capítulos en pseudocorimbos laxos; C. sumatrensis es verde amarillenta, de tallo áspero, alcanza 1,5 a 2 m, se ramifica solo en la inflorescencia (las ramas nunca superan al tallo principal) y forma una amplia panoja piramidal con capítulos numerosísimos. Los capítulos son pequeños, de flores blanquecinas, y los aquenios llevan un papus blanco o amarillento que el viento dispersa. En soja aparece como plantas altas aisladas o en manchones que sobresalen del canopeo; las plantas cortadas por la cosechadora rebrotan con varios tallos desde la base.",
+  "conditions": "Emerge casi todo el año, con picos en otoño (abril a junio) y primavera (octubre a diciembre); las semillas necesitan luz para germinar, por lo que la emergencia es mayor en suelo descubierto. La cohorte de otoño pasa el invierno como roseta; la de primavera elonga rápido (alrededor de 0,5 cm por día). En Argentina hay poblaciones de C. bonariensis y C. sumatrensis resistentes a glifosato (Entre Ríos, 2015) y de C. sumatrensis resistentes a inhibidores de ALS (REM-Aapresid, SENASA, UNR).",
+  "phenology": "Problema principal en el barbecho previo a la siembra; los escapes compiten con la soja en estadios vegetativos y C. sumatrensis florece hacia fines de enero o febrero, con el cultivo en etapas reproductivas.",
+  "spread": "media",
+  "lookAlikes": ["yuyo-colorado-soja"],
+  "management": {
+    "practices": [
+      "Controlar en barbecho con la maleza en roseta o con menos de 15 cm: con tallos de 15 a 20 cm la eficacia cae mucho",
+      "Mantener el suelo cubierto con rastrojos o cultivos de servicio (trigo, cebada, avena) para reducir la emergencia",
+      "No sembrar sobre malezas vivas",
+      "Rotar cultivos y modos de acción de herbicidas, sin repetir el mismo modo de acción en barbecho y cultivo",
+      "Monitorear después de cada aplicación para detectar escapes y posibles focos de resistencia"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Metzler, Puricelli y Papa. Manejo y control de rama negra. INTA Paraná, UNR, INTA Oliveros (REM-Aapresid)",
+      "url": "https://www.aapresid.org.ar/rem-malezas/mapa-malezas/archivos/emergencias/documentos/metzler-puricelli-papa-manejo-y-control-de-rama-negra.pdf"
+    },
+    {
+      "title": "SENASA – Ficha Conyza bonariensis",
+      "url": "https://argentina.gob.ar/sites/default/files/conyza_bonariensis.pdf"
+    },
+    {
+      "title": "SENASA – Ficha Conyza sumatrensis",
+      "url": "https://argentina.gob.ar/sites/default/files/conyza_sumatrensis.pdf"
+    },
+    {
+      "title": "Balassone, Tuesca, Puricelli y Faccini. Rama negra (Conyza sumatrensis) resistente a inhibidores de ALS. UNR",
+      "url": "https://aapresid.org.ar/webroot/archivos/pdfs/677e62de07879.pdf"
+    },
+    {
+      "title": "Acciaresi, Picapietra y Llovet (2016). Guía de secuencia de emergencia de malezas. INTA Pergamino",
+      "url": "https://www.engormix.com/agricultura/control-malezas/guia-secuencia-emergencia-malezas_a33220/"
+    },
+    {
+      "title": "SENASA – Casos confirmados de malezas resistentes en Argentina",
+      "url": "https://www.argentina.gob.ar/casos-confirmados-de-malezas-resistentes-en-argentina"
+    }
+  ]
+}

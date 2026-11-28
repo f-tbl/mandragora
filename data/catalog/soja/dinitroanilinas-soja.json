@@ -1,0 +1,42 @@
+{
+  "slug": "dinitroanilinas-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Fitotoxicidad por dinitroanilinas en soja",
+  "scientificName": "Inhibidores del ensamblaje de microtúbulos (grupo 3 HRAC/WSSA): trifluralina, pendimetalina",
+  "causalAgent": "herbicidas dinitroanilinas",
+  "organs": ["raiz", "tallo", "planta-entera"],
+  "colors": ["purpura"],
+  "symptomTypes": ["deformacion"],
+  "description": "El daño está en la raíz y se ve al arrancar la plántula: raíces cortas, gruesas e hinchadas, en forma de maza, que pueden tener color púrpura. La parte aérea muestra emergencia demorada, plantas achaparradas con tallos débiles y a veces un verde más oscuro que lo normal. Los síntomas aparecen durante o poco después de la emergencia. Se distingue de las cloroacetamidas porque estas deforman las hojas (en corazón), y de enfermedades de plántula porque no hay pudrición ni lesiones húmedas en la raíz.",
+  "conditions": "Incorporación demasiado profunda que lo deja en la zona de la semilla, dosis altas, sobredosis, carryover y condiciones que frenan el crecimiento: suelos fríos y húmedos, compactación o sequía.",
+  "phenology": "Emergencia a primeros estados vegetativos (VE-V3).",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "cloroacetamidas-soja",
+    "damping-off-soja",
+    "nematodo-quiste-soja",
+    "residualidad-herbicidas-soja"
+  ],
+  "management": {
+    "practices": [
+      "Arrancar plantas con cuidado y revisar el sistema radical antes de mirar las hojas",
+      "Ajustar la profundidad de incorporación y la dosis",
+      "Comparar con zonas compactadas o anegadas del lote, que agravan el daño"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Crop Protection Network – Root Inhibitor (HG 3) Herbicide Injury in Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/root-inhibitor-hg-3-herbicide-injury-in-soybean"
+    },
+    {
+      "title": "SDSU Extension (Clay) – iGrow Soybean, capítulo 32: Soybean Herbicide Injury",
+      "url": "https://extension.sdstate.edu/sites/default/files/2020-03/S-0004-32-Soybean.pdf"
+    },
+    {
+      "title": "University of Wisconsin IPCM – Herbicide injury during and after emergence in soybean",
+      "url": "https://ipcm.wisc.edu/blog/2015/06/herbicide-injury-during-and-after-emergence-in-soybean"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "nematodos-vaina-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Nematodos vaina de la soja",
+  "scientificName": "Hemicycliophora spp.",
+  "causalAgent": "nematodo",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["amarillamiento"],
+  "description": "Nematodos ectoparásitos que llevan una cutícula externa suelta, como una vaina, alrededor del cuerpo (se ve con microscopio). Se alimentan desde la superficie de la raíz sin entrar en ella. No se describen síntomas propios en soja: cuando el daño es visible, se ve como en otros ectoparásitos, con raíces pobres y plantas más chicas o amarillentas en sectores del lote. Solo se identifican en el análisis de suelo.",
+  "conditions": "En Argentina hay varias especies descriptas por Doucet en Córdoba y registros en Río Negro, Jujuy y Chubut; fue el género fitófago dominante en manzanos del Alto Valle de Río Negro. No se encontraron datos de su frecuencia en lotes de soja.",
+  "phenology": "",
+  "spread": "ninguna",
+  "lookAlikes": [
+    "nematodo-anillado-soja",
+    "nematodos-alfiler-soja",
+    "nematodos-espiralados-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar con análisis nematológico de suelo y raíces en laboratorio: el género no se reconoce a simple vista",
+      "Tomar muestras compuestas de suelo cerca de las raíces, en zigzag y a unos 25 cm de profundidad, separando plantas de manchones afectados y de zonas sanas",
+      "Descartar antes compactación, carencias, sequía y enfermedades de raíz, que dan el mismo aspecto aéreo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "GBIF. Registros de Hemicycliophora en Argentina (especies descriptas por Doucet en Córdoba)",
+      "url": "https://www.gbif.org/occurrence/search?taxon_key=7692463&country=AR"
+    },
+    {
+      "title": "Coronel, N. B. (EEAOC). Nematodos fitoparásitos del cultivo de soja en el noroeste argentino. Resúmenes XXXIX ONTA, Nematropica 37(2), 2007",
+      "url": "https://journals.flvc.org/nematropica/en/article/download/64424/62092"
+    },
+    {
+      "title": "Wikipedia. Hemicycliophora (nematodos vaina)",
+      "url": "https://en.wikipedia.org/wiki/Hemicycliophora"
+    }
+  ]
+}
