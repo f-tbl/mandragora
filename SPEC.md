@@ -222,7 +222,7 @@ La app no expone una API: **las lecturas las hacen Server Components** que consu
 
 | Pantalla | Datos |
 |---|---|
-| Historial y detalle | Diagnósticos del rol, sin `location` |
+| Historial y detalle (`/diagnosticos/[id]`) | Diagnósticos del rol, sin `location` |
 | Productos | Internos + del usuario |
 | `/admin/*` | Catálogo, productos, feedback pendiente y estadísticas |
 
@@ -232,13 +232,13 @@ La app no expone una API: **las lecturas las hacen Server Components** que consu
 |---|---|---|
 | `login/` | `login` | Inicia sesión (redirige; funciona sin JS) |
 | `(app)/` | `logout` | Cierra sesión; la usa el layout de todas las vistas |
-| Ruta de nuevo diagnóstico | `createDiagnosis(formData)` | Crea el diagnóstico; devuelve un async generator con los pasos y el resultado (§3.3) |
-| Ruta del diagnóstico | `answerRound(id, formData)` | Respuestas y fotos de una ronda (mismo streaming) |
+| `(app)/diagnosticos/nuevo/` | `createDiagnosis(formData)` | Crea el diagnóstico; devuelve un async generator con los pasos y el resultado (§3.3). Las fotos viajan en el `FormData`: `serverActions.bodySizeLimit` es 11 MB (5 fotos de hasta 2 MB) |
+| `(app)/diagnosticos/[id]/` | `answerRound(id, formData)` | Respuestas y fotos de una ronda (mismo streaming) |
 | | `sendFeedback(id, input)` | 👍 / 👎 + corrección |
 | Ruta de productos | `createProduct(input)` | Producto del usuario; dispara la verificación |
 | Cada sección de `admin/` | `saveCatalogEntry` · `deleteCatalogEntry` · `saveProduct` · `promoteProduct` · `reverifyProduct` · `reviewFeedback` | Panel de administración (rol `admin`) |
 
-**Única excepción:** `GET /api/photos/:id` sirve las fotos de GridFS. Un `<img>` necesita una URL, y el service worker la cachea para ver el historial sin conexión (§8).
+**Única excepción:** `GET /api/photos/:id` sirve las fotos de GridFS. Un `<img>` necesita una URL, y el service worker la cachea para ver el historial sin conexión (§8). Solo sirve fotos de un diagnóstico que el rol de la sesión puede ver.
 
 ---
 
