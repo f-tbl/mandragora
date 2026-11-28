@@ -11,7 +11,7 @@
   "description": "En invierno, los sarmientos afectados toman un color blanquecino con manchas negras, y sobre ellos y otros órganos secos aparecen picnidios (puntos negros).",
   "conditions": "Mayor incidencia en viñedos añosos.",
   "phenology": "Visible en sarmientos durante el reposo invernal.",
-  "lookAlikes": ["hoja-de-malvon-vid"],
+  "lookAlikes": ["hoja-de-malvon-vid", "antracnosis-vid"],
   "management": {
     "practices": ["En la poda, eliminar los sarmientos afectados"]
   },

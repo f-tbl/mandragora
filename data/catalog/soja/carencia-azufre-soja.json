@@ -13,7 +13,8 @@
   "lookAlikes": [
     "mosaico-soja",
     "fitotoxicidad-2-4-d-soja",
-    "fitotoxicidad-als-soja"
+    "fitotoxicidad-als-soja",
+    "nematodo-quiste-soja"
   ],
   "management": {
     "practices": ["Confirmar con análisis de suelo o la relación N:S en planta"]

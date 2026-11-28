@@ -1,0 +1,25 @@
+{
+  "slug": "trips-trigo",
+  "crops": ["trigo"],
+  "type": "plaga",
+  "name": "Trips del trigo",
+  "causalAgent": "insecto",
+  "organs": ["hoja-haz", "fruto"],
+  "colors": [],
+  "symptomTypes": ["insectos", "deformacion"],
+  "description": "Los primeros signos visibles son hojas y/o espigas retorcidas, que indican que la plaga ya estaba actuando hace más de una semana.",
+  "conditions": "Favorecidos por las condiciones de fines de octubre y principios de noviembre.",
+  "phenology": "Encañazón y espigazón.",
+  "lookAlikes": ["pulgon-ruso-trigo"],
+  "management": {
+    "practices": [
+      "Monitorear desde fines de octubre, en especial con tiempo seco y cálido"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Pergamino, Sistema de Alerta (2008), vía Engormix. Plagas: sistema de alerta",
+      "url": "https://www.engormix.com/agricultura/insectos-maiz/argentina-plagas-sistema-alerta_n13702/"
+    }
+  ]
+}

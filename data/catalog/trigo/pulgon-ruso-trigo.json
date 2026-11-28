@@ -11,7 +11,11 @@
   "description": "Colonias en la parte superior de las plantas. La succión produce un enrollamiento longitudinal de las hojas y las toxinas de la saliva causan un estriado púrpura con temperaturas bajas o blanco con temperaturas templadas. Si ataca en hoja bandera, las espigas salen vanas o malformadas, o no llegan a emerger.",
   "conditions": "Mayor daño en primaveras secas.",
   "phenology": "Todo el ciclo, sobre todo desde fin de macollaje; después de grano pastoso ya no causa daño.",
-  "lookAlikes": ["enanismo-amarillo-trigo", "mosaico-estriado-trigo"],
+  "lookAlikes": [
+    "enanismo-amarillo-trigo",
+    "mosaico-estriado-trigo",
+    "trips-trigo"
+  ],
   "management": {
     "practices": [
       "Monitorear la parte superior de las plantas desde fin de macollaje",

@@ -11,7 +11,11 @@
   "description": "El hongo infecta solo las raíces y la base del tallo, pero produce toxinas que llegan a las hojas: moteado clorótico, rugosidad y ampollado, y después manchas cloróticas entre las nervaduras que se necrosan (las nervaduras quedan verdes), con defoliación prematura y muerte de plantas en R4-R5. En la base del tallo hay pigmentación rojiza, la raíz se pudre y pueden verse esporodoquios azules sobre las raíces. Como otras enfermedades dan síntomas foliares parecidos, hay que revisar raíz y tallo.",
   "conditions": "Temperaturas moderadas, alta humedad, suelos compactados o mal drenados, lotes con riego, siembras tempranas y años frescos y lluviosos.",
   "phenology": "Los síntomas foliares suelen aparecer desde la floración, aunque pueden verse en etapas vegetativas.",
-  "lookAlikes": ["cancro-del-tallo-soja", "podredumbre-carbonosa-soja"],
+  "lookAlikes": [
+    "cancro-del-tallo-soja",
+    "podredumbre-carbonosa-soja",
+    "nematodo-quiste-soja"
+  ],
   "management": {
     "practices": [
       "Elegir cultivares parcialmente resistentes, que muestran menor incidencia y severidad",

@@ -11,7 +11,7 @@
   "description": "Hacia la madurez se forman picnidios negros dispuestos en hileras sobre los tallos y dispersos en las vainas. Con condiciones favorables puede haber muerte de ramas, caída de hojas y vainas poco desarrolladas. La semilla infectada es oblonga o malformada, arrugada, agrietada, dura y sin brillo, a veces cubierta de micelio blanquecino.",
   "conditions": "Temperaturas superiores a 20 °C y tiempo lluvioso con alta humedad entre madurez fisiológica y cosecha; la cosecha retrasada la agrava.",
   "phenology": "Los síntomas suelen verse recién en la senescencia (R7-R8).",
-  "lookAlikes": ["cancro-del-tallo-soja"],
+  "lookAlikes": ["cancro-del-tallo-soja", "antracnosis-soja"],
   "management": {
     "practices": [
       "Evitar retrasar la cosecha",
