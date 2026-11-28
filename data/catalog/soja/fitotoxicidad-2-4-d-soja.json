@@ -7,7 +7,7 @@
   "organs": ["hoja-haz", "tallo", "planta-entera"],
   "colors": ["amarillo"],
   "symptomTypes": ["deformacion", "amarillamiento"],
-  "description": "Clorosis, epinastia (hojas y pecíolos curvados hacia abajo), retorcimiento de tallos y detención del crecimiento. Suele deberse a deriva desde lotes vecinos o a residuos de aplicaciones de barbecho.",
+  "description": "A las pocas horas de la exposición, pecíolos y tallos se curvan y retuercen (epinastia) y las hojas cuelgan. Las hojas nuevas salen angostas y alargadas, \"en tira\", con nervaduras casi paralelas y superficie arrugada; puede haber clorosis y callos en el tallo. El crecimiento se detiene. Suele deberse a deriva desde lotes vecinos o a residuos de aplicaciones de barbecho. El ahuecamiento marcado de las hojas (en copa) es más típico de dicamba.",
   "conditions": "La mayoría de los daños se deben a deriva de vapor de formulaciones éster. Las altas temperaturas, la baja humedad relativa, la humedad del suelo y las inversiones térmicas aumentan el riesgo.",
   "phenology": "En cualquier estadío expuesto a la deriva.",
   "lookAlikes": [
@@ -29,6 +29,14 @@
     {
       "title": "INTA Anguil (Montoya) – Riesgo de fitotoxicidad por deriva de 2,4-D",
       "url": "https://www.engormix.com/agricultura/pulverizacion-aerea-terrestre/argentina-riesgo-fitotoxicidad-girasol_n19945/"
+    },
+    {
+      "title": "Purdue Extension – Differentiating 2,4-D and Dicamba Injury on Soybeans (PPP-126)",
+      "url": "https://ag.purdue.edu/department/extension/ppp/resources/ppp-publications/mobile/ppp-126/differentiating-2-4-d-and-dicamba-injury-on-soybeans.html"
+    },
+    {
+      "title": "UNL CropWatch – Understanding Growth Regulator Herbicide Injury",
+      "url": "https://cropwatch.unl.edu/2018/understanding-growth-regulator-herbicide-injury"
     }
   ]
 }

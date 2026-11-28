@@ -6,17 +6,17 @@
   "scientificName": "Barley yellow dwarf virus (BYDV)",
   "causalAgent": "virus transmitido por pulgones",
   "organs": ["hoja-haz", "planta-entera"],
-  "colors": ["amarillo", "purpura"],
-  "symptomTypes": ["amarillamiento", "deformacion"],
-  "description": "Clorosis y enanismo porque los entrenudos no se alargan; las espigas pueden no aparecer. Las hojas se decoloran desde el ápice hacia la base y pueden aparecer coloraciones púrpuras.",
+  "colors": ["amarillo", "purpura", "marron-rojizo"],
+  "symptomTypes": ["amarillamiento", "deformacion", "necrosis"],
+  "description": "Las hojas se decoloran en manchas irregulares amarillas, rojizas o púrpuras, desde la punta hacia la base y desde el borde hacia la nervadura central, y la punta se seca. Los síntomas son más marcados en las hojas viejas y en la hoja bandera, y con días frescos y soleados. Plantas achaparradas porque los entrenudos no se alargan, con menos macollos, raíces poco desarrolladas y madurez demorada; las espigas pueden no aparecer. Aparece en manchones, asociado a pulgones.",
   "conditions": "Lo transmiten pulgones específicos; no se transmite por semilla.",
   "phenology": "Más dañino con infecciones tempranas.",
   "lookAlikes": [
     "carencia-nitrogeno-trigo",
     "mosaico-estriado-trigo",
+    "pulgon-verde-trigo",
     "pulgon-avena-trigo",
     "pulgon-ruso-trigo",
-    "pulgon-verde-trigo",
     "carencia-fosforo-trigo"
   ],
   "management": {
@@ -26,6 +26,14 @@
     {
       "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
       "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    },
+    {
+      "title": "Crop Protection Network – Barley Yellow Dwarf of Wheat",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/barley-yellow-dwarf-of-wheat"
+    },
+    {
+      "title": "UC IPM – Barley Yellow Dwarf",
+      "url": "https://ipm.ucanr.edu/agriculture/small-grains/barley-yellow-dwarf/"
     }
   ]
 }

@@ -5,10 +5,10 @@
   "name": "Chinches fitófagas de la soja",
   "scientificName": "Nezara viridula, Piezodorus guildinii, Dichelops furcatus, Edessa meditabunda",
   "causalAgent": "insecto",
-  "organs": ["fruto"],
+  "organs": ["fruto", "planta-entera"],
   "colors": [],
-  "symptomTypes": ["insectos"],
-  "description": "Adultos y ninfas que se alimentan de vainas y granos, con daño directo e irreversible: vainas chuzas, caída de vainas y semilla dañada. La chinche verde (Nezara viridula) adulta mide 14 a 15,5 mm, es verde (de esmeralda a castaño verdoso) con la cabeza triangular, y pone grupos compactos de huevos verde pálido que se vuelven rosados. Sus ninfas jóvenes viven en grupo y tienen colores distintos a los del adulto. La chinche de la alfalfa (Piezodorus guildinii) es más chica (8 a 10 mm). Nezara viridula y Piezodorus guildinii son las que más pérdidas causan.",
+  "symptomTypes": ["insectos", "deformacion"],
+  "description": "Chinches con cuerpo en forma de escudo. La chinche verde (Nezara viridula) adulta mide unos 12 a 15 mm. La chinche de la alfalfa (Piezodorus guildinii) es más chica, verde, con una banda rojiza en el pronoto; sus ninfas chicas tienen cabeza y pronoto negros y abdomen rojo con marcas negras. Adultos y ninfas pican vainas y granos: el daño es directo e irreversible, con vainas vanas o semivanas que caen y granos chicos, deformes y arrugados. Con ataques durante la formación y el llenado de vainas, la planta retiene las hojas verdes cuando el resto del lote madura. P. guildinii es la que más daño causa.",
   "conditions": "Poblaciones altas en sojas retrasadas.",
   "phenology": "Llenado de grano; se demostró ganancia de rendimiento controlando incluso después de R6.",
   "lookAlikes": ["picudo-negro-soja"],
@@ -31,6 +31,14 @@
     {
       "title": "Revista Chacra – No tan amistosos (plagas de la soja)",
       "url": "https://www.revistachacra.com.ar/736/500/"
+    },
+    {
+      "title": "SENASICA – Chinche verde pequeña (Piezodorus guildinii), guía de síntomas",
+      "url": "https://prod.senasica.gob.mx/SIRVEF/ContenidoPublico/Vigilancia%20pasiva/Guias%20de%20sintomas/Chinche%20verde%20peque%C3%B1a%20(Piezodorus%20guildinii).pdf"
+    },
+    {
+      "title": "INIA – Zerbino y Leoni, chinches en soja (capítulo 1)",
+      "url": "https://inia.uy/sites/default/files/publications/2024-10/Zerbino-Leoni-Cap%C3%ADtulo-1.pdf"
     },
     {
       "title": "UNRN. Unidad 7: chinches (heterópteros) plaga",

@@ -6,12 +6,12 @@
   "scientificName": "Microsphaera diffusa",
   "causalAgent": "hongo",
   "organs": ["hoja-haz", "tallo", "fruto"],
-  "colors": ["blanco", "negro"],
+  "colors": ["blanco", "gris", "negro", "amarillo"],
   "symptomTypes": ["polvillo", "necrosis"],
-  "description": "Eflorescencia blanca con aspecto de talco esparcido en forma despareja sobre la hoja. El tejido debajo se vuelve cobrizo, casi negro, y muere. Según el cultivar, los síntomas van desde manchas amarillas hasta defoliación.",
+  "description": "Polvillo blanco a gris claro, como harina o talco esparcido en forma despareja, sobre todo en el haz de las hojas; empieza como puntitos y puede cubrir tallos, pecíolos y vainas. Con el tiempo el polvillo toma un tono castaño grisáceo, \"sucio\". El tejido debajo puede volverse cobrizo a casi negro y morir. Según el cultivar, los síntomas van desde manchas amarillas hasta defoliación. Aparece en etapas reproductivas medias a tardías.",
   "conditions": "Estaciones frescas: favorecido entre 18 y 24 °C; se detiene a 30 °C.",
   "phenology": "Más común hacia el final del ciclo.",
-  "lookAlikes": [],
+  "lookAlikes": ["mildiu-soja"],
   "management": {
     "practices": ["Revisar la eflorescencia blanca hacia el final del ciclo"]
   },
@@ -19,6 +19,14 @@
     {
       "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
       "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    },
+    {
+      "title": "Crop Protection Network – Powdery Mildew of Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/powdery-mildew-of-soybean"
+    },
+    {
+      "title": "University of Minnesota Extension – Powdery mildew of soybean",
+      "url": "https://extension.umn.edu/soybean-pest-management/powdery-mildew-soybean"
     }
   ]
 }

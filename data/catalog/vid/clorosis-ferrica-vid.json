@@ -7,7 +7,7 @@
   "organs": ["hoja-haz"],
   "colors": ["amarillo"],
   "symptomTypes": ["amarillamiento"],
-  "description": "Amarillamiento entre las nervaduras (internerval) con las nervaduras verdes, que empieza en las hojas más jóvenes.",
+  "description": "Empieza en las hojas más jóvenes porque el hierro no se mueve dentro de la planta: primero amarillo verdoso y después amarillo pálido entre las nervaduras, que quedan verdes. El decolorado es más fuerte hacia los bordes de la lámina. En casos severos también afecta hojas viejas. Típico de suelos calcáreos, alcalinos o anegados.",
   "conditions": "Suelos calcáreos o de pH alcalino, aguas de riego con bicarbonatos y portainjertos poco adecuados.",
   "phenology": "Durante el crecimiento de brotes.",
   "lookAlikes": [
@@ -26,6 +26,10 @@
     {
       "title": "Revista Agricultura (2011). Nutrición y sanidad vegetal: clorosis férrica",
       "url": "https://www.mapa.gob.es/ministerio/pags/Biblioteca/Revistas/pdf_Agri/Agri_2011_939_274_278.pdf"
+    },
+    {
+      "title": "Yara – Iron deficiency in grapevines",
+      "url": "https://www.yara.co.uk/crop-nutrition/grapes/nutrient-deficiencies-grapevines/iron-deficiency-grapevines/"
     }
   ]
 }

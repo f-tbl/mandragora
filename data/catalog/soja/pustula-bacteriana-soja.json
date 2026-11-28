@@ -8,7 +8,7 @@
   "organs": ["hoja-haz", "hoja-enves"],
   "colors": ["verde-palido", "amarillo", "castaño"],
   "symptomTypes": ["manchas", "pustulas", "necrosis"],
-  "description": "Manchas pequeñas, verde pálido o amarillo-marrón, con una elevación en el centro (pústula). La pústula y la ausencia de halo húmedo la diferencian del tizón bacteriano, y se confunde con la roya asiática. En ataques severos las lesiones se unen en áreas necróticas donde el tejido se desprende y queda desgarrado.",
+  "description": "Manchas chicas verde pálido con el centro levantado, en las hojas externas del tercio medio y superior, que se agrandan en áreas irregulares castañas rodeadas por un halo amarillo verdoso. En el centro de algunas lesiones, sobre todo en el envés, se forma una pequeña elevación (pústula). A diferencia del tizón bacteriano, no tiene aspecto acuoso ni deja la hoja deshilachada; se confunde con la roya asiática. En ataques severos las lesiones se unen en áreas necróticas.",
   "conditions": "Clima cálido (alrededor de 28 °C) con lluvias frecuentes.",
   "phenology": "En cualquier momento del ciclo.",
   "lookAlikes": ["roya-asiatica-soja", "tizon-bacteriano-soja"],
@@ -19,6 +19,10 @@
     {
       "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
       "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    },
+    {
+      "title": "Crop Protection Network – Bacterial Pustule of Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/bacterial-pustule-of-soybean"
     }
   ]
 }

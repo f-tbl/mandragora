@@ -6,9 +6,9 @@
   "scientificName": "Ustilago maydis",
   "causalAgent": "hongo",
   "organs": ["fruto", "tallo", "hoja-haz"],
-  "colors": ["verde-palido", "gris", "negro"],
-  "symptomTypes": ["deformacion"],
-  "description": "Agallas cubiertas al principio por una membrana grisácea (verde a gris), que por dentro se transforman en una masa negra y pulverulenta de esporas, liberada cuando la membrana se rompe. En las hojas rara vez superan el tamaño de un poroto; en la espiga y el tallo llegan a 15 cm de diámetro y 30 cm de largo. Es más frecuente en las inflorescencias.",
+  "colors": ["blanco", "verde-palido", "gris", "negro"],
+  "symptomTypes": ["deformacion", "polvillo"],
+  "description": "Agallas (tumores) de 1 a más de 30 cm en mazorcas, tallos, hojas y panojas, sobre todo en tejido en crecimiento activo. Al principio están cubiertas por una membrana blanca y brillante, verdosa a grisácea; al madurar la membrana se rompe y libera una masa de esporas pulverulentas marrón oscuro a negras. En la mazorca, las agallas grises reemplazan granos sueltos o grupos de granos. Se favorece con exceso de nitrógeno, heridas (granizo, herbicidas, daño mecánico) y tiempo seco y cálido.",
   "conditions": "Sequía y temperaturas entre 26 y 34 °C.",
   "phenology": "En todo el ciclo; los daños más graves son en plantas jóvenes en crecimiento activo.",
   "lookAlikes": ["carbon-panoja-maiz"],
@@ -21,6 +21,10 @@
     {
       "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
       "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    },
+    {
+      "title": "Crop Protection Network – Common Smut of Corn",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/common-smut-of-corn"
     },
     {
       "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",

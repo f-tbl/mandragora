@@ -5,13 +5,13 @@
   "name": "Rayado bacteriano del trigo",
   "scientificName": "Xanthomonas campestris pv. undulosa",
   "causalAgent": "bacteria",
-  "organs": ["hoja-haz", "fruto"],
-  "colors": ["amarillo"],
+  "organs": ["hoja-haz", "fruto", "tallo"],
+  "colors": ["amarillo", "castaño", "negro", "purpura"],
   "symptomTypes": ["manchas", "necrosis"],
-  "description": "Manchas acuosas y translúcidas en estrías paralelas a la nervadura. Con mucha humedad salen exudados amarillos que al secarse se vuelven escamosos y dan a la hoja un aspecto glaseado. Las estrías cloróticas se necrosan y se unen. También afecta glumas.",
+  "description": "En las hojas superiores, estrías angostas, acuosas y translúcidas, paralelas a las nervaduras, que se secan y se vuelven castañas; el aspecto acuoso desaparece cuando la hoja se seca. Con humedad salen gotitas de exudado lechoso a amarillento que al secarse dejan granitos ámbar y un brillo glaseado o escamoso. En la espiga (tizón negro), las glumas tienen estrías o bandas púrpura oscuro a negras, sobre todo en la parte superior, y el pedúnculo puede tener lesiones púrpuras. Se diferencia de la mancha de la gluma porque las lesiones son brillantes y en estrías, no polvorientas.",
   "conditions": "Elevada humedad.",
   "phenology": "Parte aérea en general, con mayor frecuencia hojas y glumas.",
-  "lookAlikes": ["tizon-bacteriano-trigo"],
+  "lookAlikes": ["tizon-bacteriano-trigo", "mancha-gluma-trigo"],
   "management": {
     "practices": ["Usar semilla sana"]
   },
@@ -23,6 +23,10 @@
     {
       "title": "INTA Balcarce (2025). Primer informe sanitario de la Red de Evaluación de Cultivares de Trigo (RET-INASE)",
       "url": "https://repositorio.inta.gob.ar/xmlui/handle/20.500.12123/24190"
+    },
+    {
+      "title": "NDSU Extension – Bacterial Leaf Streak and Black Chaff of Wheat (PP1566)",
+      "url": "https://www.ag.ndsu.edu/PUBLICATIONS/crops/bacterial-leaf-streak-and-black-chaff-of-wheat"
     }
   ]
 }

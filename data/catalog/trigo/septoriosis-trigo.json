@@ -6,9 +6,9 @@
   "scientificName": "Zymoseptoria tritici (ex Septoria tritici)",
   "causalAgent": "hongo",
   "organs": ["hoja-haz"],
-  "colors": ["amarillo", "verde-palido", "castaño", "negro"],
+  "colors": ["amarillo", "verde-palido", "castaño", "gris", "negro"],
   "symptomTypes": ["manchas", "necrosis"],
-  "description": "Las primeras lesiones aparecen en las hojas inferiores como manchas pequeñas amarillo verdosas, de aspecto acuoso, que luego se necrosan. Sobre ellas se ven puntos oscuros (picnidios) que con alta humedad liberan un cirro blanco. También puede afectar vainas.",
+  "description": "En plántulas y hojas inferiores, manchas amarillo verdosas de aspecto acuoso que se vuelven lesiones elípticas castañas, a veces con halo amarillento. En las hojas superiores las lesiones son alargadas, castaño claro a grisáceas, limitadas por las nervaduras (bordes rectos) y sin halo amarillo marcado. El centro se llena de puntos negros (picnidios) que le dan aspecto punteado, y con humedad liberan un cirro blanquecino visible con lupa. También puede afectar vainas.",
   "conditions": "Rastrojo en superficie y lluvias. Endémica en el litoral marítimo bonaerense.",
   "phenology": "A partir de macollaje.",
   "lookAlikes": ["mancha-amarilla-trigo", "mancha-gluma-trigo"],
@@ -23,6 +23,10 @@
     {
       "title": "INTA Balcarce (2025). Primer informe sanitario de la Red de Evaluación de Cultivares de Trigo (RET-INASE)",
       "url": "https://repositorio.inta.gob.ar/xmlui/handle/20.500.12123/24190"
+    },
+    {
+      "title": "Crop Protection Network – Septoria tritici Blotch of Wheat",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/septoria-tritici-blotch-of-wheat"
     }
   ]
 }

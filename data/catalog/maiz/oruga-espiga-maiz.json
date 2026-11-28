@@ -8,10 +8,15 @@
   "organs": ["fruto"],
   "colors": [],
   "symptomTypes": ["insectos"],
-  "description": "Las mariposas ponen sobre los estigmas; las larvas comen los estigmas y después entran a la espiga para comer los granos, sobre todo en la punta. Las larvas desarrolladas miden 35 mm, con color variable (amarillento, pardo, rosado o verdoso) y una franja blanca lateral en zigzag. Al terminar perforan la chala y caen al suelo para empupar.",
+  "description": "Huevos blancos, chicos, puestos de a uno en los estigmas frescos; al día siguiente muestran un anillo castaño rojizo. Las larvas chicas son verdosas con cabeza negra y pelos negros; las desarrolladas miden unos 4 cm, van de verde pálido o rosado a castaño, con cabeza anaranjada a castaño claro y franjas longitudinales claras y oscuras. Comen y cortan los estigmas y después los granos en formación en la punta de la espiga, donde dejan abundantes excrementos; facilitan la entrada de hongos.",
   "conditions": "Plaga de difícil manejo, con alta probabilidad de generar resistencia a insecticidas.",
   "phenology": "De R1 a R4.",
-  "lookAlikes": ["cogollero-maiz", "chinche-verde-maiz", "cotorras-maiz"],
+  "lookAlikes": [
+    "cogollero-maiz",
+    "podredumbre-espiga-fusarium-maiz",
+    "chinche-verde-maiz",
+    "cotorras-maiz"
+  ],
   "management": {
     "practices": [
       "Monitoreo continuo desde R1",
@@ -22,6 +27,14 @@
     {
       "title": "Varón de Agudelo et al. Manual de enfermedades y plagas del maíz (Advanta / Alliance Bioversity-CIAT)",
       "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/fdb73c97-4dd3-41a2-8aee-1b6c9c724f30/content"
+    },
+    {
+      "title": "UC IPM – Corn Earworm",
+      "url": "https://ipm.ucanr.edu/agriculture/corn/corn-earworm/"
+    },
+    {
+      "title": "University of Florida IFAS – Corn Earworm, Helicoverpa zea (IN302)",
+      "url": "https://ask.ifas.ufl.edu/publication/IN302"
     },
     {
       "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",

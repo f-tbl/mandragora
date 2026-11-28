@@ -5,12 +5,16 @@
   "name": "Podredumbre ácida de la vid",
   "causalAgent": "levaduras y bacterias",
   "organs": ["fruto"],
-  "colors": [],
+  "colors": ["castaño", "marron-rojizo", "purpura"],
   "symptomTypes": ["insectos", "necrosis"],
-  "description": "Podredumbre del racimo con fuerte olor a ácido acético (vinagre) y presencia de larvas y adultos de la mosquita del vinagre (Drosophila melanogaster).",
+  "description": "Bayas de racimos maduros que se ablandan, se vuelven acuosas y pierden jugo; las de variedades blancas toman color castaño claro y las tintas, rojo ladrillo a púrpura. La piel se adelgaza y se rompe, la pulpa se vacía y los granos pueden caer. Fuerte olor a vinagre (ácido acético) o a quitaesmalte, que la distingue de la podredumbre gris, y presencia de larvas y adultos de la mosquita del vinagre (Drosophila) y otros insectos. Puede no verse moho.",
   "conditions": "Alta humedad y lluvias cerca de la cosecha.",
   "phenology": "Desde envero hasta la cosecha.",
-  "lookAlikes": ["podredumbre-gris-vid", "mosca-frutos-vid"],
+  "lookAlikes": [
+    "podredumbre-gris-vid",
+    "lobesia-botrana-vid",
+    "mosca-frutos-vid"
+  ],
   "management": {
     "practices": [
       "Evitar microheridas, estrés hídrico y exceso de vigor",
@@ -21,6 +25,14 @@
     {
       "title": "INTA Mendoza (Escoriaza, Longone, Arias y Césari). Control de enfermedades en época de cosecha",
       "url": "https://www.argentina.gob.ar/sites/default/files/control_de_enfermedades_en_epoca_de_cosecha.pdf"
+    },
+    {
+      "title": "OMAFRA – Sour rot (grapes)",
+      "url": "https://www.omafra.gov.on.ca/IPM/english/grapes/diseases-and-disorders/sour-rot.html"
+    },
+    {
+      "title": "Penn State Extension – Grape Sour Rot",
+      "url": "https://extension.psu.edu/grape-sour-rot"
     }
   ]
 }

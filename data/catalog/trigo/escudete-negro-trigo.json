@@ -8,10 +8,10 @@
   "organs": ["fruto"],
   "colors": ["castaño", "negro"],
   "symptomTypes": ["manchas"],
-  "description": "El extremo del grano donde está el embrión se vuelve castaño oscuro; a veces todo el grano se mancha o se arruga. Las espigas parecen normales, pero puede haber lesiones oscuras dentro de las glumas. Reduce la germinación y el vigor.",
+  "description": "El extremo del grano donde está el embrión se ve con una mancha castaño oscura a negra, como tiznada; a veces todo el grano se mancha o se arruga. A diferencia de las caries, no forma masas de esporas. Las espigas parecen normales, aunque puede haber lesiones oscuras dentro de las glumas. Se ve sobre todo en el grano cosechado. Reduce la germinación y el vigor.",
   "conditions": "Aumentó con la siembra directa y la fertilización nitrogenada.",
   "phenology": "Llenado de grano y cosecha.",
-  "lookAlikes": [],
+  "lookAlikes": ["caries-trigo", "mancha-borrosa-trigo"],
   "management": {
     "practices": ["Usar semilla sana o curada"]
   },
@@ -19,6 +19,10 @@
     {
       "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
       "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    },
+    {
+      "title": "Crop Protection Network – Black Point of Wheat",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/black-point-of-wheat"
     }
   ]
 }

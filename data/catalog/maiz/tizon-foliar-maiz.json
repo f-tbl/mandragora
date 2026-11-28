@@ -5,13 +5,18 @@
   "name": "Tizón foliar y manchas por Helminthosporium",
   "scientificName": "Exserohilum turcicum, Bipolaris maydis, Bipolaris zeicola",
   "causalAgent": "hongo",
-  "organs": ["hoja-haz", "fruto"],
-  "colors": ["gris", "castaño"],
+  "organs": ["hoja-haz", "hoja-enves", "fruto"],
+  "colors": ["gris", "castaño", "marron-rojizo", "negro"],
   "symptomTypes": ["manchas", "necrosis", "marchitez"],
-  "description": "Lesiones en forma de huso, alargadas, de 8 a 15 cm de largo por 1 a 2 cm de ancho, verde grisáceas al principio y luego tostadas o marrón pajizo. Pueden unirse hasta secar la hoja. Empiezan en las hojas inferiores y avanzan hacia las superiores; no atacan la espiga. En E. turcicum son ovaladas y de borde definido; en Bipolaris maydis son rectangulares, limitadas por las nervaduras.",
+  "description": "E. turcicum (tizón común): lesiones grandes, elípticas en forma de \"cigarro\", de 2,5 a 15 cm, de borde definido, primero verde grisáceas y después gris pálido o castañas; con humedad se cubren de esporas gris oscuro, sobre todo en el envés, que les dan aspecto \"sucio\". Empiezan en las hojas inferiores y suben; al unirse secan la hoja entera. B. maydis: lesiones más chicas (hasta unos 2 cm), castañas, rectangulares a elípticas y limitadas por las nervaduras, con borde castaño rojizo y a veces halo clorótico; en la espiga puede dar un moho negro afieltrado.",
   "conditions": "Temperaturas moderadas a cálidas (18 a 32 °C), mojado foliar y rocío. Persiste en rastrojo y semilla. Unos 100 mm de lluvia entre V6 y V8 se asocian a tizón severo en R1. Las lesiones crecen con 10 a 12 h de mojado foliar y 22 a 26 °C.",
   "phenology": "Desde V6-V7; es crítica su aparición entre panojamiento y R1. Progresa rápido después de la antesis.",
-  "lookAlikes": ["mancha-gris-maiz", "roya-comun-maiz", "mancha-blanca-maiz"],
+  "lookAlikes": [
+    "mancha-gris-maiz",
+    "roya-comun-maiz",
+    "antracnosis-maiz",
+    "mancha-blanca-maiz"
+  ],
   "management": {
     "practices": [
       "Evaluar la hoja de la espiga, la superior y la inferior desde V6-V7",
@@ -28,6 +33,14 @@
     {
       "title": "Formento (INTA EEA Paraná, 2023). Maíz tardío: nuevos desafíos para viejas enfermedades",
       "url": "https://posgrado.agro.unlp.edu.ar/pluginfile.php/138322/mod_folder/content/0/trabajos%20ma%C3%ADz%202023/2023%20Formento%20-%20MA%C3%8DZ%20TARD%C3%8DO%20~ENFERMEDADES.pdf?forcedownload=1"
+    },
+    {
+      "title": "Crop Protection Network – Northern Corn Leaf Blight of Corn",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/northern-corn-leaf-blight-of-corn"
+    },
+    {
+      "title": "Crop Protection Network – Southern Corn Leaf Blight of Corn",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/southern-corn-leaf-blight-of-corn"
     },
     {
       "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",

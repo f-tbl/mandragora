@@ -6,9 +6,9 @@
   "scientificName": "Erysiphe necator (Oidium tuckeri)",
   "causalAgent": "hongo",
   "organs": ["hoja-haz", "hoja-enves", "tallo", "fruto"],
-  "colors": ["blanco", "gris", "castaño"],
+  "colors": ["blanco", "gris", "castaño", "negro", "marron-rojizo"],
   "symptomTypes": ["polvillo", "manchas"],
-  "description": "Polvillo blanco grisáceo, sobre todo en el haz, que se desprende al frotar con los dedos y deja ver puntos necrosados. En brotes, manchas difusas verde oscuro con eflorescencia blanco grisácea que después se vuelven achocolatadas. En los granos, un polvillo como ceniza con puntos marrones; en ataques fuertes los granos se agrietan y entran hongos de podredumbre.",
+  "description": "En hojas, primero manchas cloróticas en el haz y luego un polvillo blanco grisáceo, sobre todo en el haz, que se desprende al frotar con los dedos y deja ver puntos necrosados. En brotes, manchas difusas verde oscuro con eflorescencia blanco grisácea que después se vuelven achocolatadas; en los sarmientos quedan manchas rojizas. En los granos, un polvillo como ceniza que puede cubrir toda la baya; en la fruta madura quedan cicatrices en red castañas a negras, y en ataques fuertes los granos se agrietan y entran hongos de podredumbre.",
   "conditions": "Temperaturas de 17 a 28 °C y humedades relativamente altas (el riego puede generarlas).",
   "phenology": "Desde brotación; momentos clave con brotes de 15 a 20 cm, floración y bayas de 7 a 10 mm.",
   "lookAlikes": ["peronospora-vid", "quemadura-azufre-vid", "trips-vid"],
@@ -23,6 +23,10 @@
     {
       "title": "INTA AER Caucete vía Diario de Cuyo (2011). INTA alerta a productores por ataques de oídio en vides",
       "url": "https://www.diariodecuyo.com.ar/suplementos/INTA-alerta-a-productores-por-ataques-de-oidio-en-vides-20111210-0156.html"
+    },
+    {
+      "title": "UC IPM – Powdery Mildew / Grape",
+      "url": "https://ipm.ucanr.edu/agriculture/grape/powdery-mildew/"
     }
   ]
 }

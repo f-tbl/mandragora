@@ -6,9 +6,9 @@
   "scientificName": "Complejo de hongos de la madera (Phellinus sp., Phaeoacremonium spp., Phaeomoniella chlamydospora, Botryosphaeriaceae)",
   "causalAgent": "hongos xilófagos de la madera",
   "organs": ["hoja-haz", "tallo", "planta-entera"],
-  "colors": ["amarillo", "castaño"],
+  "colors": ["amarillo", "castaño", "marron-rojizo"],
   "symptomTypes": ["amarillamiento", "deformacion", "necrosis"],
-  "description": "Hojas más chicas de lo normal y cloróticas, con la lámina enrollada hacia el envés, lo que da a la planta un aspecto parecido al malvón. Los brotes pierden vigor. Al cortar la madera se ve necrosis. Los síntomas aparecen cuando la infección está avanzada.",
+  "description": "Hojas más chicas de lo normal y cloróticas, con la lámina enrollada hacia el envés, lo que da a la planta un aspecto parecido al malvón. Los brotes pierden vigor. En algunos brotes las hojas muestran bandas entre nervaduras, amarillas en variedades blancas y rojizas en tintas, que se secan. Al cortar la madera se ve necrosis, a veces como anillos de puntos oscuros. Los síntomas suelen limitarse a brotes de un mismo cargador y aparecen cuando la infección está avanzada.",
   "conditions": "Enfermedad de evolución lenta; en Mendoza el 30 % de las explotaciones tiene plantas con síntomas.",
   "phenology": "Plantas adultas; los síntomas foliares se ven durante el ciclo vegetativo.",
   "lookAlikes": [
@@ -32,6 +32,10 @@
     {
       "title": "Gatica et al. (INTA). Hongos asociados a la hoja de malvón de la vid en Argentina",
       "url": "https://agris.fao.org/search/en/records/6472447453aa8c8963041620"
+    },
+    {
+      "title": "UC IPM – Esca (Black Measles)",
+      "url": "https://ipm.ucanr.edu/agriculture/grape/esca-black-measles/"
     }
   ]
 }

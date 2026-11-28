@@ -5,9 +5,9 @@
   "name": "Quemadura por azufre en vid",
   "causalAgent": "azufre aplicado con temperaturas altas",
   "organs": ["hoja-haz", "fruto"],
-  "colors": ["castaño"],
-  "symptomTypes": ["necrosis"],
-  "description": "Quemaduras en el tejido tratado cuando se aplica azufre con temperaturas superiores a 33 °C.",
+  "colors": ["castaño", "negro", "blanco"],
+  "symptomTypes": ["necrosis", "manchas"],
+  "description": "Aparece cuando se aplica azufre con temperaturas superiores a 33 °C. En las hojas tratadas, primero un blanqueado entre las nervaduras que luego se vuelve castaño, necrótico, seco y quebradizo; puede haber defoliación. En los granos quedan cicatrices castañas a negras. Se parece a las quemaduras de sol y a daños por herbicidas; la clave es que coincide con una aplicación de azufre en un día caluroso.",
   "conditions": "Aplicaciones de azufre por encima de 33 °C.",
   "phenology": "En cualquier aplicación de azufre en verano.",
   "lookAlikes": ["oidio-vid"],
@@ -18,6 +18,10 @@
     {
       "title": "INTA AER Caucete vía Diario de Cuyo (2011). INTA alerta a productores por ataques de oídio en vides",
       "url": "https://www.diariodecuyo.com.ar/suplementos/INTA-alerta-a-productores-por-ataques-de-oidio-en-vides-20111210-0156.html"
+    },
+    {
+      "title": "PNW Handbooks – Grape: Chemical Injury",
+      "url": "https://pnwhandbooks.org/plantdisease/host-disease/grape-vitis-spp-chemical-injury"
     }
   ]
 }

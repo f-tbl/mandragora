@@ -6,12 +6,16 @@
   "scientificName": "Stenocarpella maydis",
   "causalAgent": "hongo",
   "organs": ["fruto", "tallo"],
-  "colors": ["blanco", "gris", "negro"],
+  "colors": ["blanco", "gris", "negro", "castaño"],
   "symptomTypes": ["necrosis"],
-  "description": "Las chalas de las espigas infectadas se ven blancuzcas o pajizas. La espiga se cubre de micelio blanco a gris sobre y entre los granos, donde después se forman pequeños puntos negros. La infección empieza en la base de la espiga o del tallo; en tallos hay coloración café con muchos puntos negros.",
+  "description": "Las chalas de las espigas infectadas se ven blanqueadas o pajizas y la hoja de la espiga se seca antes de tiempo. Un moho blanco empieza en la base de la espiga, crece sobre y entre los granos, se vuelve castaño grisáceo y termina pudriendo la espiga entera; las espigas pesan mucho menos. Sobre chalas, granos y marlo aparecen puntos negros en relieve (picnidios), que también se ven al partir la espiga cuando el moho no es visible. En el tallo, la médula está desintegrada y en los entrenudos inferiores hay muchos puntos negros pequeños que no se desprenden al raspar; con mucha humedad, moho blanco en la superficie.",
   "conditions": "Períodos secos antes de floración, seguidos de alta humedad y después temperaturas templadas a frescas.",
   "phenology": "Desde panojamiento.",
-  "lookAlikes": ["podredumbre-espiga-fusarium-maiz"],
+  "lookAlikes": [
+    "podredumbre-espiga-fusarium-maiz",
+    "podredumbre-tallo-fusarium-maiz",
+    "antracnosis-maiz"
+  ],
   "management": {
     "practices": [
       "Persiste en restos de maíz: considerar la rotación",
@@ -22,6 +26,14 @@
     {
       "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
       "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    },
+    {
+      "title": "Crop Protection Network – Diplodia Ear Rot of Corn",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/diplodia-ear-rot-of-corn"
+    },
+    {
+      "title": "Crop Protection Network – Diplodia Stalk Rot of Corn",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/diplodia-stalk-rot-of-corn"
     }
   ]
 }

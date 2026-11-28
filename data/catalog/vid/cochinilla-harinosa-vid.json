@@ -5,7 +5,7 @@
   "name": "Cochinilla harinosa de la vid",
   "scientificName": "Planococcus ficus",
   "causalAgent": "insecto",
-  "organs": ["tallo", "fruto", "hoja-haz"],
+  "organs": ["tallo", "fruto", "hoja-haz", "raiz"],
   "colors": ["blanco", "negro"],
   "symptomTypes": ["insectos"],
   "description": "Insecto pequeño cubierto de una cera blanca de aspecto harinoso, en troncos, brazos, brotes, racimos y hojas. Segrega melaza, sobre la que crece fumagina (hollín negro), y atrae hormigas. La tercera generación se ubica en el raquis y en la base del pedúnculo de los granos. Planococcus ficus: hembra de unos 2,5 mm con filamentos caudales cortos (menos de 1/4 del cuerpo); inverna bajo la corteza y en raíces, tiene 4 a 6 generaciones superpuestas y se ubica en tronco, pitón, sarmiento, hojas y racimos. Pseudococcus spp.: hembra de unos 5 mm con filamentos caudales más largos (1/4 a 3/4 del cuerpo), sobre todo en hojas y racimos, nunca en raíces. Ambas transmiten virus del enrollamiento.",
@@ -26,6 +26,10 @@
     {
       "title": "Becerra et al. Dinámica poblacional de Planococcus ficus en viñedos de Mendoza (Rev. FCA UNCuyo)",
       "url": "https://www.redalyc.org/pdf/3828/382838552001.pdf"
+    },
+    {
+      "title": "UC IPM – Vine Mealybug",
+      "url": "https://ipm.ucanr.edu/agriculture/grape/vine-mealybug/"
     },
     {
       "title": "González (INTA, 2018). Avances en la investigación sobre cochinillas harinosas de la vid",
