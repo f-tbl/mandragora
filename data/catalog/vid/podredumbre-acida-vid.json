@@ -9,6 +9,7 @@
   "symptomTypes": ["insectos", "necrosis"],
   "description": "Bayas de racimos maduros que se ablandan, se vuelven acuosas y pierden jugo; las de variedades blancas toman color castaño claro y las tintas, rojo ladrillo a púrpura. La piel se adelgaza y se rompe, la pulpa se vacía y los granos pueden caer. Fuerte olor a vinagre (ácido acético) o a quitaesmalte, que la distingue de la podredumbre gris, y presencia de larvas y adultos de la mosquita del vinagre (Drosophila) y otros insectos. Puede no verse moho.",
   "conditions": "Alta humedad y lluvias cerca de la cosecha.",
+  "humidity": ["alta"],
   "phenology": "Desde envero hasta la cosecha.",
   "spread": "corta",
   "lookAlikes": [

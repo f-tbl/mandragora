@@ -10,6 +10,7 @@
   "symptomTypes": ["insectos"],
   "description": "Cortan hojas y brotes tiernos y pueden defoliar plantas enteras. Hay retraso del crecimiento, ruptura de la dominancia apical y hasta muerte de vides jóvenes. Se ven hormigas acarreando trozos de hojas y hormigueros cerca.",
   "conditions": "Viñedos orgánicos, jóvenes o lindantes con monte nativo o desmontes; activas con más de 20 °C.",
+  "temperature": ["templado", "calido"],
   "phenology": "Desde la brotación.",
   "spread": "corta",
   "lookAlikes": [],

@@ -10,6 +10,8 @@
   "symptomTypes": ["manchas", "necrosis"],
   "description": "Afecta todas las partes verdes, sobre todo hojas y racimos. En hojas nuevas se ven \"manchas de aceite\" amarillentas en el haz; en hojas adultas, manchas angulares amarillas a rojizas y castañas, limitadas por las nervaduras (\"punto de tapicería\"). Con humedad, en el envés debajo de las manchas aparece una pelusa blanca algodonosa. Las puntas de los brotes se engrosan, se curvan y se cubren de pelusa blanca. Los racimos jóvenes se ven grisáceos y con pelusa; las bayas más grandes se ponen gris verdosas (blancas) o rojizas (tintas), quedan duras y caen, y el raquis queda duro. Cerca de la madurez puede haber caída de hojas e insolación de racimos.",
   "conditions": "Temperaturas de 12 a 24 °C, humedad relativa superior al 70 % y agua libre.",
+  "temperature": ["templado"],
+  "humidity": ["alta"],
   "phenology": "Todo el ciclo; crítica cerca de la cosecha.",
   "spread": "media",
   "lookAlikes": ["oidio-vid", "antracnosis-vid"],
