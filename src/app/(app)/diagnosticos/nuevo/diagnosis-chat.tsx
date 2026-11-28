@@ -289,6 +289,21 @@ function RoundBubble({
   );
 }
 
+function requestLocation(setGeo: (g: Geo) => void) {
+  if (!("geolocation" in navigator)) return setGeo({ state: "denied" });
+  setGeo({ state: "asking" });
+  navigator.geolocation.getCurrentPosition(
+    (pos) =>
+      setGeo({
+        state: "on",
+        lat: pos.coords.latitude,
+        lng: pos.coords.longitude,
+      }),
+    () => setGeo({ state: "denied" }),
+    { enableHighAccuracy: false, timeout: 15000 },
+  );
+}
+
 export function DiagnosisChat({ disclaimer }: { disclaimer: string }) {
   const formRef = useRef<HTMLFormElement>(null);
   const endRef = useRef<HTMLDivElement>(null);
@@ -315,6 +330,8 @@ export function DiagnosisChat({ disclaimer }: { disclaimer: string }) {
       const saved = localStorage.getItem(CROP_KEY);
       if (CROPS.includes(saved as Crop)) setCrop(saved as Crop);
     } catch {}
+    // On by default (SPEC §3.1); the user can remove it before sending.
+    requestLocation(setGeo);
     const urls = blobUrls.current;
     return () => {
       for (const u of urls) URL.revokeObjectURL(u);
@@ -371,20 +388,7 @@ export function DiagnosisChat({ disclaimer }: { disclaimer: string }) {
     setPhotos((prev) => prev.filter((x) => x !== p));
   }
 
-  function askLocation() {
-    if (!("geolocation" in navigator)) return setGeo({ state: "denied" });
-    setGeo({ state: "asking" });
-    navigator.geolocation.getCurrentPosition(
-      (pos) =>
-        setGeo({
-          state: "on",
-          lat: pos.coords.latitude,
-          lng: pos.coords.longitude,
-        }),
-      () => setGeo({ state: "denied" }),
-      { enableHighAccuracy: false, timeout: 15000 },
-    );
-  }
+  const askLocation = () => requestLocation(setGeo);
 
   async function send(
     fd: FormData,
@@ -532,7 +536,6 @@ export function DiagnosisChat({ disclaimer }: { disclaimer: string }) {
     setMessages([]);
     setPhase({ kind: "start" });
     setError(null);
-    setGeo({ state: "off" });
     firstSend.current = null;
   }
 
@@ -558,6 +561,44 @@ export function DiagnosisChat({ disclaimer }: { disclaimer: string }) {
           ))}
         </div>
       </fieldset>
+
+      {phase.kind === "start" && (
+        <div className="flex min-h-11 items-center gap-2 text-base">
+          {geo.state === "asking" ? (
+            <Loader2 className="size-5 shrink-0 animate-spin" aria-hidden />
+          ) : (
+            <MapPin className="size-5 shrink-0" aria-hidden />
+          )}
+          <span className="flex-1">
+            {
+              {
+                asking: "Obteniendo ubicación…",
+                on: "Ubicación agregada. Solo se usa para contar casos cercanos.",
+                off: "Sin ubicación.",
+                denied:
+                  "No pudimos obtener la ubicación. Puedes seguir sin ella.",
+              }[geo.state]
+            }
+          </span>
+          {geo.state !== "asking" && (
+            <Button
+              type="button"
+              variant="outline"
+              className="h-11 shrink-0 text-base"
+              disabled={busy}
+              onClick={() =>
+                geo.state === "on" ? setGeo({ state: "off" }) : askLocation()
+              }
+            >
+              {geo.state === "on"
+                ? "Quitar"
+                : geo.state === "denied"
+                  ? "Reintentar"
+                  : "Agregar"}
+            </Button>
+          )}
+        </div>
+      )}
 
       <div aria-live="polite" className="flex flex-1 flex-col gap-3">
         <BotBubble>
@@ -664,31 +705,6 @@ export function DiagnosisChat({ disclaimer }: { disclaimer: string }) {
                 disabled={busy}
               />
             ))}
-            <div className="flex flex-col gap-2">
-              <span className="text-base font-semibold">Ubicación</span>
-              {geo.state === "on" ? (
-                <p className="flex items-center gap-2">
-                  <Check className="size-5 text-primary" aria-hidden />
-                  Ubicación agregada. Solo se usa para contar casos cercanos.
-                </p>
-              ) : (
-                <Button
-                  type="button"
-                  variant="outline"
-                  className="h-12 text-base"
-                  onClick={askLocation}
-                  disabled={geo.state === "asking"}
-                >
-                  <MapPin className="size-5" aria-hidden />
-                  {geo.state === "asking"
-                    ? "Obteniendo ubicación…"
-                    : "Agregar mi ubicación"}
-                </Button>
-              )}
-              {geo.state === "denied" && (
-                <p>No pudimos obtener la ubicación. Puedes seguir sin ella.</p>
-              )}
-            </div>
           </section>
         )}
         <div ref={endRef} />
