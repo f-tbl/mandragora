@@ -15,7 +15,8 @@
     "mancha-amarilla-trigo",
     "mancha-gluma-trigo",
     "podredumbre-raiz-trigo",
-    "escudete-negro-trigo"
+    "escudete-negro-trigo",
+    "mancha-alternaria-trigo"
   ],
   "management": {
     "practices": ["Usar semilla sana o curada", "Rotar cultivos"]

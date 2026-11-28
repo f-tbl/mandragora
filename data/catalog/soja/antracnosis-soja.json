@@ -1,0 +1,28 @@
+{
+  "slug": "antracnosis-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Antracnosis de la soja",
+  "scientificName": "Colletotrichum truncatum",
+  "causalAgent": "hongo",
+  "organs": ["tallo", "fruto", "planta-entera"],
+  "colors": ["castaño", "negro"],
+  "symptomTypes": ["manchas"],
+  "description": "Sobre tallos, vainas y semillas se forman acérvulos: pequeñas estructuras negras con aspecto de espinitas. Las semillas infectadas son más chicas y tienen manchas pardas difusas cubiertas de acérvulos. Las plántulas de semilla infectada pueden mostrar síntomas unas dos semanas después de emerger.",
+  "conditions": "Alta humedad y temperaturas de 20 a 22 °C. Es una de las principales enfermedades de fin de ciclo en el NOA.",
+  "phenology": "Emergencia (desde semilla infectada) y fin de ciclo.",
+  "lookAlikes": ["tizon-vaina-tallo-soja", "mancha-marron-soja"],
+  "management": {
+    "practices": ["Usar semilla sana y analizada", "Rotar cultivos"]
+  },
+  "sources": [
+    {
+      "title": "EEAOC / CONICET. Enfermedades de fin de ciclo de la soja en el NOA",
+      "url": "https://ri.conicet.gov.ar/bitstream/11336/14995/1/CONICET_Digital_Nro.18087.pdf"
+    },
+    {
+      "title": "UNLP, Maestría en Protección Vegetal. Enfermedades de semillas de soja",
+      "url": "https://posgrado.agro.unlp.edu.ar/mod/resource/view.php?id=64550"
+    }
+  ]
+}

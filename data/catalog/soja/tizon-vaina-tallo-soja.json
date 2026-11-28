@@ -11,7 +11,7 @@
   "description": "Hacia la madurez (R6 a R8) se forman puntos negros en relieve (picnidios) ordenados en hileras a lo largo de los tallos y dispersos, sin orden, sobre las vainas; los tallos pueden mostrar estrías negras. Con condiciones favorables puede haber muerte de ramas, caída de hojas y vainas poco desarrolladas. La semilla infectada queda oblonga o malformada, arrugada, agrietada y sin brillo, a menudo cubierta de un moho blanco tizoso; las plántulas que nacen de ella muestran puntitos castaño rojizos en los cotiledones.",
   "conditions": "Temperaturas superiores a 20 °C y tiempo lluvioso con alta humedad entre madurez fisiológica y cosecha; la cosecha retrasada la agrava.",
   "phenology": "Los síntomas suelen verse recién en la senescencia (R7-R8).",
-  "lookAlikes": ["cancro-del-tallo-soja"],
+  "lookAlikes": ["cancro-del-tallo-soja", "antracnosis-soja"],
   "management": {
     "practices": [
       "Evitar retrasar la cosecha",

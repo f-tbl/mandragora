@@ -7,7 +7,7 @@
   "organs": ["hoja-haz"],
   "colors": ["amarillo"],
   "symptomTypes": ["amarillamiento"],
-  "description": "Empieza en las hojas más jóvenes porque el hierro no se mueve dentro de la planta: primero amarillo verdoso y después amarillo pálido entre las nervaduras, que quedan verdes. El decolorado es más fuerte hacia los bordes de la lámina. En casos severos también afecta hojas viejas. Típico de suelos calcáreos, alcalinos o anegados.",
+  "description": "Empieza en las hojas más jóvenes porque el hierro no se mueve dentro de la planta: primero amarillo verdoso y después amarillo pálido entre las nervaduras, que quedan verdes. El decolorado es más fuerte hacia los bordes de la lámina. En casos severos también afecta hojas viejas. Típico de suelos calcáreos, alcalinos o anegados. A diferencia de la falta de magnesio, que empieza en las hojas basales, la férrica empieza en las hojas jóvenes de los brotes.",
   "conditions": "Suelos calcáreos o de pH alcalino, aguas de riego con bicarbonatos y portainjertos poco adecuados.",
   "phenology": "Durante el crecimiento de brotes.",
   "lookAlikes": [
