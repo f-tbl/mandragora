@@ -10,6 +10,7 @@
   "symptomTypes": ["manchas", "necrosis", "marchitez"],
   "description": "En hojas, sobre todo las inferiores al inicio del cultivo, lesiones ovaladas o fusiformes de hasta 2,5 cm de largo, castañas con borde castaño oscuro o púrpura; al unirse secan sectores de la hoja y sobre el tejido muerto se ven, con lupa, estructuras negras con pelos (setas). En el tallo, hacia fin de ciclo, lesiones en la corteza que empiezan angostas y acuosas y se vuelven negras y brillantes, uniéndose en manchones o estrías negras; por dentro la médula está desintegrada y la planta se quiebra o vuelca. Puede secar la parte de la planta por encima de la espiga 4 a 6 semanas después de la floración (muerte del ápice o top dieback).",
   "conditions": "Aumenta con sequía, en siembras tardías por más inóculo y menos luz. El hongo sobrevive en el rastrojo y varias malezas lo hospedan.",
+  "humidity": ["baja"],
   "phenology": "Hojas en etapa vegetativa; pudrición de tallo hacia el final del ciclo.",
   "spread": "corta",
   "lookAlikes": [

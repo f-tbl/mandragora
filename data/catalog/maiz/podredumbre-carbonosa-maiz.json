@@ -10,6 +10,8 @@
   "symptomTypes": ["marchitez", "necrosis"],
   "description": "Al cortar la base del tallo, el interior muestra una decoloración negra con los haces vasculares desmenuzados y puntitos negros (microesclerocios) en la médula y las raíces. La planta se marchita.",
   "conditions": "Estrés hídrico y temperaturas altas. Los microesclerocios sobreviven en el suelo.",
+  "temperature": ["calido"],
+  "humidity": ["baja"],
   "phenology": "Hacia el final del ciclo, con sequía.",
   "spread": "ninguna",
   "lookAlikes": [

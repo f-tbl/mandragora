@@ -10,6 +10,7 @@
   "symptomTypes": ["deformacion", "amarillamiento"],
   "description": "La panoja prolifera en pequeñas hojas rudimentarias hasta parecer una masa hojosa. Las hojas son más angostas, rígidas y erectas, con rayado clorótico y un micelio blanquecino tenue visible temprano a la mañana; el tejido clorótico termina necrosándose. Plantas más bajas o con enanismo marcado.",
   "conditions": "Suelos saturados de agua (anegamiento) desde la siembra hasta que las plantas tienen unos 30 cm. Años Niño e inundaciones.",
+  "humidity": ["alta"],
   "phenology": "Infección temprana; los síntomas se ven en floración.",
   "spread": "corta",
   "lookAlikes": ["mildiu-sorgo-maiz", "carbon-panoja-maiz"],
