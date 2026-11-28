@@ -1,0 +1,72 @@
+{
+  "slug": "priaxor-fluxapiroxad-piraclostrobina",
+  "origin": "internal",
+  "commercialName": "Priaxor (BASF)",
+  "activeIngredients": [
+    "fluxapiroxad 16,7 g/100 cm³",
+    "piraclostrobina 33,3 g/100 cm³"
+  ],
+  "senasaRegistration": "37.924",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "mancha-marron-soja",
+      "dose": "0,30",
+      "unit": "l/ha",
+      "notes": "Preventivo desde R3 (inicio de formación de vainas)."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "tizon-cercospora-soja",
+      "dose": "0,30",
+      "unit": "l/ha",
+      "notes": "Preventivo desde R3 (inicio de formación de vainas)."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "mancha-ojo-de-rana-soja",
+      "dose": "0,35",
+      "unit": "l/ha",
+      "notes": "Roya asiática y ojo de rana: al inicio de floración (R1) si hay síntomas; si no, preventivo desde R3 hasta R5.4."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "mancha-anillada-soja",
+      "dose": "0,35",
+      "unit": "l/ha",
+      "notes": "Roya asiática y ojo de rana: al inicio de floración (R1) si hay síntomas; si no, preventivo desde R3 hasta R5.4."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "roya-asiatica-soja",
+      "dose": "0,35",
+      "unit": "l/ha",
+      "notes": "Roya asiática y ojo de rana: al inicio de floración (R1) si hay síntomas; si no, preventivo desde R3 hasta R5.4."
+    },
+    {
+      "crop": "vid",
+      "catalogSlug": "oidio-vid",
+      "dose": "0,25",
+      "unit": "l cada 1000 l de agua",
+      "notes": "Desde brotes de 15 cm a precierre de racimo. No más de 2 aplicaciones por temporada."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe07dec4e657f/es/AR_-_Marbete_Priaxor%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "SOJA | Mancha Marrón (Septoria glycines), Mancha púrpura de la semilla o tizón de la hoja (Cercospora kickuchii) | 0.30 | Para estas enfermedades aplicar preventivamente desde R3 (inicio de formación de vainas)"
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe07dec4e657f/es/AR_-_Marbete_Priaxor%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Mancha ojo de rana (Cercospora sojina), Mancha Anillada (Corynespora casiicola), Roya Asiática (Phakopsora pachyrhizi) | 0,35 | Para Roya asiática y Mancha en ojo de rana realizar la aplicación al inicio de floración (R1) de observarse los primeros síntomas de la enfermedad. Caso contrario para estas o el resto de las enfermedades aplicar preventivamente desde R3 (inicio de formación de vainas) hasta R5.4"
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe07dec4e657f/es/AR_-_Marbete_Priaxor%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "VID (uva de mesa y vinificar) | Oidio | Uncinula necator | 0,25 L (expresada cada 1000 L de agua) | Desde brotes de 15 cm a precierre de racimo"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

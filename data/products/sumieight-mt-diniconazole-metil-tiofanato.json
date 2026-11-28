@@ -1,0 +1,43 @@
+{
+  "slug": "sumieight-mt-diniconazole-metil-tiofanato",
+  "origin": "internal",
+  "commercialName": "Sumieight MT (Summit Agro)",
+  "activeIngredients": [
+    "diniconazole-M 3,2 g/100 ml",
+    "metil tiofanato 40 g/100 ml"
+  ],
+  "senasaRegistration": "36.984",
+  "uses": [
+    {
+      "crop": "trigo",
+      "catalogSlug": "caries-trigo",
+      "dose": "60",
+      "unit": "cc/qq (100 kg de semilla)",
+      "notes": "Tratamiento de semilla diluido en 1 a 1,5 l de agua; hasta 6 meses antes de la siembra. Para podredumbre de raíz, registrado contra Fusarium graminearum (tizón de la plántula)."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "carbon-volador-trigo",
+      "dose": "60",
+      "unit": "cc/qq (100 kg de semilla)",
+      "notes": "Tratamiento de semilla diluido en 1 a 1,5 l de agua; hasta 6 meses antes de la siembra. Para podredumbre de raíz, registrado contra Fusarium graminearum (tizón de la plántula)."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "podredumbre-raiz-trigo",
+      "dose": "60",
+      "unit": "cc/qq (100 kg de semilla)",
+      "notes": "Tratamiento de semilla diluido en 1 a 1,5 l de agua; hasta 6 meses antes de la siembra. Para podredumbre de raíz, registrado contra Fusarium graminearum (tizón de la plántula)."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/SUMIEIGHT-MT.pdf",
+        "excerpt": "Trigo | Carbón Cubierto del Trigo (Tilletia caries), Carbón cubierto del Trigo (Tilletia foetida), Carbón volador/Carbón desnudo del Trigo (Ustilago nuda tritici), Fusariosis/ tizón de la plántula (Fusarium graminearum) | 60 cc/ qq | Tratamiento de semilla. Aplicar en forma de dilución. Se recomienda diluir la dosis de 60 cc/qq en 1 a 1.5 L de agua limpia."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

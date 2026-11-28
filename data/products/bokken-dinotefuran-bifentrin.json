@@ -1,0 +1,26 @@
+{
+  "slug": "bokken-dinotefuran-bifentrin",
+  "origin": "internal",
+  "commercialName": "Bokken (Summit Agro)",
+  "activeIngredients": ["dinotefuran 18 g/100 cm³", "bifentrin 9 g/100 cm³"],
+  "senasaRegistration": "41.687",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "chinches-soja",
+      "dose": "200-250",
+      "unit": "cm³/ha",
+      "notes": "Registrado para chinche de la alfalfa y chinche verde. Desde 0,4 chinches/m lineal, en formación de vainas; dosis mayor con alta presión."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2026/07/BOKKEN-Pdm-373.pdf",
+        "excerpt": "Soja | Chinche de la alfalfa (Piezodorus guildinii), Chinche verde (Nezara viridula) | 200 cm3/ha-250 cm3/ha | Aplicar según los umbrales establecidos por INTA. A partir de 0.4 chinches /m lineal, cuando el cultivo esté en estado de formación de vainas."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

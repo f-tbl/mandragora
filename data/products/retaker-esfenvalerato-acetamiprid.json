@@ -1,0 +1,77 @@
+{
+  "slug": "retaker-esfenvalerato-acetamiprid",
+  "origin": "internal",
+  "commercialName": "Retaker (Summit Agro)",
+  "activeIngredients": ["esfenvalerato 10 g/100 ml", "acetamiprid 10 g/100 ml"],
+  "senasaRegistration": "35.749",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "chinches-soja",
+      "dose": "200-250",
+      "unit": "ml/ha",
+      "notes": "Con 500 cc/ha de aceite. Desde 0,4 chinches/m², en formación de vainas."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-leguminosas-soja",
+      "dose": "150-200",
+      "unit": "ml/ha",
+      "notes": "Con aceite. Bolillera: ante las primeras orugas. Dosis alta para ataques severos."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-medidora-soja",
+      "dose": "150-200",
+      "unit": "ml/ha",
+      "notes": "Con aceite. Bolillera: ante las primeras orugas. Dosis alta para ataques severos."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-bolillera-soja",
+      "dose": "150-200",
+      "unit": "ml/ha",
+      "notes": "Con aceite. Bolillera: ante las primeras orugas. Dosis alta para ataques severos."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "tucuras-soja-maiz",
+      "dose": "150",
+      "unit": "ml/ha",
+      "notes": "Con aceite. Registrado para Rammatocerus sp. Con 10 saltonas grandes o 20 chicas por m², temprano o al final de la tarde."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "picudo-negro-soja",
+      "dose": "250",
+      "unit": "ml/ha",
+      "notes": "Con aceite. Ver umbrales según especie."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/RETAKER-Pdm-302-y-367.pdf",
+        "excerpt": "Chinche verde (Nezara viridula), Chinche de la alfalfa (Piezodorus guildinii) | 200-250* | Aplicar según los umbrales establecidos por INTA. A partir de 0.4 chinches /m2, cuando el cultivo esté en estado de formación de vainas."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/RETAKER-Pdm-302-y-367.pdf",
+        "excerpt": "Oruga de las leguminosas (Anticarsia gemmatalis), Oruga medidora (Rachiplusia nu), Isoca bolillera (Heliothis gelotopoeon) | 150-200* | Para Isoca bolillera se recomienda aplicar ante la presencia de las primeras orugas."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/RETAKER-Pdm-302-y-367.pdf",
+        "excerpt": "Tucuras (Rammatocerus sp.) | 150* | Cuando se encuentre al estado de saltona, en número de 10 saltonas grandes o 20 saltonas chicas por m2."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/RETAKER-Pdm-302-y-367.pdf",
+        "excerpt": "SOJA | Picudo grande (Sternechus subsignatus), Picudo negro de la vaina (Rhissomatus subtilis) | 250* | Ver umbrales según especie."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/RETAKER-Pdm-302-y-367.pdf",
+        "excerpt": "Dosis ml/ha. Se recomienda aplicar RETAKER con 500 cc/ha de aceite."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

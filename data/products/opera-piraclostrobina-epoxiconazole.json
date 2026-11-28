@@ -1,0 +1,115 @@
+{
+  "slug": "opera-piraclostrobina-epoxiconazole",
+  "origin": "internal",
+  "commercialName": "Opera (BASF)",
+  "activeIngredients": [
+    "piraclostrobina 13,3 g/100 cm³",
+    "epoxiconazole 5 g/100 cm³"
+  ],
+  "senasaRegistration": "33.932",
+  "uses": [
+    {
+      "crop": "trigo",
+      "catalogSlug": "roya-hoja-trigo",
+      "dose": "1,00",
+      "unit": "l/ha",
+      "notes": "Aplicar a la aparición de los primeros síntomas."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "septoriosis-trigo",
+      "dose": "1,00",
+      "unit": "l/ha",
+      "notes": "Aplicar a la aparición de los primeros síntomas."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "mancha-amarilla-trigo",
+      "dose": "1,00",
+      "unit": "l/ha",
+      "notes": "Aplicar a la aparición de los primeros síntomas."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "roya-comun-maiz",
+      "dose": "0,75",
+      "unit": "l/ha",
+      "notes": "Aplicar a la aparición de los primeros síntomas (monitorear desde 6-7 hojas hasta el inicio de la floración)."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "mancha-marron-soja",
+      "dose": "0,5",
+      "unit": "l/ha",
+      "notes": "Aplicar desde R3 (inicio de formación de vainas) hasta R5.4 (50% llenado de granos)."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "tizon-cercospora-soja",
+      "dose": "0,5",
+      "unit": "l/ha",
+      "notes": "Aplicar desde R3 (inicio de formación de vainas) hasta R5.4 (50% llenado de granos)."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "mancha-ojo-de-rana-soja",
+      "dose": "0,5",
+      "unit": "l/ha",
+      "notes": "Aplicar desde R3 (inicio de formación de vainas) hasta R5.4 (50% llenado de granos)."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "mancha-anillada-soja",
+      "dose": "0,5",
+      "unit": "l/ha",
+      "notes": "Aplicar desde R3 (inicio de formación de vainas) hasta R5.4 (50% llenado de granos)."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "tizon-vaina-tallo-soja",
+      "dose": "0,5",
+      "unit": "l/ha",
+      "notes": "Aplicar desde R3 (inicio de formación de vainas) hasta R5.4 (50% llenado de granos)."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "mildiu-soja",
+      "dose": "0,5",
+      "unit": "l/ha",
+      "notes": "Aplicar desde R3 (inicio de formación de vainas) hasta R5.4 (50% llenado de granos)."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "roya-asiatica-soja",
+      "dose": "0,5",
+      "unit": "l/ha",
+      "notes": "Aplicar preventivamente en R3-R4; al inicio de floración (R1) si se observan síntomas."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe081ff250eb6/es/AR_-_Marbete_Opera%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Inscripto en SENASA con el Nº 33.932"
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe081ff250eb6/es/AR_-_Marbete_Opera%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Trigo | Roya de la hoja (Puccinia recondita), Septoriosis de la Hoja (Septoria tritici), Mancha amarilla (Drechslera tritici repentis) | 1,00 l/ha | Aplicar a la aparición de los primeros síntomas"
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe081ff250eb6/es/AR_-_Marbete_Opera%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Maíz | Roya de maíz | Puccinia sorghi | 0,75 l/ha | Aplicar a la aparición de los primeros síntomas (Monitorear desde 6-7 hojas hasta el inicio de la floración)"
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe081ff250eb6/es/AR_-_Marbete_Opera%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Soja | Enfermedades de fin de ciclo: Macha Marrón (Septoria glycines), Macha púrpura (Cercospora Kickuchii), Antracnosis, Mancha Ojo de rana (Cercospora sojina), Phomosis (Diaporthe phaseolorum), Mancha anillada (Corynespora casiicola), Mildew (Peronospora manshurica) | 0,5 l/ha | Aplicar desde R3 (inicio de formación de vainas) hasta R5.4 (50% llenado de granos)"
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe081ff250eb6/es/AR_-_Marbete_Opera%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Soja | Roya Asiática | Phakopsora pachyrhizi | 0,5 l/ha | Aplicar preventivamente en estadio del cultivo R3-R4 (finales de floración, inicio de llenado de granos). Realizar la aplicación al inicio de floración (R1) de observarse síntomas de la enfermedad."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

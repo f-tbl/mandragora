@@ -1,0 +1,26 @@
+{
+  "slug": "serifel-bacillus-amyloliquefaciens",
+  "origin": "internal",
+  "commercialName": "Serifel (BASF)",
+  "activeIngredients": ["Bacillus amyloliquefaciens MBI600 11 g/100 g"],
+  "senasaRegistration": "39.983",
+  "uses": [
+    {
+      "crop": "vid",
+      "catalogSlug": "podredumbre-gris-vid",
+      "dose": "0,6",
+      "unit": "kg/ha",
+      "notes": "Biológico. Preventivo ante condiciones favorables; repetir cada 7 a 10 días. Sin período de carencia."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://download.basf.com/p1/8a8082e68c33f98a018c3b1ebd0f5cb6/es/AR-_Marbete_Serifel%C2%AE_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Vid | Botrytis, Alternaria | Botrytis cinérea, Alternaria spp | 0,6 kg/ha | Aplicar preventivamente, ante condiciones favorables para la enfermedad | Sin restricciones en el número de aplicaciones. Repetir cada 7 a 10 días según condiciones climáticas"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

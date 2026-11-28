@@ -1,0 +1,58 @@
+{
+  "slug": "yasai-imidacloprid",
+  "origin": "internal",
+  "commercialName": "Yasai (Summit Agro)",
+  "activeIngredients": ["imidacloprid 60 g/100 ml"],
+  "senasaRegistration": "36.502",
+  "uses": [
+    {
+      "crop": "trigo",
+      "catalogSlug": "gorgojo-macollo-trigo",
+      "dose": "60-100",
+      "unit": "cm³/100 kg de semilla",
+      "notes": "Tratamiento de semilla."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "pulgon-verde-trigo",
+      "dose": "60-100",
+      "unit": "cm³/100 kg de semilla",
+      "notes": "Tratamiento de semilla."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "gusano-blanco-trigo",
+      "dose": "60-100",
+      "unit": "cm³/100 kg de semilla",
+      "notes": "Tratamiento de semilla."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "mal-de-rio-cuarto-maiz",
+      "dose": "500-750",
+      "unit": "cm³/100 kg de semilla",
+      "notes": "Tratamiento de semilla: controla el vector del Mal de Río Cuarto (Delphacodes kuskelli) y, como insectos de suelo, gusanos blancos y alambre. No cura plantas ya infectadas."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "gusano-alambre-maiz",
+      "dose": "500-750",
+      "unit": "cm³/100 kg de semilla",
+      "notes": "Tratamiento de semilla: controla el vector del Mal de Río Cuarto (Delphacodes kuskelli) y, como insectos de suelo, gusanos blancos y alambre. No cura plantas ya infectadas."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/ETIQUETA-YASAI-Logo-SAA.pdf",
+        "excerpt": "Trigo | Gorgojo del trigo (Listronotus bonariensis), Pulgón verde de los cereales (Schizaphis graminum) | Insectos de Suelo: Gusanos blancos (Diloboderus abderus; Cyclocephala spp.), Gusanos alambre (Discynetus gagates, Conoderus spp. Agriotes spp.) | 60 -100 cm3 (Dosis para 100 Kg de Semilla)"
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/ETIQUETA-YASAI-Logo-SAA.pdf",
+        "excerpt": "Maíz | Vector de Mal de Río Cuarto (Delphacodes kuskelli) | Insectos de Suelo | 500 -750 cm3 (Dosis para 100 Kg de Semilla)"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

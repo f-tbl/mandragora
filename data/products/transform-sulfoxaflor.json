@@ -1,0 +1,44 @@
+{
+  "slug": "transform-sulfoxaflor",
+  "origin": "internal",
+  "commercialName": "Transform (Corteva)",
+  "activeIngredients": ["sulfoxaflor 50 g/100 g"],
+  "senasaRegistration": "39.259",
+  "uses": [
+    {
+      "crop": "trigo",
+      "catalogSlug": "pulgon-verde-trigo",
+      "dose": "30-40",
+      "unit": "g/ha",
+      "notes": "Desde emergencia hasta 15 días: 3-5 pulgones/planta; luego 15 pulgones/planta. Carencia 10 días."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "pulgon-espiga-trigo",
+      "dose": "30-40",
+      "unit": "g/ha",
+      "notes": "De espigazón a floración: 5 pulgones por espiga. Grano lechoso: 20-30 pulgones por espiga."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "pulgon-amarillo-trigo",
+      "dose": "30-40",
+      "unit": "g/ha",
+      "notes": "Macollaje: 10 pulgones/planta. Encañazón: 15-20. Hoja bandera-espigazón: 40-50 pulgones por tallo."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/Marbete_Transform_Argentina_new.pdf",
+        "excerpt": "Trigo | Pulgón verde de los cereales (Schizaphis graminum), Pulgón de la espiga (Sitobium avenae), Pulgón Amarillo de los cereales (Metopolophium dirhodum) | 30-40 g/ha"
+      },
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/Marbete_Transform_Argentina_new.pdf",
+        "excerpt": "Umbrales: Desde emergencia hasta 15 días: 3-5 pulgones por planta. Luego de 15 días de emergido el cultivo: 15 pulgones por planta. [...] De espigazón a floración: 5 pulgones por espiga. Grano lechoso: 20-30 pulgones por espiga. [...] Macollaje: 10 pulgones por planta. Encañazón: 15-20 pulgones por planta. Hoja bandera-espigazón: 40-50 pulgones por tallo."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "exalt-spinetoram",
+  "origin": "internal",
+  "commercialName": "Exalt (Corteva)",
+  "activeIngredients": ["spinetoram 12 g/100 cm³"],
+  "senasaRegistration": "37.813",
+  "uses": [
+    {
+      "crop": "maiz",
+      "catalogSlug": "cogollero-maiz",
+      "dose": "80",
+      "unit": "cm³/ha",
+      "notes": "Cuando se detecten un 20% de plantas con daño y larvas en estadíos L1-L3. No repetir más de 2 aplicaciones consecutivas."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/la-ar-etiqueta-feb-2023/DOC-Marbete-Exalt_Argentina-LA-AR-V1.pdf",
+        "excerpt": "Maíz | Gusano cogollero (Spodoptera frugiperda) | 80 cm3/ha | Cuando se detecten un 20 % de plantas con daño y presencia de larvas en estadíos L1-L3. No repetir más de 2 aplicaciones consecutivas."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

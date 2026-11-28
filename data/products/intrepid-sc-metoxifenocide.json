@@ -1,0 +1,51 @@
+{
+  "slug": "intrepid-sc-metoxifenocide",
+  "origin": "internal",
+  "commercialName": "Intrepid SC (Corteva)",
+  "activeIngredients": ["metoxifenocide 24 g/100 cm³"],
+  "senasaRegistration": "33.473",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-leguminosas-soja",
+      "dose": "120",
+      "unit": "cm³/ha",
+      "notes": "Con defoliación >20% antes de floración o 10% en floración/llenado, y más de 15 isocas/m de surco; orugas en L1-L3. Agregar tensioactivo 0,2% v/v o aceite vegetal 1,5 l/ha."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-medidora-soja",
+      "dose": "100",
+      "unit": "cm³/ha",
+      "notes": "Mismo umbral que oruga de las leguminosas; orugas en L1-L3."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "spodoptera-soja",
+      "dose": "120",
+      "unit": "cm³/ha",
+      "notes": "Mismo umbral que oruga de las leguminosas; orugas en L1-L3. Registrado para isoca militar tardía (S. frugiperda)."
+    },
+    {
+      "crop": "vid",
+      "catalogSlug": "lobesia-botrana-vid",
+      "dose": "30",
+      "unit": "cm³/100 litros de agua",
+      "notes": "Especialmente en la primera generación de la plaga (acción ovicida y larvicida)."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/PDF-Marbete_Intrepid_SC_Argentina.pdf",
+        "excerpt": "Soja | oruga de las leguminosas (Anticarsia gemmatalis) | 120 cm3/ha | isoca medidora (Rachiplusia nu) | 100 cm3/ha | isoca militar tardía (Spodoptera frugiperda) | 120 cm3/ha | Comenzar los tratamientos cuando la defoliación es superior al 20% antes de la floración, y 10 % en floración o en formación de granos, y se encuentren más de 15 isocas /m de surco. Aplicar cuando las orugas se encuentren entre los estadios L1 y L3."
+      },
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/PDF-Marbete_Intrepid_SC_Argentina.pdf",
+        "excerpt": "Vid | polilla de la uva (Lobesia botrana) | 30 cm3/100 litros de agua | Se recomienda la aplicación de Intrepid SC especialmente en la primera generación de la plaga"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

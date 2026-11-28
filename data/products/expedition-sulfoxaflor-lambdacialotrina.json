@@ -1,0 +1,69 @@
+{
+  "slug": "expedition-sulfoxaflor-lambdacialotrina",
+  "origin": "internal",
+  "commercialName": "Expedition (Corteva)",
+  "activeIngredients": [
+    "sulfoxaflor 10 g/100 cm³",
+    "lambdacialotrina 15 g/100 cm³"
+  ],
+  "senasaRegistration": "38.247",
+  "uses": [
+    {
+      "crop": "maiz",
+      "catalogSlug": "chicharrita-maiz",
+      "dose": "300",
+      "unit": "cm³/ha",
+      "notes": "Estadio vegetativo; iniciar cuando se verifique la presencia de los primeros insectos. Máximo 2 aplicaciones, intervalo mínimo 3 días."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "chinches-soja",
+      "dose": "200-250",
+      "unit": "cm³/ha",
+      "notes": "Según umbrales de INTA, con la soja en formación de vainas (R3). 250 cm³/ha para chinche de la alfalfa y de los cuernos."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-leguminosas-soja",
+      "dose": "200",
+      "unit": "cm³/ha",
+      "notes": "Período vegetativo: hasta 35% de defoliación y 20 orugas/m lineal. Reproductivo: hasta 20% de defoliación y 10 orugas/m lineal."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-medidora-soja",
+      "dose": "200",
+      "unit": "cm³/ha",
+      "notes": "Período vegetativo: hasta 35% de defoliación y 20 orugas/m lineal. Reproductivo: hasta 20% de defoliación y 10 orugas/m lineal."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "picudo-negro-soja",
+      "dose": "250",
+      "unit": "cm³/ha",
+      "notes": "Aplicar al detectar 3 adultos por metro lineal."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/la-ar-etiqueta-feb-2023/Marbete-expedition-argentina.pdf",
+        "excerpt": "Maíz y Maíz dulce | Chicharrita del maíz (Dalbulus maidis) | 300 cm3/ha | Aplicar durante el estadio vegetativo del cultivo. Monitorear el cultivo/plaga e iniciar las aplicaciones cuando sea verificada la presencia de los primeros insectos."
+      },
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/la-ar-etiqueta-feb-2023/Marbete-expedition-argentina.pdf",
+        "excerpt": "Soja | Chinche verde (Nezara viridula), Alquiche chico (Edessa meditabunda) | 200 -250 cm3/ha | Chinche de la alfalfa (Piezodorus guildinii) | 250 cm3/ha | Chinche de los cuernos (Dichelops furcatus) | 250 cm3/ha | Aplicar, de acuerdo a los umbrales establecidos por INTA para cada especie en particular, cuando la soja esté en estado de formación de vainas (R3)."
+      },
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/la-ar-etiqueta-feb-2023/Marbete-expedition-argentina.pdf",
+        "excerpt": "Oruga de las leguminosas (Anticarsia gemmatalis), Oruga medidora (Rachiplusia nu) | 200 cm3/ha"
+      },
+      {
+        "url": "https://www.corteva.com/content/dam/dpagco/corteva/la/ar/es/files/la-ar-etiqueta-feb-2023/Marbete-expedition-argentina.pdf",
+        "excerpt": "Picudo de la soja (Sternechus subsignatus), Picudo negro de la vaina (Rhyssomatus subtilis) | 200-250 cm3/ha, 250 cm3/ha | Aplicar al detectar 3 adultos por metro lineal."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

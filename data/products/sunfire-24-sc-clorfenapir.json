@@ -1,0 +1,26 @@
+{
+  "slug": "sunfire-24-sc-clorfenapir",
+  "origin": "internal",
+  "commercialName": "Sunfire 24 SC (BASF)",
+  "activeIngredients": ["clorfenapir 24%"],
+  "senasaRegistration": "33084",
+  "uses": [
+    {
+      "crop": "maiz",
+      "catalogSlug": "chicharrita-maiz",
+      "dose": "800-1000",
+      "unit": "cc/ha",
+      "notes": "Fuente: listado SENASA de productos autorizados para chicharrita del maíz (septiembre 2024). Ver marbete para momento de aplicación."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://argentina.gob.ar/sites/default/files/situacion_de_agroquimicos_para_d._maidis_30-09-2024_1.pdf",
+        "excerpt": "Productos autorizados Chicharrita del Maíz (Dalbulus maydis) | BASF | Sunfire 24 SC | Clorfenapir 24 % | 33084 | Maíz, Maíz pisingallo | 800 – 1000 cc/ha"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

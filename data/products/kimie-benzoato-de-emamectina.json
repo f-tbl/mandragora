@@ -1,0 +1,44 @@
+{
+  "slug": "kimie-benzoato-de-emamectina",
+  "origin": "internal",
+  "commercialName": "Kimie (Summit Agro)",
+  "activeIngredients": ["benzoato de emamectina 25 g/100 ml"],
+  "senasaRegistration": "40.636",
+  "uses": [
+    {
+      "crop": "maiz",
+      "catalogSlug": "oruga-espiga-maiz",
+      "dose": "24-30",
+      "unit": "cm³/ha",
+      "notes": "Isoca de la espiga: al ver huevos en los estigmas o preventivo al aparecer las barbas, cada 3 días. Cogollero: con las primeras hojas raspadas; dosis inferior con menos de seis hojas."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "cogollero-maiz",
+      "dose": "24-30",
+      "unit": "cm³/ha",
+      "notes": "Isoca de la espiga: al ver huevos en los estigmas o preventivo al aparecer las barbas, cada 3 días. Cogollero: con las primeras hojas raspadas; dosis inferior con menos de seis hojas."
+    },
+    {
+      "crop": "vid",
+      "catalogSlug": "lobesia-botrana-vid",
+      "dose": "4",
+      "unit": "cm³/100 l de agua",
+      "notes": "Al iniciar el vuelo de adultos. No aplicar en generaciones sucesivas ni más de 3 veces por ciclo."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2026/03/Marbete-Kimie.pdf",
+        "excerpt": "MAÍZ | Isoca de la espiga (Heliothis zea), Oruga cogollera, Oruga militar tardia (Spodoptera frugiperda) | 24-30 cm3/ha | Con sistema de monitoreo, aplicar al observarse deposición de huevos en los estigmas. [...] Aplicar en presencia de primeras hojas raspadas."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2026/03/Marbete-Kimie.pdf",
+        "excerpt": "VID | Polilla del racimo de la Uva (Lobesia botrana) | 4 cm3/100 L agua | Realizar las aplicaciones al momento de iniciar el vuelo de adultos. No aplicar en generaciones sucesivas. No realizar más de 3 aplicaciones por ciclo del cultivo."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

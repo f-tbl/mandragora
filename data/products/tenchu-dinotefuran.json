@@ -1,0 +1,30 @@
+{
+  "slug": "tenchu-dinotefuran",
+  "origin": "internal",
+  "commercialName": "Tenchu (Summit Agro)",
+  "activeIngredients": ["dinotefuran 20 g/100 g"],
+  "senasaRegistration": "37.150",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "chinches-soja",
+      "dose": "300",
+      "unit": "g/ha",
+      "notes": "Registrado para chinche verde. Con 500 cc/ha de aceite vegetal; según umbrales de INTA."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/TENCHU.pdf",
+        "excerpt": "Soja | Chinche verde (Nezara viridula) | 300*1 (g/ha) | Aplicar según los umbrales establecidos por el INTA según la especie presente distancia de siembra y estado fenológico del cultivo."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/TENCHU.pdf",
+        "excerpt": "*1para todos los casos se recomienda aplicar el producto con 500 cc/ha de aceite vegetal"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "verdavis-isocycloseram-lambdacialotrina",
+  "origin": "internal",
+  "commercialName": "Verdavis (Syngenta)",
+  "activeIngredients": ["isocycloseram 10%", "lambdacialotrina 15%"],
+  "senasaRegistration": "41245",
+  "uses": [
+    {
+      "crop": "maiz",
+      "catalogSlug": "chicharrita-maiz",
+      "dose": "150-200",
+      "unit": "cc/ha",
+      "notes": "Fuente: listado SENASA de productos autorizados para chicharrita del maíz (septiembre 2024). Ver marbete para momento de aplicación."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://argentina.gob.ar/sites/default/files/situacion_de_agroquimicos_para_d._maidis_30-09-2024_1.pdf",
+        "excerpt": "Productos autorizados Chicharrita del Maíz (Dalbulus maydis) | Syngenta | Verdavis | Isocycloseram 10% + Lambdacialotrina 15% | 41245 | Maíz | 150 - 200 cc/ha"
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

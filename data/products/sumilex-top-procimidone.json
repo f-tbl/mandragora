@@ -1,0 +1,30 @@
+{
+  "slug": "sumilex-top-procimidone",
+  "origin": "internal",
+  "commercialName": "Sumilex Top (Summit Agro)",
+  "activeIngredients": ["procimidone 50 g/100 cm³"],
+  "senasaRegistration": "41.480",
+  "uses": [
+    {
+      "crop": "vid",
+      "catalogSlug": "podredumbre-gris-vid",
+      "dose": "75-100",
+      "unit": "cm³/hl",
+      "notes": "Solo uva para vino. 1ª antes de la compactación de racimos; 2ª al comenzar el envero; siguientes si el clima favorece la enfermedad. Carencia 28 días. No aplicar en uva de mesa."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2024/07/SUMILEX-TOP-Pdm-302-y-367.pdf",
+        "excerpt": "Vid (Para vino) | Podredumbre gris (Botrytis cinerea) | 75 - 100 cm3/hl | Primera aplicación: antes de la compactación de los racimos. Segunda aplicación: al comenzar el envero. Tercera aplicación y siguiente: efectuar pulverizaciones cuando el clima favorezca el desarrollo de la enfermedad."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2024/07/SUMILEX-TOP-Pdm-302-y-367.pdf",
+        "excerpt": "No aplicar sobre cultivos para uva de mesa."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "topsin-top-metil-tiofanato",
+  "origin": "internal",
+  "commercialName": "Topsin Top (Summit Agro)",
+  "activeIngredients": ["metil tiofanato 50 g/100 cm³"],
+  "senasaRegistration": "33.180",
+  "uses": [
+    {
+      "crop": "trigo",
+      "catalogSlug": "fusariosis-espiga-trigo",
+      "dose": "700",
+      "unit": "cm³/ha",
+      "notes": "Preventivo en espigazón; repetir en plena floración."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "mancha-marron-soja",
+      "dose": "750-1000",
+      "unit": "cm³/ha",
+      "notes": "1ª desde R3; 2ª con 25-50% de llenado de granos (R5.3-R5.4). 1 l/ha con alta humedad y temperatura."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "tizon-cercospora-soja",
+      "dose": "750-1000",
+      "unit": "cm³/ha",
+      "notes": "1ª desde R3; 2ª con 25-50% de llenado de granos (R5.3-R5.4). 1 l/ha con alta humedad y temperatura."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "mildiu-soja",
+      "dose": "750-1000",
+      "unit": "cm³/ha",
+      "notes": "1ª desde R3; 2ª con 25-50% de llenado de granos (R5.3-R5.4). 1 l/ha con alta humedad y temperatura."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "tizon-vaina-tallo-soja",
+      "dose": "750-1000",
+      "unit": "cm³/ha",
+      "notes": "1ª desde R3; 2ª con 25-50% de llenado de granos (R5.3-R5.4). 1 l/ha con alta humedad y temperatura."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/TOPSIN-TOP.pdf",
+        "excerpt": "Trigo | Golpe blanco (Fusarium graminearum) | 700 cm3/ha | Realizar la aplicación preventiva en el momento de la espigazón. Repetir la aplicación en el período de plena floración."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2023/03/TOPSIN-TOP.pdf",
+        "excerpt": "Soja | Mancha marrón de la soja (Septoria glycines), Mancha púrpura de la semilla (Cercospora kikuchii), Mildiu (Peronospora manshurica), Podredumbre de semilla (Phomosis sojae), Tizón del tallo y de la vaina (Phomopsis sojae) | 750 a 1000 cm3/ha | Primera aplicación: desde inicio de formación de vainas (R3) Dosis: 0,75 a 1 l/ha. Segunda aplicación: con vainas o chauchas 25 a 50% de llenado de granos (R 5,3 - R 5,4)."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

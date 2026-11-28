@@ -1,0 +1,140 @@
+{
+  "slug": "avatar-xtra-azoxistrobina-ciproconazole",
+  "origin": "internal",
+  "commercialName": "Avatar Xtra (AGM Argentina)",
+  "activeIngredients": ["azoxistrobina 40 g/100 g", "ciproconazole 16 g/100 g"],
+  "senasaRegistration": "38.312",
+  "uses": [
+    {
+      "crop": "maiz",
+      "catalogSlug": "antracnosis-maiz",
+      "dose": "250",
+      "unit": "g/ha",
+      "notes": "Más 500 cm³/ha de aceite mineral. Preventivo o a primeros síntomas en estadios vegetativos desde V7."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "podredumbre-seca-espiga-maiz",
+      "dose": "250",
+      "unit": "g/ha",
+      "notes": "Más 500 cm³/ha de aceite mineral. Preventivo o a primeros síntomas en estadios vegetativos desde V7."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "podredumbre-tallo-fusarium-maiz",
+      "dose": "250",
+      "unit": "g/ha",
+      "notes": "Más 500 cm³/ha de aceite mineral. Preventivo o a primeros síntomas en estadios vegetativos desde V7."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "roya-comun-maiz",
+      "dose": "250",
+      "unit": "g/ha",
+      "notes": "Más aceite mineral. A las primeras pústulas desde V7; repetir en R1 si hay reinfección."
+    },
+    {
+      "crop": "maiz",
+      "catalogSlug": "tizon-foliar-maiz",
+      "dose": "250",
+      "unit": "g/ha",
+      "notes": "Más aceite mineral. A los primeros síntomas desde V10."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "mancha-marron-soja",
+      "dose": "125",
+      "unit": "g/ha",
+      "notes": "Más 500 cm³/ha de aceite mineral. Desde R3 hasta R6 al ver los primeros síntomas."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "mancha-ojo-de-rana-soja",
+      "dose": "125",
+      "unit": "g/ha",
+      "notes": "Más 500 cm³/ha de aceite mineral. Desde R3 hasta R6 al ver los primeros síntomas."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "tizon-cercospora-soja",
+      "dose": "125",
+      "unit": "g/ha",
+      "notes": "Más 500 cm³/ha de aceite mineral. Desde R3 hasta R6 al ver los primeros síntomas."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "mildiu-soja",
+      "dose": "125",
+      "unit": "g/ha",
+      "notes": "Más 500 cm³/ha de aceite mineral. Desde R3 hasta R6 al ver los primeros síntomas."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "tizon-vaina-tallo-soja",
+      "dose": "125",
+      "unit": "g/ha",
+      "notes": "Más 500 cm³/ha de aceite mineral. Desde R3 hasta R6 al ver los primeros síntomas."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "roya-asiatica-soja",
+      "dose": "125-150",
+      "unit": "g/ha",
+      "notes": "Más aceite mineral. Al observar los primeros síntomas; repetir si persisten condiciones favorables."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "mancha-amarilla-trigo",
+      "dose": "200",
+      "unit": "g/ha",
+      "notes": "En hoja bandera (Zadoks 3,9), al aparecer los primeros síntomas."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "septoriosis-trigo",
+      "dose": "200",
+      "unit": "g/ha",
+      "notes": "En hoja bandera (Zadoks 3,9), al aparecer los primeros síntomas."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "roya-amarilla-trigo",
+      "dose": "200",
+      "unit": "g/ha",
+      "notes": "En hoja bandera (Zadoks 3,9), al aparecer los primeros síntomas."
+    },
+    {
+      "crop": "trigo",
+      "catalogSlug": "roya-hoja-trigo",
+      "dose": "200",
+      "unit": "g/ha",
+      "notes": "En hoja bandera (Zadoks 3,9), al aparecer los primeros síntomas."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://dva.com/wp-content/uploads/2020/09/MARBETE-AVATAR.pdf",
+        "excerpt": "Maíz | Antracnosis (Collectotrichum graminicola), Podredumbre de la espiga (Diplodia maydis), Podredumbre del tallo y la raíz (Fusarium verticilloides) [...] | 250 g/ha + 500 cm3/ha aceite mineral parafínico 42,8% | Aplicar en forma preventiva o a la aparición de los primeros síntomas en estadíos vegetativos del cultivo a partir de V7"
+      },
+      {
+        "url": "https://dva.com/wp-content/uploads/2020/09/MARBETE-AVATAR.pdf",
+        "excerpt": "Roya del maíz (Puccinia sorghi) | Aplicar a la aparición de las primeras pústulas, en estadíos vegetativos del cultivo a partir de V7 [...] Tizón del norte (Exserohilum turcicum= helminthosporium turcicum) | Aplicar a la aparición de los primeros síntomas en estadíos vegetativos del cultivo a partir de V10"
+      },
+      {
+        "url": "https://dva.com/wp-content/uploads/2020/09/MARBETE-AVATAR.pdf",
+        "excerpt": "Soja | Antracnosis (Collectotrichum truncatum) Mancha marrón de la soja, Septoriosis (Septoria glycines) Mancha ojo de rana (Cercospora sojina) Mancha púrpura de la semilla, tizón de la hoja (Cercospora kikuchii) Mildiu (Peronospora manshurica) Tizón de la vaina y del tallo (Phomopsis spp.) | 125 g/ha + 500 cm3/ha aceite mineral parafínico 42,8% | A partir de R3 (comienzo de fructificación) hasta R6"
+      },
+      {
+        "url": "https://dva.com/wp-content/uploads/2020/09/MARBETE-AVATAR.pdf",
+        "excerpt": "Roya asiática de la soja (Phakopsora pachyrhizi) | 125 – 150 g/ha | Aplicar al observar los primeros síntomas."
+      },
+      {
+        "url": "https://dva.com/wp-content/uploads/2020/09/MARBETE-AVATAR.pdf",
+        "excerpt": "Trigo | Mancha amarilla (Drechslera tritici-repentis), Mancha de la hoja del trigo (Septoria tritici), Roya amarilla o lineal del trigo (Puccinia striiformis), Roya anaranjada (Puccinia recondita) | 200 g/ha. | Aplicar en hoja bandera (Zadoks 3,9), al aparecer los primeros síntomas."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

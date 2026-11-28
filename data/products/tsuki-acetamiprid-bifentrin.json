@@ -1,0 +1,55 @@
+{
+  "slug": "tsuki-acetamiprid-bifentrin",
+  "origin": "internal",
+  "commercialName": "Tsuki (Summit Agro)",
+  "activeIngredients": ["acetamiprid 15 g/100 cm³", "bifentrin 13,5 g/100 cm³"],
+  "senasaRegistration": "41.481",
+  "uses": [
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-medidora-soja",
+      "dose": "100",
+      "unit": "cm³/ha",
+      "notes": "Con aceite vegetal metilado 500 cm³/ha. Hasta R3: 10-15 orugas grandes y 20% de defoliación. R3-R7: 10 orugas grandes y 10%."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "oruga-leguminosas-soja",
+      "dose": "100",
+      "unit": "cm³/ha",
+      "notes": "Con aceite vegetal metilado 500 cm³/ha. Hasta R3: 10-15 orugas grandes y 20% de defoliación. R3-R7: 10 orugas grandes y 10%."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "spodoptera-soja",
+      "dose": "100",
+      "unit": "cm³/ha",
+      "notes": "Con aceite vegetal metilado 500 cm³/ha. Hasta R3: 10-15 orugas grandes y 20% de defoliación. R3-R7: 10 orugas grandes y 10%."
+    },
+    {
+      "crop": "soja",
+      "catalogSlug": "chinches-soja",
+      "dose": "150",
+      "unit": "cm³/ha",
+      "notes": "Con aceite. Desde 0,4 chinches/m², en formación de vainas."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2024/07/TSUKI-Pdm-302-y-367.pdf",
+        "excerpt": "Soja | Isoca medidora (Rachiplusia nu), Oruga de las leguminosas (Anticarsia gemmatalis), Falsa medidora (Pseudoplusia includens), Oruga negra (Spodoptera cosmioides) | 100 cm3/ha (*)"
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2024/07/TSUKI-Pdm-302-y-367.pdf",
+        "excerpt": "Chinche de la alfalfa (Piezodorus guildinii), Chinche verde (Nezara viridula) | 150 cm3/ha (*) | Aplicar según los umbrales establecidos por INTA. A partir de 0.4 chinches /m2, cuando el cultivo esté en estado de formación de vainas."
+      },
+      {
+        "url": "https://summit-agro.com/ar/es/wp-content/uploads/2024/07/TSUKI-Pdm-302-y-367.pdf",
+        "excerpt": "(*) Aplicar con aceite vegetal metilado 500 cm3/ha o KEIGO 200 cm3/ha."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}

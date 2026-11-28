@@ -1,0 +1,30 @@
+{
+  "slug": "acrobat-mz-dimetomorf-mancozeb",
+  "origin": "internal",
+  "commercialName": "Acrobat MZ (BASF)",
+  "activeIngredients": ["dimetomorf 9 g/100 g", "mancozeb 60 g/100 g"],
+  "senasaRegistration": "33.359",
+  "uses": [
+    {
+      "crop": "vid",
+      "catalogSlug": "peronospora-vid",
+      "dose": "2,5-3",
+      "unit": "kg/ha",
+      "notes": "Preventivo, con intervalos de 7 a 14 días; con condiciones muy favorables, menor intervalo y mayor dosis. Carencia: 60 días (uva de mesa)."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe080ad430dfb/es/AR_-_Marbete_Acrobat%C2%AE_MZ_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "Inscripto en SENASA con el Nº 33.359"
+      },
+      {
+        "url": "https://download.basf.com/p1/8a8082587fd4b608017fe080ad430dfb/es/AR_-_Marbete_Acrobat%C2%AE_MZ_Label_%28Product%29_espa%C3%B1ol.pdf",
+        "excerpt": "VID | Peronóspora (Plasmopara viticola) | 2.5 - 3 kg/ha con intervalos de 7 a 14 días | Preventivo. A partir de que haya condiciones predisponentes para la aparición de la enfermedad [...] Cuando las condiciones climáticas sean muy favorables para la aparición de las enfermedades se recomienda el menor intervalo entre aplicaciones y la mayor dosis."
+      }
+    ],
+    "checkedAt": "2026-11-26"
+  }
+}
