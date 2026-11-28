@@ -5,6 +5,7 @@ import { catalogEntry, product } from "@/test/fixtures";
 import {
   buildResult,
   isOverDailyLimit,
+  outcomeUpdate,
   startOfDayAR,
   usableProducts,
 } from "./diagnoses";
@@ -137,5 +138,49 @@ describe("daily limit", () => {
   it("blocks once the count reaches the max", () => {
     expect(isOverDailyLimit(99, 100)).toBe(false);
     expect(isOverDailyLimit(100, 100)).toBe(true);
+  });
+});
+
+describe("outcomeUpdate", () => {
+  const ctx = {
+    crop: "soja" as const,
+    catalog: [roya],
+    usable: [],
+    catalogIds: new Set([roya._id.toHexString()]),
+    productIds: new Set<string>(),
+  };
+  const rejected = (
+    reason: "cultivo_distinto" | "no_es_planta",
+    detectedCrop: "maiz" | "soja" | null,
+  ) =>
+    outcomeUpdate(
+      { status: "rejected", reason, message: "m", detectedCrop },
+      ctx,
+    );
+
+  it("keeps needs_info pending", () => {
+    expect(
+      outcomeUpdate(
+        {
+          status: "needs_info",
+          askFields: [],
+          questions: [],
+          photoRequests: [],
+        },
+        ctx,
+      ),
+    ).toEqual({ status: "pending" });
+  });
+
+  it("only offers another crop on a crop mismatch", () => {
+    expect(rejected("cultivo_distinto", "maiz").rejection?.detectedCrop).toBe(
+      "maiz",
+    );
+    expect(
+      rejected("cultivo_distinto", "soja").rejection?.detectedCrop,
+    ).toBeUndefined();
+    expect(
+      rejected("no_es_planta", "maiz").rejection?.detectedCrop,
+    ).toBeUndefined();
   });
 });

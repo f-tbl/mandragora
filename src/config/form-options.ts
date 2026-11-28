@@ -85,6 +85,38 @@ export const PHENOLOGY: Record<Crop, Option[]> = {
   ],
 };
 
+// Form fields Claude can ask for in a question round (SPEC §3.4); keys of DiagnosisForm.
+export const FORM_FIELDS = [
+  "organs",
+  "colors",
+  "symptomTypes",
+  "distribution",
+  "phenology",
+  "weather",
+] as const;
+export type FormField = (typeof FORM_FIELDS)[number];
+
+export const FIELD_LABELS: Record<FormField, string> = {
+  organs: "Órgano afectado",
+  colors: "Color de la lesión",
+  symptomTypes: "Tipo de síntoma",
+  distribution: "Distribución en el lote",
+  phenology: "Estado fenológico",
+  weather: "Clima reciente",
+};
+
+export const SINGLE_CHOICE: FormField[] = ["distribution", "phenology"];
+
+export const fieldOptions = (crop: Crop, field: FormField): Option[] =>
+  ({
+    organs: ORGANS,
+    colors: COLORS,
+    symptomTypes: SYMPTOM_TYPES,
+    distribution: DISTRIBUTIONS,
+    phenology: PHENOLOGY[crop],
+    weather: WEATHER,
+  })[field];
+
 export const values = (options: Option[]) => options.map((o) => o.value);
 
 export const labelFor = (options: Option[], value: string) =>
