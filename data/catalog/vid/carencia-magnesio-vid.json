@@ -1,0 +1,37 @@
+{
+  "slug": "carencia-magnesio-vid",
+  "crops": ["vid"],
+  "type": "carencia",
+  "name": "Deficiencia de magnesio en vid",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz"],
+  "colors": ["amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis"],
+  "description": "Clorosis entre las nervaduras, que quedan verdes, empezando en las hojas basales y avanzando hacia las jóvenes a medida que se agrava; puede aparecer necrosis y defoliación prematura. Se diferencia de la clorosis férrica porque esta empieza en las hojas más jóvenes.",
+  "conditions": "Suelos con baja disponibilidad de magnesio.",
+  "phenology": "Desde mediados del verano.",
+  "lookAlikes": [
+    "clorosis-ferrica-vid",
+    "carencia-potasio-vid",
+    "enrollamiento-vid"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar con análisis foliar: la clorosis es común a muchos tipos de estrés"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Vida Rural (2011). Los microelementos y la clorosis en el viñedo",
+      "url": "https://mapa.gob.es/ministerio/pags/Biblioteca/Revistas/pdf%5FVrural%2FVrural%5F2011%5F331%5F54%5F57%2Epdf"
+    },
+    {
+      "title": "TNAU Agritech. Grapes: magnesium deficiency",
+      "url": "https://agritech.tnau.ac.in/horticulture/plant_nutri/grapes_magnesium.html"
+    },
+    {
+      "title": "UNRN. Deficiencias de nutrientes: conceptos básicos",
+      "url": "https://rid.unrn.edu.ar/bitstream/20.500.12049/11122/6/06%20-%20Deficiencias%20nutrientes.%20conceptos%20b%c3%a1sicos.%20Unidad%202.pdf"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "margarodes-vid",
+  "crops": ["vid"],
+  "type": "plaga",
+  "name": "Perla de la vid (Margarodes)",
+  "scientificName": "Margarodes vitis",
+  "causalAgent": "insecto (cochinilla de raíz)",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["negro"],
+  "symptomTypes": ["insectos", "marchitez"],
+  "description": "Las vides pierden vigor: brotes más cortos y finos, hojas más chicas, la planta deja de producir, se secan uno o más brazos y al final muere. Las raíces quedan débiles, escasas y ennegrecidas, con la corteza que se desprende y quistes (\"perlas\") adheridos, sin nudos ni agallas, lo que la diferencia de los nematodos agalladores. El daño empieza en manchones que se agrandan con los años.",
+  "conditions": "Los quistes sobreviven muchos años en el suelo. El daño es irreversible.",
+  "phenology": "Plantas establecidas; el decaimiento progresa durante años.",
+  "lookAlikes": [
+    "nematodos-agalladores-vid",
+    "filoxera-vid",
+    "hoja-de-malvon-vid"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar buscando quistes en las raíces con lupa, muestreando el borde de los manchones (las plantas muy dañadas tienen pocos insectos)"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA EEA La Consulta (2016). Margarodes vitis en viñedos de Mendoza. RIA (Revista de Investigaciones Agropecuarias)",
+      "url": "https://doaj.org/article/9fc63ea995b340cd867539434b6006a0"
+    },
+    {
+      "title": "INTA EEA Mendoza. Manejo agronómico de plagas que afectan el sistema radical del viñedo (nematodos, filoxera y margarodes)",
+      "url": "https://repositorio.inta.gob.ar/xmlui/handle/20.500.12123/10025"
+    }
+  ]
+}

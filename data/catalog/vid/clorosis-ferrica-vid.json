@@ -7,14 +7,15 @@
   "organs": ["hoja-haz"],
   "colors": ["amarillo"],
   "symptomTypes": ["amarillamiento"],
-  "description": "Amarillamiento entre las nervaduras (internerval) con las nervaduras verdes, que empieza en las hojas más jóvenes.",
+  "description": "Amarillamiento entre las nervaduras (internerval) con las nervaduras verdes, que empieza en las hojas más jóvenes. A diferencia de la falta de magnesio, que empieza en las hojas basales, la férrica empieza en las hojas jóvenes de los brotes.",
   "conditions": "Suelos calcáreos o de pH alcalino, aguas de riego con bicarbonatos y portainjertos poco adecuados.",
   "phenology": "Durante el crecimiento de brotes.",
   "lookAlikes": [
     "carencia-boro-vid",
     "enrollamiento-vid",
     "nematodos-agalladores-vid",
-    "carencia-potasio-vid"
+    "carencia-potasio-vid",
+    "carencia-magnesio-vid"
   ],
   "management": {
     "practices": [
