@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Suspense } from "react";
-import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { safeNextPath } from "@/lib/auth/session";
 import { login } from "./actions";
+import { SubmitButton } from "./submit-button";
 
 export const metadata: Metadata = { title: "Iniciar sesión" };
 
@@ -31,8 +31,8 @@ async function LoginParams({
 
 export default function LoginPage({ searchParams }: PageProps<"/login">) {
   return (
-    <main className="mx-auto flex w-full max-w-sm flex-1 flex-col px-6 py-10">
-      <div className="flex flex-1 flex-col items-center justify-center gap-3 text-center">
+    <main className="mx-auto flex w-full max-w-sm flex-1 flex-col justify-center gap-10 px-6 py-10">
+      <div className="flex flex-col items-center gap-3 text-center">
         <Image src="/icon.svg" alt="" width={96} height={96} priority />
         <h1 className="text-3xl font-semibold tracking-tight">Mandrágora</h1>
         <p className="font-mono text-sm text-muted-foreground">
@@ -73,9 +73,7 @@ export default function LoginPage({ searchParams }: PageProps<"/login">) {
           />
         </div>
 
-        <Button type="submit" className="mt-2 h-12 w-full text-base">
-          Ingresar
-        </Button>
+        <SubmitButton />
       </form>
     </main>
   );
