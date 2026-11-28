@@ -104,6 +104,11 @@ export function HowItWorks() {
         ))}
       </ol>
 
+      <p className="relative mt-4 text-sm text-ink-muted">
+        Si eliges el campo, lo diagnosticado antes ahí y en los campos vecinos
+        se suma como factor de riesgo.
+      </p>
+
       <div className="relative mt-5 flex flex-col-reverse gap-3 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-xs text-ink-muted">
           Orienta, no reemplaza a un ingeniero agrónomo.

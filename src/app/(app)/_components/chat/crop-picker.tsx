@@ -1,5 +1,5 @@
+import { useId } from "react";
 import { CROP_LABELS, CROPS, type Crop } from "@/config/crops";
-import { chip } from "./chat-ui";
 
 export function CropPicker({
   crop,
@@ -10,24 +10,30 @@ export function CropPicker({
   onChange: (c: Crop) => void;
   disabled?: boolean;
 }) {
+  const id = useId();
   return (
-    <fieldset disabled={disabled} className="flex flex-col gap-2">
-      <legend className="mb-2 text-lg font-semibold">Cultivo</legend>
-      <div className="grid grid-cols-4 gap-2">
+    <div className="flex flex-col gap-2">
+      <label htmlFor={id} className="text-base font-semibold">
+        Cultivo
+      </label>
+      <select
+        id={id}
+        value={crop ?? ""}
+        disabled={disabled}
+        onChange={(e) => onChange(e.target.value as Crop)}
+        className="h-12 w-full rounded-lg border-2 border-input bg-background px-3 text-base"
+      >
+        {!crop && (
+          <option value="" disabled>
+            Elegir…
+          </option>
+        )}
         {CROPS.map((c) => (
-          <label key={c} className={`${chip} justify-center px-2`}>
-            <input
-              type="radio"
-              name="crop-choice"
-              value={c}
-              className="sr-only"
-              checked={crop === c}
-              onChange={() => onChange(c)}
-            />
+          <option key={c} value={c}>
             {CROP_LABELS[c]}
-          </label>
+          </option>
         ))}
-      </div>
-    </fieldset>
+      </select>
+    </div>
   );
 }

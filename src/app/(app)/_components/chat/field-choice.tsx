@@ -42,10 +42,6 @@ export function FieldChoice({
             ))}
             <option value="none">Sin campo</option>
           </select>
-          <p className="text-sm text-muted-foreground">
-            Lo diagnosticado antes en el campo y en los campos vecinos se suma
-            como factor de riesgo.
-          </p>
         </>
       ) : (
         <p className="flex items-center gap-2 text-base">

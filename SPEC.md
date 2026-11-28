@@ -52,9 +52,9 @@ Sistema con IA que diagnostica enfermedades, plagas y carencias en cultivos de A
 ```
 
 ### 3.1 Carga (cliente): pantalla de chat
-La carga es una conversación, no un formulario: arriba se elige el cultivo, abajo hay un compositor (fotos + texto) y las respuestas de Claude (pasos, preguntas y resultado) aparecen como mensajes en el hilo.
+La carga es una conversación, no un formulario: arriba se eligen el cultivo y el campo (dos selects lado a lado, fuera de "Agregar detalles"), abajo hay un compositor (fotos + texto) y las respuestas de Claude (pasos, preguntas y resultado) aparecen como mensajes en el hilo.
 
-- **Cultivo** (obligatorio): soja | maíz | trigo | vid. Lo elige el usuario con chips; la app recuerda el último usado (`localStorage`). No se detecta con IA: el catálogo y el prefijo cacheado del prompt dependen del cultivo, y el usuario siempre sabe qué sembró. Claude lo valida (§3.3).
+- **Cultivo** (obligatorio): soja | maíz | trigo | vid. Lo elige el usuario en un select; la app recuerda el último usado (`localStorage`). No se detecta con IA: el catálogo y el prefijo cacheado del prompt dependen del cultivo, y el usuario siempre sabe qué sembró. Claude lo valida (§3.3).
 - **Fotos:** de 0 a 5. Se redimensionan en el cliente (lado mayor 1568 px, JPEG con calidad 0,8) antes de subirlas.
   - Sin fotos se puede seguir, pero con un aviso visible: *"Sin fotos el diagnóstico es menos preciso"*.
 - **Formulario guiado** (todo opcional, oculto detrás de "Agregar detalles" en el compositor; Claude también puede pedir campos puntuales, §3.4):
@@ -66,7 +66,7 @@ La carga es una conversación, no un formulario: arriba se elige el cultivo, aba
   - Clima reciente: lluvias, humedad alta, heladas, calor, sequía.
 - **Texto libre** (opcional).
 - **Ubicación GPS** (se agrega por defecto: al abrir el chat se pide permiso al navegador; el estado está en "Agregar detalles", donde se puede quitar antes de enviar. Más adelante será una opción de configuración).
-- **Campo y lotes** (opcional, §6.1 y §6.2): si el GPS cae dentro de un lote, quedan preseleccionados ese lote y su campo; si cae dentro del campo pero fuera de sus lotes, solo el campo. Si no, se elige el campo de la lista en "Agregar detalles" y, dentro de él, uno o más lotes (chips múltiples), o se deja sin campo. El diagnóstico funciona igual sin campo ni ubicación. El cultivo del lote no reemplaza la elección del cultivo del diagnóstico.
+- **Campo y lotes** (opcional, §6.1 y §6.2): si el GPS cae dentro de un lote, quedan preseleccionados ese lote y su campo; si cae dentro del campo pero fuera de sus lotes, solo el campo. Si no, se elige el campo en el select de arriba, junto al cultivo, y, dentro de él, uno o más lotes (chips múltiples), o se deja sin campo. El diagnóstico funciona igual sin campo ni ubicación. El cultivo del lote no reemplaza la elección del cultivo del diagnóstico.
 
 ### 3.2 Validación (servidor)
 - Zod sobre todo el input; límite de 5 fotos, tamaño máximo por foto y solo tipos MIME de imagen.
