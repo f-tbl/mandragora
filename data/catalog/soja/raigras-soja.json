@@ -1,0 +1,46 @@
+{
+  "slug": "raigras-soja",
+  "crops": ["soja"],
+  "type": "maleza",
+  "name": "Raigrás",
+  "scientificName": "Lolium multiflorum (raigrás anual) y Lolium perenne (raigrás perenne), e híbridos",
+  "causalAgent": "maleza",
+  "organs": ["planta-entera"],
+  "colors": ["purpura", "marron-rojizo"],
+  "symptomTypes": [],
+  "description": "Gramínea invernal que se reconoce a campo por las láminas de envés muy brillante y la base de los macollos color rojizo-purpúreo. L. multiflorum mide 30 a 100 cm, tiene prefoliación convoluta (hoja arrollada en el brote), láminas de 8 a 20 cm por 3 a 8 mm y aurículas conspicuas; L. perenne llega a 80 cm, con prefoliación conduplicada (hoja plegada a lo largo de la nervadura), láminas de hasta 6 mm de ancho y rizomas cortos. Las plántulas tienen hojas brillantes y crecen lento hasta la cuarta hoja, cuando empiezan a macollar y forman matas densas. Al encañar produce espigas dísticas, rectas o levemente curvas, de 10 a 28 cm, con espiguillas alternas aplicadas de canto contra el eje y una sola gluma; en L. multiflorum las espiguillas tienen más de 10 flores y lemmas aristadas, en L. perenne no tienen aristas. En soja se ve sobre todo como manchones verdes y densos en el barbecho previo a la siembra, que se secan al avanzar la primavera.",
+  "conditions": "Ciclo otoño-invierno-primaveral: emerge con las primeras lluvias de otoño (hasta 80 % de los nacimientos en mayo en el sur de Buenos Aires), macolla en invierno, encaña desde agosto y florece en octubre y noviembre. Banco de semillas transitorio, que en su mayoría no dura más de dos años. Se dispersa con semilla de trigo contaminada. En Argentina hay poblaciones resistentes a glifosato (desde 2008), a inhibidores de ACCasa y de ALS, y con resistencia múltiple a los tres modos de acción, sobre todo en el sur y sudeste de Buenos Aires (REM-Aapresid, SENASA, INTA).",
+  "phenology": "Compite en el barbecho antes de la siembra de soja (norte de Buenos Aires, Santa Fe y Entre Ríos); con soja de segunda como antecesor se favorece el raigrás en el cereal de invierno siguiente.",
+  "lookAlikes": ["rama-negra-soja", "capin-soja"],
+  "management": {
+    "practices": [
+      "Monitorear los lotes desde el otoño para controlar las primeras cohortes antes del macollaje",
+      "Evitar que los manchones semillen para no reponer el banco de semillas ni dispersar la resistencia por polen o semilla",
+      "Usar semilla de cereales libre de raigrás",
+      "Rotar cultivos y modos de acción de herbicidas, combinando con herramientas culturales",
+      "Ante fallas de control, confirmar la resistencia antes de repetir el mismo modo de acción"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Gigón, Vigna y Yanniccari (2017). Manejo de malezas problema: Raigrás (Lolium spp.). REM-Aapresid",
+      "url": "https://www.aapresid.org.ar/rem-malezas/mapa-malezas/archivos/emergencias/documentos/gig-n-vigna-y-yanniccari-manejo-de-malezas-problema-raigr-s-lolium-spp.pdf"
+    },
+    {
+      "title": "SENASA – Ficha Lolium multiflorum",
+      "url": "https://argentina.gob.ar/sites/default/files/lolium_multiflorum.pdf"
+    },
+    {
+      "title": "SENASA – Ficha Lolium perenne",
+      "url": "https://argentina.gob.ar/sites/default/files/lolium_perenne.pdf"
+    },
+    {
+      "title": "UC IPM – Italian Ryegrass, Weeds Identification Gallery",
+      "url": "https://ipm.ucanr.edu/PMG/WEEDS/italian_ryegrass.html"
+    },
+    {
+      "title": "SENASA – Casos confirmados de malezas resistentes en Argentina",
+      "url": "https://www.argentina.gob.ar/casos-confirmados-de-malezas-resistentes-en-argentina"
+    }
+  ]
+}

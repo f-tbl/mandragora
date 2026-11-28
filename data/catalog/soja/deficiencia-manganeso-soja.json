@@ -1,0 +1,50 @@
+{
+  "slug": "deficiencia-manganeso-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de manganeso en soja",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["verde-palido", "amarillo", "blanco", "castaño"],
+  "symptomTypes": ["amarillamiento", "manchas", "necrosis"],
+  "description": "Clorosis internerval en las hojas superiores (más nuevas): las zonas entre nervaduras se vuelven verde claro, amarillo pálido o casi blancas mientras las nervaduras quedan de un verde marcado, lo que da un aspecto moteado. A diferencia del hierro, a veces toda la planta se ve verde pálido. Con el avance pueden aparecer manchas necróticas castañas oscuras y caída de hojas. Las plantas quedan achaparradas, y los manchones del lote tienen un tinte amarillo que se ve desde lejos. Es casi imposible de distinguir a simple vista de la clorosis férrica; también se parece al amarillamiento transitorio (yellow flash) después de aplicar glifosato, que da clorosis internerval en hojas jóvenes con manganeso foliar normal.",
+  "conditions": "Suelos con pH mayor a 6,8-7,0, arenosos, con mucha materia orgánica, compactados o mal aireados, y tiempo frío y húmedo. En Argentina se observaron síntomas en Ferré (General Arenales, Buenos Aires) después de una doble dosis de herbicida.",
+  "phenology": "",
+  "lookAlikes": [
+    "deficiencia-hierro-soja",
+    "glifosato-soja",
+    "deficiencia-zinc-soja",
+    "deficiencia-magnesio-soja",
+    "nematodo-quiste-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar el diagnóstico visual con análisis de suelo y de tejido foliar, comparando plantas con y sin síntomas",
+      "Evitar el encalado excesivo, que baja la disponibilidad de manganeso",
+      "Si se corrige por vía foliar, no mezclar el manganeso con glifosato porque se reduce la eficacia del herbicida",
+      "Comparar con lotes vecinos sin aplicación reciente de glifosato para descartar el amarillamiento por herbicida"
+    ]
+  },
+  "sources": [
+    {
+      "title": "NC State Extension (2025). Mid-Season Soybean Manganese (Mn) Deficiency",
+      "url": "https://content.ces.ncsu.edu/mid-season-soybean-manganese-deficiency"
+    },
+    {
+      "title": "University of Nebraska-Lincoln, CropWatch. Soybean Management Guide: Soils - Nutrient Deficiencies",
+      "url": "https://cropwatch.unl.edu/soybean-management/soils-nutrient-deficiencies/"
+    },
+    {
+      "title": "Slaton, Roberts y Ross (2013). Arkansas Soybean Production Handbook, cap. 5: Fertilization and liming practices",
+      "url": "https://www.uaex.uada.edu/publications/pdf/mp197/chapter5.pdf"
+    },
+    {
+      "title": "Yara. Manganese deficiency - Soya bean",
+      "url": "https://www.yara.co.uk/crop-nutrition/soybean/nutrient-deficiencies-soybean/manganese-deficiency-soybean/"
+    },
+    {
+      "title": "Ferraris (INTA Pergamino) vía Engormix (2017). Micronutrientes en la región pampeana argentina",
+      "url": "https://www.engormix.com/agricultura/articulos/micronutrientes-region-pampeana-argentina-t41069.htm"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "sorgo-alepo-soja",
+  "crops": ["soja"],
+  "type": "maleza",
+  "name": "Sorgo de Alepo",
+  "scientificName": "Sorghum halepense",
+  "causalAgent": "maleza",
+  "organs": ["planta-entera", "raiz"],
+  "colors": ["blanco", "purpura", "marron-rojizo"],
+  "symptomTypes": [],
+  "description": "Gramínea perenne de verano, robusta, de 1 a 2,5 m, que forma matas y colonias a partir de largos rizomas escamosos, de 5 a 12 mm de grosor. La plántula parece una plántula de maíz o sorgo, pero al arrancarla conserva la semilla ovoide castaño rojiza a negra; la primera hoja queda casi paralela al suelo. Las hojas son anchas y planas, con una nervadura central blanquecina muy marcada (prominente en el envés); la lígula es membranosa, truncada, con margen dentado y ciliado, sin aurículas; las vainas pueden ser verde pálido a rojizas. Las cañas son erectas y huecas. Florece en una panoja laxa y piramidal con espiguillas castañas, violáceas o negras que se desprenden a la madurez. En el lote se ve en manchones densos que sobresalen del canopeo de la soja. Se diferencia del pasto amargo por la nervadura blanca, la lígula membranosa y los rizomas largos y gruesos.",
+  "conditions": "Se propaga por semillas (hasta 28.000 a 30.000 por planta, viables hasta 5 o 6 años) y por rizomas, que son su principal vía de persistencia. Emergencia de septiembre a diciembre; los rizomas brotan con altas temperaturas y forman nuevos rizomas desde los 35 a 40 días. La cosechadora es el principal vehículo de dispersión a larga distancia. En Argentina hay biotipos resistentes a glifosato (Salta, confirmado en 2005) y a inhibidores de ACCasa, incluida resistencia múltiple en Córdoba (REM-Aapresid, SENASA).",
+  "phenology": "El período crítico de competencia en soja va de 3 a 8 semanas desde la siembra; la pérdida se aproxima a 1 qq/ha por cada macollo/m² en sojas de 35 a 40 qq/ha de rendimiento potencial.",
+  "lookAlikes": ["pasto-amargo-soja", "capin-soja", "chloris-soja"],
+  "management": {
+    "practices": [
+      "Monitorear la aparición de vástagos: el momento de mínima reserva de rizomas coincide con macollas de unos 50 a 55 cm (180 a 200 grados día) y es el de mayor eficacia de control",
+      "Controlar antes del inicio del período crítico de la soja",
+      "Limpiar cosechadoras y cosechar al final los lotes o manchones con sorgo de Alepo resistente",
+      "Rotar modos de acción de herbicidas y combinar con residuales para la emergencia desde semilla",
+      "Ajustar el manejo a cada lote con monitoreo de la población"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Leguizamón, E. (2006). Sorghum halepense (sorgo de Alepo): base de conocimientos para su manejo. FCA-UNR",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/94-sorghum_halepense.pdf"
+    },
+    {
+      "title": "SENASA – Ficha Sorghum halepense",
+      "url": "https://argentina.gob.ar/sites/default/files/sorghum_halepense.pdf"
+    },
+    {
+      "title": "Bertello, F. (2006). El sorgo de Alepo ataca de nuevo. La Nación (biotipo resistente en Salta)",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/67-sorgo_alepo_resistente.pdf"
+    },
+    {
+      "title": "UC IPM – Johnsongrass, Weeds Identification Gallery",
+      "url": "https://ipm.ucanr.edu/PMG/WEEDS/johnsongrass.html"
+    },
+    {
+      "title": "Lanfranconi, Oliva y Remondino. Malezas problema en el centro-norte de Córdoba (REM-Aapresid)",
+      "url": "https://www.aapresid.org.ar/rem-malezas/mapa-malezas/archivos/emergencias/documentos/lanfranconi-oliva-y-remondino-malezas-problema-en-el-centro-norte-de-cordoba.pdf"
+    },
+    {
+      "title": "SENASA – Casos confirmados de malezas resistentes en Argentina",
+      "url": "https://www.argentina.gob.ar/casos-confirmados-de-malezas-resistentes-en-argentina"
+    },
+    {
+      "title": "Metzler, Puricelli y Papa. Manejo y control de rama negra (limpieza de cosechadoras ante sorgo de Alepo resistente)",
+      "url": "https://www.aapresid.org.ar/rem-malezas/mapa-malezas/archivos/emergencias/documentos/metzler-puricelli-papa-manejo-y-control-de-rama-negra.pdf"
+    }
+  ]
+}

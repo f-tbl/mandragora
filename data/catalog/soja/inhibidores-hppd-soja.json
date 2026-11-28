@@ -1,0 +1,42 @@
+{
+  "slug": "inhibidores-hppd-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Fitotoxicidad por herbicidas inhibidores de la HPPD en soja",
+  "scientificName": "Inhibidores de la 4-HPPD (grupo 27 HRAC/WSSA): mesotrione, isoxaflutole, tembotrione",
+  "causalAgent": "herbicidas inhibidores de la HPPD (\"blanqueadores\")",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["blanco", "amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis", "deformacion"],
+  "description": "Bloquean la síntesis de pigmentos, así que el tejido nuevo sale blanqueado. Como se mueven por el floema, el síntoma aparece en las hojas que se forman después de la exposición: decoloración blanca o amarilla que puede ir desde solo los bordes y puntas de los folíolos hasta la hoja entera, incluidas las nervaduras; las hojas pueden arrugarse y luego mostrar necrosis en los márgenes y entre nervaduras, con plantas achaparradas. Por residuos en el suelo los cotiledones y primeras hojas salen blanqueados o necróticos y se nota hacia V1; por deriva se blanquean los trifolios y la intensidad baja a medida que uno se aleja del lote de origen. El blanqueo distingue este daño de un auxínico leve, y es casi igual al de clomazone. Suele aparecer junto con síntomas de atrazina o auxínicos, que se mezclan con estos productos en maíz.",
+  "conditions": "Carryover desde maíz (poco común, pero aumenta con aplicaciones tardías y veranos secos) y deriva desde lotes de maíz vecinos.",
+  "phenology": "Emergencia a V3 por residuos en el suelo; cualquier estado vegetativo por deriva.",
+  "lookAlikes": [
+    "inhibidores-carotenoides-soja",
+    "inhibidores-fotosistema-ii-soja",
+    "deficiencia-hierro-soja",
+    "fitotoxicidad-2-4-d-soja",
+    "deriva-soja"
+  ],
+  "management": {
+    "practices": [
+      "Revisar los herbicidas usados en el maíz anterior o en lotes de maíz vecinos",
+      "Ver si el blanqueo baja de intensidad a medida que uno se aleja del lote vecino (deriva) o sigue zonas del lote (carryover)",
+      "Registrar con fotos el patrón en el lote y las plantas: suelen recuperarse con el tiempo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Iowa State University Extension – Identifying Common Herbicide Symptoms in Soybean",
+      "url": "https://crops.extension.iastate.edu/post/identifying-common-herbicide-symptoms-soybean"
+    },
+    {
+      "title": "NC State Soybean Diagnostic Key – HPPD Injury",
+      "url": "https://diagnosis.ces.ncsu.edu/soybean/disorder/detail/hppd-injury"
+    },
+    {
+      "title": "SDSU Extension (Clay) – iGrow Soybean, capítulo 32: Soybean Herbicide Injury",
+      "url": "https://extension.sdstate.edu/sites/default/files/2020-03/S-0004-32-Soybean.pdf"
+    }
+  ]
+}

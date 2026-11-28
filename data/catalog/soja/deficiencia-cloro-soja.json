@@ -1,0 +1,39 @@
+{
+  "slug": "deficiencia-cloro-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de cloro en soja",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz"],
+  "colors": ["verde-palido", "amarillo"],
+  "symptomTypes": ["amarillamiento"],
+  "description": "No hay síntomas visibles bien definidos de deficiencia de cloro en soja ni en la mayoría de los cultivos extensivos; donde mejor se conocen es en trigo, con el manchado fisiológico de la hoja. Como el cloro es móvil en la planta, cualquier síntoma debería aparecer primero en las hojas más viejas. En el campo es muy improbable: el cloruro llega con la lluvia, sobre todo cerca de la costa, y con el cloruro de potasio, y en Argentina las respuestas al cloro se informan en cereales de invierno, no en soja. Antes de pensar en esta carencia hay que descartar las de nitrógeno, potasio, azufre y magnesio, que dan síntomas en hojas viejas y son mucho más comunes.",
+  "conditions": "Suelos muy lavados, lejos de la costa y sin historia de fertilización con cloruro de potasio, ya que el cloruro es muy móvil y se lava como el nitrato.",
+  "phenology": "",
+  "lookAlikes": [
+    "deficiencia-nitrogeno-soja",
+    "carencia-potasio-soja",
+    "deficiencia-magnesio-soja",
+    "carencia-azufre-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar el diagnóstico visual con análisis de suelo y de tejido foliar, comparando plantas con y sin síntomas",
+      "Revisar la historia de fertilización potásica del lote: si se usó cloruro de potasio, la deficiencia es improbable"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Mosaic Crop Nutrition. Chloride Nutrition: An Opportunity Worth Exploring",
+      "url": "https://www.cropnutrition.com/resource-library/chloride"
+    },
+    {
+      "title": "NC State Extension (2025). Mid-Season Soybean Boron (B) Deficiency (movilidad de nutrientes, incluido el cloro)",
+      "url": "https://content.ces.ncsu.edu/mid-season-soybean-boron-deficiency"
+    },
+    {
+      "title": "Ferraris (INTA Pergamino) vía Engormix (2017). Micronutrientes en la región pampeana argentina",
+      "url": "https://www.engormix.com/agricultura/articulos/micronutrientes-region-pampeana-argentina-t41069.htm"
+    }
+  ]
+}

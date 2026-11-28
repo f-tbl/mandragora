@@ -1,27 +1,32 @@
 {
   "slug": "gusano-blanco-trigo",
-  "crops": ["trigo", "maiz"],
+  "crops": ["trigo", "maiz", "soja"],
   "type": "plaga",
-  "name": "Gusano blanco o bicho torito",
-  "scientificName": "Diloboderus abderus",
+  "name": "Gusanos blancos (bicho torito y otros escarabajos del suelo)",
+  "scientificName": "Diloboderus abderus (bicho torito), Cyclocephala spp. (C. signaticollis, C. putrida, C. modesta), Paranomala (Anomala) testaceipennis, Philochloenia bonariensis, Phyllophaga cuyabana, P. capillata, P. triticophaga, Liogenys spp. (L. fuscus, L. suturalis), Plectris pexa, Demodema brevitarsis",
   "causalAgent": "insecto (larva de escarabajo)",
   "organs": ["raiz", "planta-entera"],
-  "colors": ["blanco"],
-  "symptomTypes": ["insectos", "marchitez"],
-  "description": "Larvas blancas en forma de \"C\", con la cabeza rojiza, mandíbulas grandes y el final del abdomen oscuro (acumula tierra). Comen la semilla antes de emerger y después hojas y raíces, matando plántulas. Aparecen en manchones de plantas faltantes. El adulto (bicho torito) es un escarabajo negro de 2 cm; los machos tienen un cuerno en la cabeza y otro en el tórax que forman un gancho. En maíz comen semillas, hojas y raíces, y desde las seis hojas el daño se limita a las raíces. El daño es mayor cuando el cultivo sigue a una pastura.",
-  "conditions": "Una generación por año; el último estadio larval (desde marzo) es el que más consume.",
-  "phenology": "Siembra y emergencia; vuelven a alimentarse en espigazón.",
+  "colors": ["blanco", "amarillo"],
+  "symptomTypes": ["insectos", "marchitez", "amarillamiento"],
+  "description": "Larvas blancas en forma de \"C\", con tres pares de patas, cabeza dura y el final del abdomen oscuro (acumula tierra). La del bicho torito (Diloboderus abderus) supera los 5 cm y tiene la cabeza marrón rojiza o borravino, de ancho parecido al cuerpo; las demás especies del complejo (Cyclocephala, Anomala, Phyllophaga, Liogenys y otras) llegan como máximo a 3,5 cm y tienen la cabeza castaño claro o color caramelo, más angosta. Comen la semilla, las raíces y la plántula; en trigo y maíz matan plántulas, y en maíz desde las seis hojas el daño se limita a las raíces. En soja comen sobre todo las raíces secundarias: las plantas quedan más chicas, amarillean, se marchitan, se secan y pueden morir, o rinden menos si el ataque es tardío. El daño aparece en manchones irregulares, de pocos metros a decenas de hectáreas, con plantas faltantes y suelo desnudo; en superficie se ven montículos de tierra, orificios y rastrojo raleado. El adulto del bicho torito es un escarabajo negro de unos 2 cm; los machos tienen un cuerno en la cabeza y otro en el tórax que forman un gancho. A diferencia del gusano alambre (larva alargada, dura y amarillenta) y de las larvas de gorgojo (sin patas), el gusano blanco es blando, curvado y con patas.",
+  "conditions": "Una generación por año; el último estadio larval (desde marzo) es el que más consume. Más poblaciones en siembra directa, en lotes que salen de pastura o con gramíneas naturales, en doble cultivo trigo-soja y con otoños e inviernos templados. En soja el daño se intensifica con déficit hídrico y en suelos de baja fertilidad. Con suelo seco las larvas se profundizan y con humedad suben a la superficie.",
+  "phenology": "Trigo y maíz: siembra y emergencia; en trigo vuelven a alimentarse en espigazón. Soja: implantación y primeras etapas; en el centro de Brasil Phyllophaga capillata se alimenta de noviembre a marzo, en sincronía con el ciclo del cultivo.",
   "lookAlikes": [
-    "babosas-trigo",
-    "podredumbre-raiz-trigo",
+    "gusano-alambre-maiz",
     "gorgojos-suelo-maiz",
-    "gusano-alambre-maiz"
+    "chinches-subterraneas-soja",
+    "grillotopos-soja",
+    "babosas-trigo"
   ],
   "management": {
     "practices": [
-      "Muestrear 10 a 15 días antes de la siembra con pozos de 25 x 50 cm y 30 cm de profundidad",
-      "Umbral orientativo: 6 a 8 larvas por m²",
-      "Considerar curasemillas para las plagas de los primeros estadios"
+      "Mapear en la campaña anterior los manchones con plantas marchitas, amarillas o muertas",
+      "Muestrear 10 a 15 días antes de la siembra con pozos de 25 x 50 cm o 50 x 50 cm y 30 cm de profundidad, unos 8 a 12 pozos cada 30 ha, desterronando y contando las larvas por m²",
+      "Identificar la especie: el bicho torito es el que más daña; Cyclocephala y Philochloenia tuvieron muy escasa importancia en maíz hasta 16 larvas por m²",
+      "Umbral orientativo en trigo: 6 a 8 larvas por m²; en maíz, unas 4 larvas por m². No hay umbral publicado para soja",
+      "En soja, sembrar al inicio de la fecha recomendada, antes de los vuelos de adultos, y corregir fertilidad y acidez e inocular la semilla para que la planta tolere mejor el daño de raíz",
+      "Rotar con cultivos no hospedantes o menos preferidos; en siembra directa no se recomienda remover el suelo para controlar la plaga",
+      "Considerar curasemillas para las plagas de los primeros estadios cuando se supera el umbral"
     ]
   },
   "sources": [
@@ -32,6 +37,38 @@
     {
       "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
       "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
+    },
+    {
+      "title": "INTA Pergamino. Gusano blanco, primera parte (especies del complejo e impacto en maíz)",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/69-gusano_blanco_primera_parte.pdf"
+    },
+    {
+      "title": "Oliveira, Fernandes, Ávila y Santos (Embrapa Soja, 2006). Pragas de solo que atacam a soja no Brasil. Visão Agrícola 5",
+      "url": "https://www.esalq.usp.br/visaoagricola/sites/default/files/va05-fitossanidade02.pdf"
+    },
+    {
+      "title": "Oliveira (Embrapa Cerrados). Phyllophaga capillata: uma nova praga de solo na cultura da soja no Cerrado do Brasil Central",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/564180/1/Phyllophaga-capillata.pdf"
+    },
+    {
+      "title": "Embrapa. Corós em plantas de lavoura (XXII Congresso Brasileiro de Entomologia)",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/255691/1/31143.pdf"
+    },
+    {
+      "title": "Campo Agropecuario (Paraguay). Plagas iniciales en el cultivo de soja",
+      "url": "https://www.campoagropecuario.com.py/notas/plagas-iniciales-en-el-cultivo-de-soja"
+    },
+    {
+      "title": "La Voz del Pueblo (2023). Que las plagas de suelo no limiten tu techo (Red de Manejo de Plagas de Aapresid)",
+      "url": "https://www.lavozdelpueblo.com.ar/2023-10-06-que-las-plagas-de-suelo-no-limiten-tu-techo"
+    },
+    {
+      "title": "La Nación. Gusano blanco y bicho bolita: los enemigos invisibles en el suelo",
+      "url": "https://www.lanacion.com.ar/economia/campo/gusano-blanco-bicho-bolita-los-enemigos-invisibles-nid2373132/"
+    },
+    {
+      "title": "Infocampo (2022), con datos del INTA Marcos Juárez. Aconsejan intensificar el monitoreo de gusano blanco",
+      "url": "https://www.infocampo.com.ar/por-altas-poblaciones-aconsejan-intensificar-el-monitoreo-de-gusano-blanco/"
     }
   ]
 }

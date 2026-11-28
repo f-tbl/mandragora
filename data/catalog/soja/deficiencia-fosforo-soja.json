@@ -1,0 +1,49 @@
+{
+  "slug": "deficiencia-fosforo-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de fósforo en soja",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "planta-entera", "raiz"],
+  "colors": ["purpura", "castaño", "amarillo"],
+  "symptomTypes": ["deformacion", "manchas", "necrosis"],
+  "description": "Plantas achaparradas, delgadas y con poco follaje, con folíolos más chicos que lo normal y hojas de un verde más oscuro que lo normal, a veces con tinte azulado o púrpura. Según la mayoría de las fuentes los síntomas son más marcados en las hojas inferiores (más viejas), porque el fósforo es móvil; Nebraska, en cambio, los describe primero en hojas jóvenes. Puede haber enrojecimiento entre las nervaduras de las hojas bajas, pequeñas manchas necróticas, hojas acucharadas y, en casos avanzados, manchas necróticas castaño claro que se unen hacia el margen. El sistema radical es poco desarrollado y la floración y la madurez se atrasan. A diferencia de las carencias de nitrógeno o azufre, la hoja no queda pálida sino de un verde oscuro.",
+  "conditions": "Suelos con poco fósforo disponible, suelos ácidos o muy calcáreos, suelos fríos y húmedos o muy secos, y raíces limitadas por compactación, insectos o productos químicos.",
+  "phenology": "Los síntomas visibles son más comunes en etapas vegetativas tempranas; la demanda es alta en la formación de vainas.",
+  "lookAlikes": [
+    "deficiencia-nitrogeno-soja",
+    "carencia-potasio-soja",
+    "compactacion-piso-arado-soja",
+    "nematodo-quiste-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar el diagnóstico visual con análisis de suelo y de tejido foliar, comparando plantas con y sin síntomas",
+      "Para el análisis foliar en R1-R2, muestrear las 2 o 3 hojas trifoliadas más nuevas completamente desarrolladas de 20 a 30 plantas al azar",
+      "Mantener un programa de fertilización y encalado basado en análisis de suelo",
+      "Revisar compactación y estado de las raíces, que limitan la absorción"
+    ]
+  },
+  "sources": [
+    {
+      "title": "NC State Extension (2025). Mid-Season Soybean Phosphorus (P) Deficiency",
+      "url": "https://content.ces.ncsu.edu/mid-season-soybean-phosphorus-deficiency"
+    },
+    {
+      "title": "Ruiz Diaz, D. K-State Agronomy eUpdate 1110 (2026). Identifying Nutrient Deficiency Symptoms in Soybeans",
+      "url": "https://www.agronomy.k-state.edu/eupdates/2026/issue-1110-july-2/nutrient-deficiencies-soybeans-2026.html"
+    },
+    {
+      "title": "Bayer Crop Science. Late Season Soybean Nutrient Deficiency Identification",
+      "url": "https://www.cropscience.bayer.us/articles/bayer/late-season-soybean-nutrient-deficiency-identification"
+    },
+    {
+      "title": "University of Nebraska-Lincoln, CropWatch. Soybean Management Guide: Soils - Nutrient Deficiencies",
+      "url": "https://cropwatch.unl.edu/soybean-management/soils-nutrient-deficiencies/"
+    },
+    {
+      "title": "Yara. Phosphorus deficiency - Soya bean",
+      "url": "https://www.yara.co.uk/crop-nutrition/soybean/nutrient-deficiencies-soybean/phosphorus-deficiency-soybean/"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "gusano-saltarin-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Gusano saltarín o barrenador del cuello",
+  "scientificName": "Elasmopalpus lignosellus",
+  "causalAgent": "insecto",
+  "organs": ["tallo", "planta-entera"],
+  "colors": [],
+  "symptomTypes": ["insectos", "marchitez"],
+  "description": "Plántulas marchitas, volcadas o muertas, a veces en varias plantas seguidas de la línea, que dejan fallas en el stand. Al arrancarlas se ve un orificio de entrada en el cuello, justo debajo del nivel del suelo, y una galería ascendente en el tallo. Junto al orificio la larva teje un tubo o refugio de seda cubierto de excrementos y partículas de tierra, donde se esconde. La oruga mide hasta 16 a 22 mm, es verdosa a azulada con bandas transversales marrón o marrón rojizas y cabeza chica marrón oscura; las larvas se mudan de una planta a otra a través de los tubos de seda. El adulto es una polilla chica gris amarillenta, de unos 20 mm de envergadura, que pliega las alas paralelas al cuerpo. Se distingue de las orugas cortadoras porque la plántula no queda cortada al ras sino barrenada en el cuello, y del gusano alambre y la mosca de la semilla por el tubo de seda y la oruga con bandas.",
+  "conditions": "Sequía y temperaturas altas (ataques severos con más de 27 °C y lluvias menores a 2,5 mm); suelos arenosos, labranza reducida y siembras tardías. El riego y la cobertura del suelo reducen el daño.",
+  "phenology": "Plántula y primeras etapas vegetativas.",
+  "lookAlikes": [
+    "orugas-cortadoras-maiz",
+    "gusano-alambre-maiz",
+    "mosca-semilla-maiz",
+    "moscas-tallo-soja"
+  ],
+  "management": {
+    "practices": [
+      "Monitorear desde la emergencia, sobre todo en manchones con mala emergencia o plantas atrasadas, en suelos arenosos y en períodos secos",
+      "Cavar a lo largo de la línea con fallas y revisar las plantas en busca de orificios en el cuello, galerías y tubos de seda con larvas",
+      "Según Crop Protection Network, considerar tratamiento si 10 % o más de las plántulas están infestadas; en casos severos puede hacer falta resembrar",
+      "Mantener la humedad y la cobertura del suelo, que reducen el daño",
+      "Si el problema se repite, ajustar la labranza o la fecha de siembra"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Embrapa Soja (2023). Manual de identificação de insetos e outros invertebrados da cultura da soja, 4ª ed. (Documentos 269)",
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1152855/1/Doc-269-4-ed-2023.pdf"
+    },
+    {
+      "title": "Crop Protection Network. Lesser cornstalk borer in soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/lesser-cornstalk-borer-in-soybean"
+    },
+    {
+      "title": "La Gaceta (2004), con datos de la EEAOC. Ataca el gusano saltarín (caña de azúcar, maíz y soja en Tucumán)",
+      "url": "https://www.lagaceta.com.ar/nota/209735/rural/ataca-gusano-saltarin.html"
+    },
+    {
+      "title": "EPPO Global Database. Elasmopalpus lignosellus: distribución en Argentina",
+      "url": "https://gd.eppo.int/taxon/ELASLI/distribution/AR"
+    }
+  ]
+}

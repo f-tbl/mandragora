@@ -1,0 +1,51 @@
+{
+  "slug": "deriva-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Daño por deriva de herbicidas en soja",
+  "scientificName": "Herbicidas aplicados en lotes vecinos (auxínicos, glifosato, glufosinato, paraquat, PPO, HPPD, ALS)",
+  "causalAgent": "deriva de herbicidas (física o por volatilización)",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "blanco", "castaño", "marron-rojizo"],
+  "symptomTypes": ["deformacion", "manchas", "amarillamiento", "necrosis"],
+  "description": "El patrón en el lote es la clave: el daño es máximo en el borde que linda con el lote aplicado y disminuye en gradiente a medida que uno se aleja, en la dirección hacia donde soplaba el viento; las zonas resguardadas detrás de cortinas de árboles, terrazas o alambrados altos pueden quedar sin síntomas. Si hubo volatilización o inversión térmica, el daño puede abarcar todo el lote. El síntoma en la planta depende del producto: auxínicos (2,4-D, dicamba) deforman las hojas nuevas (en tira o acucharadas, simétricas en los tres folíolos); glifosato amarillea el brote; paraquat deja puntos necróticos con halo rojizo, más densos cerca del origen; glufosinato y PPO dejan manchas y quemado solo en las hojas que estaban expuestas; los HPPD blanquean las hojas nuevas. Con productos de contacto los síntomas aparecen en 2 a 5 días, y con sistémicos en 1 a 3 semanas. La posición del daño en la planta ayuda a fechar la exposición: en vegetativo se forma una hoja nueva cada 5 días aproximadamente y en floración cada 3.",
+  "conditions": "Viento hacia el cultivo sensible, gotas finas, alta temperatura, baja humedad relativa, inversión térmica (viento casi nulo) y formulaciones volátiles. Aapresid lo asocia con aplicaciones frecuentes en períodos ambientalmente críticos y con la sensibilidad de los cultivos vecinos.",
+  "phenology": "Cualquier estado con plantas emergidas.",
+  "lookAlikes": [
+    "fitotoxicidad-2-4-d-soja",
+    "contaminacion-tanque-soja",
+    "superposicion-pasadas-soja",
+    "bipiridilos-soja",
+    "glifosato-soja"
+  ],
+  "management": {
+    "practices": [
+      "Recorrer desde el borde vecino hacia el centro del lote para verificar el gradiente de daño",
+      "Tomar fotos del patrón en el lote y de las plantas, y muestras, apenas aparecen los síntomas: en un par de semanas la planta se recupera y se pierde la evidencia",
+      "Pedir los registros de aplicación de los lotes vecinos (producto, fecha, viento)",
+      "Aplicar con viento de 4 a 15 km/h y no con calma o inversión térmica, con gotas gruesas y respetando zonas de amortiguamiento"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Purdue PPDL – Diagnosing Herbicide Injury on Field Crops (Picture of the Week 2021)",
+      "url": "https://ag.purdue.edu/department/btny/ppdl/potw-dept-folder/2021/herbicide-injury.html"
+    },
+    {
+      "title": "Iowa State University Extension – Identifying Common Herbicide Symptoms in Soybean",
+      "url": "https://crops.extension.iastate.edu/post/identifying-common-herbicide-symptoms-soybean"
+    },
+    {
+      "title": "Crop Protection Network – Photosystem I Electron Diverter (HG 22) Herbicide Injury in Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/photosystem-i-electron-diverter-hg-22-herbicide-injury-in-soybean"
+    },
+    {
+      "title": "Bichos de Campo – Recomendaciones de la REM de Aapresid ante derivas de herbicidas hormonales (2026)",
+      "url": "https://bichosdecampo.com/aapresid-tomo-cartas-en-el-asunto-de-las-derivas-de-herbicidas-hormonales-y-recomendo-acciones-para-evitar-problemas-con-los-vecinos/"
+    },
+    {
+      "title": "MGAP Uruguay – Capacitación de operarios: tecnología de aplicación práctica (higiene del equipo e inversión térmica)",
+      "url": "https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/sites/ministerio-ganaderia-agricultura-pesca/files/documentos/publicaciones/Capacitaci%C3%B3n%20Operarios%20III_compressed_compressed-1.pdf"
+    }
+  ]
+}

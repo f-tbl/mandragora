@@ -1,0 +1,54 @@
+{
+  "slug": "soja-loca-soja",
+  "crops": ["soja"],
+  "type": "abiotico",
+  "name": "Soja loca (soja loca I, retención foliar por chinches)",
+  "causalAgent": "Desorden fisiológico de etiología no confirmada; se atribuye a toxinas inyectadas por insectos picadores, principalmente chinches fitófagas (Piezodorus guildinii, Nezara viridula, Edessa meditabunda) y posiblemente ácaros",
+  "organs": ["planta-entera", "tallo", "hoja-haz", "fruto"],
+  "colors": ["verde-palido"],
+  "symptomTypes": ["deformacion"],
+  "description": "Plantas que no maduran a tiempo: cuando el resto del lote ya tiene vainas secas, quedan con tallos, ramas, pecíolos y hojas verdes, de un verde más oscuro que las plantas sanas. Las hojas superiores pueden verse finas y los tallos engrosados y deformados; aparecen folíolos pequeños y vainas supernumerarias pegadas al tallo principal, vainas anormales con pocos granos o vanas, y granos deformes o de maduración irregular. Suele presentarse en plantas aisladas o en manchones verdes que coinciden con focos de mayor infestación de chinches. Se distingue de la soja loca II (Aphelenchoides besseyi) porque en esta última los folíolos del ápice se afinan, se abollan y pierden pilosidad, los nudos se engrosan, los entrenudos se retuercen y las vainas tienen lesiones necróticas marrones; ante esos síntomas conviene enviar muestras de hojas del ápice y nudos a un laboratorio de nematología. Del síndrome de tallo verde por estrés se diferencia por las vainas y los folíolos supernumerarios y la presencia de chinches o sus daños en granos.",
+  "conditions": "Altas poblaciones de chinches durante el período crítico de formación y llenado de granos (R4 a R5.5), en particular en lotes sembrados tarde o con cultivares de ciclo largo que reciben chinches de lotes vecinos que maduran o se cosechan. En Brasil se describió en regiones cálidas.",
+  "phenology": "El daño se produce entre R3 y R6; el síntoma se hace evidente en R7 a R8, cuando el resto del lote madura.",
+  "lookAlikes": [
+    "soja-loca-ii-nematodo-foliar-soja",
+    "sindrome-tallo-verde-retencion-foliar-soja",
+    "chinches-soja",
+    "proliferacion-yemas-soja",
+    "machismo-soja"
+  ],
+  "management": {
+    "practices": [
+      "Monitorear chinches con paño vertical desde R3 hasta R7 y controlar según umbrales de manejo integrado de plagas",
+      "Vigilar especialmente los lotes tardíos y los linderos a lotes en madurez o recién cosechados",
+      "Descartar soja loca II enviando hojas del ápice y nudos de plantas sintomáticas a un laboratorio de nematología",
+      "Cosechar por separado las plantas o sectores verdes para no humedecer ni ensuciar el grano"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Herbario Virtual de Fitopatología (FAUBA). Soja loca I (etiología desconocida)",
+      "url": "https://herbariofitopatologia.agro.uba.ar/?page_id=23578"
+    },
+    {
+      "title": "Herbario Virtual de Fitopatología (FAUBA). Soja loca II o síndrome del tallo verde y retención foliar (Aphelenchoides besseyi)",
+      "url": "https://herbariofitopatologia.agro.uba.ar/?page_id=23600"
+    },
+    {
+      "title": "Gamundi y Sosa (INTA). Caracterización de daños de chinches en soja y criterios para la toma de decisiones de manejo",
+      "url": "https://aws.agroconsultasonline.com.ar/ticket.html/Caracterizacion%20danos%20chinches%20soja%20criterios%20toma%20decision%20manejo.pdf?op=d&ticket_id=12335&evento_id=25782"
+    },
+    {
+      "title": "Revista Cultivar (Papa, Celoto y Zanardi, Unesp). Medidas de manejo integrado para el control de chinches en la soja",
+      "url": "https://revistacultivar-es.com/articulos/medidas-de-manejo-integrado-para-el-control-de-chinches-en-la-soja"
+    },
+    {
+      "title": "Favoreto y Meyer (Embrapa Soja, 2019). O nematoide da haste verde. Circular Técnica 147",
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1109351/1/CIRCULARTECNICA147.pdf"
+    },
+    {
+      "title": "Embrapa Soja (2020). Tecnologias de produção de soja, cap. 2: Ecofisiologia da soja",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1128387/1/p.-33-54-de-SP-17-2020-online.pdf"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "enfermedades-fin-ciclo-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Complejo de enfermedades de fin de ciclo (EFC)",
+  "scientificName": "Septoria glycines, Cercospora kikuchii, Diaporthe/Phomopsis spp., Colletotrichum truncatum",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz", "hoja-enves", "tallo", "fruto"],
+  "colors": ["castaño", "amarillo", "purpura", "marron-rojizo", "negro"],
+  "symptomTypes": ["manchas", "amarillamiento", "necrosis"],
+  "description": "Conjunto de enfermedades causadas por hongos necrotróficos que se hacen visibles tarde, en estados reproductivos intermedios o avanzados, y que suelen aparecer juntas en la misma planta, acelerando el amarillamiento y la caída de hojas. Mancha marrón (Septoria): manchas chicas castaño oscuro con halo amarillo en ambas caras del folíolo, con defoliación que empieza desde abajo. Tizón de la hoja (Cercospora kikuchii): hojas superiores expuestas al sol con manchas púrpuras a castaño rojizas en el haz, aspecto bronceado y coriáceo, defoliación desde arriba y semilla púrpura. Tizón de la vaina y del tallo (Diaporthe/Phomopsis): puntos negros en relieve en hileras sobre los tallos y dispersos en las vainas hacia la madurez, con semilla arrugada y agrietada. Antracnosis (Colletotrichum): acérvulos negros con aspecto de espinitas sobre tallos y vainas, y semillas con manchas pardas. Usar esta entrada cuando se ven varios de estos síntomas combinados; si domina uno solo, corresponde la entrada individual.",
+  "conditions": "Lluvias y alta humedad durante el período reproductivo; la respuesta al control depende sobre todo de las lluvias entre R3 y R5. Favorecen el complejo el antecesor soja, la siembra directa y los años de monocultivo. El inóculo sobrevive en rastrojo y semilla. Las pérdidas promedian el 10 % del rendimiento en Argentina, con máximos del 30 %.",
+  "phenology": "Síntomas desde estados reproductivos intermedios (R3 en adelante) hasta madurez (R7-R8); el período más sensible es R3-R5. La mancha marrón puede verse antes, en cotiledones y hojas unifoliadas.",
+  "lookAlikes": [
+    "mancha-marron-soja",
+    "tizon-cercospora-soja",
+    "tizon-vaina-tallo-soja",
+    "antracnosis-soja"
+  ],
+  "management": {
+    "practices": [
+      "Monitorear entre R1 y R5 la mitad inferior de la planta (mancha marrón) y el tercio medio y superior (tizón por Cercospora); en madurez, revisar tallos y vainas",
+      "Decidir el manejo según las lluvias registradas entre R3 y R5 y los factores del lote: antecesor, siembra directa, años de monocultivo, ciclo y expectativa de rendimiento",
+      "Rotar cultivos y considerar cultivos de cobertura, que reducen los niveles de Septoria glycines",
+      "Usar semilla sana y evitar retrasar la cosecha"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ploper y Devani (EEAOC). La roya de la soja: principales aspectos de la enfermedad y consideraciones sobre su manejo (complejo de fin de ciclo)",
+      "url": "https://agro.uba.ar/sites/default/files/documentos/publicaciones/principal.pdf"
+    },
+    {
+      "title": "Stewart, S. (INIA La Estanzuela, 2016). Manejo integrado de enfermedades de la soja: control de enfermedades de fin de ciclo",
+      "url": "https://www.gub.uy/ministerio-ambiente/sites/ministerio-ambiente/files/2020-08/01-09-16._25._Stewart_S._-_INIA_0.pdf"
+    },
+    {
+      "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
+      "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    },
+    {
+      "title": "Lavilla, M. A. (UNLP). Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina. Tomo II",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
+    },
+    {
+      "title": "Cabrera et al. (UNNE, 2003). Actualización del conocimiento sobre los microorganismos presentes en follaje de soja del NEA",
+      "url": "https://www.agro.uba.ar/sites/default/files/documentos/publicaciones/roya_corrientes.pdf"
+    }
+  ]
+}

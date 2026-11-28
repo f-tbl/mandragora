@@ -1,0 +1,49 @@
+{
+  "slug": "nematodos-alfiler-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Nematodos alfiler de la soja",
+  "scientificName": "Paratylenchus spp. (P. projectus, P. tenuicaudatus)",
+  "causalAgent": "nematodo",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["amarillamiento"],
+  "description": "Nematodos ectoparásitos muy chicos que se alimentan desde la superficie de la raíz, sin penetrarla más que con el estilete, por lo que en general causan menos daño que los endoparásitos. No dejan agallas, quistes ni lesiones características visibles a simple vista; cuando hay síntomas, son los generales de raíces debilitadas: plantas algo más chicas y amarillentas en sectores del lote. Solo el análisis de suelo los identifica.",
+  "conditions": "Presente en lotes sojeros de Argentina: 6 % de los nematodos fitófagos en Coronel Suárez (hasta 65 por 100 g de suelo), en un lote con 10 años de soja continua en Trenque Lauquen y en el sudeste bonaerense. Doucet y Lax lo mencionan entre los géneros destacados en zonas sojeras.",
+  "phenology": "",
+  "lookAlikes": [
+    "nematodos-espiralados-soja",
+    "nematodos-achaparramiento-soja",
+    "nematodo-anillado-soja",
+    "carencia-potasio-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar con análisis nematológico de suelo y raíces en laboratorio: el género no se reconoce a simple vista",
+      "Tomar muestras compuestas de suelo cerca de las raíces, en zigzag y a unos 25 cm de profundidad, separando plantas de manchones afectados y de zonas sanas",
+      "Descartar antes compactación, carencias, sequía y enfermedades de raíz, que dan el mismo aspecto aéreo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Moreno Kiernan, López y Roán (UNLP-SENASA, 2023). Nematofauna fitófaga edáfica asociada al cultivo de la soja en Coronel Suárez. Revista SNS 12",
+      "url": "https://revistasns.senasa.gob.ar/ojs/index.php/RevistaSNS/article/view/16"
+    },
+    {
+      "title": "Roán y Echegaray (FCAyF UNLP). Utilidad de dos microorganismos benéficos para el control de nemátodos fitófagos del cultivo de soja",
+      "url": "http://sedici.unlp.edu.ar/bitstream/handle/10915/66652/Documento_completo.pdf-PDFA.pdf?sequence=1&isAllowed=y"
+    },
+    {
+      "title": "Ecología Austral 34 (2024). Caracterización de la comunidad de nematodos de suelo en cuatro sistemas productivos del sudeste bonaerense (INTA Balcarce)",
+      "url": "https://ojs.ecologiaaustral.com.ar/index.php/Ecologia_Austral/article/view/2237"
+    },
+    {
+      "title": "EEAOC (Coronel et al., 2024). Comportamiento de cultivares comerciales de soja frente al nematodo de la agalla en el noroeste argentino",
+      "url": "https://www.eeaoc.gob.ar/wp-content/uploads/2024/09/D4_Final.pdf"
+    },
+    {
+      "title": "Wikipedia. Paratylenchus projectus",
+      "url": "https://en.wikipedia.org/wiki/Paratylenchus_projectus"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "sindrome-tallo-verde-retencion-foliar-soja",
+  "crops": ["soja"],
+  "type": "abiotico",
+  "name": "Síndrome de tallo verde y retención foliar (STV/RF)",
+  "causalAgent": "Desorden fisiológico por desbalance fuente-destino (pocas vainas o granos para la estructura vegetativa); lo disparan chinches, estrés hídrico o térmico en el período reproductivo, carencia de potasio, ciertos fungicidas y la sensibilidad del cultivar",
+  "organs": ["tallo", "planta-entera", "fruto", "hoja-haz"],
+  "colors": ["verde-palido", "castaño"],
+  "symptomTypes": ["deformacion"],
+  "description": "Cuando el lote llega a madurez de cosecha (R8), con vainas y granos ya secos y de color castaño, algunas plantas mantienen los tallos verdes y húmedos, a veces con hojas o pecíolos verdes retenidos, sobre todo en el tercio superior del tallo principal. Puede verse en plantas aisladas, en manchones (por ejemplo, focos con más chinches) o en buena parte del lote. Las hojas que quedan pueden estar engrosadas y deformadas, y a veces aparecen brotes, hojas nuevas y flores en nudos inferiores y medios. Las plantas afectadas tienen menos vainas y más vainas anormales (verdes o vanas, sin granos), vainas redondeadas y cortas con un solo grano, y granos más chicos, arrugados, verdes o dañados. A diferencia de la soja loca II (nematodo Aphelenchoides besseyi), no presenta folíolos del ápice afinados y abollados de verde oscuro, nudos engrosados ni tallos retorcidos; a diferencia de la falta de madurez por un cultivar o una siembra tardía, las vainas de la planta afectada sí están maduras mientras el tallo sigue verde.",
+  "conditions": "Se asocia a déficit hídrico o calor durante la floración y el llenado (R3 a R5; en Santa Fe apareció con menos de unos 21 mm de lluvia en ese período), a altas poblaciones de chinches sin controlar entre R4 y R5.5, a suelos con poco potasio y a lluvias o humedad excesiva durante la maduración. Lo predisponen grupos de madurez tempranos (III a V) sembrados temprano, mayores densidades y cultivares sensibles.",
+  "phenology": "Se observa en R8, en la madurez de cosecha; el período que lo determina es R3 a R5.",
+  "lookAlikes": [
+    "soja-loca-soja",
+    "soja-loca-ii-nematodo-foliar-soja",
+    "chinches-soja",
+    "carencia-potasio-soja",
+    "vainas-vanas-soja"
+  ],
+  "management": {
+    "practices": [
+      "Elegir grupo de madurez y fecha de siembra para que la floración y el llenado no coincidan con los períodos de mayor estrés hídrico y térmico",
+      "Evitar cultivares con antecedentes de sensibilidad al tallo verde y densidades excesivas",
+      "Monitorear chinches con paño vertical durante el llenado y controlarlas según umbrales de manejo integrado, sobre todo en lotes tardíos o linderos a lotes en cosecha",
+      "Corregir la fertilidad potásica según análisis de suelo",
+      "En cosecha, no esperar a que se seque el tallo: bajar la velocidad de avance, usar cabezal de lona y mantener las cuchillas afiladas para evitar atoramientos"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Formento y Vicentin (INTA EEA Paraná). Síndrome del tallo verde y su relación con caracteres productivos en plantas de soja",
+      "url": "https://aws.agroconsultasonline.com.ar/ticket.html/Sindrome%20del%20tallo%20verde.pdf?op=d&ticket_id=14221&evento_id=30448"
+    },
+    {
+      "title": "Rosbaco et al. (FCA-UNR). Problemática del síndrome del tallo verde en soja (Engormix)",
+      "url": "https://www.engormix.com/agricultura/enfermedad-plagas-soja/problematica-sindrome-tallo-verde_a33040/"
+    },
+    {
+      "title": "Gamundi y Sosa (INTA). Caracterización de daños de chinches en soja y criterios para la toma de decisiones de manejo",
+      "url": "https://aws.agroconsultasonline.com.ar/ticket.html/Caracterizacion%20danos%20chinches%20soja%20criterios%20toma%20decision%20manejo.pdf?op=d&ticket_id=12335&evento_id=25782"
+    },
+    {
+      "title": "Embrapa Soja (2020). Tecnologias de produção de soja, cap. 2: Ecofisiologia da soja (retenção foliar e haste verde)",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1128387/1/p.-33-54-de-SP-17-2020-online.pdf"
+    },
+    {
+      "title": "Agrofy News / INTA Informa (2018). Cosecha gruesa: qué hacer con la soja de tallo verde y brotada",
+      "url": "https://news.agrofy.com.ar/noticia/175302/cosecha-gruesa-que-hacer-soja-tallo-verde-y-brotada"
+    },
+    {
+      "title": "Crop Protection Network. Delayed Senescence in Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/delayed-senescence-in-soybean"
+    }
+  ]
+}

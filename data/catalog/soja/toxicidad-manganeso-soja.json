@@ -1,0 +1,37 @@
+{
+  "slug": "toxicidad-manganeso-soja",
+  "crops": ["soja"],
+  "type": "abiotico",
+  "name": "Toxicidad por manganeso en soja",
+  "causalAgent": "suelo ácido o anegado (exceso de manganeso disponible)",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "manchas", "deformacion"],
+  "description": "Se da en suelos ácidos y en ambientes con agua acumulada (reductores), donde el manganeso se vuelve muy disponible. En un lote de soja de Paraná (Brasil) se vio toxicidad de manganeso en las hojas superiores (714 mg/kg en hoja) al mismo tiempo que deficiencia de magnesio en las hojas inferiores, en un suelo con pH 4,05, aluminio intercambiable y acumulación de agua. Es decir, un cuadro mixto: clorosis internerval en hojas viejas por magnesio y daño en hojas nuevas por manganeso. Suele acompañar a la toxicidad por aluminio en suelos ácidos. Para confirmarla hace falta análisis foliar, porque la foto sola no la separa de otras clorosis de hojas nuevas.",
+  "conditions": "Suelos ácidos (pH bajo, con aluminio intercambiable) y zonas con acumulación de agua.",
+  "phenology": "",
+  "lookAlikes": [
+    "toxicidad-aluminio-soja",
+    "deficiencia-magnesio-soja",
+    "acidez-extrema-soja",
+    "anegamiento-anoxia-soja",
+    "deficiencia-hierro-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar con análisis foliar de hojas superiores e inferiores y análisis de suelo (pH, aluminio)",
+      "Corregir la acidez con encalado según análisis de suelo",
+      "Mejorar el drenaje de las zonas donde se acumula agua"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Embrapa Soja (2020). Documentos 430: Magnésio, manejo para o equilíbrio nutricional da soja",
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1125328/1/DOCUMENTO-430-online.pdf"
+    },
+    {
+      "title": "Slaton, Roberts y Ross (2013). Arkansas Soybean Production Handbook, cap. 5: Fertilization and liming practices",
+      "url": "https://www.uaex.uada.edu/publications/pdf/mp197/chapter5.pdf"
+    }
+  ]
+}

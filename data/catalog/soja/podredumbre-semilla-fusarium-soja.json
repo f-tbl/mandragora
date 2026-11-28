@@ -1,0 +1,42 @@
+{
+  "slug": "podredumbre-semilla-fusarium-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Podredumbre de semilla por Fusarium",
+  "scientificName": "Fusarium spp. (en Argentina, las más frecuentes en semilla son F. incarnatum, sin. F. semitectum, y F. graminearum; también F. equiseti, F. oxysporum, F. solani y otras)",
+  "causalAgent": "hongo",
+  "organs": ["fruto", "planta-entera"],
+  "colors": ["purpura", "blanco"],
+  "symptomTypes": ["necrosis", "marchitez"],
+  "description": "Se ve como falta de plantas: la semilla se pudre en el suelo antes de emerger (damping-off de preemergencia) o la plántula muere poco después de nacer (posemergencia). Al desenterrar las semillas podridas se ve micelio rosado a púrpura sobre ellas, que es lo que distingue a Fusarium; si el micelio es blanco, la causa más probable es Phomopsis, y si hay micelio en el hipocótile con alta humedad, Pythium. Las plantas que sobreviven a la infección inicial quedan con menos vigor. En el lote de semilla, Fusarium se asocia a semillas deterioradas por cosecha demorada, junto con Alternaria. Es un invasor secundario u oportunista que aprovecha semillas o plantas estresadas.",
+  "conditions": "Más frecuente en campañas cálidas y húmedas; favorecido por estrés, alta humedad relativa y temperaturas de 25 a 30 °C. La cosecha demorada aumenta el deterioro de la semilla.",
+  "phenology": "Siembra y emergencia (VE-V3). La infección de la semilla puede ocurrir desde floración hasta madurez.",
+  "lookAlikes": [
+    "damping-off-soja",
+    "pythium-soja",
+    "phytophthora-soja",
+    "damping-off-podredumbre-raiz-rhizoctonia-soja",
+    "tizon-vaina-tallo-soja"
+  ],
+  "management": {
+    "practices": [
+      "Usar semilla de alto poder germinativo, vigor y sanidad, con análisis sanitario previo",
+      "Evitar retrasar la cosecha del lote destinado a semilla",
+      "Vigilar la germinación pocos días después de la siembra y revisar las semillas no emergidas en los manchones con fallas"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo (Damping-off)",
+      "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    },
+    {
+      "title": "Lavilla, M. A. (UNLP). Mis primeros pasos en la Fitopatología clásica y moderna en la Argentina. Tomo II (Patología de semillas de soja)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2709/7641/12148-1"
+    },
+    {
+      "title": "SENASA – SINAVIMO. Fusarium incarnatum",
+      "url": "https://www.sinavimo.gob.ar/plaga/fusarium-incarnatum"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "deficiencia-niquel-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de níquel en soja",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz"],
+  "colors": ["castaño", "negro"],
+  "symptomTypes": ["necrosis"],
+  "description": "El síntoma característico, descripto en ensayos controlados, es la necrosis de la punta de los folíolos por acumulación tóxica de urea, porque el níquel es parte de la ureasa. La necrosis de punta es más frecuente y extensa en plantas que dependen de la fijación biológica de nitrógeno. En el campo no hay registros de deficiencia visible en cultivos anuales: lo esperable es una deficiencia oculta, con menor metabolismo del nitrógeno y menor rendimiento sin síntomas claros. Si se ve necrosis de puntas de folíolos, hay que descartar antes la quemadura por urea aplicada al follaje, la quemadura por fertilizantes y la toxicidad por boro o cloruros.",
+  "conditions": "Suelos pobres en níquel extraíble; la soja es especialmente dependiente por su alta fijación biológica de nitrógeno.",
+  "phenology": "",
+  "lookAlikes": [
+    "quemadura-fertilizante-soja",
+    "toxicidad-boro-soja",
+    "toxicidad-cloruros-soja",
+    "deficiencia-nitrogeno-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar el diagnóstico visual con análisis de suelo y de tejido foliar, comparando plantas con y sin síntomas",
+      "Descartar aplicaciones foliares recientes de urea u otros fertilizantes antes de atribuir la necrosis de puntas al níquel"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Eskew, Welch y Norvell (1984). Nickel in Higher Plants: Further Evidence for an Essential Role. Plant Physiology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1064356/"
+    },
+    {
+      "title": "Freitas et al. (2018). Hidden Nickel Deficiency? Nickel Fertilization via Soil Improves Nitrogen Metabolism and Grain Yield in Soybean Genotypes. Frontiers in Plant Science",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5952315/"
+    }
+  ]
+}

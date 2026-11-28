@@ -1,0 +1,41 @@
+{
+  "slug": "nematodo-anillado-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Nematodos anillados de la soja",
+  "scientificName": "Mesocriconema ornatum (sin. Criconemella ornata), Mesocriconema spp., Criconemella spp.",
+  "causalAgent": "nematodo",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["amarillamiento"],
+  "description": "Nematodos ectoparásitos de cuerpo grueso y corto, con anillos marcados en la cutícula (se ven con microscopio). Se alimentan desde afuera en las puntas de las raíces y se desplazan entre puntos de alimentación. Los síntomas descriptos son poda de raíces, menor absorción de nutrientes y plantas achaparradas; no forman agallas ni quistes. A campo no se distinguen de otros nematodos ni de otras causas de raíces pobres sin un análisis de suelo.",
+  "conditions": "Criconemella figura entre los géneros destacados en zonas sojeras de Argentina (Doucet y Lax) y hay especies registradas y descriptas en Córdoba y Buenos Aires. Son sensibles a la desecación y a suelos ácidos; prosperan en suelos húmedos, sobre todo arenosos.",
+  "phenology": "",
+  "lookAlikes": [
+    "nematodos-alfiler-soja",
+    "nematodos-espiralados-soja",
+    "nematodo-daga-soja",
+    "compactacion-piso-arado-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar con análisis nematológico de suelo y raíces en laboratorio: el género no se reconoce a simple vista",
+      "Tomar muestras compuestas de suelo cerca de las raíces, en zigzag y a unos 25 cm de profundidad, separando plantas de manchones afectados y de zonas sanas",
+      "Descartar antes compactación, carencias, sequía y enfermedades de raíz, que dan el mismo aspecto aéreo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EEAOC (Coronel et al., 2024). Comportamiento de cultivares comerciales de soja frente al nematodo de la agalla en el noroeste argentino",
+      "url": "https://www.eeaoc.gob.ar/wp-content/uploads/2024/09/D4_Final.pdf"
+    },
+    {
+      "title": "GBIF. Registros de Mesocriconema/Criconemella en Argentina (Córdoba, Buenos Aires)",
+      "url": "https://www.gbif.org/occurrence/search?taxon_key=2284057&country=AR"
+    },
+    {
+      "title": "Wikipedia. Mesocriconema xenoplax (nematodos anillados)",
+      "url": "https://en.wikipedia.org/wiki/Mesocriconema_xenoplax"
+    }
+  ]
+}

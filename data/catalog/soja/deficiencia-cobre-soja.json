@@ -1,0 +1,38 @@
+{
+  "slug": "deficiencia-cobre-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de cobre en soja",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "verde-palido", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis"],
+  "description": "Clorosis internerval o decoloraciones amarillas irregulares en hojas del tercio superior y medio de la planta, que dan un aspecto moteado; en algunos casos el amarillamiento arranca cerca de las nervaduras o desde el margen hacia la base. Puede haber necrosis de puntas de hojas y tallos. Además reduce la nodulación y la fijación de nitrógeno, atrasa la floración y la madurez y puede causar esterilidad del polen. Es una carencia rara en soja; se diferencia de las de hierro y manganeso porque afecta también hojas medias y no solo las más nuevas.",
+  "conditions": "Suelos orgánicos, arenosos, calcáreos, con muchos óxidos y carbonatos o con pH de 7,5 o más; la fertilización nitrogenada alta la agrava.",
+  "phenology": "",
+  "lookAlikes": [
+    "deficiencia-hierro-soja",
+    "deficiencia-manganeso-soja",
+    "deficiencia-zinc-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar el diagnóstico visual con análisis de suelo y de tejido foliar, comparando plantas con y sin síntomas",
+      "Aplicar cobre al suelo solo cuando lo indique el análisis de suelo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "NC State Extension (2025). Mid-Season Soybean Copper (Cu) Deficiency",
+      "url": "https://content.ces.ncsu.edu/mid-season-soybean-copper-deficiency"
+    },
+    {
+      "title": "Yara. Copper deficiency - Soya bean",
+      "url": "https://www.yara.co.uk/crop-nutrition/soybean/nutrient-deficiencies-soybean/copper-deficiency-soybean/"
+    },
+    {
+      "title": "Bayer Crop Science. Late Season Soybean Nutrient Deficiency Identification",
+      "url": "https://www.cropscience.bayer.us/articles/bayer/late-season-soybean-nutrient-deficiency-identification"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "nematodos-achaparramiento-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Nematodos del achaparramiento de la soja",
+  "scientificName": "Tylenchorhynchus spp., Quinisulcius acutus",
+  "causalAgent": "nematodo",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["amarillamiento"],
+  "description": "Ectoparásitos que viven en el suelo y se alimentan desde la superficie de la raíz, sin entrar en ella más que con el estilete. Con poblaciones altas pueden debilitar las raíces y dejar plantas más bajas (achaparradas) y amarillentas en sectores del lote, sin agallas, quistes ni lesiones características. Por eso, a campo se confunden con cualquier otra causa de raíces pobres y se identifican solo con un análisis de suelo.",
+  "conditions": "Frecuente en lotes sojeros de Argentina: segundo género en Coronel Suárez (29 % de los fitófagos, hasta 90 por 100 g de suelo), presente en Trenque Lauquen y en el sudeste bonaerense. No se encontró cita de Quinisulcius acutus en Argentina.",
+  "phenology": "",
+  "lookAlikes": [
+    "nematodos-espiralados-soja",
+    "nematodos-alfiler-soja",
+    "nematodos-lesionadores-soja",
+    "compactacion-piso-arado-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar con análisis nematológico de suelo y raíces en laboratorio: el género no se reconoce a simple vista",
+      "Tomar muestras compuestas de suelo cerca de las raíces, en zigzag y a unos 25 cm de profundidad, separando plantas de manchones afectados y de zonas sanas",
+      "Descartar antes compactación, carencias, sequía y enfermedades de raíz, que dan el mismo aspecto aéreo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Moreno Kiernan, López y Roán (UNLP-SENASA, 2023). Nematofauna fitófaga edáfica asociada al cultivo de la soja en Coronel Suárez. Revista SNS 12",
+      "url": "https://revistasns.senasa.gob.ar/ojs/index.php/RevistaSNS/article/view/16"
+    },
+    {
+      "title": "Roán y Echegaray (FCAyF UNLP). Utilidad de dos microorganismos benéficos para el control de nemátodos fitófagos del cultivo de soja",
+      "url": "http://sedici.unlp.edu.ar/bitstream/handle/10915/66652/Documento_completo.pdf-PDFA.pdf?sequence=1&isAllowed=y"
+    },
+    {
+      "title": "Ecología Austral 34 (2024). Caracterización de la comunidad de nematodos de suelo en cuatro sistemas productivos del sudeste bonaerense (INTA Balcarce)",
+      "url": "https://ojs.ecologiaaustral.com.ar/index.php/Ecologia_Austral/article/view/2237"
+    },
+    {
+      "title": "Wikipedia. Tylenchorhynchus",
+      "url": "https://en.wikipedia.org/wiki/Tylenchorhynchus"
+    }
+  ]
+}

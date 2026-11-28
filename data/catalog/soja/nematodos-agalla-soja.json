@@ -1,0 +1,56 @@
+{
+  "slug": "nematodos-agalla-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Nematodos de la agalla de la soja",
+  "scientificName": "Meloidogyne incognita, M. javanica, M. arenaria, M. hapla",
+  "causalAgent": "nematodo",
+  "organs": ["raiz", "planta-entera", "hoja-haz"],
+  "colors": ["amarillo", "castaño", "blanco"],
+  "symptomTypes": ["deformacion", "amarillamiento", "marchitez", "necrosis"],
+  "description": "En la raíz aparecen agallas: engrosamientos de número y tamaño variables formados dentro del propio tejido de la raíz. Al principio (30 a 35 días desde la emergencia) son chicas, de tamaño similar o menor que un nódulo; en floración y formación de vainas se agrandan y se fusionan, y la raíz se ve deforme, como una raíz sobredimensionada. Se distinguen de los nódulos de Rhizobium porque el nódulo está pegado por fuera y se desprende con facilidad, mientras que la agalla no se puede separar; dentro de la agalla, al cortarla, se ven las hembras blanco perla con forma de pera. Las raíces quedan más chicas y oscuras y con menos nódulos. En el lote se ven manchones de tamaño variable con plantas más bajas y amarillentas, a veces muertas; las hojas pueden mostrar manchas cloróticas o necrosis entre nervaduras, con aborto de vainas y madurez anticipada, y el daño se agrava con calor y sequía en el llenado. El nematodo del quiste no forma agallas: sus hembras son pequeñas esferas blancas pegadas por fuera de la raíz.",
+  "conditions": "Citado en las principales zonas sojeras: Buenos Aires, Córdoba, La Pampa, Salta, Santa Fe, Santiago del Estero, Tucumán y Catamarca; en soja de Argentina se identificaron M. incognita y M. javanica. Más numeroso en suelos de textura gruesa (arenosos y franco arenosos). El monocultivo de soja lo multiplica mucho.",
+  "phenology": "Agallas visibles desde unos 30 días después de la emergencia; más grandes y fusionadas desde floración y formación de vainas. Hacia cosecha se pudren y cuestan reconocerse.",
+  "lookAlikes": [
+    "nematodo-quiste-soja",
+    "nematodos-lesionadores-soja",
+    "falta-nodulacion-o-nodulos-inefectivos-soja",
+    "sequia-estres-hidrico-soja",
+    "carencia-potasio-soja"
+  ],
+  "management": {
+    "practices": [
+      "Arrancar plantas enteras de los manchones y revisar si los engrosamientos de la raíz se desprenden (nódulos) o no (agallas)",
+      "Enviar suelo (unos 200 g) y al menos cinco sistemas radiculares con agallas a un laboratorio para identificar la especie de Meloidogyne",
+      "Rotar con gramíneas, que reducen mucho sus poblaciones, y evitar el monocultivo de soja",
+      "En el noroeste todas las variedades evaluadas fueron susceptibles a M. javanica: en lotes infestados preferir las que multiplican menos al nematodo",
+      "Controlar malezas, que también lo multiplican"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EEAOC (Coronel et al., 2024). Comportamiento de cultivares comerciales de soja frente al nematodo de la agalla en el noroeste argentino",
+      "url": "https://www.eeaoc.gob.ar/wp-content/uploads/2024/09/D4_Final.pdf"
+    },
+    {
+      "title": "Coronel, N. B. (EEAOC). Nematodos fitoparásitos del cultivo de soja en el noroeste argentino. Resúmenes XXXIX ONTA, Nematropica 37(2), 2007",
+      "url": "https://journals.flvc.org/nematropica/en/article/download/64424/62092"
+    },
+    {
+      "title": "FAUBA, Herbario de Fitopatología. Nemátodos parásitos de la soja y otros cultivos (Meloidogyne spp.)",
+      "url": "https://herbariofitopatologia.agro.uba.ar/?page_id=12875"
+    },
+    {
+      "title": "Crop Protection Network. Root-knot nematode of soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/root-knot-nematode-of-soybean"
+    },
+    {
+      "title": "Embrapa Soja (Dias et al., 2010). Nematoides em soja: identificação e controle. Circular Técnica 76",
+      "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/854178/1/CT76eletronica.pdf"
+    },
+    {
+      "title": "La Nación (2010). Parásitos en soja y maíz (monitoreo en zona núcleo; declaraciones de E. Chaves, INTA Balcarce)",
+      "url": "https://www.lanacion.com.ar/economia/campo/parasitos-en-soja-y-maiz-nid1232354/"
+    }
+  ]
+}

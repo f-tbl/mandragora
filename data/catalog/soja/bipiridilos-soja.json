@@ -1,0 +1,41 @@
+{
+  "slug": "bipiridilos-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Fitotoxicidad por paraquat o diquat en soja",
+  "scientificName": "Desviadores de electrones del fotosistema I (grupo 22 HRAC/WSSA): paraquat, diquat",
+  "causalAgent": "herbicidas bipiridilos",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["castaño", "marron-rojizo", "negro"],
+  "symptomTypes": ["manchas", "necrosis", "marchitez"],
+  "description": "Es el daño más rápido: en días soleados aparece entre media hora y pocas horas después de la exposición. Primero el tejido se ve embebido en agua y las hojas quedan flácidas, como dañadas por helada; en uno o dos días esas zonas se secan y quedan castañas. Con poca dosis (deriva) las hojas quedan \"pimentadas\" con puntos necróticos donde cayó cada gota, a menudo con un halo púrpura o rojizo, más densos cerca del lote de origen y más salteados a medida que uno se aleja. Con dosis altas se necrosa toda la planta y muere en 24 horas. Al ser de contacto no se transloca: las hojas que salen después están sanas. Se diferencia de los PPO y del glufosinato por la velocidad y el halo rojizo de los puntos.",
+  "conditions": "Deriva desde aplicaciones de barbecho o desecación en lotes vecinos y contaminación del tanque. Los días soleados aceleran el daño.",
+  "phenology": "Cualquier estado con plantas emergidas.",
+  "lookAlikes": [
+    "inhibidores-ppo-soja",
+    "glufosinato-soja",
+    "helada-tardia-soja",
+    "deriva-soja"
+  ],
+  "management": {
+    "practices": [
+      "Ver si la densidad de puntos baja a medida que uno se aleja del lote aplicado",
+      "Revisar los brotes nuevos a la semana para estimar la recuperación",
+      "Aplicar con viento adecuado y gotas gruesas cerca de cultivos emergidos"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Crop Protection Network – Photosystem I Electron Diverter (HG 22) Herbicide Injury in Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/photosystem-i-electron-diverter-hg-22-herbicide-injury-in-soybean"
+    },
+    {
+      "title": "NC State Soybean Diagnostic Key – Paraquat Injury",
+      "url": "https://diagnosis.ces.ncsu.edu/soybean/disorder/detail/paraquat-injury"
+    },
+    {
+      "title": "SDSU Extension (Clay) – iGrow Soybean, capítulo 32: Soybean Herbicide Injury",
+      "url": "https://extension.sdstate.edu/sites/default/files/2020-03/S-0004-32-Soybean.pdf"
+    }
+  ]
+}

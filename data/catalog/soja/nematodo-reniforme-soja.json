@@ -1,0 +1,46 @@
+{
+  "slug": "nematodo-reniforme-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Nematodo reniforme de la soja",
+  "scientificName": "Rotylenchulus reniformis",
+  "causalAgent": "nematodo",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["verde-palido", "amarillo"],
+  "symptomTypes": ["amarillamiento"],
+  "description": "No se encontró cita en soja de Argentina; está en Paraguay (Alto Paraná) y muy difundido en Brasil, por lo que el riesgo de ingreso es real. El lote se ve muy desuniforme, con áreas extensas de plantas poco desarrolladas, sin los manchones definidos de otros nematodos; se parece mucho a una carencia nutricional o a compactación. No hay agallas: el sistema de raíces es más pobre y en algunos puntos queda tierra pegada a las masas de huevos que la hembra pone por fuera de la raicilla. Con lupa se ve la parte de la hembra que queda afuera de la raíz, con forma de riñón. En Paraguay se encontraron poblaciones altas sin síntomas visibles en R3-R4.",
+  "conditions": "A diferencia de otros nematodos, aparece tanto en suelos arenosos como arcillosos, y en los arcillosos suele predominar. Persiste mucho tiempo en el suelo. El algodón es el cultivo más dañado; la soja es buena hospedante y lo multiplica.",
+  "phenology": "",
+  "lookAlikes": [
+    "carencia-potasio-soja",
+    "compactacion-piso-arado-soja",
+    "nematodo-quiste-soja",
+    "nematodos-lesionadores-soja"
+  ],
+  "management": {
+    "practices": [
+      "Ante lotes desuniformes sin causa clara, sobre todo en el norte del país, pedir análisis nematológico de suelo y raíces",
+      "Rotar con maíz, sorgo, arroz, maní o gramíneas forrajeras, que no lo multiplican; pueden hacer falta dos años sin hospedante",
+      "Evitar algodón en la rotación de lotes infestados",
+      "Limpiar maquinaria que viene de zonas con el nematodo para no trasladar suelo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Lopez-Nicora et al. (2018). First report of the reniform nematode (Rotylenchulus reniformis) from soybean in Paraguay. Plant Disease 102:2043",
+      "url": "https://agris.fao.org/search/es/records/65deb45b0f3e94b9e5d0a1e1"
+    },
+    {
+      "title": "EPPO Global Database. Rotylenchulus reniformis: distribución",
+      "url": "https://gd.eppo.int/taxon/ROTYRE/distribution"
+    },
+    {
+      "title": "Embrapa Soja (Dias et al., 2010). Nematoides em soja: identificação e controle. Circular Técnica 76",
+      "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/854178/1/CT76eletronica.pdf"
+    },
+    {
+      "title": "Crop Protection Network. Other nematodes of soybean (sting, lesion, reniform and lance)",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/other-nematodes-of-soybean-sting-lesion-reniform-and-lance"
+    }
+  ]
+}

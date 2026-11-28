@@ -1,0 +1,40 @@
+{
+  "slug": "toxicidad-boro-soja",
+  "crops": ["soja"],
+  "type": "abiotico",
+  "name": "Toxicidad por boro en soja",
+  "causalAgent": "exceso de boro en suelo o en aplicaciones",
+  "organs": ["hoja-haz"],
+  "colors": ["amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis"],
+  "description": "Los síntomas empiezan como clorosis en los márgenes de las hojas, que se transforma en zonas necróticas castañas que dejan los bordes irregulares, como rasgados. Se ven sobre todo en las hojas inferiores. La hoja puede tener además un amarillamiento general con necrosis a lo largo de los bordes. Con 100 a 150 ppm de boro en hoja los síntomas son sutiles y se agravan a mayor concentración. Se parece a la deficiencia de potasio y a la toxicidad por cloruros, que también queman el borde de hojas inferiores; la historia de aplicaciones de boro y el análisis foliar ayudan a separarlas.",
+  "conditions": "Suelos con pH menor a 6 y boro moderado a alto en el análisis; aplicaciones de boro por encima de la dosis de etiqueta.",
+  "phenology": "",
+  "lookAlikes": [
+    "carencia-potasio-soja",
+    "toxicidad-cloruros-soja",
+    "quemadura-fertilizante-soja",
+    "deficiencia-boro-soja"
+  ],
+  "management": {
+    "practices": [
+      "Revisar aplicaciones recientes de fertilizantes con boro y sus dosis",
+      "Confirmar con análisis foliar",
+      "Respetar las dosis de etiqueta: la soja es sensible al exceso de boro"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Slaton, Roberts y Ross (2013). Arkansas Soybean Production Handbook, cap. 5: Fertilization and liming practices",
+      "url": "https://www.uaex.uada.edu/publications/pdf/mp197/chapter5.pdf"
+    },
+    {
+      "title": "University of Minnesota Extension (2021). Scouting for nutrient deficiencies in corn and soybean",
+      "url": "https://blog-crop-news.extension.umn.edu/2021/06/scouting-for-nutrient-deficiencies-in.html"
+    },
+    {
+      "title": "NC State Extension (2025). Mid-Season Soybean Boron (B) Deficiency",
+      "url": "https://content.ces.ncsu.edu/mid-season-soybean-boron-deficiency"
+    }
+  ]
+}

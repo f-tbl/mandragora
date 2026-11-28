@@ -1,0 +1,53 @@
+{
+  "slug": "nematodos-espiralados-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Nematodos espiralados de la soja",
+  "scientificName": "Helicotylenchus spp. (H. dihystera, entre otros)",
+  "causalAgent": "nematodo",
+  "organs": ["raiz", "planta-entera"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["amarillamiento"],
+  "description": "Nematodos que se enroscan en espiral (sobre todo al morir) y se alimentan clavando el estilete en la superficie de la raíz o semienterrados en ella. Casi nunca causan síntomas aéreos específicos: con poblaciones altas de especies agresivas las plantas pueden quedar más bajas y amarillentas, pero lo habitual es que se encuentren en el análisis de suelo sin daño visible. No forman agallas ni quistes. Su presencia en un análisis no alcanza para explicar un problema del lote si no se descartan otras causas.",
+  "conditions": "Muy difundido en Argentina: estuvo en el 94 % de 300 muestras de la zona núcleo (Santa Fe, Buenos Aires y Córdoba), fue el tercer género en Coronel Suárez (hasta 75 por 100 g de suelo) y uno de los más abundantes en el sudeste bonaerense; en el noroeste aparece con frecuencia en plantas afectadas por otros patógenos. Se encuentra tanto en suelos pesados como arenosos.",
+  "phenology": "",
+  "lookAlikes": [
+    "nematodos-lesionadores-soja",
+    "nematodos-achaparramiento-soja",
+    "nematodos-lanceta-soja",
+    "sequia-estres-hidrico-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar con análisis nematológico de suelo y raíces en laboratorio: el género no se reconoce a simple vista",
+      "Tomar muestras compuestas de suelo cerca de las raíces, en zigzag y a unos 25 cm de profundidad, separando plantas de manchones afectados y de zonas sanas",
+      "Descartar antes compactación, carencias, sequía y enfermedades de raíz, que dan el mismo aspecto aéreo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "La Nación (2010). Parásitos en soja y maíz (monitoreo en zona núcleo; declaraciones de E. Chaves, INTA Balcarce)",
+      "url": "https://www.lanacion.com.ar/economia/campo/parasitos-en-soja-y-maiz-nid1232354/"
+    },
+    {
+      "title": "Moreno Kiernan, López y Roán (UNLP-SENASA, 2023). Nematofauna fitófaga edáfica asociada al cultivo de la soja en Coronel Suárez. Revista SNS 12",
+      "url": "https://revistasns.senasa.gob.ar/ojs/index.php/RevistaSNS/article/view/16"
+    },
+    {
+      "title": "Ecología Austral 34 (2024). Caracterización de la comunidad de nematodos de suelo en cuatro sistemas productivos del sudeste bonaerense (INTA Balcarce)",
+      "url": "https://ojs.ecologiaaustral.com.ar/index.php/Ecologia_Austral/article/view/2237"
+    },
+    {
+      "title": "Coronel, N. B. (EEAOC). Nematodos fitoparásitos del cultivo de soja en el noroeste argentino. Resúmenes XXXIX ONTA, Nematropica 37(2), 2007",
+      "url": "https://journals.flvc.org/nematropica/en/article/download/64424/62092"
+    },
+    {
+      "title": "Roán y Echegaray (FCAyF UNLP). Utilidad de dos microorganismos benéficos para el control de nemátodos fitófagos del cultivo de soja",
+      "url": "http://sedici.unlp.edu.ar/bitstream/handle/10915/66652/Documento_completo.pdf-PDFA.pdf?sequence=1&isAllowed=y"
+    },
+    {
+      "title": "Wikipedia. Helicotylenchus",
+      "url": "https://en.wikipedia.org/wiki/Helicotylenchus"
+    }
+  ]
+}

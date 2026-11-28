@@ -1,0 +1,48 @@
+{
+  "slug": "falsa-medidora-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Falsa medidora",
+  "scientificName": "Chrysodeixis includens (sin. Pseudoplusia includens)",
+  "causalAgent": "insecto",
+  "organs": ["hoja-haz", "hoja-enves", "fruto"],
+  "colors": ["verde-palido"],
+  "symptomTypes": ["insectos"],
+  "description": "Oruga verde, de verde claro a verde oscuro, de cuerpo delgado y ahusado, angosto adelante y más ancho atrás, de unos 30 mm en su último estadio, con bandas dorsales blancas fusionadas y líneas blancas a los costados. Tiene solo tres pares de patas falsas (dos abdominales y el anal), por lo que avanza arqueando el cuerpo como la oruga medidora. Se distingue de la oruga medidora (Rachiplusia nu) con lupa: la falsa medidora tiene el tegumento liso, sin microespinas, y los pináculos (bases de las cerdas) son negros, el doble de grandes y muy evidentes; R. nu tiene microespinas y pináculos chicos, blancos y poco visibles. A veces tiene las patas torácicas negras, mientras que la medidora del repollo (Trichoplusia ni) las tiene verdes. Se diferencia de la oruga de las leguminosas (Anticarsia gemmatalis) porque esta tiene cuatro pares de patas falsas abdominales, el par anal en forma de V y la cabeza amarillo limón. Come la lámina de la hoja respetando las nervaduras y le deja un aspecto de red, sin comer pecíolos. El ataque empieza en el tercio inferior y medio del canopeo y sube, así que puede pasar desapercibido hasta que se defolia la parte superior. Con poblaciones altas también come vainas.",
+  "conditions": "Las temperaturas y la humedad altas favorecen su actividad.",
+  "phenology": "En el NOA predomina de febrero a marzo, en estados reproductivos; en Las Breñas (Chaco) las larvas aparecieron recién en marzo.",
+  "lookAlikes": [
+    "oruga-medidora-soja",
+    "medidora-repollo-soja",
+    "oruga-leguminosas-soja",
+    "copitarsia-soja"
+  ],
+  "management": {
+    "practices": [
+      "Monitorear con paño al menos una vez por semana y registrar número y tamaño de larvas y nivel de defoliación",
+      "Revisar el tercio medio e inferior de la planta, donde empieza a comer",
+      "Separar falsa medidora de oruga medidora con lupa (microespinas y pináculos) antes de decidir el control",
+      "Si hay que controlar, hacerlo antes del cierre del entresurco y con predominio de larvas chicas (menos de 1,5 cm)",
+      "Usar trampas de luz para seguir los vuelos de adultos",
+      "Sembrar refugio de soja no Bt en al menos el 20 % de la superficie y rotar modos de acción"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EEAOC, Revista Avance Agroindustrial 40-3 (2019). Orugas desfoliadoras (Vera, Casmuz, Murúa y otros)",
+      "url": "https://www.avance.eeaoc.org.ar/articulo/plagas-blanco-de-la-soja-bt-complejo-de-especies-defoliadoras-lepidoptera-noctuidae/"
+    },
+    {
+      "title": "INTA EEA Las Breñas. Orugas defoliadoras en soja: estado de situación en sojas Bt (Casuso y otros)",
+      "url": "https://repositorio.inta.gob.ar/xmlui/bitstream/handle/20.500.12123/16133/INTA_CRChaco-Formosa_EEALasBre%C3%B1as_Casuso_M_Orugas_defoliadoras_soja_Estado_situacion.pdf?sequence=1&isAllowed=y"
+    },
+    {
+      "title": "SENASA SINAVIMO. Chrysodeixis includens, falsa oruga medidora",
+      "url": "https://www.sinavimo.gob.ar/plaga/chrysodeixis-includens"
+    },
+    {
+      "title": "UF/IFAS Featured Creatures. Soybean looper, Chrysodeixis includens (EENY-695)",
+      "url": "https://edis.ifas.ufl.edu/publication/IN1198"
+    }
+  ]
+}

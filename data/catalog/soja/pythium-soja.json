@@ -1,0 +1,48 @@
+{
+  "slug": "pythium-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Podredumbre de semilla, damping-off y podredumbre de raíz por Pythium",
+  "scientificName": "Pythium spp. y Globisporangium spp. (sin. Pythium): G. ultimum (P. ultimum), G. irregulare (P. irregulare), G. sylvaticum (P. sylvaticum), P. aphanidermatum, P. dissotocum, P. inflatum, P. myriotylum, P. torulosum, P. debaryanum",
+  "causalAgent": "oomicete",
+  "organs": ["raiz", "tallo", "planta-entera"],
+  "colors": ["castaño"],
+  "symptomTypes": ["necrosis", "marchitez"],
+  "description": "Fallas de plantas en el lote, sobre todo en bajos o sectores encharcados: semillas que no emergen, podridas, blandas y con tierra pegada. Las plántulas que llegan a emerger muestran lesiones acuosas (embebidas en agua) en el hipocótile o los cotiledones que se convierten en una podredumbre blanda de color castaño; la plántula se vuelca y muere (damping-off de postemergencia). Las raíces quedan podridas, poco desarrolladas y la planta sale con facilidad al tirarla. Algunas plantas sobreviven con raíces infectadas, pero quedan con menos vigor. A diferencia de Rhizoctonia, la lesión es blanda y húmeda, no un cancro castaño rojizo seco y hundido; a diferencia de Phytophthora, no avanza como una coloración oscura continua tallo arriba en plantas más grandes. La susceptibilidad baja a medida que la plántula crece.",
+  "conditions": "Suelos saturados, con agua libre y poco oxígeno; siembra directa y bajos que se anegan. P. ultimum es más agresivo con suelo frío (por debajo de 15-20 °C); otras especies, como P. aphanidermatum, prefieren 25-30 °C y aparecieron en siembras tardías con calor. Sobrevive años como oosporas en el suelo y en rastrojos.",
+  "phenology": "Desde la siembra hasta las primeras etapas vegetativas; la infección disminuye con la edad de la plántula.",
+  "lookAlikes": [
+    "damping-off-soja",
+    "phytophthora-soja",
+    "damping-off-podredumbre-raiz-rhizoctonia-soja",
+    "podredumbre-raiz-fusarium-soja",
+    "anegamiento-anoxia-soja"
+  ],
+  "management": {
+    "practices": [
+      "Mejorar el drenaje del lote, sobre todo en siembra directa",
+      "Sembrar con suelo cálido (más de 18 °C) para que la emergencia sea rápida y evitar suelos fríos y encharcados",
+      "Evitar el riego durante los primeros 10 días después de la siembra",
+      "Usar tratamiento de semilla específico para oomicetes; se documentó resistencia a metalaxil/mefenoxam",
+      "Revisar la emergencia a pocos días de la siembra en bajos y sectores húmedos"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Herbario Virtual de Fitopatología FAUBA – Damping off y podredumbre de raíces en soja (Pythium spp.)",
+      "url": "https://herbariofitopatologia.agro.uba.ar/?p=9161"
+    },
+    {
+      "title": "Crop Protection Network – Pythium Seedling Blight and Root Rot of Soybean",
+      "url": "https://cropprotectionnetwork.org/encyclopedia/pythium-seedling-blight-and-root-rot-of-soybean"
+    },
+    {
+      "title": "Grijalba y Ridao – Damping off on soybean caused by Pythium aphanidermatum in Buenos Aires Province (Argentina)",
+      "url": "https://repositoriosdigitales.mincyt.gob.ar/vufind/Record/SEDICI_bae12d6694dfde7437e2cca03652949c"
+    },
+    {
+      "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
+      "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    }
+  ]
+}

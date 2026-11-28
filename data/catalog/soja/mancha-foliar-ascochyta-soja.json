@@ -1,0 +1,36 @@
+{
+  "slug": "mancha-foliar-ascochyta-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Mancha foliar por Ascochyta",
+  "scientificName": "Ascochyta sojae (citada también como Ascochyta sojaecola; en el NEA, como Phyllosticta sojaecola, sin. Ascochyta sojae)",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz", "hoja-enves"],
+  "colors": ["marron-rojizo", "castaño"],
+  "symptomTypes": ["manchas", "necrosis"],
+  "description": "Las manchas empiezan como puntitos castaño rojizos en los folíolos y crecen hasta lesiones circulares, grandes y redondeadas, de hasta 1,5 cm. Al agrandarse, el centro se vuelve castaño claro y contrasta con un borde castaño rojizo bien marcado. En la parte clara del centro se ven puntitos diminutos castaño oscuros a negros, que son los picnidios del hongo; con agua liberan las esporas en cirros. El centro seco se rompe con facilidad y la hoja queda agujereada o desgarrada; con ataques intensos puede haber defoliación. Suele aparecer en manchones dentro del lote. A diferencia de la mancha ojo de rana, las lesiones son más grandes (hasta 1,5 cm) y tienen los picnidios en el centro; a diferencia de la mancha anillada, no muestran anillos concéntricos.",
+  "conditions": "Tiempo cálido y lluvioso; las esporas se dispersan con el agua.",
+  "phenology": "",
+  "lookAlikes": [
+    "mancha-foliar-phyllosticta-soja",
+    "mancha-ojo-de-rana-soja",
+    "mancha-anillada-soja",
+    "mancha-foliar-myrothecium-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar el diagnóstico buscando con lupa los picnidios en el centro claro de las lesiones",
+      "Por los bajos niveles de ocurrencia no se recomiendan medidas de control específicas; registrar su presencia y seguir el monitoreo habitual de enfermedades foliares"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Cabrera et al. (UNNE, 2003). Actualización del conocimiento sobre los microorganismos presentes en follaje de soja del NEA",
+      "url": "https://www.agro.uba.ar/sites/default/files/documentos/publicaciones/roya_corrientes.pdf"
+    },
+    {
+      "title": "Embrapa Soja (2024). Documentos 466 – Soybean Disease Identification Guide (Ascochyta leaf spot)",
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1168245/1/Doc-466-ingles.pdf"
+    }
+  ]
+}

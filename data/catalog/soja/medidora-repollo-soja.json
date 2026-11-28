@@ -1,0 +1,44 @@
+{
+  "slug": "medidora-repollo-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Medidora del repollo",
+  "scientificName": "Trichoplusia ni",
+  "causalAgent": "insecto",
+  "organs": ["hoja-haz", "hoja-enves"],
+  "colors": ["verde-palido"],
+  "symptomTypes": ["insectos"],
+  "description": "Oruga medidora verde pálido, angosta adelante y más ancha atrás, de 30 a 40 mm cuando está desarrollada. Tiene una línea blanca fina a cada lado del cuerpo, justo sobre los espiráculos, y varias líneas blancas finas en el dorso agrupadas en dos bandas; en las larvas maduras las líneas pueden faltar y la oruga queda toda verde. Las larvas recién nacidas son blanquecinas, casi transparentes, con la cabeza negra y algo pilosas. Tiene tres pares de patas falsas y camina arqueando el centro del cuerpo. La cabeza y las patas torácicas son verde pálido o castañas, mientras que la falsa medidora (Chrysodeixis includens) suele tener las patas torácicas negras. A campo es muy difícil separarla de la falsa medidora y de la oruga medidora (Rachiplusia nu), que tienen la misma forma y el mismo andar. Hace agujeros irregulares y grandes en las hojas: los primeros estadios comen respetando la epidermis superior y los últimos comen sin tocar el borde de la hoja. En los sitios donde come se acumula excremento húmedo y pegajoso.",
+  "conditions": "Su aparición es errática: puede ser abundante un año y escasa los dos o tres siguientes, probablemente por un virus de poliedrosis nuclear muy letal para la especie.",
+  "phenology": "",
+  "lookAlikes": [
+    "falsa-medidora-soja",
+    "oruga-medidora-soja",
+    "oruga-leguminosas-soja"
+  ],
+  "management": {
+    "practices": [
+      "Monitorear larvas por metro lineal junto con el resto del complejo de medidoras",
+      "Confirmar la especie con lupa: la presencia de medidoras no siempre corresponde a Rachiplusia nu",
+      "Revisar si hay larvas muertas por virus antes de decidir un control"
+    ]
+  },
+  "sources": [
+    {
+      "title": "SENASA SINAVIMO. Trichoplusia ni",
+      "url": "https://www.sinavimo.gob.ar/plaga/trichoplusia-ni"
+    },
+    {
+      "title": "Formentini et al. (2015). Lepidoptera associated with soybean in Argentina, Brazil, Chile and Uruguay. Ciência Rural 45(12)",
+      "url": "https://www.redalyc.org/pdf/331/33142570003.pdf"
+    },
+    {
+      "title": "UF/IFAS Featured Creatures. Cabbage looper, Trichoplusia ni (EENY-116)",
+      "url": "https://edis.ifas.ufl.edu/publication/IN273"
+    },
+    {
+      "title": "Oklahoma State University. Field key to larvae in soybeans (EPP-7156)",
+      "url": "https://pods.okstate.edu/fact-sheets/EPP-7156pod2013.pdf"
+    }
+  ]
+}

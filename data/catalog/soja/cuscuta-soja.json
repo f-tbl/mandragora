@@ -1,0 +1,43 @@
+{
+  "slug": "cuscuta-soja",
+  "crops": ["soja"],
+  "type": "maleza",
+  "name": "Cuscuta (cabello de ángel)",
+  "scientificName": "Cuscuta spp. (en Argentina, principalmente C. campestris y C. indecora)",
+  "causalAgent": "maleza",
+  "organs": ["tallo", "planta-entera"],
+  "colors": ["amarillo", "naranja", "blanco"],
+  "symptomTypes": ["amarillamiento", "deformacion"],
+  "description": "Planta parásita sin clorofila ni raíces propias: se ve como una maraña de tallos filiformes, lisos, de color amarillo, amarillo anaranjado o rojizo, que se enroscan sobre los tallos y pecíolos de la soja y la van cubriendo. No tiene hojas verdaderas (a lo sumo escamas diminutas pegadas al tallo); a lo largo del tallo forma pequeños abultamientos (haustorios) con los que penetra los tejidos del hospedante. Florece con racimos compactos de flores pequeñas, carnosas, blanco cremosas. La plántula es un filamento amarillo sin cotiledones que muere si no alcanza un hospedante en pocos días o semanas. En el lote aparece en manchones densos y aislados de 1 a 5 m de diámetro, color amarillo anaranjado, que se agrandan y se unen; las plantas parasitadas quedan debilitadas, cloróticas y enmarañadas. Es inconfundible: ninguna otra maleza forma una red de hilos amarillos o naranjas sin hojas; la batatilla (Ipomoea) también se enrosca pero tiene tallos verdes y hojas acorazonadas grandes.",
+  "conditions": "Ciclo primavero-estival; los ataques aparecen a partir de noviembre. La semilla tiene tegumento duro, germina en forma escalonada y puede permanecer viable hasta 10 años. Se dispersa con semilla contaminada, maquinaria, agua de riego, suelo, estiércol y aves.",
+  "phenology": "Aparece con el cultivo implantado, desde fines de primavera y durante el verano.",
+  "lookAlikes": ["batatilla-soja"],
+  "management": {
+    "practices": [
+      "Sembrar semilla fiscalizada libre de cuscuta",
+      "Limpiar la maquinaria contratada o compartida antes de entrar a un lote limpio",
+      "Marcar los manchones y eliminarlos junto con las plantas de soja parasitadas antes de que la cuscuta semille",
+      "Controlar la cuscuta en canales de riego, drenajes, caminos y alambrados para evitar la reinvasión",
+      "Rotar los lotes infestados con gramíneas (no hospedantes) varios años para agotar el banco de semillas",
+      "No usar estiércol de animales que pastorearon zonas infestadas"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Marín, G. Bases para el manejo integrado de Cuscuta spp.",
+      "url": "https://docs.google.com/document/d/1aw--oJDMUOa3Xzo3eHKf_hma3a33MSIfFYw5zeMXgxg/export?format=pdf"
+    },
+    {
+      "title": "Diario de Cuyo (2014). La cuscuta o cabello de ángel, mala palabra para las alfalfas",
+      "url": "https://www.diariodecuyo.com.ar/noticias/la-cuscuta-o-cabello-de-angel-mala-palabra-para-las-alfalfas-652256.html"
+    },
+    {
+      "title": "UC IPM – Dodder, Weeds Identification Gallery",
+      "url": "https://ipm.ucanr.edu/PMG/WEEDS/dodder.html"
+    },
+    {
+      "title": "UC IPM – Pest Notes: Dodder (menciona Cuscuta spp. en soja)",
+      "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7496.html"
+    }
+  ]
+}

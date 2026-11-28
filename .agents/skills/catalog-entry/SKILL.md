@@ -1,6 +1,6 @@
 ---
 name: catalog-entry
-description: Redactar o corregir una entrada del catálogo (enfermedad, plaga, carencia o fitotoxicidad) de soja, maíz, trigo o vid en data/catalog/, con fuentes citadas, lista para que el agrónomo la apruebe desde el panel admin. Usar cuando se pida agregar, completar o corregir una entrada del catálogo.
+description: Redactar o corregir una entrada del catálogo (enfermedad, plaga, carencia, fitotoxicidad, maleza o daño abiótico) de soja, maíz, trigo o vid en data/catalog/, con fuentes citadas, lista para que el agrónomo la apruebe desde el panel admin. Usar cuando se pida agregar, completar o corregir una entrada del catálogo.
 ---
 
 # Entrada del catálogo

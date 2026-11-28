@@ -1,0 +1,49 @@
+{
+  "slug": "deficiencia-boro-soja",
+  "crops": ["soja"],
+  "type": "carencia",
+  "name": "Deficiencia de boro en soja",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "tallo", "planta-entera"],
+  "colors": ["amarillo", "castaño", "verde-palido"],
+  "symptomTypes": ["deformacion", "amarillamiento", "necrosis"],
+  "description": "Afecta las partes nuevas porque el boro casi no se mueve en la planta. Las hojas superiores amarillean, se motean con pequeñas manchas castañas necróticas, se acucharan o deforman con los bordes doblados hacia abajo, y las puntas pueden enrularse; la deformación puede parecerse al daño por herbicidas hormonales. Los entrenudos se acortan, los nudos se hinchan y, si es severa, muere el punto de crecimiento: la planta queda baja y rebrota desde nudos inferiores con varias ramas. En etapas tardías las plantas quedan cortas, con hojas gruesas y verde oscuro, retienen las hojas, forman pocas vainas y se atrasan en madurez; la floración puede detenerse. Se distingue de la toxicidad por boro, que quema los bordes de las hojas inferiores.",
+  "conditions": "Suelos con pH mayor a 7, arenosos o con poca materia orgánica, suelos poco profundos o compactados que limitan las raíces, años secos y riego con agua rica en bicarbonatos. En la región pampeana el boro es uno de los principales micronutrientes limitantes y hubo respuestas en soja en el norte de Buenos Aires.",
+  "phenology": "Puede verse poco después de la emergencia o al final del ciclo, pero es más común entre V6 y el inicio de floración.",
+  "lookAlikes": [
+    "fitotoxicidad-2-4-d-soja",
+    "deficiencia-calcio-soja",
+    "toxicidad-boro-soja",
+    "chicharritas-soja",
+    "carencia-potasio-soja"
+  ],
+  "management": {
+    "practices": [
+      "Confirmar el diagnóstico visual con análisis de suelo y de tejido foliar, comparando plantas con y sin síntomas",
+      "En análisis foliar de R1-R2, menos de 20 ppm de boro en las hojas trifoliadas superiores indica deficiencia probable y menos de 10 ppm, deficiencia segura",
+      "Respetar las dosis de la etiqueta si se aplica boro: la soja es sensible a la toxicidad"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Slaton, Roberts y Ross (2013). Arkansas Soybean Production Handbook, cap. 5: Fertilization and liming practices",
+      "url": "https://www.uaex.uada.edu/publications/pdf/mp197/chapter5.pdf"
+    },
+    {
+      "title": "NC State Extension (2025). Mid-Season Soybean Boron (B) Deficiency",
+      "url": "https://content.ces.ncsu.edu/mid-season-soybean-boron-deficiency"
+    },
+    {
+      "title": "Yara. Boron deficiency - Soya bean",
+      "url": "https://www.yara.co.uk/crop-nutrition/soybean/nutrient-deficiencies-soybean/boron-deficiency-soybean/"
+    },
+    {
+      "title": "Bayer Crop Science. Late Season Soybean Nutrient Deficiency Identification",
+      "url": "https://www.cropscience.bayer.us/articles/bayer/late-season-soybean-nutrient-deficiency-identification"
+    },
+    {
+      "title": "Ferraris (INTA Pergamino) vía Engormix (2017). Micronutrientes en la región pampeana argentina",
+      "url": "https://www.engormix.com/agricultura/articulos/micronutrientes-region-pampeana-argentina-t41069.htm"
+    }
+  ]
+}
