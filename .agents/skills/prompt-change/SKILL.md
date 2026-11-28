@@ -22,7 +22,7 @@ description: Modificar prompts, schemas de structured output o parámetros de la
 - `output_config.effort: "high"`. No mandes `thinking` disabled ni `budget_tokens` (devuelven 400).
 - `tool_choice` forzado no existe en este modelo: usá `auto` y pedí el uso del tool en el prompt.
 - Revisá `stop_reason` antes de leer el resultado: `refusal` (ya hay fallbacks del servidor), `max_tokens`.
-- **Caching:** orden estable `system` → catálogo del cultivo → few-shot → input del usuario. Nada volátil (fecha, id) en el system ni en el catálogo. Comprobalo con `usage.cache_read_input_tokens > 0` en la segunda llamada.
+- **Caching:** el `system` de cada etapa va primero y es fijo; después, catálogo preseleccionado, contexto del campo, clima e input del usuario. Nada volátil (fecha, id, clima) antes del breakpoint. Comprobalo con `usage.cache_read_input_tokens > 0` en la segunda llamada.
 - Si un cambio de SDK o API te genera dudas, consultá la documentación oficial antes de suponer.
 
 ## Después

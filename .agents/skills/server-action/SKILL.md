@@ -6,10 +6,10 @@ description: Crear o modificar una Server Action (actions.ts junto a la ruta que
 # Server Action
 
 ## Checklist
-1. **Contrato:** revisá las tablas de `SPEC.md` §10. Si la action es nueva o cambia lo que recibe o devuelve, actualizá esa tabla en el mismo PR.
+1. **Contrato:** revisá las tablas de `SPEC.md` §9. Si la action es nueva o cambia lo que recibe o devuelve, actualizá esa tabla en el mismo PR.
 2. **Ubicación:** `actions.ts` con `"use server"` arriba, dentro de la ruta que la usa (`src/app/login/actions.ts`). Si la usan varias rutas, en el segmento padre común (`logout` en `src/app/(app)/actions.ts`).
 3. **Lecturas no son actions:** si solo hay que mostrar datos, leé Mongo desde un Server Component.
-4. **Auth:** toda action empieza con `await requireSession()` o `await requireSession("admin")` de `src/lib/auth`. El proxy no protege actions.
+4. **Auth:** toda action empieza con `await requireSession()` de `src/lib/auth`. El proxy no protege actions.
 5. **Entrada:** los argumentos llegan del cliente y no son confiables. Parsealos con un schema de `src/models` usando `safeParse`. Si falla, devolvé `{ ok: false, error, issues }` (no tires excepciones para errores esperables). Con fotos en `FormData`:
    - Validá la cantidad (≤ 5), el tipo MIME de imagen y el tamaño.
 6. **Lógica en `src/controllers`, no en la action.** La action solo hace: auth → parsear → llamar al controller → devolver.

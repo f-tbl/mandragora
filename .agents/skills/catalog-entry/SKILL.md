@@ -1,11 +1,11 @@
 ---
 name: catalog-entry
-description: Redactar o corregir una entrada del catálogo (enfermedad, plaga, carencia, fitotoxicidad, maleza o daño abiótico) de soja, maíz, trigo o vid en data/catalog/, con fuentes citadas, lista para que el agrónomo la apruebe desde el panel admin. Usar cuando se pida agregar, completar o corregir una entrada del catálogo.
+description: Redactar o corregir una entrada del catálogo (enfermedad, plaga, carencia, fitotoxicidad, maleza o daño abiótico) de soja, maíz, trigo o vid en data/catalog/, con fuentes citadas, lista para que el agrónomo la apruebe en el JSON. Usar cuando se pida agregar, completar o corregir una entrada del catálogo.
 ---
 
 # Entrada del catálogo
 
-Las entradas en `data/catalog/<cultivo>/<slug>.json` son **semilla**. El agrónomo las aprueba desde el panel admin (`reviewed: true` vive en Mongo, no en el JSON). Una entrada sin aprobar nunca se usa en diagnósticos.
+Las entradas en `data/catalog/<cultivo>/<slug>.json` son **semilla**. El agrónomo las aprueba en el JSON (`reviewed: true` y `reviewedBy`) en un PR; el seed lo sube a Mongo. Vos nunca pongas `reviewed: true`. Una entrada sin aprobar nunca se usa en diagnósticos.
 
 ## Pasos
 1. **Evitar duplicados.** Buscá si ya existe: `grep -ril "<nombre o agente>" data/catalog`. Si el problema afecta varios cultivos, es **una sola entrada** con `crops: [...]`. Guardala en la carpeta del cultivo principal.
@@ -37,7 +37,7 @@ Las entradas en `data/catalog/<cultivo>/<slug>.json` son **semilla**. El agróno
    - Los valores de `organs`, `colors` y `symptomTypes` salen de `src/config/form-options.ts`. No inventes valores nuevos sin agregarlos ahí.
 5. **Productos y dosis no van acá.** Se cargan con la skill `add-product`.
 6. **Validar:** `bun run check` (incluye la validación de `data/` contra Zod).
-7. **PR:** usá `feat(catalog): <nombre>` y listá las fuentes. Recordale al agrónomo que la aprobación se hace en `/admin/catalog`.
+7. **PR:** usá `feat(catalog): <nombre>` y listá las fuentes. Recordale al agrónomo que la aprobación se hace marcando `reviewed: true` en el JSON.
 
 ## Reglas
 - Español neutro y sin voseo en `description` y `practices`.

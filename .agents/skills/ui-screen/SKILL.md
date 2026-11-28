@@ -1,12 +1,12 @@
 ---
 name: ui-screen
-description: Crear o modificar una pantalla o componente de la PWA (Next.js App Router + Tailwind + shadcn/ui), mobile-first, con textos en español neutro y estados de carga, error, vacío y offline. Usar para cualquier trabajo de UI.
+description: Crear o modificar una pantalla o componente de la app (Next.js App Router + Tailwind + shadcn/ui), mobile-first, con textos en español neutro y estados de carga, error y vacío. Usar para cualquier trabajo de UI.
 ---
 
 # Pantalla o componente
 
 ## Checklist
-1. **Server Component por defecto.** Usá `"use client"` solo para interacción: cámara, formulario, toggle simple/técnico, cola offline.
+1. **Server Component por defecto.** Usá `"use client"` solo para interacción: cámara, formulario, toggle simple/técnico.
 2. **Componentes:**
    - Primero los de `src/components/ui` (shadcn).
    - Los propios de una ruta van en `_components/` del segmento más alto que los usa (ver AGENTS.md › Convenciones); si pasan a usarse en otra rama, se suben al padre común.
@@ -24,7 +24,6 @@ description: Crear o modificar una pantalla o componente de la PWA (Next.js App 
    - Carga: skeleton, o los pasos de progreso del diagnóstico.
    - Error: con una acción para reintentar.
    - Vacío: por ejemplo, historial sin diagnósticos.
-   - **Offline:** banner "Sin conexión: el diagnóstico se enviará al recuperar señal". Mirá `src/lib/offline/`.
 6. **Accesibilidad:**
    - `label` en todos los inputs y `alt` en las fotos.
    - Foco visible y navegación por teclado.
