@@ -34,7 +34,7 @@ eval/cases/<cultivo>-<slug-diagnostico>-<nn>/
    - `acceptable` es opcional: diagnósticos que el agrónomo considera razonables con esas fotos.
    - `answers` es opcional: respuestas para las rondas de preguntas, matcheadas por similitud.
 3. **Casos negativos** también valen: una foto que no es una planta, o una de maíz cargada como soja. Usalos con `expected: "rejected"`.
-4. **Desde un diagnóstico corregido:** exportá las fotos de GridFS y armá `case.json` con la corrección del admin. Sin `location`.
+4. **Desde un diagnóstico corregido:** exportá las fotos de GridFS y armá `case.json` con la corrección del feedback (👎 + diagnóstico correcto). Sin `location`.
 5. **Validar:** `bun run check`.
 6. **PR:** usá `test(eval): <id>`. Si `labeledBy` no es el agrónomo, marcalo como pendiente de su revisión.
 
