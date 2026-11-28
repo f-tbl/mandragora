@@ -2,7 +2,7 @@
   "slug": "mancha-alternaria-trigo",
   "crops": ["trigo"],
   "type": "enfermedad",
-  "name": "Mancha foliar por Alternaria",
+  "name": "Mancha foliar por Alternaria del trigo",
   "scientificName": "Alternaria triticina, A. alternata y complejo A. infectoria",
   "causalAgent": "hongo",
   "organs": ["hoja-haz", "tallo", "fruto"],

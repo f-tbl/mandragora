@@ -4,16 +4,17 @@
   "type": "plaga",
   "name": "Trips del trigo",
   "causalAgent": "insecto",
-  "organs": ["hoja-haz", "fruto"],
-  "colors": [],
-  "symptomTypes": ["insectos", "deformacion"],
-  "description": "Los primeros signos visibles son hojas y/o espigas retorcidas, que indican que la plaga ya estaba actuando hace más de una semana.",
+  "organs": ["hoja-haz", "hoja-enves", "fruto"],
+  "colors": ["blanco"],
+  "symptomTypes": ["insectos", "manchas", "deformacion"],
+  "description": "Blanqueado de las hojas, sobre todo en la cara inferior de la hoja bandera o de la hoja anterior, con colonias de trips en la mayoría de las plantas. Más tarde aparecen hojas y/o espigas retorcidas, que indican que la plaga ya estaba actuando hace más de una semana.",
   "conditions": "Favorecidos por las condiciones de fines de octubre y principios de noviembre.",
   "phenology": "Encañazón y espigazón.",
   "lookAlikes": ["pulgon-ruso-trigo", "fitotoxicidad-hormonales-trigo"],
   "management": {
     "practices": [
-      "Monitorear desde fines de octubre, en especial con tiempo seco y cálido"
+      "Monitorear desde fines de octubre, en especial con tiempo seco y cálido",
+      "Revisar la cara inferior de la hoja bandera: el blanqueado con colonias en la mayoría de las plantas justifica el control"
     ]
   },
   "sources": [

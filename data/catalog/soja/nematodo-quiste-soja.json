@@ -6,9 +6,9 @@
   "scientificName": "Heterodera glycines",
   "causalAgent": "nematodo",
   "organs": ["raiz", "planta-entera"],
-  "colors": ["amarillo"],
+  "colors": ["amarillo", "blanco", "castaño"],
   "symptomTypes": ["amarillamiento", "marchitez"],
-  "description": "Puede haber manchones en el lote con plantas raquíticas y hojas amarillentas, pero muchas veces reduce el rendimiento sin síntomas en la parte aérea. En Córdoba (INTA) se vio que el aspecto aéreo no indica si el nematodo está o no: solo el análisis de suelo y raíces lo confirma.",
+  "description": "En la raíz se ven las hembras adultas: pequeñas esferas blancas que sobresalen de las raíces; al morir se transforman en quistes marrones llenos de huevos. En la parte aérea puede haber manchones en el lote con plantas más bajas, hojas amarillentas o con moteado y, en casos graves, plantas muertas. Pero muchas veces reduce el rendimiento sin síntomas aéreos. En Córdoba (INTA) se vio que el aspecto aéreo no indica si el nematodo está o no, y los síntomas aéreos también pueden deberse a otros nematodos, enfermedades de suelo o carencias: solo el análisis de suelo y raíces lo confirma.",
   "conditions": "Presente en Argentina desde su hallazgo en Córdoba. Las pérdidas sin síntomas son más comunes con buena humedad del suelo.",
   "phenology": "Todo el ciclo.",
   "lookAlikes": [
@@ -19,7 +19,7 @@
   ],
   "management": {
     "practices": [
-      "Confirmar con muestreo de suelo y raíces en laboratorio",
+      "Confirmar con muestreo de suelo y plantas enteras con raíces en laboratorio",
       "Rotar con cultivos no hospedantes y usar cultivares resistentes",
       "Controlarlo también reduce la muerte súbita"
     ]

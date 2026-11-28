@@ -3,17 +3,17 @@
   "crops": ["trigo"],
   "type": "fitotoxicidad",
   "name": "Daño por herbicidas hormonales en trigo",
-  "causalAgent": "herbicidas hormonales (2,4-D, MCPA, picloram, dicamba) aplicados fuera de la ventana segura",
+  "causalAgent": "herbicidas hormonales (2,4-D, MCPA, picloram, dicamba) aplicados fuera de la ventana tolerante",
   "organs": ["fruto", "planta-entera"],
   "colors": [],
   "symptomTypes": ["deformacion"],
   "description": "Espigas deformadas: espiguillas opuestas, entrenudos del raquis alargados, espigas ramificadas o bífidas, espiguillas múltiples y menos espiguillas. Con picloram o dicamba aplicados tarde (hoja bandera visible) hay esterilidad de flores, menos granos por espiga y plantas más bajas por acortamiento del pedúnculo.",
-  "conditions": "2,4-D o MCPA aplicados durante la diferenciación de espiguillas (desde doble arruga hasta espiguilla terminal), o picloram y dicamba en aplicaciones tardías.",
-  "phenology": "Se ve en espigazón; el daño se produce en macollaje avanzado o encañazón.",
+  "conditions": "Fenóxidos (2,4-D, MCPA) aplicados temprano, con el ápice todavía en estado vegetativo (antes de doble arruga), interfieren con la disposición de las espiguillas. Picloram y, en menor grado, dicamba aplicados tarde, después de espiguilla terminal y sobre todo con hoja bandera visible, reducen los granos por espiga. La ventana tolerante va de doble arruga a espiguilla terminal.",
+  "phenology": "Se ve en espigazón; el daño se produce en aplicaciones tempranas (fenóxidos) o tardías, con hoja bandera visible (picloram, dicamba).",
   "lookAlikes": ["fitotoxicidad-als-trigo", "trips-trigo", "pulgon-ruso-trigo"],
   "management": {
     "practices": [
-      "Aplicar fenóxidos en la ventana tradicional (hasta espiga a 1 cm) y respetar el marbete",
+      "Aplicar fenóxidos, picloram y dicamba dentro de la ventana tradicional (de doble arruga a espiguilla terminal; espiga a 1 cm marca la mitad del período) y respetar el marbete",
       "Revisar el registro de aplicaciones del lote para confirmar el diagnóstico"
     ]
   },
