@@ -75,8 +75,7 @@ export function DiagnosisChat({
   const [photos, setPhotos] = useState<Photo[]>([]);
   const [geo, setGeo] = useState<Geo>({ state: "off" });
   const [fieldChoice, setFieldChoice] = useState(initialField ?? "auto");
-  // Coming from a field's profile: show the details so the chosen field is visible.
-  const [details, setDetails] = useState(Boolean(initialField));
+  const [details, setDetails] = useState(false);
   const [fields, setFields] = useState<Fields>({});
   const setField = (f: FormField, v: string[]) =>
     setFields((prev) => ({ ...prev, [f]: v }));
@@ -302,7 +301,15 @@ export function DiagnosisChat({
 
   return (
     <div className="flex flex-1 flex-col gap-4">
-      <CropPicker crop={crop} onChange={chooseCrop} disabled={locked} />
+      <div className="grid grid-cols-2 items-start gap-3">
+        <CropPicker crop={crop} onChange={chooseCrop} disabled={locked} />
+        <FieldChoice
+          fields={ownFields}
+          value={fieldChoice}
+          onChange={setFieldChoice}
+          disabled={locked}
+        />
+      </div>
 
       <div aria-live="polite" className="flex flex-1 flex-col gap-3">
         <BotBubble>
@@ -365,12 +372,6 @@ export function DiagnosisChat({
               />
             ))}
             <LocationField geo={geo} setGeo={setGeo} disabled={busy} />
-            <FieldChoice
-              fields={ownFields}
-              value={fieldChoice}
-              onChange={setFieldChoice}
-              disabled={busy}
-            />
           </section>
         )}
         <div ref={endRef} />
