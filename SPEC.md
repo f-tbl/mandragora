@@ -210,13 +210,13 @@ En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el
 // índices: diagnoses.location (2dsphere), diagnoses.createdAt, diagnoses.crop
 ```
 
-Los schemas Zod viven en un único lugar (`src/lib/schemas/`) y sirven para validar la entrada de las Server Actions, los documentos de Mongo y el structured output de Claude.
+Los schemas Zod viven en un único lugar (`src/models/`, junto a las colecciones tipadas) y sirven para validar la entrada de las Server Actions, los documentos de Mongo y el structured output de Claude.
 
 ---
 
 ## 10. Acceso a datos (sin API REST)
 
-La app no expone una API: **las lecturas las hacen Server Components** que consultan Mongo directo, y **las escrituras son Server Actions** en `src/actions/<recurso>.ts`. Cada action: verifica sesión y rol → valida con Zod → llama a la lógica de `src/lib` → devuelve un objeto serializable (sin documentos de Mongo crudos ni coordenadas).
+La app no expone una API: **las lecturas las hacen Server Components** que consultan Mongo directo, y **las escrituras son Server Actions** en un `actions.ts` dentro de la ruta que las usa (si las usan varias rutas, en el segmento padre común). Cada action: verifica sesión y rol → valida con Zod (`src/models`) → llama al controller de `src/controllers` → devuelve un objeto serializable (sin documentos de Mongo crudos ni coordenadas).
 
 **Lecturas (Server Components)**
 
@@ -228,14 +228,15 @@ La app no expone una API: **las lecturas las hacen Server Components** que consu
 
 **Escrituras (Server Actions)**
 
-| Archivo | Action | Descripción |
+| Dónde vive (`src/app/…/actions.ts`) | Action | Descripción |
 |---|---|---|
-| `auth.ts` | `login` · `logout` | Sesión (redirige; funciona sin JS) |
-| `diagnoses.ts` | `createDiagnosis(formData)` | Crea el diagnóstico; devuelve un async generator con los pasos y el resultado (§3.3) |
-| | `answerRound(id, formData)` | Respuestas y fotos de una ronda (mismo streaming) |
+| `login/` | `login` | Inicia sesión (redirige; funciona sin JS) |
+| `(app)/` | `logout` | Cierra sesión; la usa el layout de todas las vistas |
+| Ruta de nuevo diagnóstico | `createDiagnosis(formData)` | Crea el diagnóstico; devuelve un async generator con los pasos y el resultado (§3.3) |
+| Ruta del diagnóstico | `answerRound(id, formData)` | Respuestas y fotos de una ronda (mismo streaming) |
 | | `sendFeedback(id, input)` | 👍 / 👎 + corrección |
-| `products.ts` | `createProduct(input)` | Producto del usuario; dispara la verificación |
-| `admin.ts` | `saveCatalogEntry` · `deleteCatalogEntry` · `saveProduct` · `promoteProduct` · `reverifyProduct` · `reviewFeedback` | Panel de administración (rol `admin`) |
+| Ruta de productos | `createProduct(input)` | Producto del usuario; dispara la verificación |
+| Cada sección de `admin/` | `saveCatalogEntry` · `deleteCatalogEntry` · `saveProduct` · `promoteProduct` · `reverifyProduct` · `reviewFeedback` | Panel de administración (rol `admin`) |
 
 **Única excepción:** `GET /api/photos/:id` sirve las fotos de GridFS. Un `<img>` necesita una URL, y el service worker la cachea para ver el historial sin conexión (§8).
 
