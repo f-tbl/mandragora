@@ -1,5 +1,5 @@
 import { createHash, createHmac, timingSafeEqual } from "node:crypto";
-import { type Role, type Session, sessionSchema } from "@/lib/schemas/auth";
+import { type Role, type Session, sessionSchema } from "@/models/auth";
 
 export const SESSION_COOKIE = "session";
 export const SESSION_MAX_AGE_S = 60 * 60 * 24 * 30;
@@ -8,7 +8,7 @@ const sign = (data: string, secret: string) =>
   createHmac("sha256", secret).update(data).digest("base64url");
 
 // Hashing first makes lengths equal, so timingSafeEqual never throws.
-const safeEqual = (a: string, b: string) =>
+export const safeEqual = (a: string, b: string) =>
   timingSafeEqual(
     createHash("sha256").update(a).digest(),
     createHash("sha256").update(b).digest(),
@@ -39,32 +39,6 @@ export function verifySessionToken(
   } catch {
     return null;
   }
-}
-
-type Credentials = {
-  APP_USER: string;
-  APP_PASSWORD: string;
-  ADMIN_USER: string;
-  ADMIN_PASSWORD: string;
-};
-
-export function roleForCredentials(
-  username: string,
-  password: string,
-  c: Credentials,
-): Role | null {
-  // Compare all four up front so timing doesn't reveal which username exists.
-  const checks = [
-    safeEqual(username, c.ADMIN_USER),
-    safeEqual(password, c.ADMIN_PASSWORD),
-    safeEqual(username, c.APP_USER),
-    safeEqual(password, c.APP_PASSWORD),
-  ];
-  const admin = checks[0] && checks[1];
-  const user = checks[2] && checks[3];
-  if (admin) return "admin";
-  if (user) return "user";
-  return null;
 }
 
 // Only same-origin relative paths, to avoid open redirects after login.

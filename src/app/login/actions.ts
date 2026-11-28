@@ -2,15 +2,15 @@
 
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
+import { roleForCredentials } from "@/controllers/auth";
 import {
   createSessionToken,
-  roleForCredentials,
   SESSION_COOKIE,
   SESSION_MAX_AGE_S,
   safeNextPath,
 } from "@/lib/auth/session";
 import { env } from "@/lib/env";
-import { loginSchema } from "@/lib/schemas/auth";
+import { loginSchema } from "@/models/auth";
 
 export async function login(formData: FormData) {
   const next = safeNextPath(formData.get("next"));
@@ -37,9 +37,4 @@ export async function login(formData: FormData) {
     },
   );
   redirect(next);
-}
-
-export async function logout() {
-  (await cookies()).delete(SESSION_COOKIE);
-  redirect("/login");
 }
