@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   areaHa,
+  boundaryDistanceKm,
   centroid,
   closeRing,
   distanceKm,
@@ -51,5 +52,27 @@ describe("polygon", () => {
 
   it("measures distances in km", () => {
     expect(distanceKm(square[0], square[3])).toBeCloseTo(1, 1);
+  });
+});
+
+describe("boundaryDistanceKm", () => {
+  const shift = (ring: LngLat[], dx: number): LngLat[] =>
+    ring.map(([x, y]) => [x + dx, y]);
+
+  it("measures edge to edge, not centroid to centroid", () => {
+    // Same 1 km square, 3 km to the east: 2 km between the facing edges.
+    const east = shift(square, 3 * dLng);
+    expect(boundaryDistanceKm(square, east)).toBeCloseTo(2, 1);
+    expect(boundaryDistanceKm(east, square)).toBeCloseTo(2, 1);
+  });
+
+  it("is 0 when fields touch, overlap or one contains the other", () => {
+    expect(boundaryDistanceKm(square, shift(square, dLng))).toBe(0);
+    expect(boundaryDistanceKm(square, shift(square, dLng / 2))).toBe(0);
+    const inner: LngLat[] = square.map(([x, y]) => [
+      -60.57 + dLng / 2 + (x + 60.57 - dLng / 2) / 4,
+      lat + 0.0045 + (y - lat - 0.0045) / 4,
+    ]);
+    expect(boundaryDistanceKm(square, inner)).toBe(0);
   });
 });

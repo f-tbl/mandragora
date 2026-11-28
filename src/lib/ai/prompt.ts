@@ -324,13 +324,13 @@ export function renderFieldContext(ctx: FieldContext): string {
   );
   lines.push(
     ctx.neighbors.length
-      ? `Problemas diagnosticados en campos vecinos (a menos de ${ctx.neighborKm} km, últimos ${ctx.neighborDays} días):\n${ctx.neighbors
+      ? `Problemas diagnosticados en campos vecinos en los últimos ${ctx.neighborDays} días (cada uno cuenta solo si el campo vecino está dentro de su distancia de dispersión):\n${ctx.neighbors
           .map(
             (n) =>
-              `- ${n.name} (${n.type}, id ${n.catalogId}): ${n.cases} caso(s) en ${n.fields} campo(s), en ${n.crops.map((c) => CROP_LABELS[c].toLowerCase()).join(" y ")}; el último en ${monthYear(n.lastDate)}`,
+              `- ${n.name} (${n.type}, id ${n.catalogId}): ${n.cases} caso(s) en ${n.fields} campo(s), en ${n.crops.map((c) => CROP_LABELS[c].toLowerCase()).join(" y ")}, a menos de ${n.radiusKm} km; el último en ${monthYear(n.lastDate)}`,
           )
           .join("\n")}`
-      : `Sin problemas diagnosticados en campos vecinos (a menos de ${ctx.neighborKm} km, últimos ${ctx.neighborDays} días).`,
+      : `Sin problemas diagnosticados en campos vecinos en los últimos ${ctx.neighborDays} días.`,
   );
   return lines.join("\n");
 }

@@ -11,6 +11,7 @@
   "description": "Agallas o tumores en el tronco de la vid.",
   "conditions": "Identificada en distintas zonas vitícolas de Mendoza; A. vitis es la especie patógena predominante en la vid.",
   "phenology": "Plantas establecidas; las agallas se ven en el tronco.",
+  "spread": "ninguna",
   "lookAlikes": ["filoxera-vid"],
   "management": {
     "practices": [

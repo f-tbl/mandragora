@@ -11,6 +11,7 @@
   "description": "Decoloración de la vaina foliar y de los nudos del tallo, que se pudre por completo con olor desagradable. La parte superior de la planta se separa fácilmente del resto. Retraso y detención del crecimiento.",
   "conditions": "Lluvias intensas intermitentes seguidas de alta temperatura y humedad.",
   "phenology": "Etapa vegetativa y reproductiva.",
+  "spread": "corta",
   "lookAlikes": [
     "podredumbre-tallo-fusarium-maiz",
     "podredumbre-carbonosa-maiz"

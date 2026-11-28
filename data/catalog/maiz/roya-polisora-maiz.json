@@ -11,6 +11,7 @@
   "description": "Pústulas más chicas, redondas y anaranjadas que las de la roya común, agrupadas y sobre todo en el haz. Avanza muy rápido y puede superar el 50 % de área foliar afectada.",
   "conditions": "Altas temperaturas; siembras tardías y puente verde.",
   "phenology": "Maíces tardíos, desde marzo.",
+  "spread": "larga",
   "lookAlikes": ["roya-comun-maiz"],
   "management": {
     "practices": [

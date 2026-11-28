@@ -11,6 +11,7 @@
   "description": "Pulgón chico, verde pálido, alargado en forma de huso y a veces cubierto de cera polvorienta; con lupa se ve un segundo apéndice sobre la cola que le da aspecto de \"doble cola\". Forma colonias en la parte superior de las plantas, dentro de las hojas enrolladas. La succión enrolla las hojas a lo largo y las toxinas de la saliva causan estrías longitudinales blancas con temperaturas templadas o púrpuras con frío. Las plantas muy atacadas quedan achaparradas y aplastadas, con macollos casi horizontales. Si ataca en hoja bandera, las espigas salen vanas o malformadas, o no llegan a emerger.",
   "conditions": "Mayor daño en primaveras secas.",
   "phenology": "Todo el ciclo, sobre todo desde fin de macollaje; después de grano pastoso ya no causa daño.",
+  "spread": "media",
   "lookAlikes": [
     "enanismo-amarillo-trigo",
     "mosaico-estriado-trigo",

@@ -10,6 +10,7 @@
   "description": "Clorosis entre las nervaduras, que quedan verdes, empezando en las hojas basales y avanzando hacia las jóvenes a medida que se agrava; puede aparecer necrosis y defoliación prematura. Se diferencia de la clorosis férrica porque esta empieza en las hojas más jóvenes.",
   "conditions": "Suelos con baja disponibilidad de magnesio.",
   "phenology": "Desde mediados del verano.",
+  "spread": "ninguna",
   "lookAlikes": [
     "clorosis-ferrica-vid",
     "carencia-potasio-vid",

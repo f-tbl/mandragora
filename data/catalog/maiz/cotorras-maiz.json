@@ -11,6 +11,7 @@
   "description": "Espigas deschaladas con los granos expuestos y comidos; granos caídos al pie de las plantas. Las aves llegan en bandada y dejan centinelas.",
   "conditions": "Lotes cercanos a colonias de nidos (cotorras) o a barrancas (loros). El daño depende del tamaño de la bandada y de la frecuencia de visitas.",
   "phenology": "Llenado de granos y madurez.",
+  "spread": "media",
   "lookAlikes": ["oruga-espiga-maiz"],
   "management": {
     "practices": ["Ubicar las colonias de nidos cercanas"]

@@ -11,6 +11,7 @@
   "description": "El síntoma más visible es la espiga blanqueada, total o parcialmente, a partir de un punto de infección gris negruzco en el raquis o en la base de la espiga: todas las espiguillas por encima de ese punto se secan y quedan blancas, con granos chicos, arrugados y malformados o sin grano. En hojas es menos frecuente antes de espigazón: manchas elípticas o en forma de ojo, de centro gris a castaño claro y borde gris oscuro a castaño rojizo, a veces con halo amarillo. Se confunde con la fusariosis, pero las esporas sobre la espiga son grises y no rosadas o anaranjadas.",
   "conditions": "Temperaturas de 24 a 28 °C, lluvias y 9 a 24 h de mojado. En Argentina se registró en Chaco.",
   "phenology": "Espigazón y llenado.",
+  "spread": "media",
   "lookAlikes": ["fusariosis-espiga-trigo"],
   "management": {
     "practices": [

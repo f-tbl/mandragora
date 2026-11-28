@@ -11,6 +11,7 @@
   "description": "En la raíz se ven las hembras adultas: pequeñas esferas blancas que sobresalen de las raíces; al morir se transforman en quistes marrones llenos de huevos. En la parte aérea puede haber manchones en el lote con plantas más bajas, hojas amarillentas o con moteado y, en casos graves, plantas muertas. Pero muchas veces reduce el rendimiento sin síntomas aéreos. En Córdoba (INTA) se vio que el aspecto aéreo no indica si el nematodo está o no, y los síntomas aéreos también pueden deberse a otros nematodos, enfermedades de suelo o carencias: solo el análisis de suelo y raíces lo confirma.",
   "conditions": "Presente en Argentina desde su hallazgo en Córdoba. Las pérdidas sin síntomas son más comunes con buena humedad del suelo.",
   "phenology": "Todo el ciclo.",
+  "spread": "ninguna",
   "lookAlikes": [
     "muerte-subita-soja",
     "carencia-azufre-soja",

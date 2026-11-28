@@ -11,6 +11,7 @@
   "description": "Aparece sobre todo después de espigazón, en tallos y vainas; en ataques severos también en hojas, glumas y aristas. Pústulas alargadas (unos 3 mm de ancho por 10 mm de largo) con esporas castaño rojizas, de un rojo más intenso que las otras royas; al salir rompen la epidermis y dejan bordes desgarrados, con aspecto deshilachado. Después aparecen pústulas negras.",
   "conditions": "Aparece al final del ciclo, porque requiere temperaturas más altas que las otras royas (19-22 °C) y 8 a 10 h de mojado por lluvia o rocío.",
   "phenology": "Temprano (plántula o macollaje) o tardío (antesis y llenado). Su prevalencia es baja y muy regionalizada.",
+  "spread": "larga",
   "lookAlikes": ["roya-hoja-trigo", "roya-amarilla-trigo"],
   "management": {
     "practices": [

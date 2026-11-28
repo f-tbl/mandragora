@@ -10,6 +10,7 @@
   "description": "Cepas de porte achaparrado, con entrenudos cortos y yemas axilares poco desarrolladas. Los síntomas aparecen primero en las hojas más viejas: los bordes amarillean y después se necrosan.",
   "conditions": "Suelos con baja disponibilidad de potasio.",
   "phenology": "Verano, en hojas basales.",
+  "spread": "ninguna",
   "lookAlikes": [
     "enrollamiento-vid",
     "clorosis-ferrica-vid",

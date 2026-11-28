@@ -11,6 +11,7 @@
   "description": "Numerosas manchas pequeñas y redondeadas, de 1 a 3 mm, pardas, rodeadas generalmente de un anillo o halo oscuro o púrpura (aspecto de ojo). Con ataques severos se unen en áreas necróticas. Empieza en las hojas superiores y, hacia la madurez, también afecta el tallo y las chalas.",
   "conditions": "Prevalencia baja en Argentina.",
   "phenology": "Desde la floración hasta la madurez fisiológica.",
+  "spread": "corta",
   "lookAlikes": ["mancha-blanca-maiz", "roya-comun-maiz"],
   "management": {
     "practices": ["Rotar cultivos y manejar el rastrojo"]

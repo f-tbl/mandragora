@@ -11,6 +11,7 @@
   "description": "Insectos muy chicos (1 a 1,5 mm) y alargados; las ninfas se parecen a los adultos pero no tienen alas. Raspan la superficie de los folíolos y succionan los jugos: las hojas toman un aspecto plateado o gris que luego pasa a castaño rojizo. Los folíolos quedan más chicos y caen antes. El plateado suele verse en las hojas de abajo mientras los insectos están en el estrato superior. Caliothrips phaseoli es la especie con más reportes de daño en Argentina.",
   "conditions": "Sequía y altas temperaturas. Las sojas retrasadas pueden albergar más de una generación.",
   "phenology": "Puede haber respuesta al control hasta R5.5.",
+  "spread": "media",
   "lookAlikes": ["aranuela-roja-soja"],
   "management": {
     "practices": [

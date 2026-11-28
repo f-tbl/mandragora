@@ -11,6 +11,7 @@
   "description": "Aparece primero en las hojas inferiores, unas 2 a 3 semanas antes de panojar, como manchas chicas castaño claro. Luego forma lesiones largas (hasta 5 cm), angostas y rectangulares, castaño claro que pasan a gris, limitadas por las nervaduras: los bordes rectos y paralelos permiten diagnosticarla. Al unirse secan la hoja entera; también aparecen en las chalas. Puede inducir amarillamiento foliar.",
   "conditions": "Alta humedad y temperatura, períodos prolongados de lluvia. Sobrevive en los residuos de cosecha.",
   "phenology": "Etapa vegetativa y reproductiva.",
+  "spread": "media",
   "lookAlikes": [
     "tizon-foliar-maiz",
     "mancha-blanca-maiz",

@@ -11,6 +11,7 @@
   "description": "Larvas verde claro con finas rayas blanquecinas a lo largo del dorso, de hasta unos 35 mm, con solo tres pares de patas falsas: se desplazan arqueando el cuerpo, como si midieran el camino. Comen el tejido de la hoja entre las nervaduras y reducen el área foliar; en ataques intensos, junto con la oruga de la alfalfa, defolian y comen brotes y botones florales. Se confunde con la falsa medidora (Chrysodeixis includens), que también tiene tres pares de patas falsas.",
   "conditions": "Con humedad relativa alta suelen aparecer hongos entomopatógenos que bajan bruscamente la población.",
   "phenology": "Etapa vegetativa y reproductiva de la soja.",
+  "spread": "media",
   "lookAlikes": [
     "oruga-bolillera-soja",
     "oruga-leguminosas-soja",

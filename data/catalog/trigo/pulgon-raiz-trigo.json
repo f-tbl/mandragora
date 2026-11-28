@@ -11,6 +11,7 @@
   "description": "Colonias bajo el suelo, en las raíces de los primeros centímetros. Atacan por manchones y las plantas quedan con menor desarrollo. Geoica lucifuga es globular, amarillenta y cubierta de cera blanca.",
   "conditions": "Favorecidos por la falta de remoción del suelo.",
   "phenology": "Etapas vegetativas.",
+  "spread": "corta",
   "lookAlikes": ["podredumbre-raiz-trigo", "pietin-trigo"],
   "management": {
     "practices": [

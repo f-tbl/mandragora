@@ -85,9 +85,10 @@ export const fieldContextSchema = z.object({
       cases: z.number(),
       fields: z.number(),
       lastDate: z.string(),
+      /** The problem's spread distance: neighbors farther away don't count. */
+      radiusKm: z.number(),
     }),
   ),
-  neighborKm: z.number(),
   neighborDays: z.number(),
 });
 export type FieldContext = z.infer<typeof fieldContextSchema>;
@@ -128,7 +129,6 @@ export const fieldProfileSchema = z.object({
   field: publicFieldSchema,
   history: z.array(fieldHistoryItemSchema),
   neighbors: fieldContextSchema.shape.neighbors,
-  neighborKm: z.number(),
   neighborDays: z.number(),
 });
 export type FieldProfile = z.infer<typeof fieldProfileSchema>;

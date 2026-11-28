@@ -11,6 +11,7 @@
   "description": "Senescencia prematura y ascendente de las hojas: la planta se seca antes de tiempo y el ápice se dobla. En los entrenudos inferiores hay estrías o manchas castañas. Al cortar la base del tallo, la médula está podrida y deshilachada, de color blanco rosado a salmón, y la planta se quiebra o vuelca. Con F. graminearum los entrenudos se ven canela o marrón por fuera y rosados por dentro, con puntos negros; con F. verticillioides la médula es crema a rosada.",
   "conditions": "F. graminearum: tiempo cálido y húmedo; F. verticillioides: algo más seco. El estrés hace a la planta más susceptible.",
   "phenology": "Fin de ciclo, después de la floración.",
+  "spread": "corta",
   "lookAlikes": [
     "antracnosis-maiz",
     "podredumbre-seca-espiga-maiz",

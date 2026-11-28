@@ -11,6 +11,7 @@
   "description": "Primero puntitos amarillentos. Después pústulas pulverulentas amarillo anaranjadas, chicas, ordenadas en estrías largas entre las nervaduras en hojas de plantas adultas; en plántulas aparecen agrupadas, sin formar estrías. También en la cara interna de las glumas y en las vainas. Es más amarilla que las otras royas. Al final del ciclo aparecen pústulas negras, también en estrías, que quedan adheridas a la hoja.",
   "conditions": "Humedad y lloviznas con un mínimo de 3 a 6 h de mojado de hojas. Las razas nuevas se adaptan también a temperaturas altas.",
   "phenology": "Las estrías se ven a partir de encañazón.",
+  "spread": "larga",
   "lookAlikes": ["roya-hoja-trigo", "roya-tallo-trigo"],
   "management": {
     "practices": [

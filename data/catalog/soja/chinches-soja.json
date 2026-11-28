@@ -11,6 +11,7 @@
   "description": "Chinches con cuerpo en forma de escudo. La chinche verde (Nezara viridula) adulta mide unos 12 a 15 mm. La chinche de la alfalfa (Piezodorus guildinii) es más chica, verde, con una banda rojiza en el pronoto; sus ninfas chicas tienen cabeza y pronoto negros y abdomen rojo con marcas negras. Adultos y ninfas pican vainas y granos: el daño es directo e irreversible, con vainas vanas o semivanas que caen y granos chicos, deformes y arrugados. Con ataques durante la formación y el llenado de vainas, la planta retiene las hojas verdes cuando el resto del lote madura. P. guildinii es la que más daño causa.",
   "conditions": "Poblaciones altas en sojas retrasadas.",
   "phenology": "Llenado de grano; se demostró ganancia de rendimiento controlando incluso después de R6.",
+  "spread": "media",
   "lookAlikes": ["picudo-negro-soja"],
   "management": {
     "practices": [

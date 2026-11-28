@@ -10,6 +10,7 @@
   "description": "Clorosis en los bordes de los folíolos que avanza hacia el centro y después se necrosa (marchitamiento pardo amarillento desde el borde); las hojas afectadas se pliegan antes de lo normal. En etapas vegetativas tempranas empieza en las hojas inferiores, porque el potasio se mueve hacia las hojas nuevas, y con deficiencia severa sube a las superiores. En etapas reproductivas medias a tardías los mismos síntomas aparecen en hojas del tercio medio o superior. A diferencia de la clorosis férrica, no se ubica entre las nervaduras.",
   "conditions": "Problema creciente en suelos del Litoral (Entre Ríos) según las redes de ensayo de INTA y Fertilizar.",
   "phenology": "Desde V3 en hojas inferiores; en etapas reproductivas medias a tardías, en hojas del tercio medio o superior.",
+  "spread": "ninguna",
   "lookAlikes": [
     "carencia-azufre-soja",
     "nematodo-quiste-soja",

@@ -11,6 +11,7 @@
   "description": "Larvas alargadas, cilíndricas y duras, marrón claro a amarillentas, de hasta 20-22 mm. Dañan la semilla y la plántula en germinación: fallas de emergencia, plantas marchitas o muertas y lotes ralos.",
   "conditions": "Parte del complejo de insectos de suelo; más daño cuando el antecesor es una pastura y en siembra directa.",
   "phenology": "Siembra y germinación.",
+  "spread": "corta",
   "lookAlikes": [
     "gusano-blanco-trigo",
     "mosca-semilla-maiz",

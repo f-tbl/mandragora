@@ -11,6 +11,7 @@
   "description": "En las hojas nuevas, un moteado verde pálido o amarillento sobre un fondo verde más oscuro (mosaico), a veces con estrías amarillas de bordes irregulares entre las nervaduras. Las hojas cloróticas pueden tomar un color bronceado o rojizo. Las infecciones tempranas causan enanismo y espigas chicas y mal granadas.",
   "conditions": "El sorgo de Alepo es fuente de infección.",
   "phenology": "Más visible en hojas nuevas; más dañino con infecciones tempranas.",
+  "spread": "media",
   "lookAlikes": [
     "carencia-zinc-maiz",
     "achaparramiento-maiz",

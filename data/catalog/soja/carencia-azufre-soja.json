@@ -10,6 +10,7 @@
   "description": "El síntoma más común es que el verde pierde intensidad (menos clorofila). El amarillamiento aparece primero en las hojas jóvenes, a diferencia del nitrógeno, que afecta primero las hojas viejas.",
   "conditions": "Más probable en soja de segunda, por la extracción del cultivo antecesor.",
   "phenology": "Etapa vegetativa.",
+  "spread": "ninguna",
   "lookAlikes": [
     "mosaico-soja",
     "fitotoxicidad-2-4-d-soja",

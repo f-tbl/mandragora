@@ -165,9 +165,9 @@ describe("buildDiagnosisPrompt", () => {
           cases: 3,
           fields: 2,
           lastDate: "2026-11-01T12:00:00.000Z",
+          radiusKm: 30,
         },
       ],
-      neighborKm: 3,
       neighborDays: 365,
     };
     const p = buildDiagnosisPrompt({ ...args, fieldContext: ctx });
@@ -178,7 +178,8 @@ describe("buildDiagnosisPrompt", () => {
     expect(text).toContain("Roya asiática de la soja (enfermedad");
     expect(text).toContain("Mancha marrón (enfermedad");
     expect(text).toContain("3 caso(s) en 2 campo(s)");
-    expect(text).toContain("a menos de 3 km");
+    expect(text).toContain("a menos de 30 km");
+    expect(text).toContain("distancia de dispersión");
     // Same static system prompt with or without a field: the cache still hits.
     expect(p.system).toEqual(buildDiagnosisPrompt(args).system);
     expect(

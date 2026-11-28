@@ -10,6 +10,7 @@
   "description": "Franjas cloróticas en las hojas jóvenes, a ambos lados de la nervadura central. A veces la aparición de los síntomas no coincide con el inicio del problema.",
   "conditions": "Cerca del 66 % de los suelos pampeanos tiene niveles medios a bajos de zinc; el maíz es de los cultivos más sensibles.",
   "phenology": "Etapas vegetativas tempranas.",
+  "spread": "ninguna",
   "lookAlikes": [
     "carencia-nitrogeno-maiz",
     "rayado-bacteriano-maiz",

@@ -118,3 +118,66 @@ export const reachKm = (ring: LngLat[]) => {
   const c = centroid(ring);
   return Math.max(...openRing(ring).map((p) => distanceKm(c, p)));
 };
+
+/** Ray casting on projected coordinates. */
+function insideRing(p: [number, number], ring: [number, number][]) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i];
+    const [xj, yj] = ring[j];
+    if (
+      yi > p[1] !== yj > p[1] &&
+      p[0] < ((xj - xi) * (p[1] - yi)) / (yj - yi) + xi
+    )
+      inside = !inside;
+  }
+  return inside;
+}
+
+function pointSegmentM(
+  p: [number, number],
+  a: [number, number],
+  b: [number, number],
+) {
+  const dx = b[0] - a[0];
+  const dy = b[1] - a[1];
+  const len2 = dx * dx + dy * dy;
+  const t = len2
+    ? Math.max(0, Math.min(1, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / len2))
+    : 0;
+  return Math.hypot(p[0] - (a[0] + t * dx), p[1] - (a[1] + t * dy));
+}
+
+/**
+ * Shortest distance in km between two field boundaries: 0 if they touch,
+ * overlap or one contains the other. Fields are close, so one shared projection
+ * is accurate enough.
+ */
+export function boundaryDistanceKm(a: LngLat[], b: LngLat[]): number {
+  const ra = openRing(a);
+  const rb = openRing(b);
+  const proj = projector([...ra, ...rb]);
+  const pa = ra.map(proj.to);
+  const pb = rb.map(proj.to);
+  if (pa.some((p) => insideRing(p, pb)) || pb.some((p) => insideRing(p, pa)))
+    return 0;
+  for (let i = 0; i < ra.length; i++)
+    for (let j = 0; j < rb.length; j++)
+      if (
+        segmentsCross(
+          ra[i],
+          ra[(i + 1) % ra.length],
+          rb[j],
+          rb[(j + 1) % rb.length],
+        )
+      )
+        return 0;
+  let min = Number.POSITIVE_INFINITY;
+  const edges = (ring: [number, number][]) =>
+    ring.map((p, i) => [p, ring[(i + 1) % ring.length]] as const);
+  for (const p of pa)
+    for (const [s, e] of edges(pb)) min = Math.min(min, pointSegmentM(p, s, e));
+  for (const p of pb)
+    for (const [s, e] of edges(pa)) min = Math.min(min, pointSegmentM(p, s, e));
+  return min / 1000;
+}

@@ -60,9 +60,11 @@ async function Profile({ params }: Pick<PageProps<"/campos/[id]">, "params">) {
           Riesgo por campos vecinos
         </h2>
         <p className="text-sm text-muted-foreground">
-          Problemas diagnosticados en campos a menos de {profile.neighborKm} km
-          en los últimos {profile.neighborDays} días, sean tuyos o de otros
-          productores. Se suman como factor de riesgo en tus diagnósticos.
+          Problemas diagnosticados en campos vecinos en los últimos{" "}
+          {profile.neighborDays} días, sean tuyos o de otros productores. Cada
+          problema cuenta hasta su distancia de dispersión: por ejemplo, una
+          roya viaja con el viento decenas de km, y una carencia no pasa de un
+          campo a otro. Se suman como factor de riesgo en tus diagnósticos.
         </p>
         {neighbors.length ? (
           <ul className="flex flex-col gap-2">
@@ -76,7 +78,7 @@ async function Profile({ params }: Pick<PageProps<"/campos/[id]">, "params">) {
                   {n.cases} {n.cases === 1 ? "caso" : "casos"} en {n.fields}{" "}
                   {n.fields === 1 ? "campo vecino" : "campos vecinos"} (
                   {n.crops.map((c) => CROP_LABELS[c].toLowerCase()).join(", ")})
-                  · último: {date(n.lastDate)}
+                  a menos de {n.radiusKm} km · último: {date(n.lastDate)}
                 </span>
               </li>
             ))}

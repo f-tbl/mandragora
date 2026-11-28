@@ -10,6 +10,7 @@
   "description": "Los bordes y las puntas de las hojas más viejas amarillean y después se secan. Se parece a la falta de magnesio, pero se concentra en los bordes.",
   "conditions": "Suelos con baja disponibilidad de potasio.",
   "phenology": "En cualquier estadío.",
+  "spread": "ninguna",
   "lookAlikes": ["carencia-nitrogeno-maiz"],
   "management": {
     "practices": ["Confirmar con análisis de suelo o de planta"]

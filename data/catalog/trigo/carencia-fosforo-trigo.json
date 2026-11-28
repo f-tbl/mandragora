@@ -10,6 +10,7 @@
   "description": "Hojas verde oscuro apagado que después toman un color rojizo o púrpura característico y llegan a secarse, empezando por las hojas inferiores. Las plantas crecen menos, con menos macollos y raíces secundarias, entrenudos cortos y tallos débiles.",
   "conditions": "Suelos con baja disponibilidad de fósforo.",
   "phenology": "Implantación y macollaje.",
+  "spread": "ninguna",
   "lookAlikes": ["carencia-nitrogeno-trigo", "enanismo-amarillo-trigo"],
   "management": {
     "practices": [

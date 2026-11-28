@@ -11,6 +11,7 @@
   "description": "En las hojas superiores, estrías angostas, acuosas y translúcidas, paralelas a las nervaduras, que se secan y se vuelven castañas; el aspecto acuoso desaparece cuando la hoja se seca. Con humedad salen gotitas de exudado lechoso a amarillento que al secarse dejan granitos ámbar y un brillo glaseado o escamoso. En la espiga (tizón negro), las glumas tienen estrías o bandas púrpura oscuro a negras, sobre todo en la parte superior, y el pedúnculo puede tener lesiones púrpuras. Se diferencia de la mancha de la gluma porque las lesiones son brillantes y en estrías, no polvorientas.",
   "conditions": "Elevada humedad.",
   "phenology": "Parte aérea en general, con mayor frecuencia hojas y glumas.",
+  "spread": "corta",
   "lookAlikes": ["tizon-bacteriano-trigo", "mancha-gluma-trigo"],
   "management": {
     "practices": ["Usar semilla sana"]

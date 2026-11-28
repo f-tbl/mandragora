@@ -11,6 +11,7 @@
   "description": "El extremo del grano donde está el embrión se ve con una mancha castaño oscura a negra, como tiznada; a veces todo el grano se mancha o se arruga. A diferencia de las caries, no forma masas de esporas. Las espigas parecen normales, aunque puede haber lesiones oscuras dentro de las glumas. Se ve sobre todo en el grano cosechado. Reduce la germinación y el vigor.",
   "conditions": "Aumentó con la siembra directa y la fertilización nitrogenada.",
   "phenology": "Llenado de grano y cosecha.",
+  "spread": "ninguna",
   "lookAlikes": [
     "caries-trigo",
     "mancha-borrosa-trigo",

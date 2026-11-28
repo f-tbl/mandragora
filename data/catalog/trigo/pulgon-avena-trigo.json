@@ -11,6 +11,7 @@
   "description": "Pulgones de 1,4 a 2 mm, verde oliva a pardos, con manchas rojizas en la base de los sifones y una banda verde oscura en el dorso. Se ubican en la base del tallo y en hojas basales e intermedias, y pueden llegar a la espiga. Producen encrespamiento de hojas jóvenes, clorosis y retraso del crecimiento. Transmite el virus del enanismo amarillo.",
   "conditions": "Invierno y primavera.",
   "phenology": "De plántula a espigazón.",
+  "spread": "media",
   "lookAlikes": [
     "pulgon-verde-trigo",
     "enanismo-amarillo-trigo",

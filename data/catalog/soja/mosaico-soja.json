@@ -11,6 +11,7 @@
   "description": "Folíolos con mosaico de áreas verde claro y verde oscuro, arrugados y ampollados, más chicos y deformes, con aclaramiento de nervaduras. Es más notorio en las hojas jóvenes y con temperaturas frescas; con calor los síntomas pueden desaparecer. Los entrenudos se acortan. Las vainas son más chicas, deformes y con menos semillas; la semilla puede tener manchas en forma de montura o anillos.",
   "conditions": "Lo transmiten pulgones (áfidos) y la semilla infectada.",
   "phenology": "En cualquier momento del ciclo; los ataques tempranos son los más dañinos.",
+  "spread": "media",
   "lookAlikes": [
     "mildiu-soja",
     "fitotoxicidad-2-4-d-soja",

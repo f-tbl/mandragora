@@ -11,6 +11,7 @@
   "description": "Plantas algo más bajas y con más macollos. Desde espigazón, las espigas quedan más erectas y finas, verde azuladas o de aspecto grasoso, y tardan más en perder el verde; las glumas se separan como si estuvieran \"rellenas\" y, en variedades con aristas, estas son más cortas o faltan. Dentro de cada espiguilla, en lugar del grano hay una \"bolita\" del tamaño y la forma de un grano, llena de esporas negras, que al romperse (por ejemplo en la cosecha) libera un polvo con fuerte olor a pescado.",
   "conditions": "Se distribuye en todas las subregiones trigueras.",
   "phenology": "Evidente desde espigazón y sobre todo en la cosecha.",
+  "spread": "ninguna",
   "lookAlikes": ["carbon-volador-trigo"],
   "management": {
     "practices": ["Sembrar semilla sana y curada"]

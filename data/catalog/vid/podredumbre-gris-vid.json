@@ -11,6 +11,7 @@
   "description": "Afección centrada en el racimo. Desde el envero, granos sueltos que se ponen castaños (variedades blancas) o rojizos (tintas), se ablandan y se agrietan; sobre ellos crece un moho gris aterciopelado que se extiende a los granos vecinos. Con primaveras húmedas puede haber manchas castañas y blandas en brotes y axilas, que se marchitan o quiebran. Combinado con otros hongos da la podredumbre de los racimos. Las lluvias antes de la cosecha y las heridas (insectos, pájaros, granizo) provocan un desarrollo explosivo.",
   "conditions": "Temperaturas de 19 a 23 °C desde envero, humedad relativa superior al 80 % y agua libre.",
   "phenology": "Desde envero hasta la cosecha.",
+  "spread": "media",
   "lookAlikes": ["podredumbre-acida-vid", "lobesia-botrana-vid"],
   "management": {
     "practices": [

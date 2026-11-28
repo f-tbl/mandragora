@@ -11,6 +11,7 @@
   "description": "Las vides pierden vigor: brotes más cortos y finos, hojas más chicas, la planta deja de producir, se secan uno o más brazos y al final muere. Las raíces quedan débiles, escasas y ennegrecidas, con la corteza que se desprende y quistes (\"perlas\") adheridos, sin nudos ni agallas, lo que la diferencia de los nematodos agalladores. El daño empieza en manchones que se agrandan con los años.",
   "conditions": "Los quistes sobreviven muchos años en el suelo. El daño es irreversible.",
   "phenology": "Plantas establecidas; el decaimiento progresa durante años.",
+  "spread": "ninguna",
   "lookAlikes": [
     "nematodos-agalladores-vid",
     "filoxera-vid",

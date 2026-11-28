@@ -10,6 +10,7 @@
   "description": "Espigas deformadas: espiguillas opuestas, entrenudos del raquis alargados, espigas ramificadas o bífidas, espiguillas múltiples y menos espiguillas. Con picloram o dicamba aplicados tarde (hoja bandera visible) hay esterilidad de flores, menos granos por espiga y plantas más bajas por acortamiento del pedúnculo.",
   "conditions": "Fenóxidos (2,4-D, MCPA) aplicados temprano, con el ápice todavía en estado vegetativo (antes de doble arruga), interfieren con la disposición de las espiguillas. Picloram y, en menor grado, dicamba aplicados tarde, después de espiguilla terminal y sobre todo con hoja bandera visible, reducen los granos por espiga. La ventana tolerante va de doble arruga a espiguilla terminal.",
   "phenology": "Se ve en espigazón; el daño se produce en aplicaciones tempranas (fenóxidos) o tardías, con hoja bandera visible (picloram, dicamba).",
+  "spread": "corta",
   "lookAlikes": ["fitotoxicidad-als-trigo", "trips-trigo", "pulgon-ruso-trigo"],
   "management": {
     "practices": [

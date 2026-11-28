@@ -174,7 +174,7 @@ function FieldContextCard({ ctx }: { ctx: FieldContext }) {
     ...ctx.history.map((h) => `${h.name}: diagnosticado antes en este campo`),
     ...ctx.neighbors.map(
       (n) =>
-        `${n.name}: ${n.cases} ${n.cases === 1 ? "caso" : "casos"} en ${n.fields} ${n.fields === 1 ? "campo vecino" : "campos vecinos"}`,
+        `${n.name}: ${n.cases} ${n.cases === 1 ? "caso" : "casos"} en ${n.fields} ${n.fields === 1 ? "campo vecino" : "campos vecinos"} a menos de ${n.radiusKm} km`,
     ),
   ];
   return (
@@ -191,8 +191,7 @@ function FieldContextCard({ ctx }: { ctx: FieldContext }) {
         </>
       ) : (
         <p className="text-base">
-          Sin problemas previos en el campo ni en campos vecinos (a menos de{" "}
-          {ctx.neighborKm} km).
+          Sin problemas previos en el campo ni en campos vecinos.
         </p>
       )}
     </section>

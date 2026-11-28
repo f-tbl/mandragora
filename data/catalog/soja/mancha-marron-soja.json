@@ -11,6 +11,7 @@
   "description": "En plantas jóvenes, manchas púrpuras en las hojas unifoliadas. Después, en ambas caras de los folíolos, numerosas manchas chicas, irregulares, marrón oscuro, rodeadas por un halo amarillo; al unirse forman manchones irregulares que pueden cubrir gran parte del folíolo. Las hojas amarillean rápido y caen, empezando por el tercio inferior y subiendo durante el llenado de granos. Sobre las lesiones viejas se ven puntos negros (picnidios). En tallos y vainas hay manchas necróticas irregulares.",
   "conditions": "Tiempo templado-cálido y húmedo. La lluvia aumenta la severidad y el tiempo seco frena la diseminación. Se distribuye al azar en el lote.",
   "phenology": "Puede aparecer en cualquier estadío: en cotiledones y hojas unifoliadas desde V2-V3, y en trifolioladas sobre todo entre R1 y R5. Se considera enfermedad de fin de ciclo.",
+  "spread": "corta",
   "lookAlikes": [
     "roya-asiatica-soja",
     "tizon-cercospora-soja",

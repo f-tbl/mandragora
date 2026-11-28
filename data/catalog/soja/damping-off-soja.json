@@ -11,6 +11,7 @@
   "description": "Fallas de plantas en manchones, a menudo en bajos mal drenados: semillas podridas y blandas antes de emerger, o plántulas que se marchitan y mueren después. Pythium y Phytophthora: lesiones acuosas en el hipocótile o los cotiledones, tejido blando y castaño, raíces podridas y poco desarrolladas; más con suelos fríos y encharcados. Rhizoctonia: lesiones castaño rojizas y hundidas en el tallo a la altura del suelo, que lo rodean; el tallo queda firme y seco; más con suelos templados y húmedos. Phomopsis: semilla agrietada con moho blanco tizoso y puntitos castaño rojizos en los cotiledones. Si el micelio es rosa o púrpura, Fusarium.",
   "conditions": "Pythium, Phytophthora y Rhizoctonia en campañas frías y muy húmedas; Fusarium en cálidas y húmedas; Phomopsis con condiciones más secas.",
   "phenology": "Emergencia y primeros estadios vegetativos.",
+  "spread": "ninguna",
   "lookAlikes": ["phytophthora-soja"],
   "management": {
     "practices": ["Vigilar la germinación a pocos días de la siembra"]
