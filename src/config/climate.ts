@@ -21,3 +21,21 @@ export const HUMIDITY: Record<HumidityLevel, { label: string }> = {
   },
   baja: { label: "Humedad baja (sequía o suelo seco)" },
 };
+
+/** Mean temperature to category, with the cutoffs above. */
+export function temperatureLevel(meanC: number): TemperatureLevel {
+  if (meanC < 15) return "frio";
+  if (meanC <= 25) return "templado";
+  return "calido";
+}
+
+// Zone weather (SPEC §7).
+export const WEATHER_PAST_DAYS = 14;
+/** The last days are summarized apart: what favors a problem showing up now. */
+export const WEATHER_RECENT_DAYS = 3;
+export const WEATHER_TIMEOUT_MS = 5000;
+export const FROST_MAX_C = 0;
+export const HEAT_MIN_C = 35;
+export const RAIN_DAY_MM = 1;
+/** Hours at or above this relative humidity approximate leaf wetness. */
+export const HUMID_HOUR_RH = 90;

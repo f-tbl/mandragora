@@ -1,13 +1,22 @@
-import { BellRing, MapPinned, Plus, Stethoscope } from "lucide-react";
+import {
+  BellRing,
+  CloudOff,
+  MapPinned,
+  Plus,
+  Stethoscope,
+  Thermometer,
+} from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { buttonVariants } from "@/components/ui/button";
+import type { TemperatureLevel } from "@/config/climate";
 import { CROP_LABELS } from "@/config/crops";
 import { SPREAD } from "@/config/spread";
 import { getRiskOverview } from "@/controllers/risk";
 import { requireSession } from "@/lib/auth/require-session";
 import type { RiskAlert, RiskOverview } from "@/models/risk";
+import type { WeatherSummary } from "@/models/weather";
 import { MarkRiskSeen } from "./_components/mark-risk-seen";
 
 export const metadata: Metadata = { title: "Riesgo" };
@@ -27,6 +36,21 @@ const date = (iso: string) =>
     month: "short",
     timeZone: "America/Argentina/Buenos_Aires",
   });
+
+const TEMPERATURE_SHORT: Record<TemperatureLevel, string> = {
+  frio: "Frío",
+  templado: "Templado",
+  calido: "Cálido",
+};
+
+const TEMPERATURE_TONE: Record<TemperatureLevel, string> = {
+  frio: "bg-sky-500/15 text-sky-950",
+  templado: "bg-primary/15 text-primary",
+  calido: "bg-orange-500/20 text-orange-950",
+};
+
+const dayLabel = (ymd: string) => date(`${ymd}T12:00:00-03:00`);
+const deg = (n: number) => `${Math.round(n)} °C`;
 
 function spreadLabel(km: number) {
   const level = Object.values(SPREAD).find((s) => s.km === km);
@@ -65,6 +89,10 @@ function AlertCard({ alert }: { alert: RiskAlert }) {
       <p className="text-sm text-muted-foreground">
         Se tienen en cuenta los casos a la distancia a la que se dispersa:{" "}
         {spreadLabel(alert.radiusKm)}.
+        {alert.temperature.length > 0 &&
+          ` La favorece el clima ${alert.temperature
+            .map((t) => TEMPERATURE_SHORT[t].toLowerCase())
+            .join(" o ")}.`}
       </p>
 
       <ul className="flex flex-col gap-1.5">
@@ -74,7 +102,15 @@ function AlertCard({ alert }: { alert: RiskAlert }) {
               href={`/campos/${f.id}`}
               className="flex flex-wrap items-baseline justify-between gap-x-3 rounded-lg border border-primary/15 bg-background/70 px-3 py-2 text-base outline-none hover:border-primary/40 focus-visible:ring-3 focus-visible:ring-ring/50"
             >
-              <span className="font-semibold">{f.name}</span>
+              <span className="flex flex-wrap items-center gap-2">
+                <span className="font-semibold">{f.name}</span>
+                {f.weatherFavors && (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-orange-500/20 px-2 py-0.5 text-xs font-semibold text-orange-950">
+                    <Thermometer className="size-3.5" aria-hidden />
+                    El clima de la zona la favorece
+                  </span>
+                )}
+              </span>
               <span className="text-sm text-muted-foreground">
                 {f.cases} {f.cases === 1 ? "caso" : "casos"} en {f.fields}{" "}
                 {f.fields === 1 ? "campo vecino" : "campos vecinos"}
@@ -98,14 +134,94 @@ function AlertCard({ alert }: { alert: RiskAlert }) {
   );
 }
 
-function FieldRow({ field }: { field: RiskOverview["fields"][number] }) {
+function Stat({ label, value }: { label: string; value: string }) {
   return (
-    <li>
+    <div className="flex flex-col">
+      <dt className="text-xs font-medium text-muted-foreground">{label}</dt>
+      <dd className="font-mono text-sm font-semibold">{value}</dd>
+    </div>
+  );
+}
+
+function FieldWeather({ weather }: { weather: WeatherSummary | null }) {
+  if (!weather)
+    return (
+      <p className="flex items-center gap-2 text-sm text-muted-foreground">
+        <CloudOff className="size-4 shrink-0" aria-hidden />
+        El clima de la zona no está disponible ahora. Vuelve a intentar más
+        tarde.
+      </p>
+    );
+  const { period, recent } = weather;
+  return (
+    <div className="flex flex-col gap-3">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+        <Thermometer className="size-5 text-primary" aria-hidden />
+        <p className="text-3xl font-semibold tracking-tight">
+          {deg(period.tempMean)}
+          <span className="sr-only"> de media</span>
+        </p>
+        <span
+          className={`rounded-full px-2.5 py-0.5 text-sm font-semibold ${TEMPERATURE_TONE[weather.temperature]}`}
+        >
+          {TEMPERATURE_SHORT[weather.temperature]}
+        </span>
+      </div>
+      <p className="text-xs text-muted-foreground">
+        Media de los últimos {period.days} días ({dayLabel(weather.from)} al{" "}
+        {dayLabel(weather.to)})
+      </p>
+      <dl className="grid grid-cols-2 gap-x-4 gap-y-2">
+        <Stat
+          label="Mínima / máxima"
+          value={`${deg(period.tempMin)} / ${deg(period.tempMax)}`}
+        />
+        <Stat
+          label="Lluvia"
+          value={`${Math.round(period.rainMm)} mm · ${period.rainDays} ${period.rainDays === 1 ? "día" : "días"}`}
+        />
+        <Stat label="Humedad media" value={`${period.humidityMean} %`} />
+        <Stat
+          label="Horas con humedad ≥ 90 %"
+          value={`${period.humidHours} h`}
+        />
+        {period.frostDays > 0 && (
+          <Stat
+            label="Heladas"
+            value={`${period.frostDays} ${period.frostDays === 1 ? "día" : "días"}`}
+          />
+        )}
+        {period.heatDays > 0 && (
+          <Stat
+            label="Calor (≥ 35 °C)"
+            value={`${period.heatDays} ${period.heatDays === 1 ? "día" : "días"}`}
+          />
+        )}
+      </dl>
+      <p className="rounded-lg bg-background/70 px-3 py-2 text-sm">
+        <span className="font-semibold">Últimos {recent.days} días:</span> media{" "}
+        {deg(recent.tempMean)}, {Math.round(recent.rainMm)} mm de lluvia,{" "}
+        {recent.humidHours} h con humedad ≥ 90 %.
+      </p>
+    </div>
+  );
+}
+
+function FieldCard({ field }: { field: RiskOverview["fields"][number] }) {
+  return (
+    <li className="flex flex-col gap-4 rounded-2xl border-2 border-border bg-card p-4">
       <Link
         href={`/campos/${field.id}`}
-        className="flex min-h-14 items-center justify-between gap-3 rounded-xl border-2 border-border bg-card px-4 py-3 text-base outline-none hover:border-primary/50 focus-visible:ring-3 focus-visible:ring-ring/50"
+        className="flex min-h-11 items-center justify-between gap-3 rounded-lg text-base outline-none hover:text-primary focus-visible:ring-3 focus-visible:ring-ring/50"
       >
-        <span className="truncate font-semibold">{field.name}</span>
+        <span className="flex min-w-0 flex-col">
+          <span className="truncate text-lg font-semibold">{field.name}</span>
+          {field.crop && (
+            <span className="text-sm text-muted-foreground">
+              {CROP_LABELS[field.crop]}
+            </span>
+          )}
+        </span>
         {field.activeAlerts > 0 ? (
           <span className="shrink-0 rounded-full bg-amber-500/20 px-2 py-0.5 text-xs font-semibold text-amber-950">
             {field.activeAlerts}{" "}
@@ -117,6 +233,7 @@ function FieldRow({ field }: { field: RiskOverview["fields"][number] }) {
           </span>
         )}
       </Link>
+      <FieldWeather weather={field.weather} />
     </li>
   );
 }
@@ -194,12 +311,18 @@ async function Risk() {
       </section>
 
       <section aria-labelledby="tus-campos" className="flex flex-col gap-4">
-        <h2 id="tus-campos" className="text-xl font-semibold">
-          Tus campos
-        </h2>
-        <ul className="flex flex-col gap-2">
+        <div className="flex flex-col gap-1">
+          <h2 id="tus-campos" className="text-xl font-semibold">
+            Tus campos y su clima
+          </h2>
+          <p className="text-sm text-muted-foreground">
+            Clima de la zona de cada campo, aproximado a 1 km. Frío es una media
+            menor a 15 °C, templado de 15 a 25 °C y cálido mayor a 25 °C.
+          </p>
+        </div>
+        <ul className="flex flex-col gap-3">
           {risk.fields.map((f) => (
-            <FieldRow key={f.id} field={f} />
+            <FieldCard key={f.id} field={f} />
           ))}
         </ul>
       </section>
@@ -212,7 +335,7 @@ export default function RiskPage() {
     <main className="mx-auto flex w-full max-w-7xl flex-1 flex-col gap-6 px-4 py-5 sm:px-6 lg:px-10 lg:py-8">
       <MarkRiskSeen />
       <header className="flex flex-col gap-1">
-        <p className="eyebrow">Campos cercanos</p>
+        <p className="eyebrow">Campos cercanos y clima</p>
         <h1 className="text-3xl font-semibold tracking-tight lg:text-4xl">
           Riesgo
         </h1>

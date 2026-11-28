@@ -217,6 +217,8 @@ Una pantalla en el menú, debajo de "Mis campos", que junta para todos los campo
 
 - **Alertas de campos cercanos:** el mismo cálculo de campos vecinos (§6.1: campos de cualquier rol, distancia según el `spread` de cada problema, anónimo) se corre para cada campo propio y se agrupa por problema. Cada alerta muestra el nombre, tipo, cultivos, la distancia de dispersión, la fecha del último caso y **qué campos propios** tienen casos a su alcance ("El Bajo: 3 casos en 2 campos vecinos"). Nunca sale el nombre, el id ni la ubicación de un campo vecino.
 - **Activas:** las que tienen un caso en los últimos `ALERT_ACTIVE_DAYS` (30, `src/config/spread.ts`) van primero, con el aviso "mantente alerta y revisa tus lotes" y un botón para diagnosticar en ese campo. Las más viejas (hasta `FIELD_NEIGHBOR_DAYS`) quedan plegadas en "Casos anteriores".
+- **Clima de cada campo:** cada campo propio muestra el clima de su zona (§7) en el centroide: temperatura media de los últimos 14 días con su categoría (`frio`, `templado` o `calido`, §2), mínima y máxima, lluvia y días con lluvia, humedad media, horas con humedad ≥ 90 %, heladas y días de calor si los hubo, y aparte los últimos 3 días. Si Open-Meteo falla, el campo lo dice y la pantalla sigue.
+- **Clima que favorece la alerta:** cada alerta dice qué temperatura la favorece según el catálogo y marca los campos propios cuya categoría de temperatura actual coincide ("El clima de la zona la favorece"). La humedad todavía no se cruza: falta definir cuándo el resumen cuenta como `alta` o `baja` (§14).
 - **Aviso en el menú:** "Riesgo" lleva un contador de alertas activas nuevas: las que tienen un caso posterior a la última visita a `/riesgo` (se guarda en `localStorage`). Al cliente solo llegan las fechas de las alertas.
 
 ---
@@ -227,6 +229,7 @@ Si el diagnóstico tiene ubicación (`location`: el GPS o el centroide del lote 
 
 - **Fuente:** [Open-Meteo](https://open-meteo.com) (`api.open-meteo.com/v1/forecast` con `past_days=14&forecast_days=0`, gratis y sin API key), datos horarios de `temperature_2m`, `relative_humidity_2m` y `precipitation`, en hora de Argentina.
 - **Privacidad:** las coordenadas se redondean a 2 decimales (~1 km) antes de mandarlas. Al cliente solo llega el resumen, sin coordenadas.
+- **Caché:** el resumen se cachea por punto redondeado durante horas (`"use cache"` con `cacheLife("hours")`), para no pasar los límites del plan gratis; los fallos no se cachean. Además del diagnóstico, lo usa `/riesgo` para cada campo (§6.3).
 - **Resumen** (`src/lib/weather/`, se calcula en el servidor): temperatura mínima, media y máxima; días con helada (mínima ≤ 0 °C) y con calor (máxima ≥ 35 °C); lluvia acumulada y días con lluvia ≥ 1 mm; humedad relativa media y horas con humedad ≥ 90 % (aproximación al mojado foliar). Se separan los últimos 3 días del resto del período.
 - **Cuándo:** una vez por diagnóstico, en la ronda 1, en paralelo con la extracción (no suma un paso al progreso). Las rondas siguientes reusan lo guardado. Con timeout de 5 s; si falla, el diagnóstico sigue sin clima.
 - **Uso (etapa C):** va después del breakpoint de caché, como **factor de riesgo**: sube la confianza o desempata entre candidatos cuyo clima del catálogo (`temperature` y `humidity`, §2; y `conditions` cuando trae más detalle) coincide con el resumen y que además coinciden con lo observado, y se menciona en `matchReasons`. Nunca justifica un candidato que no coincide con las fotos. Si el clima que cargó el usuario en el formulario contradice los datos, se pasan los dos y Claude lo tiene en cuenta.
@@ -309,7 +312,7 @@ La app no expone una API: **las lecturas las hacen Server Components** que consu
 | Inicio = nuevo diagnóstico (`/`; `/diagnosticos/nuevo` redirige acá) | Ids y nombres de los campos del rol, sin contorno. La primera vez muestra "Cómo funciona" hasta que se cierra o se envía el primer diagnóstico (se recuerda en `localStorage`) |
 | Historial (`/diagnosticos`) y detalle (`/diagnosticos/[id]`) | Diagnósticos del rol agrupados por campo, con sus lotes, sin `location` |
 | Productos | Productos internos (solo lectura) |
-| Riesgo (`/riesgo`) | Alertas de campos vecinos agrupadas por problema, con los campos propios afectados (§6.3). Sin coordenadas ni datos de campos ajenos |
+| Riesgo (`/riesgo`) | Alertas de campos vecinos agrupadas por problema, con los campos propios afectados, y el resumen del clima de la zona de cada campo (§6.3, §7). Sin coordenadas ni datos de campos ajenos |
 | Campos (`/campos`, `/campos/[id]`) | Campos y lotes del rol con su contorno; en el perfil, diagnósticos del campo (sin `location`) y resumen de casos cercanos |
 
 **Escrituras (Server Actions)**

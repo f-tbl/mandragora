@@ -1,7 +1,10 @@
+import { ObjectId } from "mongodb";
+import type { TemperatureLevel } from "@/config/climate";
 import { ALERT_ACTIVE_DAYS } from "@/config/spread";
 import { limitsEnv } from "@/lib/env";
+import { zoneWeather } from "@/lib/weather/open-meteo";
 import type { Session } from "@/models/auth";
-import { fields } from "@/models/collections";
+import { catalogEntries, fields } from "@/models/collections";
 import {
   type NeighborProblems,
   type RiskAlert,
@@ -10,6 +13,7 @@ import {
   riskOverviewSchema,
   riskPulseSchema,
 } from "@/models/risk";
+import type { WeatherSummary } from "@/models/weather";
 import { neighborProblems } from "./fields";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -41,13 +45,19 @@ export function mergeAlerts(
         radiusKm: n.radiusKm,
         lastDate: n.lastDate,
         active: false,
+        temperature: [],
         myFields: [],
       };
       for (const c of n.crops)
         if (!alert.crops.includes(c)) alert.crops.push(c);
       if (n.lastDate > alert.lastDate) alert.lastDate = n.lastDate;
       alert.active = alert.lastDate >= cutoff;
-      alert.myFields.push({ ...field, cases: n.cases, fields: n.fields });
+      alert.myFields.push({
+        ...field,
+        cases: n.cases,
+        fields: n.fields,
+        weatherFavors: false,
+      });
       byProblem.set(n.catalogId, alert);
     }
   }
@@ -61,6 +71,46 @@ export function mergeAlerts(
         Number(b.active) - Number(a.active) ||
         b.lastDate.localeCompare(a.lastDate),
     );
+}
+
+/**
+ * Crosses each alert with the zone weather of the user's fields (SPEC §6.3):
+ * a field is marked when its temperature category is one the problem favors.
+ * Humidity isn't compared until SPEC §14 defines what counts as `alta`.
+ */
+export function applyWeather(
+  alerts: RiskAlert[],
+  temperatureByProblem: Map<string, TemperatureLevel[]>,
+  weatherByField: Map<string, WeatherSummary | null>,
+): RiskAlert[] {
+  return alerts.map((a) => {
+    const temperature = temperatureByProblem.get(a.catalogId) ?? [];
+    return {
+      ...a,
+      temperature,
+      myFields: a.myFields.map((f) => {
+        const level = weatherByField.get(f.id)?.temperature;
+        return {
+          ...f,
+          weatherFavors: !!level && temperature.includes(level),
+        };
+      }),
+    };
+  });
+}
+
+async function problemTemperatures(ids: string[]) {
+  const valid = ids.filter((id) => ObjectId.isValid(id));
+  if (!valid.length) return new Map<string, TemperatureLevel[]>();
+  const docs = await (await catalogEntries())
+    .find(
+      { _id: { $in: valid.map((id) => new ObjectId(id)) } },
+      { projection: { temperature: 1 } },
+    )
+    .toArray();
+  return new Map(
+    docs.map((d) => [d._id.toHexString(), d.temperature ?? []] as const),
+  );
 }
 
 async function ownFieldDocs(session: Session) {
@@ -82,15 +132,26 @@ async function perFieldNeighbors(
   );
 }
 
-/** Everything /riesgo shows: neighbor alerts across the user's fields. */
+/** Everything /riesgo shows: neighbor alerts and zone weather across the user's fields. */
 export async function getRiskOverview(
   session: Session,
   now = new Date(),
 ): Promise<RiskOverview> {
   const docs = await ownFieldDocs(session);
 
-  const perField = await perFieldNeighbors(docs, now);
-  const alerts = mergeAlerts(perField, now);
+  const [perField, weathers] = await Promise.all([
+    perFieldNeighbors(docs, now),
+    Promise.all(docs.map((d) => zoneWeather(d.centroid.coordinates))),
+  ]);
+  const weatherByField = new Map(
+    docs.map((d, i) => [d._id.toHexString(), weathers[i]] as const),
+  );
+  const merged = mergeAlerts(perField, now);
+  const alerts = applyWeather(
+    merged,
+    await problemTemperatures(merged.map((a) => a.catalogId)),
+    weatherByField,
+  );
   const activeByField = new Map<string, number>();
   for (const a of alerts)
     if (a.active)
@@ -104,6 +165,7 @@ export async function getRiskOverview(
       name: d.name,
       crop: d.crop,
       activeAlerts: activeByField.get(d._id.toHexString()) ?? 0,
+      weather: weatherByField.get(d._id.toHexString()) ?? null,
     })),
     neighborDays: limitsEnv().FIELD_NEIGHBOR_DAYS,
     activeDays: ALERT_ACTIVE_DAYS,
