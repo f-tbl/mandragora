@@ -10,6 +10,7 @@
   "symptomTypes": ["polvillo", "manchas"],
   "description": "En hojas, primero manchas cloróticas en el haz y luego un polvillo blanco grisáceo, sobre todo en el haz, que se desprende al frotar con los dedos y deja ver puntos necrosados. En brotes, manchas difusas verde oscuro con eflorescencia blanco grisácea que después se vuelven achocolatadas; en los sarmientos quedan manchas rojizas. En los granos, un polvillo como ceniza que puede cubrir toda la baya; en la fruta madura quedan cicatrices en red castañas a negras, y en ataques fuertes los granos se agrietan y entran hongos de podredumbre.",
   "conditions": "Temperaturas de 17 a 28 °C y humedades relativamente altas (el riego puede generarlas).",
+  "temperature": ["templado", "calido"],
   "phenology": "Desde brotación; momentos clave con brotes de 15 a 20 cm, floración y bayas de 7 a 10 mm.",
   "spread": "media",
   "lookAlikes": [
