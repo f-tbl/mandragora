@@ -1,0 +1,27 @@
+{
+  "slug": "mancha-ojo-de-rana-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Mancha ojo de rana",
+  "scientificName": "Cercospora sojina",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz", "tallo", "fruto"],
+  "colors": ["marron-rojizo", "gris", "castaño"],
+  "symptomTypes": ["manchas"],
+  "description": "Manchas angulares o circulares de 1 a 5 mm, castaño rojizas o grisáceas, con centro claro y margen marrón rojizo, sin halo clorótico, primero en el haz. Si son muchas dan aspecto de tizón y causan defoliación. Al final del período reproductivo aparecen en tallos y vainas manchas alargadas y deprimidas, oscuras en el borde y claras en el centro. La semilla se ve oscura, arrugada y resquebrajada.",
+  "conditions": "Tiempo cálido (25 a 35 °C), húmedo, con lluvias abundantes o rocío.",
+  "phenology": "En cualquier estadío, generalmente después de la floración y más evidente desde R3.",
+  "lookAlikes": ["tizon-cercospora-soja", "mancha-marron-soja"],
+  "management": {
+    "practices": [
+      "Buscar manchas castaño rojizas con centro claro y margen oscuro desde R3",
+      "Sobrevive en semilla y rastrojo: usar semilla sana"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
+      "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    }
+  ]
+}

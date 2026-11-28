@@ -1,0 +1,28 @@
+{
+  "slug": "podredumbre-gris-vid",
+  "crops": ["vid"],
+  "type": "enfermedad",
+  "name": "Podredumbre gris y de los racimos",
+  "scientificName": "Botrytis cinerea (y Aspergillus, Penicillium, Rhizopus, Alternaria, Cladosporium)",
+  "causalAgent": "hongo",
+  "organs": ["fruto"],
+  "colors": ["gris"],
+  "symptomTypes": ["necrosis"],
+  "description": "Afección centrada en el racimo. Botrytis cinerea causa la podredumbre gris; combinado con otros hongos da la podredumbre de los racimos. Las lluvias antes de la cosecha provocan un desarrollo explosivo.",
+  "conditions": "Temperaturas de 19 a 23 °C desde envero, humedad relativa superior al 80 % y agua libre.",
+  "phenology": "Desde envero hasta la cosecha.",
+  "lookAlikes": ["podredumbre-acida-vid", "lobesia-botrana-vid"],
+  "management": {
+    "practices": [
+      "Empezar los tratamientos en maduración (10 °Brix) y repetir según el clima hasta 15 a 30 días antes de la cosecha",
+      "Evitar microheridas, estrés hídrico y exceso de vigor",
+      "Si hubo granizo, cosechar lo antes posible"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Mendoza (Escoriaza, Longone, Arias y Césari). Control de enfermedades en época de cosecha",
+      "url": "https://www.argentina.gob.ar/sites/default/files/control_de_enfermedades_en_epoca_de_cosecha.pdf"
+    }
+  ]
+}

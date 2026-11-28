@@ -1,0 +1,30 @@
+{
+  "slug": "fitotoxicidad-2-4-d-vid",
+  "crops": ["vid"],
+  "type": "fitotoxicidad",
+  "name": "Daño por herbicidas hormonales (2,4-D) en vid",
+  "causalAgent": "herbicida hormonal (fenoxiderivados como 2,4-D)",
+  "organs": ["hoja-haz", "tallo"],
+  "colors": [],
+  "symptomTypes": ["deformacion"],
+  "description": "La vid es particularmente sensible a los fenoxiderivados: muestra fuertes deformaciones foliares, aserrado marginal, proliferación y engrosamiento o rigidez de los tejidos vasculares de la hoja. Suele deberse a la deriva de aplicaciones en lotes vecinos.",
+  "conditions": "Deriva de herbicidas hormonales volátiles, en especial formulaciones éster.",
+  "phenology": "Durante el crecimiento de brotes y hojas.",
+  "lookAlikes": ["hoja-de-malvon-vid"],
+  "management": {
+    "practices": [
+      "Registrar las aplicaciones en lotes vecinos para confirmar el diagnóstico",
+      "Pedir que en las cercanías se usen formulaciones de baja volatilidad y gotas grandes"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ministerio de Agricultura de España (1986). Riesgos de la utilización de herbicidas II: cultivos leñosos",
+      "url": "https://mapa.gob.es/ministerio/pags/Biblioteca/Revistas/pdf%5FFSV%2FFSV%5F1986%5F2%5F1%5F8%2Epdf"
+    },
+    {
+      "title": "University of Kentucky – Scouting guide: 2,4-D injury on grape",
+      "url": "https://fruitscout.mgcafe.uky.edu/24-d-injury-grape"
+    }
+  ]
+}

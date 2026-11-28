@@ -14,11 +14,12 @@ PWA que diagnostica enfermedades, plagas y carencias de cultivos argentinos (soj
 ## Comandos
 ```bash
 bun install
+bun run db           # MongoDB local en Docker (docker-compose.yml); db:down para bajarlo
 bun run dev          # servidor de desarrollo
-bun run check        # tsc --noEmit + biome check
+bun run check        # tsc --noEmit + biome check + valida data/ (seed --check)
 bun run format       # biome format --write
 bun run test         # vitest run
-bun run seed         # carga el catálogo y los productos en Mongo
+bun run seed         # carga data/ en Mongo: inserta lo nuevo, actualiza borradores, no pisa lo aprobado ni productos existentes
 bun run eval         # eval de diagnóstico: CONSUME CRÉDITOS DE LA API, pedir permiso
 ```
 
@@ -39,7 +40,8 @@ src/
     geo/            # casos cercanos
     auth/           # sesión y requireSession
   config/           # constantes (verification-domains.ts, cultivos, opciones del formulario)
-data/               # catálogo y productos semilla (JSON) validados por el agrónomo
+data/               # semilla (JSON) validada por el agrónomo: catalog/<cultivo>/<slug>.json y products/<slug>.json
+scripts/            # seed.ts (bun run seed)
 eval/               # fotos etiquetadas + script del eval
 ```
 

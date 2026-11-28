@@ -1,0 +1,31 @@
+{
+  "slug": "antracnosis-maiz",
+  "crops": ["maiz"],
+  "type": "enfermedad",
+  "name": "Antracnosis del maíz",
+  "scientificName": "Colletotrichum graminicola",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz", "tallo", "planta-entera"],
+  "colors": ["negro", "castaño"],
+  "symptomTypes": ["manchas", "necrosis", "marchitez"],
+  "description": "Manchas irregulares en las hojas y podredumbre de la base del tallo, con manchas negras alrededor que lo pudren y provocan el vuelco. También puede secar la parte superior de la planta (muerte del ápice o top dieback).",
+  "conditions": "Aumenta con sequía, en siembras tardías por más inóculo y menos luz. El hongo sobrevive en el rastrojo y varias malezas lo hospedan.",
+  "phenology": "Hojas en etapa vegetativa; pudrición de tallo hacia el final del ciclo.",
+  "lookAlikes": ["podredumbre-tallo-fusarium-maiz"],
+  "management": {
+    "practices": [
+      "Elegir híbridos resistentes",
+      "Rotar cultivos y controlar malezas hospedantes"
+    ]
+  },
+  "sources": [
+    {
+      "title": "De Rossi (UCC) y Giménez Pecci (IPAVE-INTA). Sanidad de maíz en fechas de siembra tardía",
+      "url": "https://www.maizar.org.ar/documentos/maiztardio/primero/presentaciones/gimenezpecciderossi.pdf"
+    },
+    {
+      "title": "González (Fitopatología, FCA-UNR, 2007). Enfermedades del maíz en Argentina",
+      "url": "https://www.engormix.com/agricultura/enfermedad-plaga-maiz/enfermedades-maiz_a26835/"
+    }
+  ]
+}

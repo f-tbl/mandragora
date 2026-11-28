@@ -1,0 +1,28 @@
+{
+  "slug": "tizon-bacteriano-trigo",
+  "crops": ["trigo"],
+  "type": "enfermedad",
+  "name": "Tizón bacteriano del trigo",
+  "scientificName": "Pseudomonas syringae pv. syringae",
+  "causalAgent": "bacteria",
+  "organs": ["hoja-haz"],
+  "colors": ["gris", "blanco"],
+  "symptomTypes": ["manchas", "necrosis"],
+  "description": "Manchas acuosas en las hojas superiores que se unen y toman un aspecto seco de colores claros. Con tiempo húmedo hay exudados y las hojas se deshilachan.",
+  "conditions": "Temperaturas frescas de 15 a 25 °C con lloviznas frecuentes, viento y heladas.",
+  "phenology": "Espigazón.",
+  "lookAlikes": ["rayado-bacteriano-trigo"],
+  "management": {
+    "practices": ["Elegir cultivares de buen comportamiento"]
+  },
+  "sources": [
+    {
+      "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    },
+    {
+      "title": "INTA Balcarce (2025). Primer informe sanitario de la Red de Evaluación de Cultivares de Trigo (RET-INASE)",
+      "url": "https://repositorio.inta.gob.ar/xmlui/handle/20.500.12123/24190"
+    }
+  ]
+}

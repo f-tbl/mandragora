@@ -1,0 +1,38 @@
+{
+  "slug": "achaparramiento-maiz",
+  "crops": ["maiz"],
+  "type": "enfermedad",
+  "name": "Achaparramiento del maíz (chicharrita)",
+  "scientificName": "Spiroplasma kunkelii y otros (vector Dalbulus maidis)",
+  "causalAgent": "mollicutes y virus transmitidos por la chicharrita Dalbulus maidis",
+  "organs": ["hoja-haz", "planta-entera", "fruto"],
+  "colors": ["amarillo", "marron-rojizo", "purpura"],
+  "symptomTypes": ["amarillamiento", "deformacion"],
+  "description": "Estrías cloróticas que empiezan en la base de la hoja y se extienden hacia la punta. Bordes de las hojas rojizos o deformados. Entrenudos acortados (planta achaparrada), espigas malformadas y panojas estériles. Con temperaturas más bajas puede verse solo como bandas cloróticas-rojizas en los bordes de las hojas superiores.",
+  "conditions": "Altas poblaciones de chicharrita, inviernos benignos, siembras escalonadas o tardías y maíz guacho. La sequía y el calor producen síntomas parecidos.",
+  "phenology": "Las infecciones en los primeros 30 a 40 días desde la emergencia son las más dañinas. Conviene evaluar en R5.",
+  "lookAlikes": ["podredumbre-tallo-fusarium-maiz"],
+  "management": {
+    "practices": [
+      "Eliminar el maíz guacho",
+      "Evitar siembras tardías o escalonadas y sincronizar con los lotes vecinos",
+      "Rotar cultivos y evitar maíz sobre maíz",
+      "Monitorear la chicharrita con trampas desde la siembra hasta V8-V10",
+      "Confirmar en laboratorio: los síntomas solo permiten sospechar la enfermedad"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA / Secretaría de Bioeconomía (2024). Informe técnico sobre la enfermedad del achaparramiento del maíz",
+      "url": "https://www.argentina.gob.ar/sites/default/files/informe_a4._tecnico_sobre_la_enfermedad_del_achaparramiento_del_maiz_digital.pdf"
+    },
+    {
+      "title": "Lenardón (2024). Achaparramiento del maíz. Anales de la Academia Nacional de Agronomía y Veterinaria",
+      "url": "https://anav.org.ar/wp-content/uploads/2024/04/Anales-ONLINE-2024-3-Lenardon.pdf"
+    },
+    {
+      "title": "INTA EEA Marcos Juárez (2025). Sistema de alarma de plagas, informe 63 (Balbi y Flores)",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/04/inta_crcordoba_eeamarcosjuarez_balbi_e_sistema63_0.pdf"
+    }
+  ]
+}

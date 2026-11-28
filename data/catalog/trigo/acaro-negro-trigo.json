@@ -1,0 +1,31 @@
+{
+  "slug": "acaro-negro-trigo",
+  "crops": ["trigo"],
+  "type": "plaga",
+  "name": "Ácaro negro del trigo",
+  "scientificName": "Penthaleus major",
+  "causalAgent": "ácaro",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": [],
+  "symptomTypes": ["insectos"],
+  "description": "Ácaro de alrededor de 1 mm, azul oscuro (a la vista negro) con patas y piezas bucales anaranjadas. No teje tela, de día se oculta en la base de las plantas y se tira al suelo cuando uno se acerca. Solo se nota cuando está en gran número; su daño se parece al de la arañuela roja.",
+  "conditions": "Lotes con estrés hídrico y sequía.",
+  "phenology": "Invierno, en cereales de invierno.",
+  "lookAlikes": [],
+  "management": {
+    "practices": [
+      "Revisar la base de las plantas en lotes con sequía",
+      "No hay productos específicos registrados en el cultivo"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA EEA Marcos Juárez (2024). Sistema de alarma de plagas agrícolas, informe 55 (Balbi y Flores)",
+      "url": "https://argentina.gob.ar/sites/default/files/2024/08/inta_crcordoba_eeamarcosjuarez_balbi_e_sistema55.pdf"
+    },
+    {
+      "title": "INTA EEA Marcos Juárez (2024). Sistema de alarma de plagas agrícolas, informe 56 (Balbi y Flores)",
+      "url": "https://argentina.gob.ar/sites/default/files/2024/09/inta_crcordoba_eeamarcosjuarez_balbi_e_sistema56.pdf"
+    }
+  ]
+}

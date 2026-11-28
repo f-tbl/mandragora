@@ -1,0 +1,33 @@
+{
+  "slug": "hoja-de-malvon-vid",
+  "crops": ["vid"],
+  "type": "enfermedad",
+  "name": "Hoja de malvón de la vid",
+  "scientificName": "Complejo de hongos de la madera (Phellinus sp., Phaeoacremonium spp., Phaeomoniella chlamydospora, Botryosphaeriaceae)",
+  "causalAgent": "hongos xilófagos de la madera",
+  "organs": ["hoja-haz", "tallo", "planta-entera"],
+  "colors": ["amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "deformacion", "necrosis"],
+  "description": "Hojas más chicas de lo normal y cloróticas, con la lámina enrollada hacia el envés, lo que da a la planta un aspecto parecido al malvón. Los brotes pierden vigor. Al cortar la madera se ve necrosis. Los síntomas aparecen cuando la infección está avanzada.",
+  "conditions": "Enfermedad de evolución lenta; en Mendoza el 30 % de las explotaciones tiene plantas con síntomas.",
+  "phenology": "Plantas adultas; los síntomas foliares se ven durante el ciclo vegetativo.",
+  "lookAlikes": [],
+  "management": {
+    "practices": [
+      "Marcar las cepas afectadas y podarlas por separado",
+      "Retirar y destruir los restos de poda afectados",
+      "Desinfectar las herramientas de poda entre cepas y proteger las heridas",
+      "Plantar material sano de viveros certificados"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Diario de Cuyo (2018), con datos de INTA Mendoza. Enfermedades de la madera complican a los viñedos",
+      "url": "https://www.diariodecuyo.com.ar/noticias/enfermedades-de-la-madera-complican-a-los-vinedos-329131.html"
+    },
+    {
+      "title": "Gatica et al. (INTA). Hongos asociados a la hoja de malvón de la vid en Argentina",
+      "url": "https://agris.fao.org/search/en/records/6472447453aa8c8963041620"
+    }
+  ]
+}

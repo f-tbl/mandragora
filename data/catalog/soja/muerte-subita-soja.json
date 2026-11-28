@@ -1,0 +1,30 @@
+{
+  "slug": "muerte-subita-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Síndrome de la muerte súbita de la soja",
+  "scientificName": "Fusarium tucumaniae (y otras especies de Fusarium)",
+  "causalAgent": "hongo del suelo",
+  "organs": ["hoja-haz", "raiz", "planta-entera"],
+  "colors": ["amarillo", "castaño"],
+  "symptomTypes": ["amarillamiento", "necrosis", "marchitez"],
+  "description": "Clorosis entre las nervaduras (internerval) en las hojas, defoliación prematura y muerte de plantas. La muerte prematura de la planta se presenta en R4-R5.",
+  "conditions": "Causado por especies de Fusarium que habitan el suelo; en Argentina predomina F. tucumaniae.",
+  "phenology": "Los síntomas foliares suelen aparecer desde la floración, aunque pueden verse en etapas vegetativas.",
+  "lookAlikes": ["cancro-del-tallo-soja"],
+  "management": {
+    "practices": [
+      "Elegir cultivares parcialmente resistentes, que muestran menor incidencia y severidad"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA – Síndrome de la muerte súbita de la soja",
+      "url": "https://repositorio.inta.gob.ar/xmlui/handle/20.500.12123/11030"
+    },
+    {
+      "title": "FAUBA – Aislamiento, identificación y daños asociados al síndrome de la muerte súbita en soja en Argentina",
+      "url": "https://repositoriosdigitales.mincyt.gob.ar/vufind/Record/FAUBA_840b5270cd50a0a05451e704a9178068"
+    }
+  ]
+}

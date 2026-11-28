@@ -1,0 +1,27 @@
+{
+  "slug": "mancha-marron-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Mancha marrón de la soja",
+  "scientificName": "Septoria glycines",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz", "hoja-enves", "tallo", "fruto"],
+  "colors": ["castaño", "amarillo", "negro"],
+  "symptomTypes": ["manchas", "amarillamiento"],
+  "description": "En ambas caras de la hoja, numerosas manchas marrón oscuro rodeadas por un halo clorótico, que pueden cubrir gran parte del folíolo. Las hojas amarillean y caen prematuramente desde el canopeo inferior. Sobre las lesiones viejas se ven puntos negros (picnidios). En tallos, hojas y vainas hay manchas necróticas irregulares, desde pequeñas hasta de varios centímetros.",
+  "conditions": "Tiempo templado-cálido y húmedo. La lluvia aumenta la severidad y el tiempo seco frena la diseminación. Se distribuye al azar en el lote.",
+  "phenology": "Puede aparecer en cualquier estadío: en cotiledones y hojas unifoliadas desde V2-V3, y en trifolioladas sobre todo entre R1 y R5. Se considera enfermedad de fin de ciclo.",
+  "lookAlikes": ["roya-asiatica-soja", "tizon-cercospora-soja"],
+  "management": {
+    "practices": [
+      "Evaluar entre R1 y R5 en la mitad del tercio inferior de la planta",
+      "El inóculo sobrevive en rastrojo y semilla: usar semilla sana"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
+      "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    }
+  ]
+}

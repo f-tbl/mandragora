@@ -1,0 +1,30 @@
+{
+  "slug": "fitotoxicidad-2-4-d-soja",
+  "crops": ["soja"],
+  "type": "fitotoxicidad",
+  "name": "Fitotoxicidad por 2,4-D en soja",
+  "causalAgent": "herbicida (2,4-D)",
+  "organs": ["hoja-haz", "tallo", "planta-entera"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["deformacion", "amarillamiento"],
+  "description": "Clorosis, epinastia (hojas y pecíolos curvados hacia abajo), retorcimiento de tallos y detención del crecimiento. Suele deberse a deriva desde lotes vecinos o a residuos de aplicaciones de barbecho.",
+  "conditions": "La mayoría de los daños se deben a deriva de vapor de formulaciones éster. Las altas temperaturas, la baja humedad relativa, la humedad del suelo y las inversiones térmicas aumentan el riesgo.",
+  "phenology": "En cualquier estadío expuesto a la deriva.",
+  "lookAlikes": ["mosaico-soja"],
+  "management": {
+    "practices": [
+      "Evitar aplicar 2,4-D éster con calor, baja humedad o inversión térmica",
+      "Registrar las aplicaciones de lotes vecinos para confirmar el diagnóstico"
+    ]
+  },
+  "sources": [
+    {
+      "title": "UNL FAVE Agrarias – Fitotoxicidad en soja por mezclas de barbecho con glifosato",
+      "url": "https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/FAVEAgrarias/article/download/1354/2134/3549"
+    },
+    {
+      "title": "INTA Anguil (Montoya) – Riesgo de fitotoxicidad por deriva de 2,4-D",
+      "url": "https://www.engormix.com/agricultura/pulverizacion-aerea-terrestre/argentina-riesgo-fitotoxicidad-girasol_n19945/"
+    }
+  ]
+}

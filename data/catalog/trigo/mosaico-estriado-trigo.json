@@ -1,0 +1,24 @@
+{
+  "slug": "mosaico-estriado-trigo",
+  "crops": ["trigo"],
+  "type": "enfermedad",
+  "name": "Mosaico estriado del trigo (WSMV)",
+  "scientificName": "Wheat streak mosaic virus (WSMV)",
+  "causalAgent": "virus transmitido por el ácaro Aceria tosichella",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["amarillamiento", "necrosis"],
+  "description": "Estrías cloróticas en las hojas, necrosis y muerte de macollos. Reduce el número de granos y los granos quedan chuzos.",
+  "conditions": "El ácaro vector sobrevive en trigos voluntarios y pasa al maíz.",
+  "phenology": "Más dañino con infecciones tempranas.",
+  "lookAlikes": ["enanismo-amarillo-trigo", "pulgon-ruso-trigo"],
+  "management": {
+    "practices": ["Eliminar trigos voluntarios (guachos)"]
+  },
+  "sources": [
+    {
+      "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    }
+  ]
+}

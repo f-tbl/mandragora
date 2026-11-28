@@ -1,0 +1,26 @@
+{
+  "slug": "podredumbre-acida-vid",
+  "crops": ["vid"],
+  "type": "enfermedad",
+  "name": "Podredumbre ácida de la vid",
+  "causalAgent": "levaduras y bacterias",
+  "organs": ["fruto"],
+  "colors": [],
+  "symptomTypes": ["insectos", "necrosis"],
+  "description": "Podredumbre del racimo con fuerte olor a ácido acético (vinagre) y presencia de larvas y adultos de la mosquita del vinagre (Drosophila melanogaster).",
+  "conditions": "Alta humedad y lluvias cerca de la cosecha.",
+  "phenology": "Desde envero hasta la cosecha.",
+  "lookAlikes": ["podredumbre-gris-vid"],
+  "management": {
+    "practices": [
+      "Evitar microheridas, estrés hídrico y exceso de vigor",
+      "Los fungicidas para otras podredumbres en general no tienen acción sobre esta"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Mendoza (Escoriaza, Longone, Arias y Césari). Control de enfermedades en época de cosecha",
+      "url": "https://www.argentina.gob.ar/sites/default/files/control_de_enfermedades_en_epoca_de_cosecha.pdf"
+    }
+  ]
+}

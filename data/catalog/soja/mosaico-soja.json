@@ -1,0 +1,26 @@
+{
+  "slug": "mosaico-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Mosaico de la soja",
+  "scientificName": "Soybean mosaic virus (SMV)",
+  "causalAgent": "virus",
+  "organs": ["hoja-haz", "tallo", "fruto"],
+  "colors": ["amarillo", "verde-palido"],
+  "symptomTypes": ["deformacion", "amarillamiento"],
+  "description": "Áreas cloróticas de tamaño variable, mosaico suave o marcado, aclaramiento de nervaduras, ampollado de la lámina y folíolos más chicos y deformados. Los entrenudos se acortan. Las vainas son más chicas, deformes y con menos semillas; la semilla puede tener manchas en forma de montura o anillos.",
+  "conditions": "Lo transmiten pulgones (áfidos) y la semilla infectada.",
+  "phenology": "En cualquier momento del ciclo; los ataques tempranos son los más dañinos.",
+  "lookAlikes": ["mildiu-soja", "fitotoxicidad-2-4-d-soja"],
+  "management": {
+    "practices": [
+      "La semilla es la única vía por la que el virus pasa de un año a otro: usar semilla sana"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
+      "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    }
+  ]
+}

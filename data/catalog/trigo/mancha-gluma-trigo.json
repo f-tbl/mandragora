@@ -1,0 +1,24 @@
+{
+  "slug": "mancha-gluma-trigo",
+  "crops": ["trigo"],
+  "type": "enfermedad",
+  "name": "Mancha de la gluma (Parastagonospora)",
+  "scientificName": "Parastagonospora nodorum",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz", "tallo", "fruto"],
+  "colors": ["castaño", "marron-rojizo", "gris", "amarillo"],
+  "symptomTypes": ["manchas", "necrosis"],
+  "description": "Afecta hojas, vainas, tallos, glumas y aristas. Empieza con manchas cloróticas en hojas inferiores que se vuelven acuosas y después castañas. Las lesiones son elípticas, castaño rojizas con centro gris o castaño, rodeadas por un margen castaño rojizo y tejido amarillento, con puntos oscuros encima.",
+  "conditions": "Años húmedos, falta de rotación en siembra directa y cultivares susceptibles.",
+  "phenology": "En todo el ciclo, más frecuente en estadios avanzados.",
+  "lookAlikes": ["mancha-amarilla-trigo", "septoriosis-trigo"],
+  "management": {
+    "practices": ["Rotar cultivos", "Elegir cultivares menos susceptibles"]
+  },
+  "sources": [
+    {
+      "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    }
+  ]
+}

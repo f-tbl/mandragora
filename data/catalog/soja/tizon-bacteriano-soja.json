@@ -1,0 +1,24 @@
+{
+  "slug": "tizon-bacteriano-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Tizón bacteriano de la soja",
+  "scientificName": "Pseudomonas savastanoi pv. glycinea",
+  "causalAgent": "bacteria",
+  "organs": ["hoja-haz", "tallo", "fruto"],
+  "colors": ["amarillo", "marron-rojizo"],
+  "symptomTypes": ["manchas", "necrosis"],
+  "description": "En hojas, tallos, pecíolos y vainas, manchas pequeñas, angulares y translúcidas, de aspecto húmedo, rodeadas por un halo clorótico. El centro se seca y toma color marrón rojizo. En hojas viejas las manchas se unen en grandes áreas de tejido muerto que con viento y lluvia se rasgan y dan un aspecto deshilachado.",
+  "conditions": "Clima fresco y lluvias. El tiempo seco y caluroso detiene su avance.",
+  "phenology": "En cualquier momento del ciclo.",
+  "lookAlikes": ["pustula-bacteriana-soja", "roya-asiatica-soja"],
+  "management": {
+    "practices": ["Sobrevive en rastrojo y semilla: usar semilla sana"]
+  },
+  "sources": [
+    {
+      "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
+      "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    }
+  ]
+}

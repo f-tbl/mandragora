@@ -1,0 +1,31 @@
+{
+  "slug": "mancha-blanca-maiz",
+  "crops": ["maiz"],
+  "type": "enfermedad",
+  "name": "Mancha blanca del maíz",
+  "scientificName": "Phaeosphaeria maydis / Pantoea ananatis",
+  "causalAgent": "hongo y bacteria (complejo)",
+  "organs": ["hoja-haz"],
+  "colors": ["blanco"],
+  "symptomTypes": ["manchas"],
+  "description": "Manchas redondeadas en las hojas, con o sin halo.",
+  "conditions": "Siembras tardías, horas de mojado foliar y rastrojo en superficie (siembra directa).",
+  "phenology": "Desde estadios vegetativos tempranos.",
+  "lookAlikes": ["tizon-foliar-maiz", "mancha-gris-maiz"],
+  "management": {
+    "practices": [
+      "Elegir híbridos de buen comportamiento",
+      "Rotar cultivos para reducir el rastrojo de maíz"
+    ]
+  },
+  "sources": [
+    {
+      "title": "De Rossi (UCC) y Giménez Pecci (IPAVE-INTA). Sanidad de maíz en fechas de siembra tardía",
+      "url": "https://www.maizar.org.ar/documentos/maiztardio/primero/presentaciones/gimenezpecciderossi.pdf"
+    },
+    {
+      "title": "Formento (INTA EEA Paraná, 2023). Maíz tardío: nuevos desafíos para viejas enfermedades",
+      "url": "https://posgrado.agro.unlp.edu.ar/pluginfile.php/138322/mod_folder/content/0/trabajos%20ma%C3%ADz%202023/2023%20Formento%20-%20MA%C3%8DZ%20TARD%C3%8DO%20~ENFERMEDADES.pdf?forcedownload=1"
+    }
+  ]
+}

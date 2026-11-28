@@ -1,0 +1,27 @@
+{
+  "slug": "cancro-del-tallo-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Cancro del tallo de la soja",
+  "scientificName": "Diaporthe caulivora",
+  "causalAgent": "hongo",
+  "organs": ["tallo", "planta-entera"],
+  "colors": ["castaño", "naranja", "purpura"],
+  "symptomTypes": ["marchitez", "manchas", "necrosis"],
+  "description": "Cancros o decoloración cerca de los nudos foliares inferiores, al principio castaño anaranjados, con marchitamiento rápido y muerte de hojas. Cerca del suelo suelen aparecer cancros púrpuras. Si rodean el tallo, la planta muere. A diferencia de la podredumbre húmeda, no hay micelio blanco algodonoso ni esclerocios.",
+  "conditions": "Temperatura media óptima de 21 °C. Se dispersa con lluvia y viento.",
+  "phenology": "Desde mitad de la estación hasta la madurez (R3-R4).",
+  "lookAlikes": ["podredumbre-humeda-tallo-soja", "tizon-vaina-tallo-soja"],
+  "management": {
+    "practices": [
+      "Vigilar plantas aisladas o manchones marchitos desde R3",
+      "Sobrevive en rastrojo y semilla: usar semilla sana"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
+      "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    }
+  ]
+}

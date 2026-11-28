@@ -1,0 +1,25 @@
+{
+  "slug": "carencia-nitrogeno-trigo",
+  "crops": ["trigo"],
+  "type": "carencia",
+  "name": "Deficiencia de nitrógeno en trigo",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz", "planta-entera"],
+  "colors": ["amarillo", "verde-palido"],
+  "symptomTypes": ["amarillamiento"],
+  "description": "Clorosis que aparece primero en las hojas más viejas (inferiores), porque el nitrógeno es móvil dentro de la planta.",
+  "conditions": "Suelos con baja disponibilidad de nitrógeno.",
+  "phenology": "En cualquier estadío; más visible en macollaje y encañazón.",
+  "lookAlikes": ["carencia-zinc-trigo", "enanismo-amarillo-trigo"],
+  "management": {
+    "practices": [
+      "Confirmar con análisis de suelo o de planta antes de fertilizar"
+    ]
+  },
+  "sources": [
+    {
+      "title": "IPNI – Manual del cultivo de trigo: síntomas de deficiencias nutricionales",
+      "url": "https://core.ac.uk/download/516016348.pdf"
+    }
+  ]
+}

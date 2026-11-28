@@ -1,0 +1,27 @@
+{
+  "slug": "pulgon-verde-trigo",
+  "crops": ["trigo"],
+  "type": "plaga",
+  "name": "Pulgón verde de los cereales",
+  "scientificName": "Schizaphis graminum",
+  "causalAgent": "insecto",
+  "organs": ["hoja-enves", "hoja-haz"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["insectos", "amarillamiento", "manchas"],
+  "description": "Pulgones de 1,7 a 2 mm, verde esmeralda con una franja verde más oscura en el dorso y sifones con la punta negra, ubicados en el envés de las hojas. Su saliva tóxica y la succión de savia producen clorosis, manchas y muerte de hojas. Transmite el virus del enanismo amarillo.",
+  "conditions": "Los años secos aumentan las poblaciones; las lluvias las reducen.",
+  "phenology": "Desde la emergencia hasta encañazón; los mayores daños en las dos semanas posteriores a la emergencia.",
+  "lookAlikes": ["pulgon-amarillo-trigo", "enanismo-amarillo-trigo"],
+  "management": {
+    "practices": [
+      "Monitorear desde la emergencia, revisando el envés de las hojas",
+      "Considerar el tratamiento de semilla con insecticidas sistémicos"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Imwinkelried, Fava y Trumper (2004). Pulgones que atacan al cultivo de trigo. INTA EEA Manfredi, Boletín 7",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/53-pulgones_que_atacan_trigo.pdf"
+    }
+  ]
+}

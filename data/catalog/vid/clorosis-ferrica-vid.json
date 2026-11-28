@@ -1,0 +1,26 @@
+{
+  "slug": "clorosis-ferrica-vid",
+  "crops": ["vid"],
+  "type": "carencia",
+  "name": "Clorosis férrica (deficiencia de hierro) en vid",
+  "causalAgent": "nutricional",
+  "organs": ["hoja-haz"],
+  "colors": ["amarillo"],
+  "symptomTypes": ["amarillamiento"],
+  "description": "Amarillamiento entre las nervaduras (internerval) con las nervaduras verdes, que empieza en las hojas más jóvenes.",
+  "conditions": "Suelos calcáreos o de pH alcalino, aguas de riego con bicarbonatos y portainjertos poco adecuados.",
+  "phenology": "Durante el crecimiento de brotes.",
+  "lookAlikes": [],
+  "management": {
+    "practices": [
+      "Confirmar con análisis de suelo y foliar",
+      "Elegir portainjertos adaptados a suelos calcáreos"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Revista Agricultura (2011). Nutrición y sanidad vegetal: clorosis férrica",
+      "url": "https://www.mapa.gob.es/ministerio/pags/Biblioteca/Revistas/pdf_Agri/Agri_2011_939_274_278.pdf"
+    }
+  ]
+}

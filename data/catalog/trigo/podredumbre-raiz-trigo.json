@@ -1,0 +1,24 @@
+{
+  "slug": "podredumbre-raiz-trigo",
+  "crops": ["trigo"],
+  "type": "enfermedad",
+  "name": "Podredumbre de raíz y corona del trigo",
+  "scientificName": "Fusarium spp., Bipolaris spp., Pythium spp., Rhizoctonia spp.",
+  "causalAgent": "complejo de hongos del suelo",
+  "organs": ["raiz", "tallo", "planta-entera"],
+  "colors": ["castaño"],
+  "symptomTypes": ["necrosis", "marchitez"],
+  "description": "Menor germinación, podredumbre de semilla y raíces y plántulas débiles que pueden morir. Las plantas adultas quedan más bajas y con poco vigor, en manchones; se quiebran y se arrancan fácilmente. Las raíces se vuelven marrones con zonas húmedas, mueren y se desprenden, y los tejidos del cuello se pudren.",
+  "conditions": "Inviernos secos y fríos, suelos con poca humedad en verano, deficiencias nutricionales y daño por insectos.",
+  "phenology": "Desde la implantación hasta planta adulta.",
+  "lookAlikes": ["pietin-trigo"],
+  "management": {
+    "practices": ["Usar semilla curada", "Rotar cultivos"]
+  },
+  "sources": [
+    {
+      "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    }
+  ]
+}

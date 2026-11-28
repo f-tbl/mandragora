@@ -1,0 +1,24 @@
+{
+  "slug": "pietin-trigo",
+  "crops": ["trigo"],
+  "type": "enfermedad",
+  "name": "Pietín o mal del pie",
+  "scientificName": "Gaeumannomyces graminis var. tritici",
+  "causalAgent": "hongo",
+  "organs": ["raiz", "tallo", "planta-entera"],
+  "colors": ["negro"],
+  "symptomTypes": ["necrosis", "marchitez"],
+  "description": "Infecta las raíces desde el inicio del cultivo y avanza hacia la corona. Al afectar las raíces, la planta absorbe menos agua y nutrientes, lo que al principio puede parecer falta de nitrógeno. Los síntomas son más evidentes desde la espigazón.",
+  "conditions": "Precipitaciones abundantes, suelo a 15-25 °C, suelos alcalinos y mal drenados, poco fósforo y manganeso.",
+  "phenology": "Todos los estadios; más evidente desde espigazón.",
+  "lookAlikes": ["podredumbre-raiz-trigo", "carencia-nitrogeno-trigo"],
+  "management": {
+    "practices": ["Rotar con cultivos no hospedantes"]
+  },
+  "sources": [
+    {
+      "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    }
+  ]
+}

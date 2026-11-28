@@ -1,0 +1,33 @@
+{
+  "slug": "tizon-foliar-maiz",
+  "crops": ["maiz"],
+  "type": "enfermedad",
+  "name": "Tizón foliar y manchas por Helminthosporium",
+  "scientificName": "Exserohilum turcicum, Bipolaris maydis, Bipolaris zeicola",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz", "fruto"],
+  "colors": ["gris", "castaño"],
+  "symptomTypes": ["manchas", "necrosis", "marchitez"],
+  "description": "Lesiones elípticas en las hojas, al principio verde grisáceas y al madurar marrón pajizo. Pueden ser extensas y unirse hasta secar la hoja. En E. turcicum son ovaladas y de borde definido; en B. maydis son rectangulares, limitadas por las nervaduras. Empiezan en las hojas inferiores y suben.",
+  "conditions": "Temperaturas moderadas a cálidas (18 a 32 °C), mojado foliar y rocío. Persiste en rastrojo y semilla. Unos 100 mm de lluvia entre V6 y V8 se asocian a tizón severo en R1. Las lesiones crecen con 10 a 12 h de mojado foliar y 22 a 26 °C.",
+  "phenology": "Desde V6-V7; es crítica su aparición entre panojamiento y R1. Progresa rápido después de la antesis.",
+  "lookAlikes": ["mancha-gris-maiz", "roya-comun-maiz"],
+  "management": {
+    "practices": [
+      "Evaluar la hoja de la espiga, la superior y la inferior desde V6-V7",
+      "El inóculo persiste en el rastrojo: considerar la rotación",
+      "Umbral de acción orientativo muy bajo: una lesión de 1 cm promediando las hojas (vegetativo) o las tres que rodean la espiga (reproductivo)",
+      "Es la enfermedad más importante del maíz tardío en Entre Ríos: elegir híbridos de buen comportamiento"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
+      "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    },
+    {
+      "title": "Formento (INTA EEA Paraná, 2023). Maíz tardío: nuevos desafíos para viejas enfermedades",
+      "url": "https://posgrado.agro.unlp.edu.ar/pluginfile.php/138322/mod_folder/content/0/trabajos%20ma%C3%ADz%202023/2023%20Formento%20-%20MA%C3%8DZ%20TARD%C3%8DO%20~ENFERMEDADES.pdf?forcedownload=1"
+    }
+  ]
+}

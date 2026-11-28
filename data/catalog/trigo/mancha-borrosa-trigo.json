@@ -1,0 +1,24 @@
+{
+  "slug": "mancha-borrosa-trigo",
+  "crops": ["trigo"],
+  "type": "enfermedad",
+  "name": "Mancha borrosa del trigo",
+  "scientificName": "Bipolaris sorokiniana",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz", "raiz"],
+  "colors": ["castaño", "negro"],
+  "symptomTypes": ["manchas"],
+  "description": "Lesiones castaño muy oscuro, pequeñas al inicio, que se alargan a forma ovalada, a veces con halo clorótico, en hojas y vainas. Al envejecer, el centro se vuelve bronceado o tostado, rodeado por un anillo oscuro poco definido. En plántula produce lesiones en raíces.",
+  "conditions": "Ambientes templado-cálidos y húmedos.",
+  "phenology": "Desde plántula, más frecuente en estadios avanzados.",
+  "lookAlikes": ["mancha-amarilla-trigo"],
+  "management": {
+    "practices": ["Usar semilla sana o curada", "Rotar cultivos"]
+  },
+  "sources": [
+    {
+      "title": "Simón y Fleitas. Enfermedades de trigo, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/156680/Documento_completo.pdf?sequence=1"
+    }
+  ]
+}

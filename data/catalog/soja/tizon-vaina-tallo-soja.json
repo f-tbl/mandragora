@@ -1,0 +1,27 @@
+{
+  "slug": "tizon-vaina-tallo-soja",
+  "crops": ["soja"],
+  "type": "enfermedad",
+  "name": "Tizón de la vaina y del tallo (Diaporthe/Phomopsis)",
+  "scientificName": "Diaporthe phaseolorum var. sojae / Phomopsis longicolla",
+  "causalAgent": "hongo",
+  "organs": ["tallo", "fruto"],
+  "colors": ["negro", "blanco"],
+  "symptomTypes": ["manchas", "deformacion"],
+  "description": "Hacia la madurez se forman picnidios negros dispuestos en hileras sobre los tallos y dispersos en las vainas. Con condiciones favorables puede haber muerte de ramas, caída de hojas y vainas poco desarrolladas. La semilla infectada es oblonga o malformada, arrugada, agrietada, dura y sin brillo, a veces cubierta de micelio blanquecino.",
+  "conditions": "Temperaturas superiores a 20 °C y tiempo lluvioso con alta humedad entre madurez fisiológica y cosecha; la cosecha retrasada la agrava.",
+  "phenology": "Los síntomas suelen verse recién en la senescencia (R7-R8).",
+  "lookAlikes": ["cancro-del-tallo-soja"],
+  "management": {
+    "practices": [
+      "Evitar retrasar la cosecha",
+      "La semilla infectada es la principal fuente de inóculo: usar semilla sana"
+    ]
+  },
+  "sources": [
+    {
+      "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
+      "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    }
+  ]
+}
