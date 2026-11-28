@@ -1,0 +1,281 @@
+# Mandrágora — Especificación
+
+Sistema con IA que diagnostica enfermedades, plagas y carencias en cultivos de Argentina a partir de fotos y síntomas, y recomienda el manejo con productos y dosis verificados.
+
+- **Hackatón:** 1 semana · equipo de 2-3 personas (dev + agrónomo)
+- **Stack:** Next.js (App Router, TypeScript) · MongoDB (driver nativo + Zod) · Claude API (`@anthropic-ai/sdk`) · Tailwind + shadcn/ui · PWA
+- **Deploy:** Railway o Render (servidor Node persistente) + MongoDB Atlas
+- **Idioma de la app:** español neutro
+
+---
+
+## 1. Usuarios y acceso
+
+| Rol | Credenciales | Puede |
+|---|---|---|
+| `user` | `APP_USER` / `APP_PASSWORD` en `.env` | Diagnosticar, ver su historial, dar feedback, cargar productos propios |
+| `admin` | `ADMIN_USER` / `ADMIN_PASSWORD` en `.env` | Todo lo anterior + panel de administración (§7) |
+
+- Login con formulario → cookie de sesión HTTP-only firmada con `SESSION_SECRET`.
+- Un middleware protege todas las rutas excepto `/login`, y las rutas `/admin/*` y `/api/admin/*` exigen rol `admin`.
+- No hay registro ni gestión de usuarios.
+
+**Modo de respuesta:** cada diagnóstico se puede ver en modo **simple** (por defecto, lenguaje claro) o **técnico** (nombre científico, agente causal, detalle de principios activos). El cambio es un toggle en la vista de resultado; no hace falta volver a consultar a la IA, porque la respuesta trae ambos niveles.
+
+---
+
+## 2. Alcance del catálogo
+
+**Cultivos del MVP:** soja, maíz, trigo y vid.
+
+**Tipos de problema** (campo `type`): `enfermedad` · `plaga` · `carencia` · `fitotoxicidad`.
+
+**Tamaño inicial:** ~20 entradas por cultivo (~80 en total). Claude genera un borrador con fuentes citadas y el agrónomo del equipo lo valida. Una entrada solo se usa en diagnósticos si `reviewed: true`.
+
+---
+
+## 3. Flujo de diagnóstico
+
+```
+[1. Carga] → [2. Validación] → [3. Análisis IA] ⇄ [4. Preguntas / pedido de fotos] → [5. Resultado] → [6. Feedback]
+```
+
+### 3.1 Carga (cliente)
+- **Cultivo** (obligatorio): soja | maíz | trigo | vid.
+- **Fotos:** de 0 a 5. Se redimensionan en el cliente (lado mayor 1568 px, JPEG con calidad 0,8) antes de subirlas.
+  - Sin fotos se puede seguir, pero con un aviso visible: *"Sin fotos el diagnóstico es menos preciso"*.
+- **Formulario guiado** (todo opcional):
+  - Órgano afectado: hoja (haz / envés), tallo, raíz, espiga / mazorca / vaina / racimo, planta entera.
+  - Color de la lesión (chips múltiples).
+  - Tipo de síntoma: manchas, pústulas, amarillamiento, marchitez, necrosis, deformación, polvillo, presencia de insectos.
+  - Distribución en el lote: plantas aisladas, manchones, generalizada, bordes.
+  - Estado fenológico (por cultivo; ej. soja V/R, trigo Zadoks simplificado).
+  - Clima reciente: lluvias, humedad alta, heladas, calor, sequía.
+- **Texto libre** (opcional).
+- **Ubicación GPS** (opcional; se pide permiso al navegador).
+
+### 3.2 Validación (servidor)
+- Zod sobre todo el input; límite de 5 fotos, tamaño máximo por foto y solo tipos MIME de imagen.
+- Límite diario `MAX_DIAGNOSES_PER_DAY`: al superarlo, la API responde 429 con un mensaje claro.
+- Las fotos se guardan en **MongoDB GridFS**.
+
+### 3.3 Análisis con IA
+Contexto que recibe Claude:
+1. Las entradas del catálogo con `reviewed: true` del cultivo elegido.
+2. Los productos aplicables: catálogo interno más los productos del usuario (§5).
+3. Ejemplos few-shot en texto: hasta 5 casos del mismo cultivo corregidos por el admin (§7.3).
+4. El resumen de casos cercanos (§6), si hay ubicación.
+5. Las fotos, el formulario y el texto libre.
+
+Claude responde con **structured output** (schema Zod) en uno de tres estados:
+
+| `status` | Significado |
+|---|---|
+| `rejected` | La foto no es una planta, o el cultivo no coincide con el elegido ("parece maíz, no soja"). Devuelve el motivo. |
+| `needs_info` | La confianza es baja. Devuelve hasta 3 `questions` (con opciones sugeridas) y/o `photo_requests` (ej. "foto del envés de la hoja"). |
+| `final` | Diagnóstico terminado (§3.5). |
+
+- **Progreso:** la API transmite pasos por streaming (NDJSON): *Subiendo fotos → Validando imagen → Comparando con el catálogo → Buscando casos cercanos → Generando diagnóstico*. Al final llega el resultado estructurado completo.
+
+### 3.4 Preguntas y pedido de fotos
+- El usuario puede responder todas, algunas o ninguna, y sumar las fotos pedidas o saltear ese paso.
+- Con lo que haya, se vuelve a llamar a Claude con la conversación completa.
+- Máximo **2 rondas**. En la segunda, Claude está obligado a devolver `final` o `rejected`.
+
+### 3.5 Resultado (`final`)
+- **Top 3 candidatos**, cada uno con:
+  - `catalogId`, `confidence` (0-100) y `matchReasons` (qué coincide).
+  - `differentiators`: en qué se distingue de los otros candidatos.
+  - Texto `simple` y texto `technical`.
+- **Manejo** del candidato principal:
+  - Prácticas: monitoreo, umbral, rotación, momento de aplicación.
+  - Productos: principio activo, producto comercial, dosis, unidad, cultivo y plaga registrados, fuente y estado de verificación. **Solo pueden salir del catálogo interno o de productos del usuario. La IA nunca inventa productos ni dosis.**
+  - Los productos no verificados se muestran con un aviso destacado.
+- **Casos cercanos:** resumen agregado (§6).
+- **Disclaimer fijo:** *"Herramienta de apoyo. Confirma el diagnóstico y la aplicación con un ingeniero agrónomo y respeta el marbete del producto."*
+- **Fuera de catálogo:** si nada coincide, el resultado es "No identificado" y se sugiere consultar a un profesional. Nunca se diagnostica algo que no esté en el catálogo.
+
+### 3.6 Feedback
+En cada resultado, el usuario elige 👍 / 👎. Si elige 👎, puede indicar el diagnóstico correcto (del catálogo) y agregar un comentario. El caso queda pendiente de revisión por el admin.
+
+---
+
+## 4. Modelo de IA
+
+- Modelo: `claude-opus-5-5` (fijo).
+- `output_config.effort: "high"` para diagnóstico.
+- Structured outputs con `client.messages.parse` + `zodOutputFormat`.
+- **Fallbacks del lado del servidor** habilitados (`server-side-fallback-2026-07-01`, `fallbacks: "default"`), y manejo de `stop_reason: "refusal"`.
+- Prompt caching sobre el bloque estable (system prompt + catálogo del cultivo).
+- Se registran `usage` (tokens de entrada/salida/caché) por llamada para calcular el costo en el dashboard.
+
+---
+
+## 5. Productos y verificación
+
+### 5.1 Fuentes de productos
+| Origen | Quién lo carga | Visible para |
+|---|---|---|
+| `internal` | Admin (o promovido desde `user`) | Todos |
+| `user` | El usuario | Solo el rol que lo cargó; el admin puede promoverlo a `internal` |
+
+### 5.2 Verificación
+- **Cuándo:** al cargar un producto del usuario. Claude busca en la web con `web_search` + `web_fetch`, limitado a:
+  - Fuentes oficiales: `argentina.gob.ar` (SENASA), `inta.gob.ar`, `casafe.org`.
+  - Sitios de fabricantes: lista editable en `src/config/verification-domains.ts`.
+- **Qué verifica:** que el registro SENASA esté vigente, que el producto esté registrado para ese cultivo y esa plaga o enfermedad, y que la dosis coincida con el marbete.
+- **Resultado guardado:**
+  - `verification.status`: `verified` | `mismatch` | `not_found`.
+  - `verification.sources[]`: URL + fragmento citado.
+  - `verification.checkedAt` y `verification.expiresAt = checkedAt + PRODUCT_VERIFICATION_TTL_DAYS`.
+- **Si no se verifica** (`mismatch` o `not_found`): el producto **se guarda y se usa con aviso** visible en el resultado.
+- **Vencimiento:** cuando un diagnóstico va a usar un producto con la verificación vencida, primero se re-verifica y recién después se diagnostica. Esto aparece como paso extra en el progreso.
+- **Productos internos:** el admin los carga desde fuentes revisadas, con `verification.status: verified` y fuente obligatoria, y vencen igual que los demás.
+
+---
+
+## 6. Casos cercanos (privacidad)
+
+- Cada diagnóstico con GPS guarda `location` (GeoJSON Point, índice `2dsphere`).
+- El usuario configura el **radio** (km) y la **ventana** (días) con sliders. Los valores por defecto están en `.env` (`NEARBY_DEFAULT_RADIUS_KM`, `NEARBY_DEFAULT_DAYS`).
+- Se consultan con `$geoNear` los diagnósticos `final` dentro del radio y la ventana, agrupados por diagnóstico principal.
+- **Lo único que se muestra es el resumen agregado:** *"3 casos de roya asiática a menos de 50 km en los últimos 30 días"*.
+- **Ninguna API devuelve coordenadas al cliente**, ni siquiera las del propio usuario en el historial. No hay mapa.
+- El resumen también se pasa a Claude como contexto, con la consigna de usarlo como indicio y no como prueba.
+
+---
+
+## 7. Panel de administración
+
+1. **ABM del catálogo:** crear, editar y borrar entradas, y marcarlas como `reviewed`.
+2. **ABM de productos:** productos internos, revisión de productos de usuario, promoción a `internal` y re-verificación manual.
+3. **Revisión de feedback:** lista de diagnósticos con 👎. El admin confirma el diagnóstico correcto y agrega una nota. Los casos confirmados (`correction.approved: true`) pasan a ser ejemplos few-shot (§3.3).
+4. **Dashboard de uso:**
+   - Diagnósticos por día y por cultivo.
+   - Problemas más frecuentes.
+   - Porcentaje de 👍 / 👎.
+   - Tokens usados y costo estimado por día.
+   - Uso del límite diario.
+
+---
+
+## 8. PWA y modo offline
+
+- Manifest + service worker (Serwist) para que la app sea instalable.
+- **Cola offline:** sin señal, el diagnóstico (fotos ya comprimidas + formulario + ubicación) se guarda en IndexedDB con estado "pendiente". Al recuperar la conexión se envía solo (evento `online` + Background Sync donde esté disponible) y se notifica el resultado.
+- **Historial cacheado:** los últimos diagnósticos y sus miniaturas se pueden ver sin conexión.
+- El panel de administración requiere conexión.
+
+---
+
+## 9. Modelo de datos (MongoDB)
+
+```ts
+// catalog_entries
+{
+  _id, crops: ("soja"|"maiz"|"trigo"|"vid")[], type: "enfermedad"|"plaga"|"carencia"|"fitotoxicidad",
+  name, scientificName?, causalAgent?,
+  organs: string[], colors: string[], symptomTypes: string[],
+  description, conditions, phenology,
+  lookAlikes: ObjectId[], management: { practices: string[] },
+  sources: { title, url }[], reviewed: boolean, reviewedBy?, updatedAt
+}
+
+// products
+{
+  _id, origin: "internal"|"user", ownerRole?: "user"|"admin",
+  commercialName, activeIngredients: string[], senasaRegistration?,
+  uses: { crop, catalogId, dose, unit, notes? }[],
+  verification: { status: "verified"|"mismatch"|"not_found"|"pending",
+                  sources: { url, excerpt }[], checkedAt, expiresAt },
+  createdAt
+}
+
+// diagnoses
+{
+  _id, role, crop, photoIds: ObjectId[] /* GridFS */,
+  form: {...}, freeText?, location?: { type: "Point", coordinates: [lng, lat] },
+  rounds: { request, response, answers? }[],
+  status: "pending"|"rejected"|"final",
+  result?: { candidates: [...], management: {...}, nearbySummary? },
+  feedback?: { vote: "up"|"down", correctCatalogId?, comment? },
+  correction?: { catalogId, note, approved: boolean },
+  usage: { inputTokens, outputTokens, cacheReadTokens, costUsd }[],
+  createdAt
+}
+// índices: diagnoses.location (2dsphere), diagnoses.createdAt, diagnoses.crop
+```
+
+Los schemas Zod viven en un único lugar (`src/lib/schemas/`) y sirven para validar la API, los documentos de Mongo y el structured output de Claude.
+
+---
+
+## 10. API
+
+| Método | Ruta | Descripción |
+|---|---|---|
+| POST | `/api/auth/login` · `/api/auth/logout` | Sesión |
+| POST | `/api/diagnoses` | Crea un diagnóstico (multipart); responde con stream NDJSON de progreso + resultado |
+| POST | `/api/diagnoses/:id/answers` | Respuestas y fotos de una ronda de preguntas (stream) |
+| GET | `/api/diagnoses` · `/api/diagnoses/:id` | Historial y detalle (sin coordenadas) |
+| POST | `/api/diagnoses/:id/feedback` | 👍 / 👎 + corrección |
+| GET | `/api/photos/:id` | Foto desde GridFS |
+| GET/POST | `/api/products` | Productos del usuario; el POST dispara la verificación |
+| * | `/api/admin/catalog` · `/api/admin/products` · `/api/admin/feedback` · `/api/admin/stats` | Panel de administración |
+
+---
+
+## 11. Variables de entorno
+
+```
+ANTHROPIC_API_KEY=
+MONGODB_URI=
+SESSION_SECRET=
+APP_USER=            APP_PASSWORD=
+ADMIN_USER=          ADMIN_PASSWORD=
+MAX_DIAGNOSES_PER_DAY=100
+PRODUCT_VERIFICATION_TTL_DAYS=90
+NEARBY_DEFAULT_RADIUS_KM=50
+NEARBY_DEFAULT_DAYS=30
+```
+
+---
+
+## 12. Testing
+
+- **Unit (Vitest):**
+  - Vencimiento y re-verificación de productos.
+  - Agregación de casos cercanos y que la respuesta no contenga coordenadas.
+  - Límite diario.
+  - Schemas Zod.
+  - Armado del prompt (filtra catálogo no revisado, máximo de ejemplos few-shot).
+  - Corte en la ronda 2.
+- **Eval de diagnóstico:** un set de fotos etiquetadas por el agrónomo (objetivo: ≥5 por cultivo) en `eval/`. El script `bun run eval` mide el acierto top-1 y top-3 y el porcentaje de `rejected` correctos, y guarda el reporte. Se corre antes de cada cambio de prompt, porque consume créditos de la API.
+
+---
+
+## 13. Plan de la semana
+
+| Día | Dev | Agrónomo |
+|---|---|---|
+| 1 | Setup Next + Mongo + auth + schemas Zod | Valida el borrador del catálogo (soja, maíz) |
+| 2 | Flujo de diagnóstico de punta a punta (sin rondas) + GridFS | Valida el catálogo (trigo, vid) + productos internos |
+| 3 | Rondas de preguntas/fotos + streaming de progreso + resultado simple/técnico | Junta fotos para el eval |
+| 4 | Productos de usuario + verificación web + vencimiento | Prueba diagnósticos reales y anota errores |
+| 5 | Casos cercanos + feedback + few-shot | Corrige feedback desde el admin |
+| 6 | Panel de administración + dashboard + PWA offline | Corre el eval y revisa resultados |
+| 7 | Deploy, pulido, guion de la demo | Guion de la demo |
+
+---
+
+## 14. Fuera de alcance
+
+Registro de usuarios, mapa, cultivos fuera de los 4 del MVP, inglés o i18n, notificaciones push, app nativa, integración con maquinaria o sensores.
+
+## 15. Decisiones asumidas (confirmar)
+
+- Máximo de 2 rondas de preguntas y hasta 3 preguntas por ronda.
+- Máximo de 5 ejemplos few-shot por diagnóstico.
+- Los productos de usuario los ve solo el rol `user`; el admin los ve todos en su panel.
+- La lista de dominios de fabricantes para la verificación la arma el agrónomo.
+- Hosting de Mongo: MongoDB Atlas (free tier), aunque Railway también ofrece Mongo.

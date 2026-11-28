@@ -1,0 +1,86 @@
+# AGENTS.md — Mandrágora
+
+PWA que diagnostica enfermedades, plagas y carencias de cultivos argentinos (soja, maíz, trigo, vid) a partir de fotos y síntomas, usando Claude. **La especificación completa está en `SPEC.md`: leela antes de implementar cualquier feature, y si una decisión la contradice, actualizá el SPEC en el mismo cambio.**
+
+`CLAUDE.md` es un symlink a este archivo: editá solo `AGENTS.md`.
+
+## Stack
+- Next.js (App Router, TypeScript strict) · Tailwind + shadcn/ui · PWA con Serwist
+- MongoDB con **driver nativo** (sin Mongoose ni Prisma) + Zod · fotos en GridFS
+- Claude API con `@anthropic-ai/sdk`, modelo `claude-opus-5-5`
+- Runtime y package manager: **bun** · lint y formato: **Biome** · tests: **Vitest**
+- Deploy: Railway/Render (Node persistente) + MongoDB Atlas
+
+## Comandos
+```bash
+bun install
+bun run dev          # servidor de desarrollo
+bun run check        # tsc --noEmit + biome check
+bun run format       # biome format --write
+bun run test         # vitest run
+bun run seed         # carga el catálogo y los productos en Mongo
+bun run eval         # eval de diagnóstico: CONSUME CRÉDITOS DE LA API, pedir permiso
+```
+
+## Estructura
+```
+src/
+  app/              # rutas y route handlers (api/)
+    (app)/          # vistas del usuario: diagnóstico, historial, productos
+    admin/          # panel de administración
+    api/
+  components/       # UI; components/ui = shadcn (no editar a mano salvo necesidad)
+  lib/
+    ai/             # cliente Claude, prompts, diagnóstico, verificación de productos
+    db/             # conexión Mongo, colecciones tipadas, GridFS
+    schemas/        # schemas Zod: única fuente de verdad (API, Mongo y structured output)
+    geo/            # casos cercanos
+    auth/           # sesión y middleware
+  config/           # constantes (verification-domains.ts, cultivos, opciones del formulario)
+data/               # catálogo y productos semilla (JSON) validados por el agrónomo
+eval/               # fotos etiquetadas + script del eval
+```
+
+## Convenciones
+- **Idioma:** código, identificadores y comentarios en inglés. Textos de UI y prompts de Claude en español neutro. Los valores de dominio en los datos quedan en español (`"soja"`, `"enfermedad"`, `"roya asiática"`).
+- Los tipos se derivan de Zod (`z.infer`); no se duplican interfaces a mano.
+- Toda entrada externa se valida con Zod en el borde: request, formData, respuesta de Claude, documentos leídos de Mongo cuando vienen de datos cargados por usuarios.
+- Server Components por defecto; `"use client"` solo donde hace falta.
+- Secrets solo por `process.env`, leídos y validados en `src/lib/env.ts`. Nunca se exponen al cliente.
+- Comentarios solo para explicar el *por qué*.
+
+## Reglas de dominio (no negociables)
+1. **La IA nunca inventa productos ni dosis.** Solo cita productos de la colección `products`, sean internos o del usuario. Cualquier prompt o schema que permita lo contrario es un bug.
+2. **Solo se diagnostica lo que está en el catálogo** (`catalog_entries` con `reviewed: true`). Si nada coincide, el resultado es "No identificado".
+3. **Ninguna respuesta de la API devuelve coordenadas.** Los casos cercanos solo salen como resumen agregado. Hay un test que lo verifica; no lo borres.
+4. Los productos con verificación `mismatch` o `not_found` se muestran **con aviso**. Si la verificación está vencida, se re-verifica antes de usarse.
+5. Todo resultado lleva el disclaimer de consultar a un ingeniero agrónomo.
+6. Las rondas de preguntas tienen un máximo de 2. En la última, Claude tiene que devolver `final` o `rejected`.
+
+## Claude API
+- Se llama siempre a través de `src/lib/ai/client.ts`, nunca con `new Anthropic()` suelto.
+- Structured outputs con `client.messages.parse` + `zodOutputFormat`, con los schemas de `lib/schemas`.
+- `output_config.effort: "high"` para el diagnóstico. Thinking adaptativo: no se puede desactivar en Opus 5.5, así que no mandes `thinking: {type: "disabled"}` ni `budget_tokens`.
+- Fallbacks del servidor habilitados (`betas: ["server-side-fallback-2026-07-01"]`, `fallbacks: "default"`). Revisá siempre `stop_reason` (`refusal`, `max_tokens`) antes de leer el contenido.
+- `tool_choice` forzado (`any`/`tool`) devuelve 400 en este modelo; usá `auto`.
+- Prompt caching: el system prompt y el catálogo del cultivo van primero y no cambian entre requests. Nada volátil (fechas, IDs) antes del breakpoint.
+- Guardá `usage` de cada llamada en el diagnóstico (lo usa el dashboard de costos).
+- Verificación de productos: `web_search_20260209` + `web_fetch_20260209` con `allowed_domains` de `src/config/verification-domains.ts`.
+
+## Testing
+- Lógica pura en `src/lib` con tests Vitest al lado (`*.test.ts`).
+- Cubrir siempre: vencimiento de verificación, casos cercanos (incluido que no salgan coordenadas), límite diario, armado del prompt y corte de rondas.
+- Los tests no llaman a la API real de Claude: se mockea `src/lib/ai/client.ts`.
+
+## Git y autonomía
+- Conventional Commits (`feat:`, `fix:`, `chore:`, `docs:`, `test:`, `refactor:`). Una rama por feature: `feat/<nombre>`, `fix/<nombre>`.
+- **Sin pedir permiso podés:** commitear en tu rama, pushear y abrir un PR a `main`, e instalar dependencias (justificalas en el PR).
+- **Pedí permiso antes de:** correr `bun run eval`, mergear a `main`, borrar datos de Mongo y tocar `.env`.
+- `data/` es semilla: las entradas nuevas las aprueba el agrónomo desde `/admin/catalog` (`reviewed` vive en Mongo). El seed nunca pisa entradas ya aprobadas en Mongo.
+
+## Skills
+En `.agents/skills/` (`.claude/skills` es un symlink): `catalog-entry`, `add-product`, `api-route`, `prompt-change`, `run-eval`, `eval-case`, `ui-screen`, `demo-prep`. Usá la que corresponda antes de empezar la tarea.
+- Nunca commitees `.env` ni credenciales.
+
+## Definición de terminado
+Una tarea está terminada cuando `bun run check` y `bun run test` pasan, el SPEC está actualizado si cambió algo de comportamiento y el PR describe qué se probó.
