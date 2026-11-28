@@ -8,7 +8,7 @@
   "organs": ["fruto"],
   "colors": ["gris"],
   "symptomTypes": ["necrosis"],
-  "description": "Afección centrada en el racimo. Botrytis cinerea causa la podredumbre gris; combinado con otros hongos da la podredumbre de los racimos. Las lluvias antes de la cosecha provocan un desarrollo explosivo.",
+  "description": "Afección centrada en el racimo, más grave en racimos compactos. Los granos infectados se rompen y se cubren de un moho gris (esporas del hongo) que pasa a los granos vecinos. En hojas puede haber manchas necróticas café rojizas irregulares, y en pedúnculos lesiones que hacen caer la inflorescencia. Combinado con otros hongos da la podredumbre de los racimos; las lluvias antes de la cosecha provocan un desarrollo explosivo.",
   "conditions": "Temperaturas de 19 a 23 °C desde envero, humedad relativa superior al 80 % y agua libre.",
   "phenology": "Desde envero hasta la cosecha.",
   "lookAlikes": ["podredumbre-acida-vid", "lobesia-botrana-vid"],
@@ -23,6 +23,10 @@
     {
       "title": "INTA Mendoza (Escoriaza, Longone, Arias y Césari). Control de enfermedades en época de cosecha",
       "url": "https://www.argentina.gob.ar/sites/default/files/control_de_enfermedades_en_epoca_de_cosecha.pdf"
+    },
+    {
+      "title": "ICA Colombia (2012). Manejo fitosanitario del cultivo de la vid",
+      "url": "https://www.ica.gov.co/getattachment/cfd74811-9005-41ca-87b3-57b7984c5afb/Manejo-fitosanitario-del-cultivo-de-la-vid.pdf"
     }
   ]
 }

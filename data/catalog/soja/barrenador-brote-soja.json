@@ -1,0 +1,35 @@
+{
+  "slug": "barrenador-brote-soja",
+  "crops": ["soja"],
+  "type": "plaga",
+  "name": "Barrenador del brote",
+  "scientificName": "Crocidosema aporema",
+  "causalAgent": "insecto",
+  "organs": ["tallo", "fruto", "planta-entera"],
+  "colors": [],
+  "symptomTypes": ["insectos", "deformacion"],
+  "description": "Larvas que atacan los brotes vegetativos y florales, a veces más de una por brote, y también perforan tallos y vainas. Los brotes atacados quedan dañados (acartuchados) y la planta se atrasa. Se concentran en los nudos del estrato medio.",
+  "conditions": "Varias generaciones por año.",
+  "phenology": "Etapa vegetativa y floración.",
+  "lookAlikes": [
+    "picudo-negro-soja",
+    "oruga-bolillera-soja",
+    "oruguita-verdolaga-soja"
+  ],
+  "management": {
+    "practices": [
+      "Monitorear el porcentaje de plantas con brotes atacados, no solo los acartuchados",
+      "Los umbrales de INTA Pergamino varían si hay estrés hídrico"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Liljesthröm, Rojas y Pereyra (CEPAVE-UNLP). Barrenador del brote Crocidosema aporema en soja",
+      "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/194482/Documento_completo.pdf?sequence=1"
+    },
+    {
+      "title": "INTA Pergamino vía Engormix. Monitoreo y toma de decisión para el control del barrenador del brote",
+      "url": "https://www.engormix.com/agricultura/enfermedad-plagas-soja/monitoreo-toma-decision-control_a27024/"
+    }
+  ]
+}

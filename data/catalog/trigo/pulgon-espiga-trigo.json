@@ -15,7 +15,8 @@
   "management": {
     "practices": [
       "Monitorear las espigas durante el llenado de granos",
-      "Revisar los lotes al inicio de la primavera"
+      "Revisar los lotes al inicio de la primavera",
+      "Umbral orientativo: 5 por espiga en encañazón y 20-30 en grano acuoso"
     ]
   },
   "sources": [
@@ -26,6 +27,10 @@
     {
       "title": "INTA EEA Marcos Juárez (2024). Sistema de alarma de plagas agrícolas, informe 56 (Balbi y Flores)",
       "url": "https://argentina.gob.ar/sites/default/files/2024/09/inta_crcordoba_eeamarcosjuarez_balbi_e_sistema56.pdf"
+    },
+    {
+      "title": "Uranga y Voisin. Trigo: manejo de plagas, en Cereales de invierno (UNLP, Facultad de Ciencias Agrarias y Forestales)",
+      "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/2291/5720/10244-1"
     }
   ]
 }

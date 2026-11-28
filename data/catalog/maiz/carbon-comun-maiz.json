@@ -8,10 +8,10 @@
   "organs": ["fruto", "tallo", "hoja-haz"],
   "colors": ["verde-palido", "gris", "negro"],
   "symptomTypes": ["deformacion"],
-  "description": "Agallas de 1 a más de 30 cm de diámetro, verdes a grisáceas, en mazorcas, tallos, hojas y panojas. Por dentro tienen una masa de esporas negras que se libera cuando la agalla se rompe. Es más frecuente en las inflorescencias.",
+  "description": "Agallas cubiertas al principio por una membrana grisácea (verde a gris), que por dentro se transforman en una masa negra y pulverulenta de esporas, liberada cuando la membrana se rompe. En las hojas rara vez superan el tamaño de un poroto; en la espiga y el tallo llegan a 15 cm de diámetro y 30 cm de largo. Es más frecuente en las inflorescencias.",
   "conditions": "Sequía y temperaturas entre 26 y 34 °C.",
   "phenology": "En todo el ciclo; los daños más graves son en plantas jóvenes en crecimiento activo.",
-  "lookAlikes": [],
+  "lookAlikes": ["carbon-panoja-maiz"],
   "management": {
     "practices": [
       "Revisar agallas en todos los órganos aéreos, en estadios vegetativos y reproductivos"
@@ -21,6 +21,10 @@
     {
       "title": "INTA Balcarce – ReTSaVe (2013). Enfermedades prevalentes de girasol, maíz y soja. Guía de reconocimiento en el campo",
       "url": "https://retsave.com.ar/sgc/archivos/d2016-03-04_c275.pdf"
+    },
+    {
+      "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
     }
   ]
 }

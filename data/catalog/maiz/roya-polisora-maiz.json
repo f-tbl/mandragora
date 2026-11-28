@@ -1,0 +1,31 @@
+{
+  "slug": "roya-polisora-maiz",
+  "crops": ["maiz"],
+  "type": "enfermedad",
+  "name": "Roya polisora o roya del sur",
+  "scientificName": "Puccinia polysora",
+  "causalAgent": "hongo",
+  "organs": ["hoja-haz"],
+  "colors": ["naranja"],
+  "symptomTypes": ["pustulas", "polvillo"],
+  "description": "Pústulas más chicas, redondas y anaranjadas que las de la roya común, agrupadas y sobre todo en el haz. Avanza muy rápido y puede superar el 50 % de área foliar afectada.",
+  "conditions": "Altas temperaturas; siembras tardías y puente verde.",
+  "phenology": "Maíces tardíos, desde marzo.",
+  "lookAlikes": ["roya-comun-maiz"],
+  "management": {
+    "practices": [
+      "Confirmar la especie en laboratorio (lupa y microscopio)",
+      "Monitorear con especial atención los maíces tardíos"
+    ]
+  },
+  "sources": [
+    {
+      "title": "De Rossi et al. (UCC, 2015). Informe de situación fitosanitaria, región Centro Norte de Córdoba",
+      "url": "https://revistas.bibdigital.uccor.edu.ar/index.php/ISF/article/download/3175/1894"
+    },
+    {
+      "title": "Universidad de Arkansas, Plant Health Clinic (2021). Roya común y roya del sur del maíz",
+      "url": "https://www.uaex.uada.edu/yard-garden/plant-health-clinic/docs/2021-Plant-Health-Clinic-Newsletters/Plant%20Health%20Clinic%20Newsletter-Issue%20-%2021%202021-%20Spanish.pdf"
+    }
+  ]
+}

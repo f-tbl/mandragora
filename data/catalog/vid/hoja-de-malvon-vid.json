@@ -11,7 +11,11 @@
   "description": "Hojas más chicas de lo normal y cloróticas, con la lámina enrollada hacia el envés, lo que da a la planta un aspecto parecido al malvón. Los brotes pierden vigor. Al cortar la madera se ve necrosis. Los síntomas aparecen cuando la infección está avanzada.",
   "conditions": "Enfermedad de evolución lenta; en Mendoza el 30 % de las explotaciones tiene plantas con síntomas.",
   "phenology": "Plantas adultas; los síntomas foliares se ven durante el ciclo vegetativo.",
-  "lookAlikes": [],
+  "lookAlikes": [
+    "enrollamiento-vid",
+    "excoriosis-vid",
+    "fitotoxicidad-2-4-d-vid"
+  ],
   "management": {
     "practices": [
       "Marcar las cepas afectadas y podarlas por separado",

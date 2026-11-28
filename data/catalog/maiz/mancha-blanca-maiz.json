@@ -8,10 +8,10 @@
   "organs": ["hoja-haz"],
   "colors": ["blanco"],
   "symptomTypes": ["manchas"],
-  "description": "Manchas redondeadas en las hojas, con o sin halo.",
-  "conditions": "Siembras tardías, horas de mojado foliar y rastrojo en superficie (siembra directa).",
+  "description": "Primero aparecen pequeñas manchas blanquecinas y redondeadas en las hojas, con o sin halo, que empiezan en las hojas inferiores y avanzan rápido hacia las superiores. Con el avance se vuelven manchas blanco grisáceas rodeadas por un halo oscuro, que pueden unirse y afectar grandes sectores de la hoja.",
+  "conditions": "Lluvias recurrentes, alta humedad y temperaturas moderadas; siembras tardías, horas de mojado foliar y rastrojo en superficie (siembra directa).",
   "phenology": "Desde estadios vegetativos tempranos.",
-  "lookAlikes": ["tizon-foliar-maiz", "mancha-gris-maiz"],
+  "lookAlikes": ["tizon-foliar-maiz", "mancha-gris-maiz", "mancha-ocular-maiz"],
   "management": {
     "practices": [
       "Elegir híbridos de buen comportamiento",
@@ -26,6 +26,10 @@
     {
       "title": "Formento (INTA EEA Paraná, 2023). Maíz tardío: nuevos desafíos para viejas enfermedades",
       "url": "https://posgrado.agro.unlp.edu.ar/pluginfile.php/138322/mod_folder/content/0/trabajos%20ma%C3%ADz%202023/2023%20Formento%20-%20MA%C3%8DZ%20TARD%C3%8DO%20~ENFERMEDADES.pdf?forcedownload=1"
+    },
+    {
+      "title": "Red de Manejo de Plagas de Aapresid (REM) vía El Litoral. Advierten por el avance de la mancha blanca del maíz",
+      "url": "https://www.ellitoral.com/campolitoral/maiz-aapresid-informe-rem-plagas_0_tY8qANfq9R.html"
     }
   ]
 }

@@ -10,7 +10,12 @@
   "description": "Amarillamiento entre las nervaduras (internerval) con las nervaduras verdes, que empieza en las hojas más jóvenes.",
   "conditions": "Suelos calcáreos o de pH alcalino, aguas de riego con bicarbonatos y portainjertos poco adecuados.",
   "phenology": "Durante el crecimiento de brotes.",
-  "lookAlikes": [],
+  "lookAlikes": [
+    "carencia-boro-vid",
+    "enrollamiento-vid",
+    "nematodos-agalladores-vid",
+    "carencia-potasio-vid"
+  ],
   "management": {
     "practices": [
       "Confirmar con análisis de suelo y foliar",

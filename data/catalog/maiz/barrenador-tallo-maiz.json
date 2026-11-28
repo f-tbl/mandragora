@@ -8,20 +8,25 @@
   "organs": ["tallo", "fruto"],
   "colors": [],
   "symptomTypes": ["insectos"],
-  "description": "Las posturas están en el envés de las hojas o en los tallos. Las larvas perforan y hacen galerías en tallos y mazorcas, lo que favorece el ingreso de patógenos. Con los maíces Bt pasó a ser una plaga secundaria o localizada.",
+  "description": "Larvas blanco amarillentas con abundantes manchas pardas. En plantas jóvenes comen las hojas del cogollo: al desplegarse, las hojas muestran una línea de orificios transversal a las nervaduras, y pueden matar el brote terminal. En plantas desarrolladas hacen galerías longitudinales en el tallo (2 o 3 entrenudos por larva), que se quiebra a distintas alturas, y perforan las espigas desde el pedúnculo, que se caen en la cosecha. El adulto es una mariposa pardo clara con manchas que forman una \"V\" en reposo.",
   "conditions": "Ataca a muchas especies vegetales.",
-  "phenology": "De V2 a R1.",
+  "phenology": "Desde la emergencia hasta grano lechoso; 4 a 5 generaciones por año.",
   "lookAlikes": [],
   "management": {
     "practices": [
       "Monitorear 10 sitios de 5 plantas cada uno",
-      "Controlar malezas y destruir residuos de cosecha"
+      "Controlar malezas y destruir residuos de cosecha",
+      "5 a 6 larvas por planta desde floración causan alrededor de 20 % de merma"
     ]
   },
   "sources": [
     {
       "title": "Varón de Agudelo et al. Manual de enfermedades y plagas del maíz (Advanta / Alliance Bioversity-CIAT)",
       "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/fdb73c97-4dd3-41a2-8aee-1b6c9c724f30/content"
+    },
+    {
+      "title": "SAGPyA – SENASA (2005). Maíz: plagas que afectan al cultivo en Argentina",
+      "url": "https://produccion-animal.com.ar/produccion_y_manejo_pasturas/pasturas_combate_de_plagas_y_malezas/44-plagas_maiz.pdf"
     }
   ]
 }

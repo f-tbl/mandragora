@@ -10,7 +10,7 @@
   "description": "Podredumbre del racimo con fuerte olor a ácido acético (vinagre) y presencia de larvas y adultos de la mosquita del vinagre (Drosophila melanogaster).",
   "conditions": "Alta humedad y lluvias cerca de la cosecha.",
   "phenology": "Desde envero hasta la cosecha.",
-  "lookAlikes": ["podredumbre-gris-vid"],
+  "lookAlikes": ["podredumbre-gris-vid", "mosca-frutos-vid"],
   "management": {
     "practices": [
       "Evitar microheridas, estrés hídrico y exceso de vigor",
